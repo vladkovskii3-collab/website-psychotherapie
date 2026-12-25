@@ -70,3 +70,5 @@ jobs:
 # Redeploy requested 2026-12-25: remove the misaligned selectable-art overlay from the photographic room; preserve the original room photo and physical empty frame.
 
 # Redeploy requested 2026-12-25: publish the M3 selected artwork fitted flush inside the photographed frame aperture using shared source-image coordinates.
+
+# Redeploy requested 2026-12-25: publish true projective (homography) canvas compositing of selectable M3 artworks inside the photographed frame.
