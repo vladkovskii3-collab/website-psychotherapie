@@ -139,20 +139,30 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 @media(max-width:760px){.photo-art-preview{grid-column:1}.photo-art-preview-inner{grid-template-columns:96px 1fr}.photo-art-preview-inner img{width:96px;height:76px}}
 
 
-/* M3 photographic room: one integrated wall scene, no clock in the source image. */
-.photo-stage{aspect-ratio:1.42;height:auto;background:#29241f;overflow:hidden}
-.photo-stage>img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+/* M3 photographic room — align artwork to the real, built-in frame in the source photo.
+   The room image is 560×373. Keep its ratio on every breakpoint so the wall aperture
+   and the inserted artwork share the same coordinate system. */
+.photo-stage{position:relative;aspect-ratio:1.50134;height:auto;overflow:hidden;background:#29241f}
+.photo-stage>img{display:block;width:100%;height:100%;object-fit:fill;object-position:center}
 .photo-stage:after{display:none}
-.photo-wall-art{position:absolute;z-index:2;left:19.1%;top:9.3%;width:34.8%;height:29.5%;aspect-ratio:auto;margin:0;padding:0;background:transparent;box-shadow:none;transform:none;clip-path:polygon(0 0,100% 5%,100% 100%,0 100%);overflow:hidden}
-.photo-wall-art:before{content:"";position:absolute;z-index:2;inset:0;border:1px solid #fff8;box-shadow:inset 0 0 10px #24180c38;pointer-events:none}
-.photo-wall-art:after{content:"";position:absolute;z-index:2;inset:0;background:linear-gradient(112deg,#fff3 0%,transparent 30%,transparent 76%,#fff2 100%);opacity:.24;mix-blend-mode:screen;pointer-events:none}
-.photo-wall-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;background:#e9e2d6;filter:brightness(.92) saturate(.9);box-shadow:none}
-@media(max-width:760px){
- .photo-stage{aspect-ratio:auto;height:clamp(320px,92vw,430px)}
- .photo-stage>img{height:100%;object-fit:cover}
- .photo-wall-art{left:9.6%;top:9.3%;width:45.4%;height:29.5%}
+.photo-wall-art{
+ position:absolute;z-index:2;
+ left:20.18%;top:8.04%;width:32.86%;height:22.25%;
+ aspect-ratio:auto;margin:0;padding:0;
+ background:transparent;border:0;box-shadow:none;
+ transform:none;clip-path:polygon(0 0,100% 14%,100% 100%,0 100%);
+ overflow:hidden
 }
-
+.photo-wall-art:before,.photo-wall-art:after{display:none}
+.photo-wall-art img{
+ display:block;width:100%;height:100%;object-fit:cover;object-position:center;
+ background:#e9e2d6;border:0;box-shadow:none;transform:none
+}
+@media(max-width:760px){
+ .photo-stage{aspect-ratio:1.50134;height:auto}
+ .photo-stage>img{width:100%;height:100%;object-fit:fill}
+ .photo-wall-art{left:20.18%;top:8.04%;width:32.86%;height:22.25%;padding:0}
+}
 </style>
 </head>
 <body>
