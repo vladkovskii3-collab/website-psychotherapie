@@ -135,6 +135,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 </section>
 <footer class="shell"><span>Räume für innere Bewegung</span><span>Dipl.-Psych. Ekaterina Drunk · Mainz</span></footer>
 <script>
+let lang="de";
 const artCards=[...document.querySelectorAll("[data-artwork]")];
 const artNames={valley:"Valley Falls I",sundown:"Sundown",evening:"Evening Tones"};
 const note=document.getElementById("artwork-note");
@@ -148,7 +149,6 @@ function selectArtwork(key,writeUrl=true){
 artCards.forEach(card=>card.addEventListener("click",()=>selectArtwork(card.dataset.artwork)));
 let initialArt=new URLSearchParams(location.search).get("art")||"valley";
 selectArtwork(initialArt,false);
-let lang="de";
 document.getElementById("lang").addEventListener("click",()=>{
  lang=lang==="de"?"ru":"de";
  document.documentElement.lang=lang;
