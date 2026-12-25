@@ -116,11 +116,11 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 .photo-room-image{min-width:0;position:relative;isolation:isolate}
 .photo-room-image>img{display:block;width:100%;height:clamp(420px,54vw,700px);object-fit:cover;object-position:center}
 .photo-room-image:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 19% 27% at 5% 25%,#f6c98235,transparent 78%),radial-gradient(ellipse 18% 28% at 61% 26%,#f3bd7430,transparent 78%);mix-blend-mode:screen}
-.photo-wall-art{position:absolute;z-index:2;left:39%;top:8%;width:34%;aspect-ratio:1.38;margin:0;padding:clamp(6px,1vw,12px);background:linear-gradient(135deg,#5d5142 0%,#c2a77f 12%,#f0e2c8 17%,#88765e 22%,#d5c3a3 28%,#655744 100%);box-shadow:0 10px 22px #21190f55,0 0 28px 8px #e8b97824,inset 0 0 0 1px #fff8}
-.photo-wall-art:before{content:"";position:absolute;inset:4px;border:1px solid #fff8;pointer-events:none}
-.photo-wall-art img{display:block;width:100%;height:100%;object-fit:contain;background:#e9e2d6;box-shadow:inset 0 0 0 5px #f4eee4}
+.photo-wall-art{position:absolute;z-index:2;left:17%;top:7%;width:35%;aspect-ratio:1.38;margin:0;padding:clamp(7px,1.15vw,13px);background:linear-gradient(135deg,#554838 0%,#b99b70 12%,#eee0c6 17%,#806d53 22%,#d8c5a5 29%,#574936 100%);box-shadow:0 9px 18px #21190f70,0 0 24px 7px #f1c47b35,inset 0 0 0 1px #fff9}
+.photo-wall-art:before{content:"";position:absolute;inset:4px;border:1px solid #fff9;pointer-events:none}
+.photo-wall-art img{display:block;width:100%;height:100%;object-fit:cover;background:#e9e2d6;box-shadow:inset 0 0 0 4px #f4eee4}
 .photo-caption{position:relative;z-index:3}
-@media(max-width:760px){.photo-room-image>img{height:clamp(280px,78vw,430px)}.photo-wall-art{left:39%;top:8%;width:35%;padding:6px;box-shadow:0 7px 15px #21190f55,0 0 22px 6px #e8b97824,inset 0 0 0 1px #fff8}}
+@media(max-width:760px){.photo-room-image>img{height:clamp(280px,78vw,430px)}.photo-wall-art{left:17%;top:7%;width:36%;padding:7px;box-shadow:0 7px 15px #21190f55,0 0 22px 6px #e8b97824,inset 0 0 0 1px #fff8}}
 .photo-room-copy{max-width:480px}
 .photo-room-copy h2{font:400 clamp(34px,4vw,52px)/1.02 var(--serif);letter-spacing:-.03em;margin:0 0 16px}
 .photo-room-copy>p:last-child{font-size:13px;line-height:1.8;color:var(--muted);margin:0}
@@ -246,7 +246,7 @@ const galleryDescription=document.getElementById("gallery-description");
 const artCards=[...document.querySelectorAll("[data-artwork]")];
 const artworks={
  palace:{name:"Verlassener Palast",ru:"Заброшенный дворец",artist:"Hauptmotiv",year:"",src:"https://images.stroistyle.com/posts/618118-zabroshennyi-dvorets-2.jpg",alt:"Заброшенный дворец с лестницей"},
- chapel:{name:"Vergessene Kapelle",ru:"Заброшенная часовня",artist:"",year:"",src:"https://mega.ibxk.com.br/2017/10/11/11133045386191.jpg",alt:"Заброшенная готическая часовня"},
+ chapel:{name:"Vergessene Kapelle",ru:"Заброшенная часовня",artist:"",year:"",src:"https://cdn.pixabay.com/photo/2016/09/05/12/04/lost-places-1646374_1280.jpg",alt:"Заброшенная готическая часовня"},
  corridor:{name:"Alter Korridor",ru:"Старая галерея",artist:"",year:"",src:"https://festivation.com/images/authentic-palermo-neighborhoods.webp",alt:"Старинный заброшенный коридор"},
  staircase:{name:"Verlassene Treppe",ru:"Старая лестница",artist:"",year:"",src:"https://worldstrides.com/_next/image?q=75&url=https%3A%2F%2Fwst-p-001.sitecorecontenthub.cloud%2Fapi%2Fpublic%2Fcontent%2F4a79c9a71c2c41d6aa705c9b12b24725%3Fv%3D34f40e1c%26ampt%3D4x3w405&w=1920",alt:"Заброшенная лестница с облупившейся краской"},
  mansion:{name:"Verlassene Villa",ru:"Заброшенный особняк",artist:"",year:"",src:"https://i.pinimg.com/originals/ca/67/35/ca6735d5a9bbf408babad3131fd03bf5.jpg",alt:"Заброшенный особняк с парадным холлом"},
