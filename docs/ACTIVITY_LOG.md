@@ -36,3 +36,17 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - CI: Pages run #58 completed successfully. Run #59 was queued after the final copy correction; completion still pending.
 - Not checked: real browser rendering, WebGL behaviour on actual Android, responsive visual quality, console errors and user acceptance.
 - Next: verify run #59, then inspect the live M4 page on mobile/desktop. M4 remains unaccepted; do not begin M5.
+
+## PSY-2026-12-25-007 — Pages deployment and Notion synchronization verified
+
+- Date/time: 2026-12-25T17:49:39.989+01:00
+- Status: completed
+- Action: Verified GitHub Pages run #59 and updated the existing Notion project pages with the current M4 implementation and next step.
+- Purpose: Confirm the target gallery branch is now the Pages source and ensure the project overview no longer points to the obsolete M4 branch/deployment source.
+- CI: [GitHub Actions run #59](https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51817105054) — completed / success.
+- Pages workflow source: `design/12-sites-gallery`.
+- Current gallery branch head at documentation update: `8e457d11b24d1d9f83a0468940ea94704d97a2de`.
+- Notion updates: appended M4 level-4 correction and implementation/deployment record to the existing working-history page; updated existing main project properties `Ресурсы и инструменты` and `Следующий шаг`.
+- Verification: GitHub workflow run status fetched; branch head and M4/M3/catalog files fetched; Notion main page and working-history updates returned successful responses.
+- Not checked: real browser visual QA on Android/desktop, WebGL behaviour on physical devices, browser console, visual acceptance.
+- Next: owner reviews the live M4 page; collect concrete visual defects and iterate. M4 remains unaccepted; do not start M5.
