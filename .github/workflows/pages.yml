@@ -62,3 +62,5 @@ jobs:
 # Redeploy requested 2026-12-25: fix M3 wall artwork aspect ratio and isolate mobile room-image sizing from the artwork layer.
 
 # Redeploy requested 2026-12-25: publish the corrected M3 photographic room with the clock removed and a lit, perspective-aligned wall frame.
+
+# Redeploy requested 2026-12-25: use the final complete M3 room asset after correcting the embedded WebP payload.
