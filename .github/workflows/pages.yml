@@ -82,3 +82,5 @@ jobs:
 # Redeploy requested 2026-12-25: retain artwork cover-crop after responsive homography sizing.
 
 # Redeploy requested 2026-12-25: publish latest M3 single-image CSS matrix3d perspective projection and mobile sizing correction.
+
+# Redeploy requested 2026-12-25: preserve selected artwork caption after image load.
