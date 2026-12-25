@@ -1,14 +1,7 @@
-name: Deploy M1 design gallery to GitHub Pages
-# Gallery source: design/12-sites-gallery
-# Publish M1 geometry switcher; M2 is now a geometry preset
-# Mobile cumulative geometry spacing fix
-# Fit level-3 layered frame around hero copy
-# Publish M2 image geometry and photo corrections
-# Publish M2 Image Minimalism with photo and image-shape selectors
-# Redeploy after M2 geometric study
-# Trigger redeploy after moving M1 contact details to page end
-# Redeploy latest M2 geometry and greenhouse changes
-# Publish shared M1-M2 variant navigation from design/12-sites-gallery
+name: Deploy M1–M3 design gallery to GitHub Pages
+# Deployment is triggered by a controlled commit to main.
+# The published static site is sourced from the reviewed design branch.
+# Keep application/site content changes on design branches; this workflow only selects the deploy source.
 
 on:
   push:
@@ -31,10 +24,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout design gallery
+      - name: Checkout M1–M3 design gallery
         uses: actions/checkout@v4
         with:
-          ref: design/12-sites-gallery
+          ref: design/m3-art-space
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
