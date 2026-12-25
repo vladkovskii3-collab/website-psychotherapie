@@ -48,14 +48,17 @@ h1{font:400 clamp(54px,7.5vw,96px)/.96 var(--serif);letter-spacing:-.045em;margi
 .photo-stage{position:relative;width:100%;height:clamp(460px,68vw,780px);margin:0;overflow:visible;background:var(--surface)}
 .photo-window{position:absolute;inset:0;overflow:hidden;clip-path:none;transition:clip-path .35s ease}
 .photo-window img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 52%;transition:opacity .2s ease}
-.photo-stage[data-shape="wave"] .photo-window{clip-path:url(#waveClip)}
-.photo-stage[data-shape="triangle"] .photo-window{clip-path:polygon(50% 0,100% 100%,0 100%)}
-.photo-stage[data-shape="diamond"] .photo-window{clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
-.photo-stage[data-shape="wave"] .photo-window img{object-position:center 55%;transform:scale(1.04)}
-.photo-stage[data-shape="triangle"],.photo-stage[data-shape="diamond"]{background:transparent}
-.photo-stage[data-shape="triangle"]::before{content:"";position:absolute;inset:-10px;background:var(--accent);opacity:.32;clip-path:polygon(50% 0,100% 100%,0 100%);pointer-events:none}
-.photo-stage[data-shape="diamond"]::before{content:"";position:absolute;inset:-10px;background:var(--accent);opacity:.32;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);pointer-events:none}
-.photo-stage[data-shape="triangle"] .photo-window,.photo-stage[data-shape="diamond"] .photo-window{inset:8px}
+.photo-stage[data-shape="wave"] .photo-window{clip-path:url(#doubleWaveClip)}
+.photo-stage[data-shape="side-cut"] .photo-window{clip-path:polygon(0 0,100% 0,100% 34%,97% 42%,100% 50%,100% 100%,0 100%,0 66%,3% 58%,0 50%)}
+.photo-stage[data-shape="offset"] .photo-window{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.photo-stage[data-shape="wave"] .photo-window img{object-position:center 50%;transform:scale(1.02)}
+.photo-stage[data-shape="side-cut"] .photo-window img{transform:scale(1.015)}
+.photo-stage[data-shape="offset"]::before,.photo-stage[data-shape="offset"]::after{content:"";position:absolute;z-index:2;pointer-events:none;border:1px solid var(--accent);opacity:.75}
+.photo-stage[data-shape="offset"]::before{inset:-14px 3.5% 14px -14px;clip-path:polygon(0 0,100% 0,100% 9%,8% 9%,8% 91%,100% 91%,100% 100%,0 100%)}
+.photo-stage[data-shape="offset"]::after{inset:14px -14px -14px 3.5%;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,0 91%,92% 91%,92% 9%,0 9%)}
+.photo-stage[data-shape="side-cut"],.photo-stage[data-shape="offset"]{background:transparent}
+.photo-stage[data-shape="side-cut"] .photo-window{inset:0}
+.photo-stage[data-shape="offset"] .photo-window{inset:0}
 .photo-meta{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:15px 0 0;color:var(--muted);font-size:10px;letter-spacing:.06em}
 .photo-meta a{text-decoration:none;border-bottom:1px solid var(--line)}
 .photo-meta a:hover{text-decoration:none;border-color:var(--accent)}
@@ -97,7 +100,7 @@ footer span:last-child{text-align:right}
  .shape-control{justify-content:space-between}
  .shape-control select{flex:1;max-width:190px}
  .photo-stage{height:clamp(440px,132vw,680px)}
- .photo-stage[data-shape="triangle"] .photo-window,.photo-stage[data-shape="diamond"] .photo-window{inset:4px}
+ .photo-stage[data-shape="side-cut"] .photo-window,.photo-stage[data-shape="offset"] .photo-window{inset:0}
  .photo-meta{font-size:9px;align-items:flex-start;line-height:1.5}
  .content{padding:0 0 64px}
  .content-section{padding:56px 0}
@@ -115,7 +118,7 @@ footer span:last-child{text-align:right}
 <body>
 <svg aria-hidden="true" width="0" height="0" style="position:absolute">
  <defs>
-  <clipPath id="waveClip" clipPathUnits="objectBoundingBox"><path d="M0,.12 C.22,-.02 .62,.02 1,.18 V1 H0 Z"/></clipPath>
+  <clipPath id="doubleWaveClip" clipPathUnits="objectBoundingBox"><path d="M0,.12 C.22,-.02 .62,.02 1,.12 V.88 C.72,1.02 .3,.98 0,.88 Z"/></clipPath>
   <clipPath id="splitClip" clipPathUnits="objectBoundingBox"><path d="M0,0 H.49 V.94 H1 V1 H0 Z"/></clipPath>
  </defs>
 </svg>
@@ -162,8 +165,8 @@ footer span:last-child{text-align:right}
    <select id="photoShape">
     <option value="straight" data-de="01 · Gerade" data-ru="01 · Прямая">01 · Gerade</option>
     <option value="wave" data-de="02 · Welle" data-ru="02 · Волна">02 · Welle</option>
-    <option value="triangle" data-de="03 · Dreieck" data-ru="03 · Треугольник">03 · Dreieck</option>
-    <option value="diamond" data-de="04 · Raute" data-ru="04 · Ромб">04 · Raute</option>
+    <option value="side-cut" data-de="03 · Seitenausschnitte" data-ru="03 · Боковые вырезы">03 · Seitenausschnitte</option>
+    <option value="offset" data-de="04 · Versetzte Kontur" data-ru="04 · Выступающая геометрия">04 · Versetzte Kontur</option>
    </select>
   </div>
  </div>
@@ -242,7 +245,7 @@ const photos={
  lawn:{src:"https://images.unsplash.com/photo-1761244962051-4dd93a77279c?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=2400",altDe:"Modernes Haus mit grüner Rasenfläche und Bäumen",altRu:"Современный дом с зелёным газоном и деревьями",descDe:"Landschaft und Architektur · Wiese",descRu:"Ландшафт и архитектура · газон",credit:"Foto: Alexander Mass / Unsplash",url:"https://unsplash.com/photos/white-house-with-green-lawn-and-trees-Mlf0yNXb_j0"},
  trees:{src:"https://images.unsplash.com/photo-1605714726527-411541ab17f4?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=2400",altDe:"Hohe Laubbäume in einem grünen Wald",altRu:"Высокие лиственные деревья в зелёном лесу",descDe:"Wald und Landschaft · Laubbäume",descRu:"Лес и ландшафт · лиственные деревья",credit:"Foto: Unsplash",url:"https://images.unsplash.com/photo-1605714726527-411541ab17f4"},
  palms:{src:"https://images.unsplash.com/photo-1773193120813-2ff5e5b8d8d8?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=2400",altDe:"Tropische Palmen und üppige Gartenpflanzen",altRu:"Тропические пальмы и пышные садовые растения",descDe:"Tropischer Garten · Palmen",descRu:"Тропический сад · пальмы",credit:"Foto: Long Chung / Unsplash",url:"https://unsplash.com/photos/lush-green-plants-and-palm-trees-in-a-garden-MgdjUq4su5g"},
- greenhouse:{src:"https://images.unsplash.com/photo-1769876120154-fc3a2efe9234?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=2400",altDe:"Lichtdurchflutetes Gewächshaus mit üppigen Pflanzen",altRu:"Светлая оранжерея с пышной зеленью",descDe:"Botanischer Garten · Orangerie",descRu:"Ботанический сад · оранжерея",credit:"Foto: Jelle Coelingh / Unsplash",url:"https://unsplash.com/photos/greenhouse-interior-with-lush-plants-and-water-feature-rY5xUGjnbWE"},
+ greenhouse:{src:"https://images.unsplash.com/photo-1656740835412-f0514c91c3e5?auto=format&fit=crop&fm=jpg&ixlib=rb-4.0.3&q=85&w=2400",altDe:"Lichtdurchflutetes viktorianisches Gewächshaus mit üppigen grünen Pflanzen",altRu:"Светлая викторианская оранжерея с пышными зелёными растениями",descDe:"Botanischer Garten · grüne Orangerie",descRu:"Ботанический сад · зелёная оранжерея",credit:"Foto: Neil Macc / Unsplash",url:"https://unsplash.com/photos/a-greenhouse-with-plants-and-trees-4E9e_28pyYM"},
  lost:{src:"https://images.unsplash.com/photo-1759604091506-3e2762052b25?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=2400",altDe:"Verlassenes Gebäude, das von grünen Pflanzen überwuchert wird",altRu:"Заброшенное здание, заросшее зелёными растениями",descDe:"Verlassene Architektur · Lost Place",descRu:"Заброшенная архитектура · Lost Place",credit:"Foto: Valentin Klopfenstein / Unsplash",url:"https://unsplash.com/photos/abandoned-building-overgrown-with-lush-green-plants-U2tqeeLU8Ck"},
  factory:{src:"https://images.unsplash.com/photo-1755375513699-3d582f34c0a0?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=2400",altDe:"Verlassenes Gebäude mit überwucherten grünen Ranken",altRu:"Заброшенное здание, заросшее зелёными лианами",descDe:"Verlassene Architektur · überwachsene Fassade",descRu:"Заброшенная архитектура · заросший фасад",credit:"Foto: Samuele Garbuglia / Unsplash",url:"https://unsplash.com/photos/abandoned-building-overgrown-with-lush-green-vines-and-plants-Z7eXa_WsMUs"},
  ruins:{src:"https://images.unsplash.com/photo-1755375563958-bc510417dc0f?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=2400",altDe:"Verlassener Fabrikraum mit Pflanzen und beschädigtem Dach",altRu:"Заброшенное здание с растениями и разрушенной крышей",descDe:"Industriearchitektur · überwucherter Innenraum",descRu:"Промышленная архитектура · заросший интерьер",credit:"Foto: Samuele Garbuglia / Unsplash",url:"https://unsplash.com/photos/abandoned-factory-interior-with-overgrown-plants-and-broken-roof-pCYmpnyHYgY"}
@@ -279,7 +282,7 @@ let initialPhoto=params.get("photo");
 let initialShape=params.get("shape");
 try{initialPhoto=initialPhoto||localStorage.getItem("m2-photo");initialShape=initialShape||localStorage.getItem("m2-shape")}catch(e){}
 selectPhoto(Object.prototype.hasOwnProperty.call(photos,initialPhoto)?initialPhoto:"courtyard",false);
-if(["straight","wave","triangle","diamond"].includes(initialShape)){shape.value=initialShape;stage.dataset.shape=initialShape}
+if(["straight","wave","side-cut","offset"].includes(initialShape)){shape.value=initialShape;stage.dataset.shape=initialShape}
 let languageButton=document.getElementById("language");
 languageButton.addEventListener("click",()=>{
  language=language==="de"?"ru":"de";root.lang=language;
