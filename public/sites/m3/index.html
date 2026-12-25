@@ -285,7 +285,7 @@ const note=document.getElementById("artwork-note");
 function updatePhotoArtwork(src){
  photoArtworkLayer.src=src;
  photoArtworkLayer.alt=wallArtwork.alt;
- photoArtworkLayer.onload=()=>{note.textContent="";};
+ photoArtworkLayer.onload=()=>{};
  photoArtworkLayer.onerror=()=>{
   note.textContent=lang==="de"?"Das Bild konnte nicht geladen werden.":"Не удалось загрузить выбранную картину.";
  };
