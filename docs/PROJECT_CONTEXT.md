@@ -117,3 +117,16 @@ The editor is primarily for presenting combinations and choosing a direction wit
 
 ### Next step
 Prepare a concise M4 specification and compare the two directions, including exact independent controls. Only then perform M4-only cleanup and implementation. No Brutalism work before M4 is resolved.
+
+
+## Clarification — palette system, M4 status and navigation (2026-12-25)
+
+This section supersedes any earlier interpretation that M4 must be discarded or that it has exactly two palettes.
+
+- **Color:** user wants substantially broader color exploration and is considering palettes containing three colors. Do not constrain the system to two themes. Model palette presets separately from the colors inside each palette and their semantic roles. Exact palette count and role definitions remain open.
+- **M4:** created by the assistant. The user says it is not bad and should be improved. The current implementation includes an animated 3D sphere and rings (confirmed in user-supplied screen recording). Treat it as a prototype/variant worth auditing and preserving selectively, not as accepted final design and not as code to delete automatically.
+- **M1–M4 feature inventory:** M1 geometry-level switch; M2 image selection plus independent image-treatment/display mode; M3 minimalist room with independently changing central artwork; M4 animated 3D sphere/rings and spatial composition to refine. Confirm actual behavior against source before claiming any feature works.
+- **Unified navigation:** required across all concepts. M1 and M2 currently lack complete navigation to M3/M4. Design a shared catalog/navigation layer so all concepts can be reached from one place and linked consistently. Keep navigation separate from each concept's visual identity.
+- **Project ambition:** portfolio-worthy first major web project and a reusable, extensible visual-system builder. Assistant's role is to turn the user's ideas into precise specifications and reliable implementations; do not claim the user's ideas as assistant-authored or silently simplify them.
+- **Communication:** routine replies should not include GitHub repository/code/documentation links. Share live site links/previews when relevant or explicitly requested.
+- **Next:** inventory current M1–M4 features and navigation, identify what works and what is missing, then propose an implementation sequence. No M4 deletion or B1/L1 work until the user agrees on next steps.
