@@ -170,3 +170,12 @@ The main concept is based on the user's 11414.jpg screenshot (grand foyer, ornat
 - Published feature commit `c5abc3ce6b493cc9a6d293be67207fe8f84ef9cc` from `design/m3-art-space` via main workflow-trigger commit `3cdf67a5774caee9097703ae92f3cf4220a21c49`.
 - GitHub Actions run #32: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51788467520 — completed, conclusion success; Checkout, Configure Pages, Upload gallery and Deploy all passed.
 - Public M3 URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m3/ . Deployment success is confirmed. The web browsing checker could not open the Pages URL, so independent live visual verification is still pending; user device QA remains required.
+
+
+## M3 room restoration after incorrect architecture selector — 2026-12-25
+
+- User explicitly requested restoring the existing therapy-room composition and adding/changing only wall artwork. The five-building selector and SVG architecture scenes were not wanted in this iteration and have been removed.
+- Restored the exact known-good M3 room file from commit `9bb881e9c75fd662e5c03f88e4c3d085051ad5ea`: same wall, floor, forest window, curtain, wall-mounted artwork frame, rug, sofa, armchair, table and plant. Kept only the three painting choices (Valley Falls I, Sundown, Evening Tones) and their wall-image switching.
+- Feature commit: `131182aa3a8586a19cd37be8aa9d6dbcbf19e24c`; content blob matches restored reference `cfaf2c7a7d999e5679d6f63d4d4faa5179acf84a`.
+- Static checks: JavaScript syntax passed; room elements and wall-mounted artwork present; all three artwork options present; no building selector or SVG building scene remains.
+- Deployment trigger commit on main: `c623508f9a66941958e8435f84c020e426c9b97a`; workflow run #33 ID `51788963485`, queued at time of record. Public update not yet confirmed.
