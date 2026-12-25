@@ -103,3 +103,14 @@ Important distinction: GitHub Actions deployment is confirmed successful and art
 - Do not claim browser QA or licensing review unless completed.
 - Preserve M2 v2 as a checkpoint.
 - Keep the Pages workflow source on the explicitly reviewed design branch unless a future release changes that decision.
+
+
+## M3 selector and room-reference revision — 2026-12-25
+
+- Root cause of the artwork-selector complaint: the three cards only changed `aria-pressed` and the explanatory note; no selected artwork image was rendered or updated. The click handler therefore gave a subtle border change but no actual image change.
+- Fix in `public/sites/m3/index.html`: added a separate enlarged artwork preview. Selecting any of the three museum cards now updates the preview image, alt text, artist/title caption, selected state and `?art=` URL parameter. The painting remains separate from the room photograph; it is not composited onto the wall.
+- Enlarged the interior reference image and replaced the previous room photo with an Unsplash reference by Annie Spratt showing a room with a large window. The caption explicitly says it is a reference, not the actual Mainz practice room. Photo source page: https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-large-window-2pia6OAe5rA (Unsplash License).
+- Commit: `7184142aed3ffa09bfe936fb5691bcd3411a1e1d`.
+- Source readback SHA: `549abd248c04bcc24c1bf01501814128eb988d9b`.
+- Checks: JavaScript syntax via `new Function` passed; source assertions confirmed all three artwork mappings, preview src/alt/caption updates, URL state, aria-live status and mobile preview sizing.
+- Not yet verified: live browser visual QA, actual remote image load on Android, keyboard/touch interaction in a real browser, and console/network errors. Do not mark the selector fully QA-approved until those checks are done.
