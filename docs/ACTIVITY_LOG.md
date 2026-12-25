@@ -164,3 +164,22 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Target: finish the 12 concepts by New Year or, if needed, by 2027-01-07; target only, not a quality waiver.
 - No website source code changed in this decision update.
 - Next: update existing Notion project pages, then resume M4. No new Notion pages/databases.
+
+
+## PSY-2026-12-25-015 — M4 responsive and palette repair
+
+- Date/time: 2026-12-25T18:58:00+01:00 (Europe/Berlin; approximate session timestamp).
+- User-provided mobile screenshots exposed desktop 3D clipping, text/layout overflow, and an incomplete palette control in M4.
+- Changed only `public/sites/m4/index.html` on `design/12-sites-gallery`.
+- Responsive 3D framing: object scale and camera distance now adapt to the hero-art aspect ratio; wide/desktop canvas gets more camera distance and a smaller sculpture, while landscape/mobile retains the larger composition.
+- Overflow safeguards: constrained grid children, added safe wrapping and balanced headings, adjusted mobile hero typography, made header controls wrap, and constrained long contact/email text.
+- Palette selector expanded from 4 incomplete themes to 7 complete coordinated themes: 5 light (Atelier, Terracotta, Rose, Botanical, Silver) and 2 dark (Noir Signal, Deep Forest). Each defines page, surface, text, muted text, line, accent, secondary accent, model, metal and shadow tokens.
+- 3D material colors now read the active CSS theme tokens and update when a palette is selected. CSS fallback sculpture also follows the palette.
+- Removed duplicated repeated heading from the introspection section.
+- Palette relationships were selected using standard analogous/triadic/complementary harmony principles; dominant/supporting/accent roles retained. Reference: Figma color palette guidance https://www.figma.com/resource-library/types-of-color-palettes/ and https://www.figma.com/resource-library/color-combinations/.
+- Commits on `design/12-sites-gallery`: `49ff2f57362f13e67080bd7675af130b006386c4` (responsive layout and palette expansion), `e2ddc9a47832eb34071631a09b438c5bed70550d` (default theme/fallback), `4e46437638a6aa42aff673ee64f9b5e08cd4d677` (small-text contrast).
+- Deploy trigger on `main`: `388b5ce4b72ffefa64e18cfd8c0e6b1ed3dd95f7`; GitHub Actions run #61 / ID `51825530444` was queued at last check. Do not claim deployed until the run completes successfully.
+- Source readback: GitHub raw content reflects the new seven palettes, responsive camera fit, dynamic 3D material theme updates, and fallback tokens.
+- Contrast calculation (WCAG relative luminance) for small muted text against page backgrounds: Atelier 4.89:1; Terracotta 4.94:1; Rose 4.76:1; Botanical 4.83:1; Silver 4.74:1; Noir Signal 8.82:1; Deep Forest 8.15:1.
+- Not yet verified: actual desktop/mobile rendering after deployment, browser console, WebGL behaviour on the user's device, Google Translate interference, and whether every section now fits at the user's exact viewport.
+- Next: wait for run #61; ask user to reopen M4 after deployment and capture the same desktop/mobile positions. Iterate from those screenshots. Do not alter M1–M3 in this pass.
