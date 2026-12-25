@@ -21,4 +21,4 @@ The branch responsibilities, source paths, known commits, PR state, deployment c
 
 ## Publication
 
-Publication is not confirmed yet. Check `docs/PROJECT_STATUS.md` before treating any GitHub Pages URL as live.
+GitHub Pages is deployed from `design/m3-art-space`. Check `docs/PROJECT_STATUS.md` for the latest run status and outstanding visual QA.
