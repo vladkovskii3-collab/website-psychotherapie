@@ -249,3 +249,13 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Deployment run #63 (`51827475480`) completed successfully, but it was triggered before the import-map correction; it is not relied on as proof that the final source revision was published.
 - Triggered fresh Pages run #64 via main commit `6efee6d7662844b356fe814658092700b6458441`; run ID `51827526408` was queued at the last check.
 - Pending: confirm run #64 success and verify the deployed page contains the import map and five geometry controls. Browser/WebGL and visual checks on real devices remain outstanding.
+
+
+## PSY-2026-12-25-022 — M4 geometry selector deployment confirmed
+
+- Date/time: 2026-12-25T19:19:00+01:00 (Europe/Berlin; approximate).
+- GitHub Pages run #64 / ID `51827526408` completed with conclusion `success`; deploy job completed successfully and artifact `github-pages` (ID `17864532019`) exists.
+- Readback of `design/12-sites-gallery/public/sites/m4/index.html` confirms latest source SHA `29608b61c1f2431cf557fd59844c49a6eb994c77`, import map present, and all five geometry controls present.
+- Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/
+- Browser rendering could not be independently opened from the inspection environment. Therefore deployment is confirmed, but actual WebGL/addon execution and mobile/desktop visual QA remain unverified.
+- Next: user reloads M4 and checks manual switching through all five shapes on phone; then verify desktop if available. Fix only reported shape framing/visual defects. M4 remains in progress, not accepted.
