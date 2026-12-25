@@ -197,3 +197,34 @@ The main concept is based on the user's 11414.jpg screenshot (grand foyer, ornat
 - Not yet verified: actual external image loads, live browser interaction/visual QA on Android and desktop, keyboard/touch, console/network errors, final image rights/credits.
 - GitHub Pages deployment: main trigger commit `d09a9a745ba88165b87a0cc856539d5327600511`; run #35 ID `51791087402` completed successfully. Job `deploy` and its Checkout, Configure Pages, Upload gallery and Deploy steps all succeeded. Published M3 URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m3/. This confirms deployment, not independent browser/image-load QA.
 - Public M3 URL: https://vladkovskii3.github.io/website-psychotherapie/sites/m3/
+
+
+
+## M3 — two switchable room concepts — 2026-12-25 14:35 Europe/Berlin
+
+User clarified that the warm photographic room shown in the previous preview must remain intact, and asked to add the earlier authored minimalist room as a second concept rather than replacing the photo.
+
+### Implemented
+
+- Branch: `design/m3-art-space`.
+- File: `public/sites/m3/index.html`.
+- Added a room selector with two independent options:
+  1. **Fotografischer Raum** — the Mindy Jacobs / Unsplash photographic room reference; this is the default view and remains visually unchanged. It is explicitly labelled as a reference, not the actual Mainz practice room.
+  2. **Konzeptentwurf** — the original authored light minimalist room: neutral wall and floor, side window with forest/greenery, curtain, patient sofa, separate therapist armchair, small table/tissues, plant, rug, and artwork frame.
+- The room selector updates `?room=photo` or `?room=concept`; artwork selection remains in `?art=`.
+- The nine artwork options remain available. In the photo reference view they are presented as inspiration and do not alter the photograph; in the concept view the selected artwork changes only the picture inside the frame.
+- Desktop and mobile layouts have separate responsive rules; selector buttons have accessible labels, pressed states, and visible keyboard focus.
+- Default state is the photographic room, so the existing preferred cabinet is shown first.
+
+### Verification
+
+- JavaScript syntax check: passed.
+- Static source checks: both room panels, two selector options, default photo panel, hidden concept panel, nine artwork cards, and room URL state are present.
+- Not yet verified: real browser visual QA, actual remote image loading, touch/keyboard flow in browser, and console/network errors.
+- Web Design Guidelines full upstream `references/command.md` was not accessible from the Notion file reference during this pass; review is based on the available adapted skill checklist, not a full upstream compliance audit.
+
+### GitHub
+
+- Implementation commit: `238c586889956d1907c8cea4e120d0bab3c93e54`.
+- Published URL (after next deployment): https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m3/
+- Keep PR #5 open/draft and do not merge without user's visual approval.
