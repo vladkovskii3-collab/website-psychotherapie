@@ -86,3 +86,4 @@ jobs:
 # Redeploy requested 2026-12-25: preserve selected artwork caption after image load.
 
 # Redeploy requested 2026-12-25: render the framed artwork through one WebGL projective pass, not CSS transforms.
+# Redeploy M3: use frontal room photo with direct rectangular artwork placement (no CSS perspective/WebGL).
