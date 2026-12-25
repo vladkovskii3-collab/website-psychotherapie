@@ -114,3 +114,15 @@ Important distinction: GitHub Actions deployment is confirmed successful and art
 - Source readback SHA: `549abd248c04bcc24c1bf01501814128eb988d9b`.
 - Checks: JavaScript syntax via `new Function` passed; source assertions confirmed all three artwork mappings, preview src/alt/caption updates, URL state, aria-live status and mobile preview sizing.
 - Not yet verified: live browser visual QA, actual remote image load on Android, keyboard/touch interaction in a real browser, and console/network errors. Do not mark the selector fully QA-approved until those checks are done.
+
+
+## M3 — wall-mounted artwork concept restored — 2026-12-25
+
+- User clarified the intended interaction: artwork must hang on the room wall; changing the selected museum work must replace the picture inside the same wall-mounted frame, not update a separate enlarged preview beside the room.
+- Replaced the separate photo + artwork preview layout with a conceptual room visualization: visible wall, large window with greenery, framed artwork mounted on the wall, sofa, armchair, table and plant. The selected painting is loaded directly into the wall frame; selection updates the frame image/alt text, selected button state, status message and `?art=` URL parameter.
+- Added explicit disclosure: this is a design visualization, not a photograph of the real Mainz practice room. The artwork options are genuine Smithsonian collection works, but are shown as possible choices, not as existing decor.
+- Mobile layout positions the frame and window on the wall with seating below; no separate artwork preview remains.
+- Commit: `9bb881e9c75fd662e5c03f88e4c3d085051ad5ea`.
+- Source readback SHA: `cfaf2c7a7d999e5679d6f63d4d4faa5179acf84a`.
+- Static checks: JavaScript syntax passed; source assertions confirmed wall, window, frame, selected image update, alt update, URL state, mobile frame sizing, and removal of the detached preview.
+- Not yet verified: live deployment, visual browser QA on desktop/mobile, external image loading, touch/keyboard behavior and console/network errors. The scene is CSS-composed and intentionally presented as a concept rather than a real room photograph.
