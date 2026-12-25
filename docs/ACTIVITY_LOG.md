@@ -40,3 +40,19 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Safety: no production HTML, images, Pages workflow, M4 source branch or default branch was modified; no deployment was triggered; PR remains Draft and unmerged.
 - Not checked: full diff review by the owner; browser QA is not applicable to documentation-only changes.
 - Next: synchronize the new mandatory protocol and this activity record to the existing Notion project pages, then continue M4 diagnosis.
+
+## PSY-2026-12-25-003 — Mandatory protocol synchronized to Notion
+
+- Date/time: 2026-12-25T17:35:19.457+01:00
+- Status: completed
+- Action: Updated the existing Notion working-history page with the mandatory action-logging protocol and updated the main Notion project page with current GitHub documentation links, branch/deployment facts and M4 status.
+- Purpose: Make the documentation rule visible in both the project workspace and repository, and replace stale M2 next-step metadata with the current M4 task.
+- Notion pages:
+  - Working history: https://app.notion.com/p/44189dc36bd1818e9001dc59b28375a8
+  - Main project page: https://app.notion.com/p/43f89dc36bd1816092faf84d0faf5f8f
+- GitHub documentation: branch `docs/project-operating-system`; Draft PR #6: https://github.com/vladkovskii3-collab/website-psychotherapie/pull/6.
+- Changes in Notion: inserted the mandatory protocol at the beginning of the working page; inserted current status and documentation links at the beginning of the main page; updated `Следующий шаг` and `Ресурсы и инструменты` properties to the verified M4/deployment state.
+- Verification: both Notion update operations returned successful page-updated responses. No warning was returned.
+- Safety: no Notion database/schema was created; no existing history was deleted; no GitHub main branch, website source or Pages workflow was modified.
+- Not checked: a separate post-write fetch/readback of the Notion pages was not performed because the update tools returned success without warnings.
+- Next: continue M4 visual diagnosis; keep PR #6 Draft until the owner reviews it.
