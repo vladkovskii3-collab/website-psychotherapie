@@ -3,6 +3,7 @@ name: Deploy M1 design gallery to GitHub Pages
 # Publish M1 geometry switcher; M2 is now a geometry preset
 # Mobile cumulative geometry spacing fix
 # Fit level-3 layered frame around hero copy
+# Publish M2 Image Minimalism with photo and image-shape selectors
 # Redeploy after M2 geometric study
 # Trigger redeploy after moving M1 contact details to page end
 
