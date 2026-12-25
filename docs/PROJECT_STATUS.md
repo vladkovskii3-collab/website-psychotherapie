@@ -1,9 +1,7 @@
 # Project status — website-psychotherapie
 
-Last reviewed: 2026-12-25 (Europe/Berlin)
+Last reviewed: 2026-12-25 12:07 Europe/Berlin
 Repository: https://github.com/vladkovskii3-collab/website-psychotherapie
-
-> This document records verified repository state. A workflow configuration change has been committed, but successful deployment must be verified separately.
 
 ## Purpose
 
@@ -13,36 +11,51 @@ Design catalogue for the psychotherapeutic practice “Räume für innere Bewegu
 
 | Branch | Responsibility | Current status |
 |---|---|---|
-| `main` | Repository default branch and GitHub Pages workflow configuration. Root `index.html` is separate from the design gallery. | Deployment workflow updated in commit `edd1c97a78d31ed94484b7223f08d224ff6f2563`. |
+| `main` | Repository default branch and GitHub Pages workflow configuration. Root `index.html` is separate from the design gallery. | Workflow changed in commit `edd1c97a78d31ed94484b7223f08d224ff6f2563`. |
 | `design/12-sites-gallery` | Working baseline for design gallery; M1 and M2 source pages. | M1/M2 source files verified. |
-| `design/m3-art-space` | M3 Art Space implementation and gallery index update. Created from `design/12-sites-gallery`. | M3 feature branch; PR #5 targets `design/12-sites-gallery`. |
-
-Legacy branches have not been fully inventoried; do not infer their purpose.
+| `design/m3-art-space` | M3 Art Space implementation, gallery index and project docs. Created from `design/12-sites-gallery`. | Current deployed source branch; PR #5 targets `design/12-sites-gallery`. |
 
 ## Source tree
 
-- `public/index.html` — design catalogue entry point on the design branch.
+- `public/index.html` — design catalogue entry point.
 - `public/sites/m1/index.html` — M1, Pure Minimalism.
 - `public/sites/m2/index.html` — M2, Image Minimalism.
-- `public/sites/m3/index.html` — M3, Art Space Minimalism (on `design/m3-art-space`).
+- `public/sites/m3/index.html` — M3, Art Space Minimalism.
+- `docs/PROJECT_STATUS.md` — branch map, file locations, deployment status and next actions.
+- `README.md` — repository entry point and short project map.
 - Root `index.html` on `main` — separate root page; not the gallery entry point.
 - `.github/workflows/pages.yml` on `main` — GitHub Pages deployment workflow.
 
-## Deployment configuration
+## GitHub Pages — deployment succeeded
 
-The workflow was read from the repository's `main` branch. It:
-- triggers on pushes to `main` and supports manual dispatch;
-- checks out a separate design branch;
-- uploads the `./public` directory as the Pages artifact;
-- deploys via the GitHub Pages environment.
+Workflow file on `main`: `.github/workflows/pages.yml`.
 
-The workflow previously checked out `design/12-sites-gallery`, which excluded M3. On 2026-12-25 a narrow workflow-only change was committed to `main` to check out `design/m3-art-space` instead.
+Deployment configuration:
+- Trigger: push to `main` or manual workflow dispatch.
+- Checkout source: `design/m3-art-space`.
+- Published directory: `./public`.
+- Deployment action: `actions/deploy-pages@v4`.
 
-- Workflow commit: `edd1c97a78d31ed94484b7223f08d224ff6f2563`.
-- Workflow file: `.github/workflows/pages.yml`.
-- No site HTML or catalogue content was merged into `main` by this workflow change.
-- The commit exists and its diff was verified.
-- A workflow run was not yet returned by the Actions lookup at the time of this update. Successful deployment and final URL therefore remain unverified.
+Workflow-only change committed on `main`:
+- Commit: `edd1c97a78d31ed94484b7223f08d224ff6f2563`.
+- Message: `fix(deploy): publish M3 design gallery branch`.
+- It changes the checkout source from `design/12-sites-gallery` to `design/m3-art-space`; no site HTML was merged into main.
+
+Verified GitHub Actions run:
+- Run #28 / ID `51775121190`.
+- URL: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51775121190
+- Status: completed; conclusion: success.
+- Job `deploy`: success; all five main steps succeeded.
+- Logs confirm checkout of `design/m3-art-space`, source SHA `e91cc606f40311c5416e2ab595cc33fa20f6faa4`, and artifact includes `index.html`, `sites/m1/index.html`, `sites/m2/index.html`, `sites/m3/index.html`.
+- GitHub Pages environment URL reported by the successful deployment: https://vladkovskii3-collab.github.io/website-psychotherapie/
+
+Published paths:
+- Catalogue: https://vladkovskii3-collab.github.io/website-psychotherapie/
+- M1: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m1/
+- M2: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m2/
+- M3: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m3/
+
+Important distinction: GitHub Actions deployment is confirmed successful and artifact contents include all three site paths. Independent live browser inspection and responsive visual QA are still pending.
 
 ## M1 / M2 commits
 
@@ -55,33 +68,22 @@ The workflow previously checked out `design/12-sites-gallery`, which excluded M3
 - Branch: `design/m3-art-space`.
 - Main M3 commit: `d0f8eadcf9a08e121e794b9c68e38da2ab447632`.
 - Catalogue update commit: `3c22a399c87519a984d2ed3f1409313101be48f5`.
-- Files: `public/sites/m3/index.html`, `public/index.html`.
-- PR #5: https://github.com/vladkovskii3-collab/website-psychotherapie/pull/5
-- PR base: `design/12-sites-gallery`; head: `design/m3-art-space`; draft/open, not merged.
-- GitHub compare currently reports 4 commits ahead, 0 behind, 4 changed files.
 - M3 scene: one patient sofa + one therapist armchair; side window with greenery; wall artwork selector changes artwork only.
+- PR #5: https://github.com/vladkovskii3-collab/website-psychotherapie/pull/5
+- PR base: `design/12-sites-gallery`; head: `design/m3-art-space`; open + draft, not merged.
 
-## Known checks and remaining QA
+## Remaining QA
 
-- Workflow configuration diff was inspected in commit `edd1c97...`.
-- GitHub Actions lookup for that commit returned no run at the first check; recheck Actions after a short delay.
-- Browser QA desktop/mobile is pending.
-- M1↔M2↔M3 navigation is not yet confirmed in a real browser. M3 header contains M1/M2/M3 links; verify reverse links from M1/M2.
-- Check M3 artwork selector, responsive scene, keyboard/focus, reduced motion, image availability and console/network errors.
-- External Unsplash image availability and licensing remain to be checked.
-- Do not claim production readiness based only on the workflow commit.
-
-## Next actions
-
-1. Recheck Actions for commit `edd1c97...`; inspect job logs if failed.
-2. If the run succeeds, capture the environment deployment URL and verify it loads the catalogue and all three pages.
-3. If no run starts, inspect workflow enablement, repository Actions permissions and Pages environment.
-4. Perform browser QA desktop/mobile and fix findings in feature branch.
-5. Update README, this document and Notion with actual run URL, deployment SHA, URLs and QA results.
+1. Open the catalogue and M1/M2/M3 links in a real browser, mobile and desktop.
+2. Verify reverse navigation from M1 and M2 to M3, and all M1/M2/M3 transitions.
+3. Test M3 artwork selector and confirm furniture/window/layout remain unchanged.
+4. Check keyboard navigation, visible focus, contrast, reduced motion, image loading and browser console/network errors.
+5. Check external Unsplash image availability and usage rights.
+6. Review PR #5 diff after the documentation commits; do not merge the diverged design branch wholesale into `main`.
 
 ## Release boundaries
 
-- Do not merge the diverged design branch wholesale into `main`.
-- Do not call a preview URL production or published until it is opened and verified.
-- Preserve M2 v2 as a checkpoint.
+- Deployment is a design preview, not the official practice launch.
 - Do not claim browser QA or licensing review unless completed.
+- Preserve M2 v2 as a checkpoint.
+- Keep the Pages workflow source on the explicitly reviewed design branch unless a future release changes that decision.
