@@ -232,7 +232,7 @@ const canvas=document.getElementById("spatial-canvas");
 const fallback=document.getElementById("art-fallback");
 const heroArt=document.querySelector(".hero-art");
 {
- import("https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js").then(THREE=>{
+ Promise.all([import("https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"),import("https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/geometries/RoundedBoxGeometry.js")]).then(([THREE,{RoundedBoxGeometry}])=>{
   const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:"low-power"});
   renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));
   renderer.setSize(heroArt.clientWidth,heroArt.clientHeight,false);
@@ -247,17 +247,17 @@ const heroArt=document.querySelector(".hero-art");
   const material=new THREE.MeshPhysicalMaterial({color:0xc6d0c8,metalness:.18,roughness:.2,clearcoat:1,clearcoatRoughness:.16});
   const shapeGeometry={
    sphere:()=>new THREE.SphereGeometry(1.18,48,32),
-   cube:()=>new THREE.BoxGeometry(1.82,1.82,1.82,4,4,4),
+   cube:()=>new RoundedBoxGeometry(1.82,1.82,1.82,5,.12),
    tetrahedron:()=>new THREE.TetrahedronGeometry(1.42,0),
    diamond:()=>new THREE.OctahedronGeometry(1.42,0),
    torus:()=>new THREE.TorusGeometry(.92,.34,24,80)
   };
-  let activeShape="sphere",shapeScale=1,shapeTarget=1;
+  let shapeScale=1,shapeTarget=1;
   const pearl=new THREE.Mesh(shapeGeometry.sphere(),material);sculpture.add(pearl);
   const geometryButtons=[...document.querySelectorAll("[data-geometry]")];
   const chooseGeometry=name=>{
    if(!shapeGeometry[name])return;
-   activeShape=name;
+   
    geometryButtons.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.geometry===name)));
    pearl.geometry.dispose();pearl.geometry=shapeGeometry[name]();
    if(reduced){renderer.render(scene,camera);return}
@@ -280,7 +280,7 @@ const heroArt=document.querySelector(".hero-art");
   }else{renderer.render(scene,camera)}
   const pointer=e=>{const r=heroArt.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5;const y=(e.clientY-r.top)/r.height-.5;sculpture.rotation.x+=y*.025;sculpture.rotation.y+=x*.025};heroArt.addEventListener("pointermove",pointer,{passive:true});
   spatialMaterials={pearl,ring:ringMat,orbit:orbit.material,knot:knot.material,small:small.material};applySpatialTheme();fallback.hidden=true;
- }).catch(()=>{canvas.hidden=true;geometryButtons.forEach(button=>button.disabled=true);});
+ }).catch(()=>{canvas.hidden=true;document.querySelectorAll("[data-geometry]").forEach(button=>button.disabled=true);});
 }
 </script>
 </body>
