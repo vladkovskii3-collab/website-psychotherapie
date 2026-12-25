@@ -324,3 +324,8 @@ These changes are a repair iteration, not M4 acceptance. Actual browser renderin
 ## M4 palette/responsive repair deployment — 2026-12-25
 
 The responsive layout, adaptive 3D framing, and seven coordinated palette themes are now published. GitHub Actions run #62 (`51825677846`) completed successfully. This confirms deployment only; it does not confirm visual correctness in a real desktop/mobile browser. M4 remains under review and is not accepted.
+
+
+## M4 manual geometry selector decision — 2026-12-25
+
+The user confirmed the latest responsive 3D framing now looks acceptable on phone and desktop; text is fine and must not be changed in this iteration. Add a manual-only geometry selector with sphere, cube, tetrahedron, diamond/octahedron-like form, and torus. No automatic shape cycling and no additional interaction mechanics. Keep every shape inside the 3D viewport without overlapping text. This decision is recorded; implementation is pending. M4 remains in progress and is not accepted. Immediate scope remains completing the 12 psychologist concepts before broader platform features.
