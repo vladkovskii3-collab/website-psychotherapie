@@ -243,3 +243,17 @@ User clarified that the warm photographic room shown in the previous preview mus
 - Not yet verified: real browser image loading and mobile/desktop visual QA.
 
 - GitHub Pages deployment: run #37 https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51794182655 — completed / success. Checkout, Configure Pages, Upload gallery and Deploy all succeeded. This confirms publication, not independent browser image-load QA.
+
+
+## M3 — artwork mounted in photographic room — 2026-12-25
+
+- User's current scope: M1 and M2 are complete and frozen; do not modify either. M3 is nearly complete; current task is only to mount the changeable artwork on the photographic room wall and add subtle warm light. Do not begin M4/M5 yet.
+- Updated only `public/sites/m3/index.html` on `design/m3-art-space`.
+- Added a fixed wall frame overlay to the existing photographic room image. The selected artwork now changes inside that frame, while the underlying room photograph remains the same. The separate side/below-photo artwork preview was removed.
+- Added subtle warm radial light around the existing lamps and a warm frame glow; did not replace the room photograph or use the generated concept image as a production asset.
+- The authored concept room remains unchanged and still receives the same selected artwork in its existing wall frame. Gallery retains all nine choices; URL parameters `room` and `art` remain independent.
+- Fixed the existing `selectArtwork()` temporal-dead-zone error by declaring the localized title before using it.
+- Commit: `d14c75e1f3da7c45aa4deb3f835c94a7ed3ebea0`; file blob: `5b702269b5d845a2f4cd1a62225e22e14e3dfb21`.
+- Verification: JavaScript syntax compilation passed. A DOM-mocked interaction test selected all nine artworks and confirmed each updated the photographic wall image; switching to concept mode confirmed both wall images remain synchronized.
+- Not yet verified: real-browser visual placement, mobile/desktop rendering, actual external image availability, console/network behavior, and a new GitHub Pages deployment. No push-triggered Actions run was returned for this feature commit at check time.
+- M1 and M2 files were not touched. PR #5 remains open and draft; do not merge without explicit user approval.
