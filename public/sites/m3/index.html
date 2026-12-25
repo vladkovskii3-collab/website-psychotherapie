@@ -343,7 +343,7 @@ function compileShader(gl,type,source){
  return shader;
 }
 
-let artworkGL=null,artworkTexture=null,artworkProgram=null;
+let artworkGL=null,artworkTexture=null,artworkProgram=null,artworkReady=false,artworkRequest=0;
 function initArtworkRenderer(){
  const gl=photoArtworkLayer.getContext("webgl",{alpha:true,antialias:true,premultipliedAlpha:false});
  if(!gl)throw new Error("WebGL ist auf diesem Gerät nicht verfügbar");
@@ -389,6 +389,7 @@ function resizeArtworkCanvas(){
  artworkGL.useProgram(artworkProgram);
  artworkGL.uniform2f(artworkGL.getUniformLocation(artworkProgram,"u_resolution"),width,height);
  artworkGL.clear(artworkGL.COLOR_BUFFER_BIT);
+ if(artworkReady)artworkGL.drawArrays(artworkGL.TRIANGLE_STRIP,0,4);
 }
 try{
  initArtworkRenderer();
@@ -401,9 +402,11 @@ try{
 
 function updatePhotoArtwork(src){
  if(!artworkGL)return;
+ const request=++artworkRequest;
  const image=new Image();
  image.crossOrigin="anonymous";
  image.onload=()=>{
+  if(request!==artworkRequest)return;
   try{
    const gl=artworkGL;
    gl.useProgram(artworkProgram);
@@ -411,8 +414,8 @@ function updatePhotoArtwork(src){
    gl.bindTexture(gl.TEXTURE_2D,artworkTexture);
    gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
    gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,image);
+   artworkReady=true;
    resizeArtworkCanvas();
-   gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
    note.textContent="";
   }catch(error){
    note.textContent=lang==="de"?"Das Bild kann nicht perspektivisch eingebettet werden.":"Не удалось встроить изображение в перспективе.";
