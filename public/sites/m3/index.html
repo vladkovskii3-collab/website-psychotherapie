@@ -155,10 +155,9 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 }
 
 /* M3 final approach: straight-on room photo, direct rectangular artwork placement. */
-.photo-stage{position:relative;isolation:isolate;width:100%;aspect-ratio:3/2;height:auto;overflow:hidden;background:#d7d0c6}
-.photo-stage>.photo-room-background{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
-.photo-stage>.photo-art-canvas{position:absolute;z-index:2;left:29.82%;top:10.35%;width:40.36%;height:29.69%;display:block;object-fit:cover;object-position:center;border:0;padding:0;box-sizing:border-box;pointer-events:none}
-@media(max-width:760px){.photo-stage{aspect-ratio:3/2}.photo-stage>.photo-art-canvas{left:31%;top:10.7%;width:38%;height:29.3%}}
+.photo-stage{position:relative;isolation:isolate;width:100%;aspect-ratio:640/427;height:auto;overflow:hidden;background:#d7d0c6}
+.photo-stage>.photo-room-background{display:block;width:100%;height:100%;object-fit:fill;object-position:center}
+.photo-stage>.photo-art-canvas{position:absolute;z-index:2;left:30.7%;top:14.45%;width:38.2%;height:25.1%;display:block;object-fit:cover;object-position:center;border:0;padding:0;box-sizing:border-box;pointer-events:none}
 </style>
 </head>
 <body>
@@ -185,7 +184,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 <section class="photo-room room-panel" id="photo-room" aria-labelledby="photo-room-title">
  <div class="photo-room-image">
   <div class="photo-stage">
-   <img class="photo-room-background" src="assets/therapy-room-front.webp" alt="Frontal fotografierter Therapieraum mit Sofa, Sessel und leerem goldenen Bilderrahmen">
+   <img class="photo-room-background" src="assets/therapy-room-front.webp" alt="Frontal fotografierter Therapieraum mit Sofa, Sessel und leerem goldenen Bilderrahmen" width="640" height="427" loading="eager" fetchpriority="high">
   
    <img id="photo-art-canvas" class="photo-art-canvas" alt="" aria-hidden="true" loading="eager">
   </div>
