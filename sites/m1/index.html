@@ -61,6 +61,36 @@ footer span:last-child{text-align:right}
  footer{padding:18px 0;align-items:flex-start;line-height:1.6}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+
+/* Extended content — same visual language, more room for the practice's actual offer */
+.content{display:block;padding:24px 0 112px}
+.content-section{padding:76px 0;border-top:1px solid var(--line)}
+.section-grid{display:grid;grid-template-columns:minmax(150px,.55fr) minmax(0,1.45fr);gap:8vw}
+.section-label{margin:8px 0 0;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.section-copy{max-width:720px}
+.section-copy h2{font:400 clamp(38px,5vw,62px)/1.02 var(--serif);letter-spacing:-.035em;margin:0 0 30px}
+.section-copy h3{font:400 clamp(25px,3vw,34px)/1.12 var(--serif);margin:0 0 22px}
+.section-copy p{font:400 16px/1.85 var(--sans);letter-spacing:0;text-transform:none;color:var(--ink);margin:0 0 18px}
+.section-copy .lead{font:400 clamp(22px,2.5vw,30px)/1.45 var(--serif);color:var(--ink);margin-bottom:28px}
+.group-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:42px;padding-top:26px;border-top:1px solid var(--line)}
+.fact{font-size:12px;line-height:1.7;color:var(--muted)}
+.fact strong{display:block;font:400 20px/1.3 var(--serif);color:var(--ink);margin-bottom:7px}
+.audience-note{max-width:700px;margin-top:32px;padding-left:18px;border-left:1px solid var(--accent);font-size:13px;line-height:1.8;color:var(--muted)}
+.organization{background:var(--surface);padding:42px clamp(24px,5vw,58px);border:1px solid var(--line)}
+.organization h2{font:400 34px/1.1 var(--serif);margin:0 0 20px}
+.organization p{font-size:14px;line-height:1.8;letter-spacing:0;text-transform:none;color:var(--ink);margin:0}
+.organization .hours{margin-top:20px;color:var(--muted);font-size:12px}
+@media(max-width:680px){
+ .content{padding:0 0 64px}
+ .content-section{padding:56px 0}
+ .section-grid{grid-template-columns:1fr;gap:24px}
+ .section-label{margin:0}
+ .section-copy h2{margin-bottom:24px}
+ .section-copy p{font-size:15px;line-height:1.8}
+ .group-facts{grid-template-columns:1fr;gap:18px;margin-top:30px}
+ .organization{padding:28px 22px}
+}
+
 </style>
 </head>
 <body>
@@ -93,6 +123,51 @@ footer span:last-child{text-align:right}
   </div>
  </section>
 </main>
+
+<section class="content shell" aria-label="Informationen zur Gruppentherapie">
+ <section class="content-section" id="gruppenpsychotherapie">
+  <div class="section-grid">
+   <p class="section-label" data-de="Gruppenpsychotherapie" data-ru="Групповая психотерапия">Gruppenpsychotherapie</p>
+   <div class="section-copy">
+    <h2 data-de="Ein gemeinsamer Raum für neue Erfahrungen." data-ru="Общее пространство для нового опыта.">Ein gemeinsamer Raum für neue Erfahrungen.</h2>
+    <p class="lead" data-de="Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können." data-ru="Группа — это больше, чем место для общения. Это пространство отношений, в котором во взаимодействии с другими могут проявляться внутренние конфликты и привычные модели отношений, чтобы их можно было по-новому осмыслить.">Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können.</p>
+    <p data-de="Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie." data-ru="Одно из основных направлений моей практики — психодинамическая групповая терапия.">Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.</p>
+    <p data-de="In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar." data-ru="В группе встречаются люди с разными жизненными историями и опытом. В совместном переживании и общении становятся заметны личные темы, внутренние конфликты и повторяющиеся модели отношений.">In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar.</p>
+    <p data-de="Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken." data-ru="Отношения внутри группы дают возможность по-новому воспринимать себя и других, а также замечать связи в собственных переживаниях, которые раньше оставались непонятными.">Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken.</p>
+    <p data-de="So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden." data-ru="Так возникает пространство, в котором становятся возможны личное развитие, новый опыт и внутренние изменения.">So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden.</p>
+   </div>
+  </div>
+ </section>
+ <section class="content-section" id="teilnahme">
+  <div class="section-grid">
+   <p class="section-label" data-de="Sprachen und Teilnahme" data-ru="Языки и участие">Sprachen und Teilnahme</p>
+   <div class="section-copy">
+    <h2 data-de="Zwei Sprachen. Getrennte Gruppen." data-ru="Два языка. Отдельные группы.">Zwei Sprachen. Getrennte Gruppen.</h2>
+    <p data-de="Geplant sind eigenständige Gruppen auf Russisch und auf Deutsch. Die Gruppen finden jeweils in einer Sprache statt." data-ru="Планируются отдельные группы на русском и немецком языках. Каждая группа будет проходить на одном языке.">Geplant sind eigenständige Gruppen auf Russisch und auf Deutsch. Die Gruppen finden jeweils in einer Sprache statt.</p>
+    <p data-de="Das Angebot richtet sich besonders an russischsprachige Menschen in Deutschland, darunter Menschen aus der Ukraine und Russland. Auch deutschsprachige Interessierte sind willkommen." data-ru="Предложение в первую очередь адресовано русскоязычным людям в Германии, в том числе выходцам из Украины и России. Оно также открыто для немецкоязычных участников.">Das Angebot richtet sich besonders an russischsprachige Menschen in Deutschland, darunter Menschen aus der Ukraine und Russland. Auch deutschsprachige Interessierte sind willkommen.</p>
+    <div class="group-facts">
+     <div class="fact"><strong data-de="18+" data-ru="18+">18+</strong><span data-de="Für Erwachsene" data-ru="Для взрослых">Für Erwachsene</span></div>
+     <div class="fact"><strong data-de="3–9 Personen" data-ru="3–9 участников">3–9 Personen</strong><span data-de="Vorgesehene Gruppengröße" data-ru="Предусмотренный размер группы">Vorgesehene Gruppengröße</span></div>
+     <div class="fact"><strong data-de="Nach Bedarf" data-ru="По мере набора">Nach Bedarf</strong><span data-de="Beginn, sobald genügend Teilnehmende zusammenkommen" data-ru="Начало после набора необходимого числа участников">Beginn, sobald genügend Teilnehmende zusammenkommen</span></div>
+    </div>
+    <p class="audience-note" data-de="Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest." data-ru="Перед участием проводится индивидуальная предварительная встреча. Группа начинает работу после набора необходимого числа участников. Конкретные даты начала пока не определены.">Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest.</p>
+   </div>
+  </div>
+ </section>
+ <section class="content-section" id="kontakt-und-besuch">
+  <div class="section-grid">
+   <p class="section-label" data-de="Organisatorisches" data-ru="Организационная информация">Organisatorisches</p>
+   <div class="section-copy">
+    <div class="organization">
+     <h2 data-de="Wartezimmer und Türöffnung" data-ru="Зал ожидания и вход">Wartezimmer und Türöffnung</h2>
+     <p data-de="Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend." data-ru="В моей практике нет зала ожидания. Пожалуйста, позвоните в звонок к согласованному времени. Я сразу же открою Вам.">Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend.</p>
+     <p class="hours" data-de="Telefonische Erreichbarkeit: montags von 12:00 bis 13:40 Uhr." data-ru="Время для телефонных обращений: по понедельникам с 12:00 до 13:40.">Telefonische Erreichbarkeit: montags von 12:00 bis 13:40 Uhr.</p>
+    </div>
+   </div>
+  </div>
+ </section>
+</section>
+
 <footer class="shell">
  <span>Alle Kassen und privat</span>
  <span data-de="Telefonisch erreichbar montags · 12:00–13:40" data-ru="Телефонные обращения по понедельникам · 12:00–13:40">Telefonisch erreichbar montags · 12:00–13:40</span>
