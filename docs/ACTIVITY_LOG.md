@@ -239,3 +239,13 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Source readback checks passed: all five controls and geometry constructors are present; native buttons and pressed-state updates are present; reduced-motion static render path is present; rounded cube constructor is present; existing copy remains.
 - Not yet verified: browser JavaScript execution, actual WebGL/addon CDN load, each geometry's visual framing on real desktop/mobile, and deployment. No claim of visual acceptance.
 - Next: trigger a fresh Pages deployment from `main`, verify the Actions run, then request user-side visual review. M4 remains in progress, not accepted.
+
+
+## PSY-2026-12-25-021 — M4 import-map correction and deployment
+
+- Date/time: 2026-12-25T19:16:00+01:00 (Europe/Berlin; approximate).
+- Follow-up source review identified that Three.js example modules import the bare specifier `three`; browsers need an import map to resolve it. Added an import map mapping `three` to the exact pinned Three.js 0.180.0 module URL.
+- Source commit: `8a3208491fff466dc3508be469542e68c5f5932b`.
+- Deployment run #63 (`51827475480`) completed successfully, but it was triggered before the import-map correction; it is not relied on as proof that the final source revision was published.
+- Triggered fresh Pages run #64 via main commit `6efee6d7662844b356fe814658092700b6458441`; run ID `51827526408` was queued at the last check.
+- Pending: confirm run #64 success and verify the deployed page contains the import map and five geometry controls. Browser/WebGL and visual checks on real devices remain outstanding.
