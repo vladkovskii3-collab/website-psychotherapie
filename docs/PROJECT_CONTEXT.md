@@ -243,3 +243,24 @@ Source inspection of the current `design/12-sites-gallery` branch (not live brow
 
 ### Текущие ограничения
 Точная гарнитура 11424 не идентифицирована; финальные палитры/HEX не утверждены; мобильная runtime-проверка существующих сайтов не проведена; лицензии конкретных новых шрифтов/изображений ещё не проверялись. Это карта направления, не утверждённый окончательный UI.
+
+
+## Типографика: первичный shortlist v0.1 — 2026-12-25
+
+Это кандидаты для сравнительного теста, не финальное утверждение и не идентификация шрифта референса 11424.
+
+| Гарнитура | Роль для теста | Сильная сторона | Риск/ограничение |
+|---|---|---|---|
+| Cormorant Garamond | Display/headlines | Выразительный editorial serif, подходит для крупных заголовков | Деликатные формы; не ставить автоматически на длинный мелкий текст |
+| Lora | Serif для заголовков и/или длинного чтения | Экранно-ориентированная текстовая антиква; заявлена поддержка немецкой латиницы и кириллицы | Проверить реальную читаемость в небольшом размере и тональность на русском/немецком |
+| Manrope | Основной текст/UI | Нейтральный современный sans, variable weights; Latin/Cyrillic/Latin-ext | Может выглядеть слишком технологично для некоторых эмоциональных/редакционных концепций |
+| Onest | Основной текст/UI или альтернативный display sans | Variable 100–900; Latin/Cyrillic и расширенные наборы | Проверить характер букв и читаемость на длинном немецком тексте |
+
+Проверяемые источники:
+- Cormorant Garamond: Fontsource metadata указывает cyrillic/cyrillic-ext/latin/latin-ext и OFL-1.1. https://github.com/fontsource/font-files/blob/main/fonts/google/cormorant-garamond/metadata.json
+- Lora: разработчики описывают её как screen-optimised text serif; список языков включает German и украинский/русский; лицензия SIL OFL 1.1. https://cyreal.org/fonts/lora/ ; https://github.com/google/fonts/blob/main/ofl/lora/OFL.txt
+- Manrope: Google Fonts metadata указывает OFL, variable weights 200–800, cyrillic/cyrillic-ext/latin/latin-ext. https://github.com/google/fonts/blob/main/ofl/manrope/METADATA.pb
+- Onest: Google Fonts metadata указывает OFL, variable weights 100–900, cyrillic/cyrillic-ext/latin/latin-ext; upstream сообщает расширенную кириллическую поддержку. https://github.com/google/fonts/blob/main/ofl/onest/METADATA.pb ; https://github.com/simpals/onest
+
+### Правило выбора
+Показать Екатерине и пользователю одинаковые немецкий/русский фрагменты в одинаковом размере и контексте: H1, абзац 16–18 px, подписи/навигация. Сравнить визуальное сходство с 11424, читаемость, характер и метрики загрузки. До такого теста ни один кандидат не объявляется выбранным. Проверить актуальные license-файлы перед self-hosting/production.
