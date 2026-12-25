@@ -70,3 +70,19 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Checks: the relevant Notion sections were extracted and reviewed; the GitHub update succeeded.
 - Not checked: final publication approval of all copy; address/venue, final dates, legal details and actual contact-form provider remain open.
 - Next: use this context when diagnosing M4, but do not modify any user-supplied reference images without permission.
+
+## PSY-2026-12-25-005 — Cross-store documentation readback verified
+
+- Date/time: 2026-12-25T17:36:41.569+01:00
+- Status: completed
+- Action: Re-fetched the latest GitHub documentation branch, Project Context, Activity Log, Draft PR #6 and Notion working-history page to verify the documentation system and mirrored records.
+- Purpose: Confirm the writes are actually present in both systems and the review branch is current.
+- GitHub verification:
+  - Branch head: `f351cede9bc27efed148369d642b9c94d21db7d1`.
+  - Project Context blob: `ba6194819cbf94dab008fab007a22c0810160398`; confirmed it contains the psychologist's original group text and content constraints.
+  - Activity Log blob before this entry: `200d8e8458cd227b70fb828466b09263966f4851`; confirmed action PSY-2026-12-25-004 is present.
+  - Draft PR #6 remains open, draft, unmerged; 7 files changed, 593 additions. Base is `main`; no production branch was changed.
+- Notion verification: the working-history page contains the mandatory protocol and action records PSY-2026-12-25-003 and PSY-2026-12-25-004. The main project page contains the current status section and updated next-step/resource properties.
+- Checks: GitHub fetch/readback and Notion fetch/readback succeeded.
+- Not checked: owner review/approval of PR #6; real browser QA of M4.
+- Next: begin M4 visual diagnosis only after the actual published page can be inspected at the target mobile viewport; keep M5 blocked until M4 acceptance.
