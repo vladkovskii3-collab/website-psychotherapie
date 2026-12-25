@@ -72,3 +72,5 @@ jobs:
 # Redeploy requested 2026-12-25: publish the M3 selected artwork fitted flush inside the photographed frame aperture using shared source-image coordinates.
 
 # Redeploy requested 2026-12-25: publish true projective (homography) canvas compositing of selectable M3 artworks inside the photographed frame.
+
+# Redeploy requested 2026-12-25: publish M3 homography coordinates aligned to the actual frame aperture and use loaded gallery artwork sources.
