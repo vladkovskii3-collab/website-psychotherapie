@@ -299,3 +299,23 @@ M3 должен сохранять исходную самостоятельну
 5. Только затем, если будет время и подтверждённая польза, расширять типографику, палитры, тени, растительные элементы и переносимую систему для других отраслей.
 
 Целевой ориентир пользователя — закончить 12 концепций до Нового года или, если потребуется, до 7 января. Это приоритетный ориентир, но не повод жертвовать качеством или выдумывать проверки.
+
+
+## M4 responsive and palette repair — 2026-12-25
+
+The first user screenshots showed three concrete defects: desktop 3D composition clipped at the right edge, text/grid overflow on mobile and desktop, and a palette control that did not provide complete coordinated color systems.
+
+Current implementation changes (M4 only; M1–M3 unchanged):
+- Responsive 3D camera framing now adapts to the hero artwork aspect ratio. Desktop uses a smaller sculpture and increased camera distance; mobile/landscape keeps a larger composition.
+- Layout now constrains grid children, allows safe text wrapping, balances headings, adjusts mobile title sizing, wraps header controls, and protects long email/contact text.
+- Seven complete coordinated palettes replace the previous four partial themes: 5 light (Atelier, Terracotta, Rose, Botanical, Silver) and 2 dark (Noir Signal, Deep Forest).
+- Each palette defines page, surface, ink, muted text, lines, primary and secondary accents, 3D model, metal and model-shadow tokens.
+- 3D materials and the CSS fallback now respond to the active palette.
+- Duplicate repeated heading removed from the introspection section.
+- Small-text muted-color contrast calculated against page backgrounds: all seven themes >=4.74:1.
+
+Palette design references: Figma on palette harmony and color combinations:
+- https://www.figma.com/resource-library/types-of-color-palettes/
+- https://www.figma.com/resource-library/color-combinations/
+
+These changes are a repair iteration, not M4 acceptance. Actual browser rendering and desktop/mobile visual QA after deployment remain pending.
