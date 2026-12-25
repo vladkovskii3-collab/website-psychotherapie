@@ -213,3 +213,15 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Run: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51825677846
 - Deployment is confirmed; live browser rendering is not independently accessible from the current inspection environment. User-side visual QA remains pending.
 - M4 is still not accepted. Request user to reload the URL and review the same desktop/mobile viewport positions after cache refresh.
+
+
+## PSY-2026-12-25-019 — M4: ручной выбор геометрии
+
+- Date/time: 2026-12-25T19:05:00+01:00 (Europe/Berlin; approximate).
+- User reviewed the latest published responsive M4 on mobile. Feedback: 3D figure now fits and looks acceptable on both phone and desktop; the text itself is fine. Do not change text/layout based on this feedback.
+- Decision: add manual geometry selection only. No automatic carousel/rotation between shape variants.
+- Planned selectable forms: sphere (smooth, no sharp facets), cube (prefer subtly softened edges), tetrahedron, diamond/octahedron-like form, and torus.
+- Keep the existing orbital/material visual language where appropriate. Each selected object must remain fully inside the reserved 3D viewport and never overlap or push into the text.
+- Scope constraint: no additional interaction mechanics for now. Finish the 12 psychologist concepts first; defer advanced interactions and broader platform expansion.
+- Status: decision recorded; implementation of geometry selector is not yet done or deployed. M4 remains in progress, not accepted.
+- Next: implement only the manual geometry selector, verify each form's bounds on desktop and mobile, then publish and ask for review.
