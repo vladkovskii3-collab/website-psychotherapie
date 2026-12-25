@@ -1,4 +1,5 @@
 name: Deploy M1 design gallery to GitHub Pages
+# Gallery source: design/12-sites-gallery
 
 on:
   push:
