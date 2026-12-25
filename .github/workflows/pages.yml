@@ -1,4 +1,4 @@
-name: Deploy static site to GitHub Pages
+name: Deploy M1 design gallery to GitHub Pages
 
 on:
   push:
@@ -21,16 +21,18 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout design gallery
         uses: actions/checkout@v4
+        with:
+          ref: design/12-sites-gallery
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
-      - name: Upload site
+      - name: Upload gallery
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "."
+          path: "./public"
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
