@@ -76,3 +76,5 @@ jobs:
 # Redeploy requested 2026-12-25: publish M3 homography coordinates aligned to the actual frame aperture and use loaded gallery artwork sources.
 
 # Redeploy requested 2026-12-25: publish M3 seamless single-pass artwork projection with aperture clipping.
+
+# Redeploy requested 2026-12-25: replace the tiled M3 artwork warp with one continuous projective transform.
