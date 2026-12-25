@@ -113,8 +113,14 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 .room-choice:focus-visible{outline:2px solid #7d8b6e;outline-offset:3px}
 .room-panel[hidden]{display:none!important}
 .photo-room{display:grid;grid-template-columns:1.28fr .72fr;gap:24px 4vw;align-items:center;margin-top:8px}
-.photo-room-image{min-width:0}
-.photo-room-image img{display:block;width:100%;height:clamp(420px,54vw,700px);object-fit:cover;object-position:center}
+.photo-room-image{min-width:0;position:relative;isolation:isolate}
+.photo-room-image>img{display:block;width:100%;height:clamp(420px,54vw,700px);object-fit:cover;object-position:center}
+.photo-room-image:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 19% 27% at 5% 25%,#f6c98235,transparent 78%),radial-gradient(ellipse 18% 28% at 61% 26%,#f3bd7430,transparent 78%);mix-blend-mode:screen}
+.photo-wall-art{position:absolute;z-index:2;left:39%;top:8%;width:34%;aspect-ratio:1.38;margin:0;padding:clamp(6px,1vw,12px);background:linear-gradient(135deg,#5d5142 0%,#c2a77f 12%,#f0e2c8 17%,#88765e 22%,#d5c3a3 28%,#655744 100%);box-shadow:0 10px 22px #21190f55,0 0 28px 8px #e8b97824,inset 0 0 0 1px #fff8}
+.photo-wall-art:before{content:"";position:absolute;inset:4px;border:1px solid #fff8;pointer-events:none}
+.photo-wall-art img{display:block;width:100%;height:100%;object-fit:contain;background:#e9e2d6;box-shadow:inset 0 0 0 5px #f4eee4}
+.photo-caption{position:relative;z-index:3}
+@media(max-width:760px){.photo-room-image>img{height:clamp(280px,78vw,430px)}.photo-wall-art{left:39%;top:8%;width:35%;padding:6px;box-shadow:0 7px 15px #21190f55,0 0 22px 6px #e8b97824,inset 0 0 0 1px #fff8}}
 .photo-room-copy{max-width:480px}
 .photo-room-copy h2{font:400 clamp(34px,4vw,52px)/1.02 var(--serif);letter-spacing:-.03em;margin:0 0 16px}
 .photo-room-copy>p:last-child{font-size:13px;line-height:1.8;color:var(--muted);margin:0}
@@ -156,19 +162,15 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 <section class="photo-room room-panel" id="photo-room" aria-labelledby="photo-room-title">
  <div class="photo-room-image">
   <img src="https://images.unsplash.com/photo-1520605728164-b6a5c6814203?auto=format&fit=crop&w=1800&q=85" alt="Therapieraum mit Sofa und warmen Holztönen als fotografische Raumreferenz">
+  <figure class="photo-wall-art" aria-label="Ausgewähltes Kunstwerk an der Wand">
+   <img id="photo-wall-artwork" src="https://images.stroistyle.com/posts/618118-zabroshennyi-dvorets-2.jpg" alt="Заброшенный дворец с лестницей">
+  </figure>
   <p class="photo-caption"><span data-de="Raumreferenz · keine Aufnahme der Praxis in Mainz" data-ru="Референс интерьера · не фотография кабинета в Майнце">Raumreferenz · keine Aufnahme der Praxis in Mainz</span><a href="https://unsplash.com/photos/two-white-throw-pillows-on-top-of-grey-sofa-hAh4Unn50gk" target="_blank" rel="noopener">Foto: Mindy Jacobs / Unsplash</a></p>
  </div>
  <div class="photo-room-copy">
   <p class="eyebrow" data-de="Raumkonzept 01 · fotografische Referenz" data-ru="Концепция 01 · фотографический референс">Raumkonzept 01 · fotografische Referenz</p>
   <h2 id="photo-room-title" data-de="Der ruhige, warme Praxisraum" data-ru="Спокойный тёплый кабинет">Der ruhige, warme Praxisraum</h2>
   <p data-de="Ein real fotografierter Innenraum mit warmen Holztönen, Sofa und ruhiger Atmosphäre. Das Bild dient als visuelle Referenz und zeigt nicht die tatsächlichen Praxisräume." data-ru="Фотография интерьера с тёплыми деревянными оттенками, диваном и спокойной атмосферой. Это визуальный референс, а не реальный кабинет практики.">Ein real fotografierter Innenraum mit warmen Holztönen, Sofa und ruhiger Atmosphäre. Das Bild dient als visuelle Referenz und zeigt nicht die tatsächlichen Praxisräume.</p>
- <div class="photo-art-preview" aria-live="polite">
-  <p class="eyebrow" data-de="Ausgewähltes Kunstwerk" data-ru="Выбранное произведение">Ausgewähltes Kunstwerk</p>
-  <div class="photo-art-preview-inner">
-   <img id="photo-artwork-preview" src="https://images.stroistyle.com/posts/618118-zabroshennyi-dvorets-2.jpg" alt="Заброшенный дворец с лестницей">
-   <div><strong id="photo-artwork-title">Заброшенный дворец</strong><p data-de="Vorschau des ausgewählten Motivs — unabhängig vom fotografierten Raum." data-ru="Предпросмотр выбранной работы — отдельно от фотографии интерьера.">Предпросмотр выбранной работы — отдельно от фотографии интерьера.</p></div>
-  </div>
- </div>
 </div>
 </section>
 <section class="room-wrap room-panel" id="concept-room" aria-labelledby="room-title" hidden>
@@ -254,8 +256,7 @@ const artworks={
  evening:{name:"Evening Tones",ru:"Evening Tones",artist:"Oscar Bluemner",year:"1911–1917",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-2002.24_3&max=1600",alt:"Evening Tones von Oscar Bluemner, 1911–1917"}
 };
 const wallArtwork=document.getElementById("wall-artwork");
-const photoArtworkPreview=document.getElementById("photo-artwork-preview");
-const photoArtworkTitle=document.getElementById("photo-artwork-title");
+const photoWallArtwork=document.getElementById("photo-wall-artwork");
 const note=document.getElementById("artwork-note");
 function selectRoom(key,writeUrl=true){
  if(key!=="concept")key="photo";
@@ -264,7 +265,7 @@ function selectRoom(key,writeUrl=true){
  conceptRoom.hidden=key!=="concept";
  roomButtons.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.roomChoice===key)));
  galleryTitle.textContent=lang==="de"?(key==="concept"?"Kunstwerk an der Wand auswählen":"Mögliche Kunstwerke"):(key==="concept"?"Выбрать картину на стене":"Возможные произведения искусства");
- galleryDescription.textContent=lang==="de"?(key==="concept"?"Neun Motive zur Auswahl. Das ausgewählte Bild erscheint im Rahmen; die Einrichtung bleibt unverändert.":"Neun Kunstwerke als Inspiration. Das Foto des Raums bleibt unverändert."):(key==="concept"?"Девять вариантов на выбор. Картина меняется в раме, интерьер остаётся прежним.":"Девять произведений для вдохновения. Фотография кабинета остаётся неизменной.");
+ galleryDescription.textContent=lang==="de"?"Neun Motive zur Auswahl. Das ausgewählte Bild erscheint direkt an der Wand; der fotografierte Raum bleibt unverändert.":"Девять вариантов на выбор. Выбранная картина появляется непосредственно на стене; фотография кабинета остаётся неизменной.";
  if(writeUrl){const u=new URL(location.href);u.searchParams.set("room",key);history.replaceState(null,"",u)}
 }
 roomButtons.forEach(button=>button.addEventListener("click",()=>selectRoom(button.dataset.roomChoice)));
@@ -274,10 +275,9 @@ function selectArtwork(key,writeUrl=true){
  const artwork=artworks[key];
  wallArtwork.src=artwork.src;
  wallArtwork.alt=artwork.alt;
- photoArtworkPreview.src=artwork.src;
- photoArtworkPreview.alt=artwork.alt;
- photoArtworkTitle.textContent=title;
  const title=lang==="de"?artwork.name:artwork.ru;
+ photoWallArtwork.src=artwork.src;
+ photoWallArtwork.alt=artwork.alt;
  note.textContent=(activeRoom==="concept"?(lang==="de"?"An der Wand: ":"На стене: "):(lang==="de"?"Ausgewählter Vorschlag: ":"Выбранный вариант: "))+title+(artwork.artist?" · "+artwork.artist:"")+(artwork.year?" · "+artwork.year:"");
  if(writeUrl){const u=new URL(location.href);u.searchParams.set("art",key);history.replaceState(null,"",u)}
 }
