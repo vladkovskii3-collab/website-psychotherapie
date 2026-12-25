@@ -64,3 +64,5 @@ jobs:
 # Redeploy requested 2026-12-25: publish the corrected M3 photographic room with the clock removed and a lit, perspective-aligned wall frame.
 
 # Redeploy requested 2026-12-25: use the final complete M3 room asset after correcting the embedded WebP payload.
+
+# Redeploy requested 2026-12-25: publish M3 artwork inset fitted to the original frame aperture; keep source-photo geometry identical on mobile and desktop.
