@@ -4,6 +4,7 @@ name: Deploy M1–M3 design gallery to GitHub Pages
 # Keep application/site content changes on design branches; this workflow only selects the deploy source.
 # Redeploy requested 2026-12-25: publish latest reviewed M1–M3 gallery.
 # Redeploy requested 2026-12-25: publish M3 selector fix and larger window reference.
+# Redeploy requested 2026-12-25: publish wall-mounted M3 artwork interaction.
 
 on:
   push:
