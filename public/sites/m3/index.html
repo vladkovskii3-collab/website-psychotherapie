@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="de" data-theme="opaline" data-art="color-field">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6edef">
+<meta name="description" content="Dipl.-Psych. Ekaterina Drunk · Psychologische Psychotherapeutin in Mainz.">
+<title>M3 · Art Space Minimalism | Räume für innere Bewegung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6edef;--surface:#fffaf9;--ink:#352d30;--muted:#6d6260;--accent:#a77d89;--line:#e4d4d8;--serif:"DM Serif Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;color-scheme:light}
+html[data-theme="sage"]{--paper:#edf3ec;--surface:#fbfcf8;--ink:#29352d;--muted:#59685c;--accent:#738d75;--line:#d5ddd3;color-scheme:light}
+html[data-theme="night-teal"]{--paper:#183b3a;--surface:#204644;--ink:#f0eee6;--muted:#d0d7cf;--accent:#c5d5c8;--line:#496b67;color-scheme:dark}
+html[data-theme="wine"]{--paper:#4c3038;--surface:#5a3a43;--ink:#f4eadf;--muted:#e0cfc2;--accent:#d8b99c;--line:#785c60;color-scheme:dark}
+html[data-theme="blue"]{--paper:#ece4be;--surface:#f7f2dc;--ink:#263d4c;--muted:#536875;--accent:#35607b;--line:#d4cba9;color-scheme:light}
+html[data-theme="clay"]{--paper:#dce9e3;--surface:#eef4ef;--ink:#3b302b;--muted:#655b52;--accent:#a35f49;--line:#c4d2cb;color-scheme:light}
+html[data-theme="concrete"]{--paper:#8b9291;--surface:#9ba09f;--ink:#202526;--muted:#252b2c;--accent:#d6d8d5;--line:#aeb3b1;color-scheme:dark}
+html[data-theme="steel"]{--paper:#59666c;--surface:#718087;--ink:#f0f1ed;--muted:#e6e9e7;--accent:#c0c9c8;--line:#879398;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;min-height:100%;transition:background-color .25s,color .25s}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);transition:background-color .25s,color .25s}a{color:inherit}.shell{width:min(1160px,calc(100% - 64px));margin:auto}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:24px}.brand{font-size:10px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none}.header-right{display:flex;align-items:center;gap:22px}.nav{display:flex;gap:3px;padding:3px;border:1px solid var(--line);background:var(--surface)}.nav a{font-size:10px;letter-spacing:.1em;text-decoration:none;padding:8px 11px;color:var(--muted)}.nav a[aria-current=page]{background:var(--ink);color:var(--paper)}.palette{display:flex;align-items:center;gap:7px}.swatch{width:15px;height:15px;flex:0 0 15px;padding:0;border:1px solid color-mix(in srgb,var(--ink) 24%,transparent);border-radius:50%;cursor:pointer;position:relative;background:var(--swatch)}.swatch[aria-pressed="true"]::after{content:"";position:absolute;inset:-4px;border:1px solid var(--ink);border-radius:50%}.lang{border:0;background:none;color:var(--ink);font:500 10px var(--sans);cursor:pointer;padding:9px}
+main{padding:76px 0 96px}.intro{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:32px}.eyebrow{margin:0 0 18px;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}h1{font:400 clamp(50px,7vw,88px)/.95 var(--serif);letter-spacing:-.045em;margin:0 0 18px;max-width:760px}.role{margin:0;color:var(--muted);font-size:13px;line-height:1.75}.intro-note{max-width:210px;color:var(--muted);font:italic 16px/1.5 var(--serif);text-align:right;margin:0 0 5px}
+.room-wrap{position:relative}.room-label{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;color:var(--muted);font-size:9px;letter-spacing:.16em;text-transform:uppercase}.room{position:relative;height:clamp(480px,58vw,700px);overflow:hidden;background:#d6cfc3;isolation:isolate;box-shadow:0 22px 70px #443b3020}
+.wall{position:absolute;inset:0 0 23% 0;background:linear-gradient(112deg,#e9e3d8 0%,#ded7cb 58%,#d1c9bd 100%);z-index:-3}
+.wall:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 0 68%,#b7b0a5 68.2%,transparent 68.6%),linear-gradient(0deg,#c7bfb3 0 1px,transparent 1px);opacity:.28}
+.floor{position:absolute;left:0;right:0;bottom:0;height:24%;background:repeating-linear-gradient(90deg,transparent 0 95px,#b6a99555 96px 98px),linear-gradient(180deg,#b8aa96,#cbbda9);z-index:-2}
+.floor:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 42px,#9e8e7c44 43px 44px);opacity:.5}
+.window{position:absolute;right:5.5%;top:7%;width:24%;height:62%;border:10px solid #f1eee8;box-shadow:0 0 0 2px #8f887e,0 12px 35px #39352c22;overflow:hidden;background:#6c8661}
+.window img{width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(.9)}
+.window:before{content:"";position:absolute;z-index:2;inset:0;background:linear-gradient(90deg,transparent 48%,#eee9df 48.5%,#eee9df 51%,transparent 51.5%),linear-gradient(0deg,transparent 48%,#eee9df 48.5%,#eee9df 51%,transparent 51.5%);box-shadow:inset 0 0 35px #283b2440;pointer-events:none}
+.curtain{position:absolute;right:30%;top:6%;height:64%;width:5%;background:linear-gradient(90deg,#f6f1e8cc,#fffaf0aa,#d9d1c5aa);filter:blur(1px);z-index:1}
+.art-wall{position:absolute;left:15%;top:9%;width:37%;height:43%;display:grid;place-items:center}
+.art-frame{position:relative;width:100%;height:100%;padding:12px;background:#282722;box-shadow:0 12px 24px #433b302f,8px 10px 0 #b8afa2;transition:transform .35s ease}
+.art-frame:after{content:"";position:absolute;inset:0;border:1px solid #fff8;pointer-events:none}
+.artwork{width:100%;height:100%;background:#e8d8c8;overflow:hidden;position:relative}
+.artwork svg{display:block;width:100%;height:100%}
+.room-rug{position:absolute;left:17%;right:19%;bottom:-1%;height:17%;border-radius:50% 50% 0 0;background:radial-gradient(ellipse at center,#e8e0d2 0 56%,#b4a694 57% 59%,#c9bba8 60%);opacity:.9;z-index:-1}
+.sofa{position:absolute;left:13%;bottom:8%;width:42%;height:25%;z-index:4}
+.sofa-back{position:absolute;left:3%;right:3%;top:0;height:70%;border-radius:28px 28px 9px 9px;background:linear-gradient(145deg,#c6b8a7,#b3a38f);box-shadow:inset 0 7px 10px #fff5,0 9px 14px #55463830}
+.sofa-seat{position:absolute;left:0;right:0;bottom:0;height:42%;border-radius:12px 12px 16px 16px;background:linear-gradient(180deg,#d3c6b6,#b7a894);box-shadow:0 12px 14px #54493a35}
+.sofa-arm{position:absolute;top:31%;height:59%;width:10%;border-radius:12px;background:#b9aa98;box-shadow:inset 0 4px 8px #fff4}.sofa-arm.left{left:-1%}.sofa-arm.right{right:-1%}
+.cushion{position:absolute;top:20%;width:15%;height:40%;border-radius:9px;background:#e8dfd2;box-shadow:0 3px 6px #66594a22}.cushion.one{left:18%;transform:rotate(-8deg)}.cushion.two{right:18%;background:#89937c;transform:rotate(7deg)}
+.armchair{position:absolute;right:13%;bottom:9%;width:17%;height:27%;z-index:4}
+.chair-back{position:absolute;left:12%;right:12%;top:0;height:70%;border-radius:32px 32px 13px 13px;background:linear-gradient(140deg,#a4a18e,#777d69);box-shadow:inset 0 7px 10px #fff4,0 8px 12px #51463835}
+.chair-seat{position:absolute;left:0;right:0;bottom:0;height:37%;border-radius:12px;background:linear-gradient(180deg,#b3b09c,#8b907b)}
+.chair-arm{position:absolute;top:38%;width:20%;height:46%;border-radius:10px;background:#8b907b}.chair-arm.left{left:-4%}.chair-arm.right{right:-4%}
+.table{position:absolute;z-index:5;left:54%;bottom:10%;width:13%;height:12%}.table-top{position:absolute;top:0;left:0;right:0;height:20%;border-radius:50%;background:#806b54;box-shadow:0 4px 5px #43382b44}.table-leg{position:absolute;top:12%;left:48%;width:5%;height:85%;background:#735f4b}.tissue{position:absolute;top:-30%;left:35%;width:30%;height:26%;background:#eee9df;border-radius:3px;box-shadow:0 2px 3px #43382b33}
+.plant{position:absolute;right:3%;bottom:22%;width:9%;height:22%;z-index:3}.pot{position:absolute;bottom:0;left:30%;width:42%;height:40%;background:#9b8067;clip-path:polygon(8% 0,92% 0,78% 100%,22% 100%)}.leaves{position:absolute;bottom:27%;left:48%;width:5%;height:70%;background:#526e4c;transform-origin:bottom;border-radius:100% 0}.leaves:before,.leaves:after{content:"";position:absolute;width:210%;height:52%;background:#637d55;border-radius:100% 0;left:-140%;top:22%;transform:rotate(-45deg)}.leaves:after{left:30%;top:2%;transform:rotate(42deg);background:#789065}
+.poster-controls{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:18px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.control-title{font-size:9px;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}.poster-options{display:flex;flex-wrap:wrap;gap:8px}.poster-choice{border:1px solid var(--line);background:transparent;color:var(--muted);padding:10px 13px;font:500 10px var(--sans);cursor:pointer;transition:background .2s,color .2s}.poster-choice[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.poster-status{font-size:10px;color:var(--muted);text-align:right;max-width:200px;line-height:1.6}
+.content{padding-top:90px}.section{display:grid;grid-template-columns:.55fr 1.45fr;gap:8vw;padding:58px 0;border-top:1px solid var(--line)}.section-label{font-size:9px;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);margin:7px 0 0}.copy{max-width:720px}.copy h2{font:400 clamp(34px,4vw,56px)/1.04 var(--serif);letter-spacing:-.03em;margin:0 0 26px}.copy p{font-size:15px;line-height:1.85;margin:0 0 17px}.lead{font:400 22px/1.5 var(--serif)!important}.contact{background:var(--surface);border:1px solid var(--line);padding:34px;margin-top:24px}.contact h3{font:400 30px var(--serif);margin:0 0 14px}.contact a{display:block;width:max-content;margin-top:10px;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:3px;font-size:14px}
+footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:10px}
+@media(max-width:760px){.shell{width:calc(100% - 36px)}header{height:auto;padding:17px 0;align-items:flex-start;flex-wrap:wrap}.header-right{gap:10px;flex-wrap:wrap;justify-content:flex-end}.palette{gap:5px}.swatch{width:12px;height:12px;flex-basis:12px}.nav a{padding:8px}.intro{display:block;margin-bottom:24px}.intro-note{display:none}main{padding:48px 0 60px}.room{height:530px}.wall{inset:0 0 26%}.window{right:4%;top:6%;width:29%;height:54%;border-width:7px}.curtain{right:32%;height:56%}.art-wall{left:8%;top:10%;width:48%;height:32%}.art-frame{padding:7px}.sofa{left:6%;bottom:10%;width:55%;height:22%}.armchair{right:5%;bottom:10%;width:22%;height:24%}.table{left:58%;bottom:12%;width:13%}.plant{right:1%;bottom:23%;width:10%}.room-rug{left:5%;right:3%;height:15%}.poster-controls{align-items:flex-start;flex-direction:column}.poster-status{text-align:left;max-width:none}.poster-options{gap:6px}.poster-choice{padding:9px 10px;font-size:9px}.content{padding-top:60px}.section{grid-template-columns:1fr;gap:20px;padding:42px 0}.copy p{font-size:14px}.contact{padding:25px 20px}footer{flex-direction:column;line-height:1.5}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+
+.reference-layout{display:grid;grid-template-columns:1.28fr .72fr;gap:24px 4vw;align-items:end;margin-top:8px}
+.reference-photo{grid-row:span 4;min-width:0}
+.reference-photo img{display:block;width:100%;height:clamp(420px,54vw,700px);object-fit:cover;object-position:center}
+.photo-caption{display:flex;justify-content:space-between;gap:12px;padding-top:10px;color:var(--muted);font-size:9px;line-height:1.5}
+.photo-caption a{text-decoration:none;border-bottom:1px solid var(--line)}
+.reference-intro{max-width:480px}
+.reference-intro h2{font:400 clamp(34px,4vw,52px)/1.02 var(--serif);letter-spacing:-.03em;margin:0 0 16px}
+.reference-intro>p:last-child{font-size:13px;line-height:1.8;color:var(--muted);margin:0}
+.artwork-preview{border:1px solid var(--line);background:var(--surface);padding:9px;min-width:0}
+.artwork-preview img{display:block;width:100%;height:clamp(170px,19vw,250px);object-fit:contain;background:#d8d0c6}
+.artwork-preview figcaption{padding:9px 2px 1px;color:var(--muted);font-size:10px;line-height:1.5}
+.artwork-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-self:stretch}
+.artwork-card{padding:0;border:1px solid var(--line);background:#e5ded4;color:var(--ink);text-align:left;cursor:pointer;min-width:0;transition:border-color .2s,transform .2s}
+.artwork-card[aria-pressed=true]{border:2px solid var(--ink);transform:translateY(-3px)}
+.artwork-card img{display:block;width:100%;aspect-ratio:1.12;object-fit:cover;background:#d7d0c5}
+.art-meta{display:flex;flex-direction:column;gap:5px;padding:10px}
+.art-meta strong{font:400 15px/1.2 var(--serif)}
+.art-meta small,.art-meta em{font:normal 9px/1.4 var(--sans);color:var(--muted)}
+.artwork-note{grid-column:2;color:var(--muted);font-size:10px;line-height:1.6;margin:0}
+.artwork-card:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:760px){.reference-layout{grid-template-columns:1fr;gap:20px;margin-top:0}.reference-photo{grid-row:auto}.reference-photo img{height:clamp(320px,88vw,520px)}.artwork-preview img{height:clamp(220px,62vw,360px)}.photo-caption{flex-direction:column;gap:4px}.reference-intro h2{font-size:38px}.artwork-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.art-meta{padding:7px}.art-meta strong{font-size:12px}.art-meta small,.art-meta em{font-size:8px}.artwork-note{grid-column:1}}
+@media(prefers-reduced-motion:reduce){.artwork-card{transition:none}}
+
+
+/* M3: wall-mounted artwork scene */
+.wall{z-index:0}
+.floor{z-index:1}
+.window{z-index:2}
+.curtain{z-index:3}
+.art-wall{z-index:4}
+.art-frame{padding:10px;background:linear-gradient(135deg,#8d806c,#d8c9ae 18%,#746653 22%,#e0d5c4 26%,#b8a68c);box-shadow:0 10px 22px #433b3040,5px 7px 0 #9c907f}
+.artwork{background:#e8dfd3;padding:7px}
+.artwork img{display:block;width:100%;height:100%;object-fit:contain;background:#d8d0c6;box-shadow:0 1px 8px #302d2a40}
+.room-label{margin-top:8px}
+.poster-controls{margin-top:14px}
+@media(max-width:760px){
+ .room{height:470px}
+ .art-wall{left:7%;top:9%;width:51%;height:33%}
+ .window{right:4%;top:6%;width:29%;height:57%}
+ .sofa{left:6%;bottom:10%;width:55%;height:22%}
+ .armchair{right:5%;bottom:10%;width:22%;height:24%}
+ .art-frame{padding:6px}
+ .artwork{padding:4px}
+}
+
+
+.gallery-controls{display:block;margin-top:22px;padding:24px 0}
+.gallery-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:16px}
+.gallery-description{margin:0;max-width:430px;color:var(--muted);font-size:12px;line-height:1.65}
+.artwork-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.artwork-card{display:block;padding:0;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-align:left;cursor:pointer;min-width:0;transition:border-color .2s,transform .2s}
+.artwork-card[aria-pressed=true]{border:2px solid var(--ink);transform:translateY(-2px)}
+.artwork-card img{display:block;width:100%;height:clamp(125px,17vw,205px);object-fit:cover;background:#d7d0c5}
+.art-meta{display:flex;flex-direction:column;gap:5px;padding:10px}
+.art-meta strong{font:400 16px/1.2 var(--serif)}
+.art-meta small{font:normal 9px/1.45 var(--sans);color:var(--muted)}
+.gallery-controls .poster-status{max-width:none;text-align:left;margin:16px 0 0}
+@media(max-width:760px){.gallery-heading{display:block}.gallery-description{margin-top:8px}.artwork-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.artwork-card img{height:clamp(125px,35vw,190px)}.art-meta{padding:8px}.art-meta strong{font-size:14px}.gallery-controls .poster-status{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.artwork-card{transition:none}}
+
+
+.room-switch{display:flex;gap:8px;margin:10px 0 22px;padding:5px;width:max-content;max-width:100%;border:1px solid var(--line);background:var(--surface)}
+.room-choice{border:1px solid transparent;background:transparent;color:var(--muted);padding:12px 18px;font:500 11px var(--sans);cursor:pointer;min-height:44px}
+.room-choice[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.room-choice:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.room-panel[hidden]{display:none!important}
+.photo-room{display:grid;grid-template-columns:1.28fr .72fr;gap:24px 4vw;align-items:center;margin-top:8px}
+.photo-room-image{min-width:0;position:relative}
+.photo-stage{position:relative;isolation:isolate;width:100%;overflow:hidden;aspect-ratio:680/453;height:auto;background:#d7d0c6}
+.photo-stage>.photo-room-background{display:block;width:100%;height:100%;object-fit:fill;object-position:center}
+.photo-stage:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 30% 26% at 33% 17%,#f1c47b20,transparent 82%),radial-gradient(ellipse 19% 27% at 5% 25%,#f6c98228,transparent 78%),radial-gradient(ellipse 18% 28% at 61% 26%,#f3bd7425,transparent 78%);mix-blend-mode:screen}
+.photo-caption{position:relative;z-index:3;margin:10px 0 0}
+@media(max-width:760px){.photo-stage>img{height:100%}.photo-wall-art{left:15.5%;top:2.8%;width:41%;aspect-ratio:1.78;padding:6px;box-shadow:0 14px 21px -7px #17120dc9,6px 8px 0 -3px #4b3b2a,0 0 22px 4px #e8b97820,inset 0 1px 2px #fff8}}
+.photo-room-copy{max-width:480px}
+.photo-room-copy h2{font:400 clamp(34px,4vw,52px)/1.02 var(--serif);letter-spacing:-.03em;margin:0 0 16px}
+.photo-room-copy>p:last-child{font-size:13px;line-height:1.8;color:var(--muted);margin:0}
+.gallery-section{margin-top:28px}
+@media(max-width:760px){.room-switch{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:4px}.room-choice{padding:10px 8px;font-size:10px}.photo-room{grid-template-columns:1fr;gap:16px}.photo-stage>img{height:100%}.photo-room-copy h2{font-size:34px}.gallery-section{margin-top:22px}}
+
+
+.photo-art-preview{grid-column:2;align-self:start;border-top:1px solid var(--line);padding-top:16px;margin-top:4px}
+.photo-art-preview .eyebrow{margin-bottom:10px}
+.photo-art-preview-inner{display:grid;grid-template-columns:112px 1fr;gap:14px;align-items:center}
+.photo-art-preview-inner img{display:block;width:112px;height:84px;object-fit:cover;background:#d9d1c5}
+.photo-art-preview-inner strong{font:400 19px/1.15 var(--serif)}
+.photo-art-preview-inner p{font-size:11px;line-height:1.55;color:var(--muted);margin:6px 0 0}
+@media(max-width:760px){.photo-art-preview{grid-column:1}.photo-art-preview-inner{grid-template-columns:96px 1fr}.photo-art-preview-inner img{width:96px;height:76px}}
+
+
+/* M3 photographic room — retain the original photograph and its empty physical frame. */
+.photo-stage{position:relative;aspect-ratio:1.50134;height:auto;overflow:hidden;background:#29241f}
+.photo-stage>.photo-room-background{display:block;width:100%;height:100%;object-fit:fill;object-position:center}
+.photo-stage:after{display:none}
+@media(max-width:760px){
+ .photo-stage{aspect-ratio:1.50134;height:auto}
+ .photo-stage>img{width:100%;height:100%;object-fit:fill}
+}
+
+/* M3 photo room: perspective-composited canvas in the physical frame aperture.
+   Coordinates are measured in the exact 680×453 background-photo coordinate space. */
+.photo-stage{position:relative;aspect-ratio:680/453;height:auto;overflow:hidden}
+.photo-stage>.photo-room-background{display:block;width:100%;height:100%;object-fit:fill;object-position:center}
+.photo-art-canvas{position:absolute;inset:0;z-index:2;display:block;width:100%;height:100%;pointer-events:none}
+@media(max-width:760px){
+ .photo-stage{aspect-ratio:680/453;height:auto}
+ .photo-stage>img{width:100%;height:100%;object-fit:fill}
+}
+
+/* M3 final approach: straight-on room photo, direct rectangular artwork placement. */
+.photo-stage{position:relative;isolation:isolate;width:100%;aspect-ratio:640/427;height:auto;overflow:hidden;background:#d7d0c6}
+.photo-stage>.photo-room-background{display:block;width:100%;height:100%;object-fit:fill;object-position:center}
+.photo-stage>.photo-art-canvas{position:absolute;z-index:2;left:30.7%;top:14.45%;width:38.2%;height:25.1%;display:block;object-fit:cover;object-position:center;border:0;padding:0;box-sizing:border-box;pointer-events:none}
+</style>
+</head>
+<body>
+<header class="shell">
+<a class="brand" href="../../">Praxis Ekaterina Drunk</a>
+<div class="header-right">
+<nav class="nav" aria-label="Designvariante wechseln"><a href="../m1/">M1</a><a href="../m2/">M2</a><a href="./" aria-current="page">M3</a><a href="../m4/" aria-label="M4 · Experimental Minimalism">M4 ↗</a></nav>
+<div class="palette" role="group" aria-label="Farbthema wählen">
+<button class="swatch" type="button" data-theme-choice="opaline" aria-label="Opalrosa und warmes Weiß" aria-pressed="true" style="--swatch:linear-gradient(135deg,#be9ea8 50%,#f5f1ed 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="sage" aria-label="Salbei und Creme" aria-pressed="false" style="--swatch:linear-gradient(135deg,#738d75 50%,#f0f2ec 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="night-teal" aria-label="Nachttürkis und heller Stein" aria-pressed="false" style="--swatch:linear-gradient(135deg,#183b3a 50%,#d6d2c7 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="wine" aria-label="Weinbraun und Mandel" aria-pressed="false" style="--swatch:linear-gradient(135deg,#4c3038 50%,#bda68a 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="blue" aria-label="Architekturblau und Perlgold" aria-pressed="false" style="--swatch:linear-gradient(135deg,#35607b 50%,#ece4be 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="clay" aria-label="Ton und Lichtpetrol" aria-pressed="false" style="--swatch:linear-gradient(135deg,#986655 50%,#b4cac4 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="concrete" aria-label="Betongrau und Graphit" aria-pressed="false" style="--swatch:linear-gradient(135deg,#777d7e 50%,#202526 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="steel" aria-label="Stahlblau und kühles Silber" aria-pressed="false" style="--swatch:linear-gradient(135deg,#59666c 50%,#c0c9c8 50%)"></button>
+</div>
+<button class="lang" id="lang" type="button">DE / RU</button>
+</div>
+</header>
+<main class="shell">
+<div class="intro">
+<div>
+<p class="eyebrow" data-de="Psychotherapeutische Praxis · Mainz" data-ru="Психотерапевтическая практика · Майнц">Psychotherapeutische Praxis · Mainz</p>
+<h1>Räume für innere Bewegung</h1>
+<p class="role" data-de="Dipl.-Psych. Ekaterina Drunk<br>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie" data-ru="Дипломированный психолог Екатерина Друнк<br>Психологический психотерапевт, глубинно-психологически ориентированная психотерапия">Dipl.-Psych. Ekaterina Drunk<br>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie</p>
+</div>
+<p class="intro-note" data-de="Ein Raum für Begegnung, Ruhe und neue Perspektiven." data-ru="Пространство для встречи, спокойствия и новых перспектив.">Ein Raum für Begegnung, Ruhe und neue Perspektiven.</p>
+</div>
+<div class="room-switch" role="group" aria-label="Raumkonzept wechseln">
+ <button class="room-choice" type="button" data-room-choice="photo" aria-pressed="true" data-de="Fotografischer Raum" data-ru="Фотографический кабинет">Fotografischer Raum</button>
+ <button class="room-choice" type="button" data-room-choice="concept" aria-pressed="false" data-de="Konzeptentwurf" data-ru="Авторский концепт">Konzeptentwurf</button>
+</div>
+<section class="photo-room room-panel" id="photo-room" aria-labelledby="photo-room-title">
+ <div class="photo-room-image">
+  <div class="photo-stage">
+   <img class="photo-room-background" src="assets/therapy-room-front-v2.webp" alt="Frontal fotografierter Therapieraum mit Sofa, Sessel und leerem goldenen Bilderrahmen" width="640" height="427" loading="eager" fetchpriority="high">
+  
+   <img id="photo-art-canvas" class="photo-art-canvas" alt="" aria-hidden="true" loading="eager">
+  </div>
+  <p class="photo-caption"><span data-de="Raumreferenz · keine Aufnahme der Praxis in Mainz" data-ru="Референс интерьера · не фотография кабинета в Майнце">Raumreferenz · keine Aufnahme der Praxis in Mainz</span><a href="https://unsplash.com/photos/two-white-throw-pillows-on-top-of-grey-sofa-hAh4Unn50gk" target="_blank" rel="noopener">Foto: Mindy Jacobs / Unsplash</a></p>
+ </div>
+ <div class="photo-room-copy">
+  <p class="eyebrow" data-de="Raumkonzept 01 · fotografische Referenz" data-ru="Концепция 01 · фотографический референс">Raumkonzept 01 · fotografische Referenz</p>
+  <h2 id="photo-room-title" data-de="Der ruhige, warme Praxisraum" data-ru="Спокойный тёплый кабинет">Der ruhige, warme Praxisraum</h2>
+  <p data-de="Ein real fotografierter Innenraum mit warmen Holztönen, Sofa und ruhiger Atmosphäre. Das Bild dient als visuelle Referenz und zeigt nicht die tatsächlichen Praxisräume." data-ru="Фотография интерьера с тёплыми деревянными оттенками, диваном и спокойной атмосферой. Это визуальный референс, а не реальный кабинет практики.">Ein real fotografierter Innenraum mit warmen Holztönen, Sofa und ruhiger Atmosphäre. Das Bild dient als visuelle Referenz und zeigt nicht die tatsächlichen Praxisräume.</p>
+</div>
+</section>
+<section class="room-wrap room-panel" id="concept-room" aria-labelledby="room-title" hidden>
+<div class="room-label"><span id="room-title" data-de="Raumvisualisierung · Kunst an der Wand" data-ru="Визуализация интерьера · картина на стене">Raumvisualisierung · Kunst an der Wand</span><span data-de="Entwurf, kein Foto der Praxis" data-ru="Концепт, не фотография кабинета">Entwurf, kein Foto der Praxis</span></div>
+<div class="room" role="img" aria-label="Konzeptioneller heller Therapieraum mit großem Fenster, Sofa und einem wechselbaren Gemälde an der Wand">
+ <div class="wall"></div>
+ <div class="floor"></div>
+ <div class="window"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt=""></div>
+ <div class="curtain"></div>
+ <div class="art-wall" aria-label="Ausgewähltes Kunstwerk an der Wand">
+  <div class="art-frame"><div class="artwork"><img id="wall-artwork" src="https://images.stroistyle.com/posts/618118-zabroshennyi-dvorets-2.jpg" alt="Заброшенный дворец с лестницей"></div></div>
+ </div>
+ <div class="room-rug"></div>
+ <div class="sofa"><div class="sofa-back"></div><div class="sofa-seat"></div><div class="sofa-arm left"></div><div class="sofa-arm right"></div><div class="cushion one"></div><div class="cushion two"></div></div>
+ <div class="armchair"><div class="chair-back"></div><div class="chair-seat"></div><div class="chair-arm left"></div><div class="chair-arm right"></div></div>
+ <div class="table"><div class="table-top"></div><div class="table-leg"></div><div class="tissue"></div></div>
+ <div class="plant"><div class="pot"></div><div class="leaves"></div></div>
+</div>
+<p class="photo-caption" data-de="Die ausgewählte Arbeit hängt in dieser Visualisierung direkt an der Wand. Raum und Einrichtung sind ein Designkonzept, keine Aufnahme der Praxis in Mainz." data-ru="Выбранная картина висит непосредственно на стене в этой визуализации. Интерьер — дизайн-концепция, а не фотография кабинета в Майнце.">Die ausgewählte Arbeit hängt in dieser Visualisierung direkt an der Wand. Raum und Einrichtung sind ein Designkonzept, keine Aufnahme der Praxis in Mainz.</p>
+
+</section>
+<section class="gallery-section" aria-labelledby="gallery-title">
+<div class="poster-controls gallery-controls">
+ <div class="gallery-heading">
+  <p id="gallery-title" class="control-title" data-de="Mögliche Kunstwerke" data-ru="Возможные произведения искусства">Kunstwerk an der Wand auswählen</p>
+  <p id="gallery-description" class="gallery-description" data-de="Neun Motive als Vorschläge. Im Fotoreferenz-Raum bleibt das Bild unverändert; im Konzept-Raum wird das Motiv in den Rahmen eingesetzt." data-ru="Девять вариантов. В фотокабинете изображение не меняется; в концептуальном кабинете выбранная работа появляется в раме.">Neun Motive zur Auswahl. Das ausgewählte Bild erscheint im selben Rahmen; der Raum bleibt unverändert.</p>
+ </div>
+ <div class="artwork-grid" role="group" aria-label="Kunstwerk auswählen">
+  <button class="artwork-card" type="button" data-artwork="palace" aria-pressed="true"><img src="https://images.stroistyle.com/posts/618118-zabroshennyi-dvorets-2.jpg" alt="Заброшенный дворец с лестницей"><span class="art-meta"><strong data-de="Verlassener Palast" data-ru="Заброшенный дворец">Заброшенный дворец</strong><small data-de="Hauptmotiv · Treppenhalle" data-ru="Главная работа · зал с лестницей">Главная работа · зал с лестницей</small></span></button>
+  <button class="artwork-card" type="button" data-artwork="chapel" aria-pressed="false"><img src="https://cdn.pixabay.com/photo/2016/09/05/12/04/lost-places-1646374_1280.jpg" alt="Заброшенная церковь с готической архитектурой"><span class="art-meta"><strong data-de="Vergessene Kapelle" data-ru="Заброшенная часовня">Заброшенная часовня</strong><small><a href="https://pixabay.com/users/tama66-1308791/" target="_blank" rel="noopener">Foto: Tama66 / Pixabay</a></small></span></button>
+  <button class="artwork-card" type="button" data-artwork="corridor" aria-pressed="false"><img src="https://festivation.com/images/authentic-palermo-neighborhoods.webp" alt="Старинный заброшенный коридор"><span class="art-meta"><strong data-de="Alter Korridor" data-ru="Старая галерея">Старая галерея</strong><small data-de="Gewölbe · verblasster Stein" data-ru="Своды · состаренный камень">Своды · состаренный камень</small></span></button>
+  <button class="artwork-card" type="button" data-artwork="staircase" aria-pressed="false"><img src="https://worldstrides.com/_next/image?q=75&url=https%3A%2F%2Fwst-p-001.sitecorecontenthub.cloud%2Fapi%2Fpublic%2Fcontent%2F4a79c9a71c2c41d6aa705c9b12b24725%3Fv%3D34f40e1c%26ampt%3D4x3w405&w=1920" alt="Заброшенная лестница с облупившейся краской"><span class="art-meta"><strong data-de="Verlassene Treppe" data-ru="Старая лестница">Старая лестница</strong><small data-de="Abgeblätterte Farbe · Tageslicht" data-ru="Старая краска · дневной свет">Старая краска · дневной свет</small></span></button>
+  <button class="artwork-card" type="button" data-artwork="mansion" aria-pressed="false"><img src="https://i.pinimg.com/originals/ca/67/35/ca6735d5a9bbf408babad3131fd03bf5.jpg" alt="Заброшенный особняк с парадным холлом"><span class="art-meta"><strong data-de="Verlassene Villa" data-ru="Заброшенный особняк">Заброшенный особняк</strong><small data-de="Große Halle · alte Details" data-ru="Парадный холл · старые детали">Парадный холл · старые детали</small></span></button>
+  <button class="artwork-card" type="button" data-artwork="cologne" aria-pressed="false"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/K%C3%B6lner%20Dom%20nachts%202013.jpg" alt="Кёльнский собор под тёмным небом"><span class="art-meta"><strong data-de="Kölner Dom" data-ru="Кёльнский собор">Кёльнский собор</strong><small data-de="Dunkler Himmel · gotische Silhouette" data-ru="Чёрное небо · готический силуэт">Чёрное небо · готический силуэт</small></span></button>
+  <button class="artwork-card" type="button" data-artwork="valley" aria-pressed="false"><img src="https://ids.si.edu/ids/deliveryService?id=SAAM-1968.19.1_1&max=900" alt="Valley Falls I von H. Lyman Saÿen"><span class="art-meta"><strong>Valley Falls I</strong><small>H. Lyman Saÿen · 1915</small></span></button>
+  <button class="artwork-card" type="button" data-artwork="sundown" aria-pressed="false"><img src="https://ids.si.edu/ids/deliveryService?id=SAAM-1909.7.32_1&max=900" alt="Sundown von George Inness"><span class="art-meta"><strong>Sundown</strong><small>George Inness · 1884</small></span></button>
+  <button class="artwork-card" type="button" data-artwork="evening" aria-pressed="false"><img src="https://ids.si.edu/ids/deliveryService?id=SAAM-2002.24_3&max=900" alt="Evening Tones von Oscar Bluemner"><span class="art-meta"><strong>Evening Tones</strong><small>Oscar Bluemner · 1911–1917</small></span></button>
+ </div>
+ <p class="poster-status" id="artwork-note" aria-live="polite" data-de="Ausgewählt: Verlassener Palast · Hauptmotiv" data-ru="Выбрано: Заброшенный дворец · главная работа">Выбрано: Заброшенный дворец · главная работа</p>
+</div>
+</section>
+</main>
+<section class="content shell">
+<section class="section"><p class="section-label" data-de="Gruppenpsychotherapie" data-ru="Групповая психотерапия">Gruppenpsychotherapie</p><div class="copy">
+<h2 data-de="Psychodynamische Gruppentherapie" data-ru="Психодинамическая групповая терапия">Psychodynamische Gruppentherapie</h2>
+<p class="lead" data-de="Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können." data-ru="Группа — это больше, чем место для общения. Это пространство отношений, в котором во взаимодействии с другими могут проявляться внутренние конфликты и привычные модели отношений, чтобы их можно было по-новому осмыслить.">Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können.</p>
+<p data-de="Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie." data-ru="Одно из основных направлений моей практики — психодинамическая групповая терапия.">Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.</p>
+<p data-de="In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar." data-ru="В группе встречаются люди с разными жизненными историями и опытом. В совместном переживании и общении становятся заметны личные темы, внутренние конфликты и повторяющиеся модели отношений.">In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar.</p>
+<p data-de="Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken." data-ru="Отношения внутри группы дают возможность по-новому воспринимать себя и других, а также замечать связи в собственных переживаниях, которые раньше оставались непонятными.">Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken.</p>
+<p data-de="So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden." data-ru="Так возникает пространство, в котором становятся возможны личное развитие, новый опыт и внутренние изменения.">So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden.</p>
+</div></section>
+<section class="section"><p class="section-label" data-de="Sprachen und Teilnahme" data-ru="Языки и участие">Sprachen und Teilnahme</p><div class="copy">
+<h2 data-de="Informationen zur Teilnahme" data-ru="Информация об участии">Informationen zur Teilnahme</h2>
+<p data-de="Geplant sind eigenständige Gruppen auf Russisch und auf Deutsch. Die Gruppen finden jeweils in einer Sprache statt." data-ru="Планируются отдельные группы на русском и немецком языках. Каждая группа будет проходить на одном языке.">Geplant sind eigenständige Gruppen auf Russisch und auf Deutsch. Die Gruppen finden jeweils in einer Sprache statt.</p>
+<p data-de="Das Angebot richtet sich besonders an russischsprachige Menschen in Deutschland, darunter Menschen aus der Ukraine und Russland. Auch deutschsprachige Interessierte sind willkommen." data-ru="Предложение в первую очередь адресовано русскоязычным людям в Германии, в том числе выходцам из Украины и России. Оно также открыто для немецкоязычных участников.">Das Angebot richtet sich besonders an russischsprachige Menschen in Deutschland, darunter Menschen aus der Ukraine und Russland. Auch deutschsprachige Interessierte sind willkommen.</p>
+<p data-de="Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest." data-ru="Перед участием проводится индивидуальная предварительная встреча. Группа начинает работу после набора необходимого числа участников. Конкретные даты начала пока не определены.">Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest.</p>
+</div></section>
+<section class="section"><p class="section-label" data-de="Kontakt" data-ru="Контакты">Kontakt</p><div class="copy">
+<h2 data-de="Nehmen Sie Kontakt auf" data-ru="Свяжитесь со мной">Nehmen Sie Kontakt auf</h2>
+<p data-de="Telefonische Erreichbarkeit: montags von 12:00 bis 13:40 Uhr." data-ru="Время для телефонных обращений: по понедельникам с 12:00 до 13:40.">Telefonische Erreichbarkeit: montags von 12:00 bis 13:40 Uhr.</p>
+<div class="contact"><h3>Ekaterina Drunk</h3><p>Alle Kassen und privat · Mainz</p><a href="tel:+4915736236259">0157 362 362 59</a><a href="mailto:praxis-drunk@proton.me">praxis-drunk@proton.me</a></div>
+</div></section>
+</section>
+<footer class="shell"><span>Räume für innere Bewegung</span><span>Dipl.-Psych. Ekaterina Drunk · Mainz</span></footer>
+<script>
+const themeRoot=document.documentElement;
+const themeSwatches=[...document.querySelectorAll("[data-theme-choice]")];
+const themeMeta=document.querySelector('meta[name="theme-color"]');
+const themeColors={opaline:"#f6edef",sage:"#edf3ec","night-teal":"#183b3a",wine:"#4c3038",blue:"#ece4be",clay:"#dce9e3",concrete:"#8b9291",steel:"#59666c"};
+function applyTheme(theme,persist=true){
+ if(!themeColors[theme])theme="opaline";
+ themeRoot.dataset.theme=theme;
+ themeSwatches.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.themeChoice===theme)));
+ if(themeMeta)themeMeta.content=themeColors[theme];
+ if(persist){try{localStorage.setItem("m3-theme",theme)}catch(e){}}
+}
+themeSwatches.forEach(button=>button.addEventListener("click",()=>applyTheme(button.dataset.themeChoice)));
+try{const savedTheme=localStorage.getItem("m3-theme");if(savedTheme&&themeColors[savedTheme])applyTheme(savedTheme,false)}catch(e){}
+let lang="de";
+let activeRoom="photo";
+const roomButtons=[...document.querySelectorAll("[data-room-choice]")];
+const photoRoom=document.getElementById("photo-room");
+const conceptRoom=document.getElementById("concept-room");
+const galleryTitle=document.getElementById("gallery-title");
+const galleryDescription=document.getElementById("gallery-description");
+const artCards=[...document.querySelectorAll("[data-artwork]")];
+const artworks={
+ palace:{name:"Verlassener Palast",ru:"Заброшенный дворец",artist:"Hauptmotiv",year:"",src:"https://images.stroistyle.com/posts/618118-zabroshennyi-dvorets-2.jpg",alt:"Заброшенный дворец с лестницей"},
+ chapel:{name:"Vergessene Kapelle",ru:"Заброшенная часовня",artist:"",year:"",src:"https://cdn.pixabay.com/photo/2016/09/05/12/04/lost-places-1646374_1280.jpg",alt:"Заброшенная готическая часовня"},
+ corridor:{name:"Alter Korridor",ru:"Старая галерея",artist:"",year:"",src:"https://festivation.com/images/authentic-palermo-neighborhoods.webp",alt:"Старинный заброшенный коридор"},
+ staircase:{name:"Verlassene Treppe",ru:"Старая лестница",artist:"",year:"",src:"https://worldstrides.com/_next/image?q=75&url=https%3A%2F%2Fwst-p-001.sitecorecontenthub.cloud%2Fapi%2Fpublic%2Fcontent%2F4a79c9a71c2c41d6aa705c9b12b24725%3Fv%3D34f40e1c%26ampt%3D4x3w405&w=1920",alt:"Заброшенная лестница с облупившейся краской"},
+ mansion:{name:"Verlassene Villa",ru:"Заброшенный особняк",artist:"",year:"",src:"https://i.pinimg.com/originals/ca/67/35/ca6735d5a9bbf408babad3131fd03bf5.jpg",alt:"Заброшенный особняк с парадным холлом"},
+ cologne:{name:"Kölner Dom",ru:"Кёльнский собор",artist:"",year:"",src:"https://commons.wikimedia.org/wiki/Special:FilePath/K%C3%B6lner%20Dom%20nachts%202013.jpg",alt:"Кёльнский собор под тёмным небом"},
+ valley:{name:"Valley Falls I",ru:"Valley Falls I",artist:"H. Lyman Saÿen",year:"1915",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-1968.19.1_1&max=1600",alt:"Valley Falls I von H. Lyman Saÿen, 1915"},
+ sundown:{name:"Sundown",ru:"Sundown",artist:"George Inness",year:"1884",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-1909.7.32_1&max=1600",alt:"Sundown von George Inness, 1884"},
+ evening:{name:"Evening Tones",ru:"Evening Tones",artist:"Oscar Bluemner",year:"1911–1917",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-2002.24_3&max=1600",alt:"Evening Tones von Oscar Bluemner, 1911–1917"}
+};
+const wallArtwork=document.getElementById("wall-artwork");
+const photoArtworkLayer=document.getElementById("photo-art-canvas");
+const note=document.getElementById("artwork-note");
+function updatePhotoArtwork(src){
+ photoArtworkLayer.src=src;
+ photoArtworkLayer.alt=wallArtwork.alt;
+ photoArtworkLayer.onload=()=>{};
+ photoArtworkLayer.onerror=()=>{
+  note.textContent=lang==="de"?"Das Bild konnte nicht geladen werden.":"Не удалось загрузить выбранную картину.";
+ };
+}
+function selectRoom(key,writeUrl=true){
+ if(key!=="concept")key="photo";
+ activeRoom=key;
+ photoRoom.hidden=key!=="photo";
+ conceptRoom.hidden=key!=="concept";
+ roomButtons.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.roomChoice===key)));
+ galleryTitle.textContent=lang==="de"?(key==="concept"?"Kunstwerk an der Wand auswählen":"Mögliche Kunstwerke"):(key==="concept"?"Выбрать картину на стене":"Возможные произведения искусства");
+ galleryDescription.textContent=lang==="de"?"Neun Motive zur Auswahl. Das ausgewählte Bild erscheint direkt an der Wand; der fotografierte Raum bleibt unverändert.":"Девять вариантов на выбор. Выбранная картина появляется непосредственно на стене; фотография кабинета остаётся неизменной.";
+ if(writeUrl){const u=new URL(location.href);u.searchParams.set("room",key);history.replaceState(null,"",u)}
+}
+roomButtons.forEach(button=>button.addEventListener("click",()=>selectRoom(button.dataset.roomChoice)));
+function selectArtwork(key,writeUrl=true){
+ if(!artworks[key])key="palace";
+ artCards.forEach(card=>card.setAttribute("aria-pressed",String(card.dataset.artwork===key)));
+ const artwork=artworks[key];
+ const cardImage=document.querySelector(`[data-artwork="${key}"] img`);
+ const imageSrc=cardImage&&cardImage.naturalWidth>0?(cardImage.currentSrc||cardImage.src):artwork.src;
+ wallArtwork.src=imageSrc;
+ wallArtwork.alt=artwork.alt;
+ updatePhotoArtwork(imageSrc);
+ const title=lang==="de"?artwork.name:artwork.ru;
+ note.textContent=(activeRoom==="concept"?(lang==="de"?"An der Wand: ":"На стене: "):(lang==="de"?"Ausgewählter Vorschlag: ":"Выбранный вариант: "))+title+(artwork.artist?" · "+artwork.artist:"")+(artwork.year?" · "+artwork.year:"");
+ if(writeUrl){const u=new URL(location.href);u.searchParams.set("art",key);history.replaceState(null,"",u)}
+}
+artCards.forEach(card=>card.addEventListener("click",()=>selectArtwork(card.dataset.artwork)));
+selectRoom(new URLSearchParams(location.search).get("room")||"photo",false);
+selectArtwork(new URLSearchParams(location.search).get("art")||"palace",false);
+document.getElementById("lang").addEventListener("click",()=>{
+ lang=lang==="de"?"ru":"de";
+ document.documentElement.lang=lang;
+ document.getElementById("lang").textContent=lang==="de"?"DE / RU":"RU / DE";
+ document.querySelectorAll("[data-de][data-ru]").forEach(el=>{
+  const val=el.dataset[lang];
+  if(el.classList.contains("role"))el.innerHTML=val;else el.textContent=val;
+ });
+ selectArtwork(new URLSearchParams(location.search).get("art")||"palace",false);
+});
+</script>
+</body></html>

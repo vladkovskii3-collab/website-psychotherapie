@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="de" data-theme="chalk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f8f8f5">
+<meta name="description" content="Dipl.-Psych. Ekaterina Drunk · Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie.">
+<title>M4 · White Spatial Minimalism | Räume für innere Bewegung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f8f8f5;--surface:#fff;--ink:#252725;--muted:#777d78;--line:#dfe2dc;--accent:#8b9b91;--model:#c6d0c8;--shadow:rgba(38,47,40,.12);--sans:"DM Sans",Arial,sans-serif;--display:"Manrope",Arial,sans-serif;color-scheme:light}
+html[data-theme="rose"]{--paper:#fbf5f5;--surface:#fffafa;--ink:#392f34;--muted:#82727a;--line:#eadde1;--accent:#b68e9d;--model:#e2cbd4}
+html[data-theme="sage"]{--paper:#f3f6f1;--surface:#fbfdf9;--ink:#26342c;--muted:#68776c;--line:#dce5dc;--accent:#8da18f;--model:#cbd9cc}
+html[data-theme="graphite"]{--paper:#202523;--surface:#2a302d;--ink:#f1f2ed;--muted:#b9c1ba;--line:#48514b;--accent:#b9c8bd;--model:#7c9084;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans);transition:background-color .5s,color .5s;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.site-header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px clamp(18px,4vw,64px);background:color-mix(in srgb,var(--paper) 86%,transparent);backdrop-filter:blur(18px);border-bottom:1px solid color-mix(in srgb,var(--line) 75%,transparent)}
+.brand{font:600 12px/1 var(--display);letter-spacing:.11em;text-transform:uppercase;white-space:nowrap}
+.header-tools{display:flex;align-items:center;gap:18px}
+.site-nav{display:flex;align-items:center;gap:12px;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.site-nav a{padding:7px 0;color:var(--muted)}
+.site-nav a[aria-current=page]{color:var(--ink);border-bottom:1px solid var(--accent)}
+.site-nav .back{border:1px solid var(--line);border-radius:99px;padding:8px 13px;color:var(--ink)}
+.theme-tools{display:flex;align-items:center;gap:6px;padding-left:14px;border-left:1px solid var(--line)}
+.theme-tools button{width:17px;height:17px;padding:0;border-radius:50%;border:1px solid color-mix(in srgb,var(--ink) 24%,transparent);background:var(--swatch);cursor:pointer}
+.theme-tools button[aria-pressed=true]{outline:1px solid var(--ink);outline-offset:3px}
+.lang{border:0;background:none;color:var(--muted);font-size:10px;letter-spacing:.1em;cursor:pointer}
+main{width:min(1440px,100%);margin:0 auto}
+.hero{min-height:min(850px,calc(100svh - 56px));display:grid;grid-template-columns:minmax(0,1.05fr) minmax(340px,.95fr);align-items:center;gap:clamp(20px,5vw,90px);padding:clamp(54px,8vw,112px) clamp(22px,7vw,110px) 90px;position:relative}
+.kicker,.section-index{font-size:10px;letter-spacing:.19em;text-transform:uppercase;color:var(--muted)}
+.hero h1{max-width:760px;margin:26px 0 34px;font:500 clamp(54px,8.2vw,126px)/.91 var(--display);letter-spacing:-.085em}
+.hero h1 span{display:block;font-weight:400;font-size:.74em;letter-spacing:-.075em;color:var(--muted)}
+.identity{max-width:450px;border-left:1px solid var(--accent);padding-left:18px}
+.identity strong{display:block;font:600 16px/1.4 var(--display);margin-bottom:7px}
+.identity p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+.hero-art{height:min(590px,62vw);min-height:360px;position:relative;display:grid;place-items:center;isolation:isolate}
+.hero-art:before{content:"";position:absolute;width:74%;aspect-ratio:1;border:1px solid var(--line);border-radius:50%;transform:rotateX(68deg) rotateZ(-24deg);box-shadow:0 40px 90px var(--shadow);z-index:-1}
+#spatial-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;display:block}
+.art-fallback{position:absolute;width:52%;aspect-ratio:1;border-radius:42% 58% 64% 36%/42% 38% 62% 58%;background:radial-gradient(circle at 30% 26%,#fff 0 8%,var(--model) 28%,#aebbb1 62%,#7d8b81 100%);box-shadow:inset -22px -26px 42px rgba(30,40,33,.16),inset 18px 18px 36px rgba(255,255,255,.9),0 42px 75px var(--shadow);transform:rotateX(18deg) rotateY(-26deg);animation:drift 9s ease-in-out infinite}
+.art-ring{position:absolute;width:78%;height:32%;border:1px solid var(--accent);border-radius:50%;transform:rotateX(68deg) rotateZ(-28deg);opacity:.55;animation:orbit 22s linear infinite}
+.art-ring.r2{width:62%;height:25%;transform:rotateX(72deg) rotateZ(52deg);animation-direction:reverse;opacity:.34}
+.hero-caption{position:absolute;right:2%;bottom:4%;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+@keyframes drift{0%,100%{transform:translate3d(0,0,0) rotateX(18deg) rotateY(-26deg)}50%{transform:translate3d(0,-16px,0) rotateX(24deg) rotateY(-12deg)}}
+@keyframes orbit{to{transform:rotateX(68deg) rotateZ(332deg)}}
+.scroll-mark{position:absolute;bottom:24px;left:clamp(22px,7vw,110px);display:flex;align-items:center;gap:12px;color:var(--muted);font-size:9px;letter-spacing:.17em;text-transform:uppercase}
+.scroll-mark:before{content:"";height:1px;width:44px;background:var(--accent)}
+.section{padding:clamp(82px,12vw,160px) clamp(22px,9vw,140px);border-top:1px solid var(--line);position:relative}
+.section-head{display:grid;grid-template-columns:.35fr 1.65fr;gap:30px;margin-bottom:50px}
+.section h2{margin:0;font:500 clamp(36px,5.5vw,78px)/1.02 var(--display);letter-spacing:-.065em}
+.section p{max-width:790px}
+.group-intro{display:grid;grid-template-columns:.75fr 1.25fr;gap:clamp(36px,8vw,120px);align-items:start}
+.lead-quote{font:400 clamp(25px,3.3vw,45px)/1.2 var(--display);letter-spacing:-.045em;max-width:530px}
+.body-copy{max-width:680px;color:var(--muted)}
+.body-copy p{margin:0 0 22px}
+.spatial-divider{height:170px;position:relative;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;place-items:center}
+.spatial-divider:before,.spatial-divider:after{content:"";position:absolute;width:260px;height:90px;border:1px solid var(--accent);border-radius:50%;transform:rotateX(68deg) rotateZ(-20deg);opacity:.5}
+.spatial-divider:after{width:180px;height:64px;transform:rotateX(68deg) rotateZ(40deg);opacity:.3}
+.divider-core{width:22px;height:22px;border-radius:50%;background:var(--model);box-shadow:0 0 45px var(--accent);animation:pulse 4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.7);opacity:.55}}
+.group-details{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.detail{background:var(--paper);padding:28px;min-height:210px}
+.detail b{display:block;font:500 clamp(30px,4vw,52px)/1 var(--display);letter-spacing:-.06em;margin-bottom:22px}
+.detail span{font-size:12px;color:var(--muted)}
+.language-groups{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,80px);margin-top:54px}
+.language-groups article{border-top:1px solid var(--accent);padding-top:20px}
+.language-groups h3{font:500 24px var(--display);margin:0 0 12px}
+.language-groups p{color:var(--muted);font-size:14px}
+.suitability{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.suitability .statement{font:400 clamp(28px,4vw,52px)/1.15 var(--display);letter-spacing:-.04em}
+.suitability .note{color:var(--muted);max-width:560px}
+.individual{display:grid;grid-template-columns:.7fr 1.3fr;gap:60px}
+.individual .original{max-width:760px;color:var(--muted)}
+.individual .original p{margin:0 0 20px}
+.disclaimer{font-size:12px;color:var(--muted);border-left:2px solid var(--accent);padding:12px 16px;margin-top:28px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:end}
+.contact-grid h2{max-width:560px}
+.contact-card{border-top:1px solid var(--accent);padding-top:22px;display:grid;gap:12px}
+.contact-card a{font:500 clamp(18px,2.4vw,28px) var(--display);overflow-wrap:anywhere}
+.contact-card small{color:var(--muted)}
+.visit-note{margin-top:50px;padding-top:22px;border-top:1px solid var(--line);max-width:600px;color:var(--muted);font-size:13px}
+footer{padding:30px clamp(22px,9vw,140px);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.is-visible{opacity:1;transform:translateY(0)}
+@media(max-width:850px){.hero{grid-template-columns:1fr;min-height:auto;padding-top:70px;padding-bottom:90px}.hero-art{height:430px;min-height:0;grid-row:1}.hero-copy{grid-row:2}.hero h1{font-size:clamp(56px,13vw,96px)}.section-head,.group-intro,.individual{grid-template-columns:1fr;gap:26px}.section-head{margin-bottom:32px}.group-details{grid-template-columns:1fr}.detail{min-height:0}.detail b{margin-bottom:12px}.suitability{grid-template-columns:1fr;gap:20px}.contact-grid{grid-template-columns:1fr}.hero-caption{bottom:0}}
+@media(max-width:560px){.site-header{padding:12px 16px;gap:10px}.brand{font-size:10px}.header-tools{gap:10px}.site-nav{gap:8px;font-size:9px}.site-nav .back{padding:7px 9px}.theme-tools{gap:5px;padding-left:9px}.theme-tools button{width:13px;height:13px}.lang{font-size:9px}.hero{padding:42px 20px 82px;gap:8px}.hero-art{height:330px}.hero h1{font-size:clamp(52px,15vw,76px);margin:16px 0 25px}.hero-caption{font-size:8px}.section{padding:76px 22px}.lead-quote{font-size:29px}.language-groups{grid-template-columns:1fr;gap:28px}.spatial-divider{height:120px}.individual{gap:30px}footer{padding:22px;flex-direction:column} }
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="../../">Räume für innere Bewegung</a>
+<div class="header-tools">
+<nav class="site-nav" aria-label="Designkonzepte">
+<a class="back" href="../m3/">← M3</a><a href="./" aria-current="page">M4</a>
+</nav>
+<div class="theme-tools" role="group" aria-label="Farbthema wählen">
+<button type="button" data-theme-choice="chalk" aria-label="Kreideweiß" aria-pressed="true" style="--swatch:#f8f8f5"></button>
+<button type="button" data-theme-choice="rose" aria-label="Puderrosa" aria-pressed="false" style="--swatch:#d9bdc7"></button>
+<button type="button" data-theme-choice="sage" aria-label="Salbeigrün" aria-pressed="false" style="--swatch:#9bad9a"></button>
+<button type="button" data-theme-choice="graphite" aria-label="Graphit" aria-pressed="false" style="--swatch:#333b36"></button>
+</div>
+<button class="lang" id="lang-toggle" type="button" aria-label="Sprache wechseln">DE / RU</button>
+</div>
+</header>
+<main>
+<section class="hero">
+<div class="hero-copy">
+<p class="kicker" data-de="Psychotherapeutische Praxis · Mainz" data-ru="Психотерапевтическая практика · Майнц">Psychotherapeutische Praxis · Mainz</p>
+<h1>Räume für <span>innere Bewegung</span></h1>
+<div class="identity">
+<strong>Dipl.-Psych. Ekaterina Drunk</strong>
+<p data-de="Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie" data-ru="Психологический психотерапевт, глубинно-психологически ориентированная психотерапия">Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie</p>
+</div>
+</div>
+<div class="hero-art" aria-label="Abstrakte dreidimensionale Skulptur aus schwebenden geometrischen Formen">
+<div class="art-fallback" id="art-fallback" aria-hidden="true"></div><div class="art-ring" aria-hidden="true"></div><div class="art-ring r2" aria-hidden="true"></div>
+<canvas id="spatial-canvas" aria-hidden="true"></canvas>
+<p class="hero-caption">M4 · Spatial study 04</p>
+</div>
+<div class="scroll-mark" data-de="Weiter entdecken" data-ru="Продолжить">Weiter entdecken</div>
+</section>
+<section class="section reveal" id="group">
+<div class="section-head"><p class="section-index">01 / Gruppenpsychotherapie</p><h2 data-de="Psychodynamische Gruppentherapie" data-ru="Психодинамическая групповая терапия">Psychodynamische Gruppentherapie</h2></div>
+<div class="group-intro">
+<p class="lead-quote" data-de="Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können." data-ru="Группа — это больше, чем место для общения. Это пространство отношений, в котором во взаимодействии с другими могут проявляться внутренние конфликты и привычные модели отношений, чтобы их можно было по-новому осмыслить.">Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können.</p>
+<div class="body-copy">
+<p>Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.</p>
+<p>In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar.</p>
+<p>Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken.</p>
+<p>So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden.</p>
+</div>
+</div>
+</section>
+<div class="spatial-divider" aria-hidden="true"><span class="divider-core"></span></div>
+<section class="section reveal" id="format">
+<div class="section-head"><p class="section-index">02 / Rahmen</p><h2 data-de="Der Rahmen der Gruppen" data-ru="Формат групп">Der Rahmen der Gruppen</h2></div>
+<div class="group-details">
+<div class="detail"><b>3–9</b><span data-de="Teilnehmende pro Gruppe" data-ru="Участников в группе">Teilnehmende pro Gruppe</span></div>
+<div class="detail"><b>18+</b><span data-de="Für Erwachsene" data-ru="Для взрослых">Für Erwachsene</span></div>
+<div class="detail"><b>2</b><span data-de="Getrennte Sprachgruppen" data-ru="Отдельные языковые группы">Getrennte Sprachgruppen</span></div>
+</div>
+<div class="language-groups">
+<article><h3>Russischsprachige Gruppe</h3><p data-de="Für russischsprachige Erwachsene in Deutschland, darunter Menschen aus der Ukraine und Russland." data-ru="Для русскоязычных взрослых в Германии, в том числе выходцев из Украины и России.">Für russischsprachige Erwachsene in Deutschland, darunter Menschen aus der Ukraine und Russland.</p></article>
+<article><h3>Deutschsprachige Gruppe</h3><p data-de="Eine eigene Gruppe für deutschsprachige Interessierte." data-ru="Отдельная группа для немецкоязычных участников.">Eine eigene Gruppe für deutschsprachige Interessierte.</p></article>
+</div>
+<p class="body-copy" data-de="Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest." data-ru="Перед участием проводится индивидуальная предварительная встреча. Группа начинает работу после набора необходимого числа участников. Конкретные даты начала пока не определены.">Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest.</p>
+</section>
+<section class="section reveal" id="approach">
+<div class="section-head"><p class="section-index">03 / Voraussetzung</p><h2 data-de="Introspektionsfähigkeit als Voraussetzung für psychodynamische Psychotherapie" data-ru="Способность к саморефлексии как предпосылка психодинамической психотерапии">Introspektionsfähigkeit als Voraussetzung für psychodynamische Psychotherapie</h2></div>
+<div class="suitability">
+<p class="statement" data-de="Introspektionsfähigkeit als Voraussetzung für psychodynamische Psychotherapie" data-ru="Способность к саморефлексии как предпосылка психодинамической психотерапии">Introspektionsfähigkeit als Voraussetzung für psychodynamische Psychotherapie</p>
+<p class="note" data-de="Die Fähigkeit zur Selbstreflexion ist eine wichtige Voraussetzung für die psychodynamische therapeutische Arbeit." data-ru="Способность к самоанализу является важной предпосылкой для психодинамической терапевтической работы.">Die Fähigkeit zur Selbstreflexion ist eine wichtige Voraussetzung für die psychodynamische therapeutische Arbeit.</p>
+</div>
+</section>
+<section class="section reveal" id="individual">
+<div class="section-head"><p class="section-index">04 / Arbeitsweise</p><h2 data-de="Tiefenpsychologisch fundierte Gespräche" data-ru="Беседы в рамках глубинно-психологической психотерапии">Tiefenpsychologisch fundierte Gespräche</h2></div>
+<div class="individual">
+<div></div>
+<div class="original">
+<p>Ich biete tiefenpsychologisch fundierte Gespräche an.</p>
+<p>Im Mittelpunkt steht dabei zunächst Ihr Anliegen und das, was Sie beschäftigt. Ich höre Ihnen aufmerksam zu und richte meine Aufmerksamkeit sowohl auf das ausdrücklich Gesagte als auch auf mögliche Bedeutungen, Zusammenhänge und innere Konflikte, die sich darin zeigen können. Durch meine Rückmeldungen und Interventionen möchte ich Ihnen ermöglichen, diese Aspekte bewusster wahrzunehmen und besser zu verstehen.</p>
+<p>Die Gespräche finden in einem geschützten Rahmen und in 50-minütigen Sitzungen statt. Meine therapeutische Zurückhaltung und die Verlässlichkeit des gemeinsamen Rahmens sollen Ihnen Raum geben, sich mit Ihren Gedanken, Gefühlen und Erfahrungen auseinanderzusetzen und dabei neue Perspektiven auf sich selbst und Ihr Anliegen zu gewinnen.</p>
+<p class="disclaimer" data-de="Diese Beschreibung bezieht sich auf individuelle Gespräche. Derzeit sind keine freien individuellen Plätze verfügbar." data-ru="Это описание относится к индивидуальным беседам. В настоящее время свободных мест для индивидуальной терапии нет.">Diese Beschreibung bezieht sich auf individuelle Gespräche. Derzeit sind keine freien individuellen Plätze verfügbar.</p>
+</div>
+</div>
+</section>
+<section class="section reveal" id="contact">
+<div class="contact-grid">
+<div><p class="section-index">05 / Kontakt</p><h2 data-de="Kontakt" data-ru="Контакты">Kontakt</h2></div>
+<div class="contact-card">
+<strong>Dipl.-Psych. Ekaterina Drunk</strong>
+<small>Alle Kassen und privat · Mainz</small>
+<a href="mailto:praxis-drunk@proton.me">praxis-drunk@proton.me</a>
+<a href="tel:+4915736236259">0157 362 362 59</a>
+<small data-de="Telefonische Erreichbarkeit: montags von 12:00 bis 13:40 Uhr." data-ru="Время для телефонных обращений: по понедельникам с 12:00 до 13:40.">Telefonische Erreichbarkeit: montags von 12:00 bis 13:40 Uhr.</small>
+</div>
+</div>
+<div class="visit-note">
+<strong>Wartezimmer und Türöffnung</strong>
+<p>Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend.</p>
+</div>
+</section>
+</main>
+<footer><span>Räume für innere Bewegung</span><span>Dipl.-Psych. Ekaterina Drunk · Mainz</span><span>M4 / 04</span></footer>
+<script>
+const root=document.documentElement;
+const themeButtons=[...document.querySelectorAll("[data-theme-choice]")];
+const themeMeta=document.querySelector('meta[name="theme-color"]');
+const themeValues={chalk:"#f8f8f5",rose:"#fbf5f5",sage:"#f3f6f1",graphite:"#202523"};
+function setTheme(name,save=true){if(!themeValues[name])name="chalk";root.dataset.theme=name;themeButtons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.themeChoice===name)));themeMeta.content=themeValues[name];if(save){try{localStorage.setItem("m4-theme",name)}catch(e){}}}
+themeButtons.forEach(b=>b.addEventListener("click",()=>setTheme(b.dataset.themeChoice)));
+try{const saved=localStorage.getItem("m4-theme");if(saved)setTheme(saved,false)}catch(e){}
+let lang="de";
+document.getElementById("lang-toggle").addEventListener("click",()=>{lang=lang==="de"?"ru":"de";root.lang=lang;document.querySelectorAll("[data-de][data-ru]").forEach(el=>{el.textContent=el.dataset[lang]});document.getElementById("lang-toggle").textContent=lang==="de"?"DE / RU":"RU / DE";});
+const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("is-visible");revealObserver.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>revealObserver.observe(el));
+const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const canvas=document.getElementById("spatial-canvas");
+const fallback=document.getElementById("art-fallback");
+const heroArt=document.querySelector(".hero-art");
+if(!reduced){
+ import("https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js").then(THREE=>{
+  const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:"low-power"});
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,1.5));
+  renderer.setSize(heroArt.clientWidth,heroArt.clientHeight,false);
+  renderer.outputColorSpace=THREE.SRGBColorSpace;
+  const scene=new THREE.Scene();
+  const camera=new THREE.PerspectiveCamera(34,heroArt.clientWidth/heroArt.clientHeight,.1,100);
+  camera.position.set(0,0,7.2);
+  scene.add(new THREE.HemisphereLight(0xffffff,0x89958d,2.2));
+  const key=new THREE.DirectionalLight(0xffffff,3.2);key.position.set(4,5,6);scene.add(key);
+  const fill=new THREE.PointLight(0xc9d9cf,18,12);fill.position.set(-3,-1,3);scene.add(fill);
+  const sculpture=new THREE.Group();scene.add(sculpture);
+  const material=new THREE.MeshPhysicalMaterial({color:0xc6d0c8,metalness:.18,roughness:.2,clearcoat:1,clearcoatRoughness:.16});
+  const pearl=new THREE.Mesh(new THREE.IcosahedronGeometry(1.18,2),material);sculpture.add(pearl);
+  const ringMat=new THREE.MeshPhysicalMaterial({color:0xfafbf8,metalness:.62,roughness:.2,clearcoat:1});
+  const ring=new THREE.Mesh(new THREE.TorusGeometry(1.62,.055,12,120),ringMat);ring.rotation.set(1.1,.2,.4);sculpture.add(ring);
+  const orbit=new THREE.Mesh(new THREE.TorusGeometry(1.92,.018,8,100),new THREE.MeshStandardMaterial({color:0x9caea1,metalness:.5,roughness:.3}));orbit.rotation.set(.3,1.1,.2);sculpture.add(orbit);
+  const knot=new THREE.Mesh(new THREE.TorusKnotGeometry(.42,.12,96,10,2,3),new THREE.MeshPhysicalMaterial({color:0xe9eeea,metalness:.25,roughness:.16,clearcoat:1}));knot.position.set(1.35,.95,.25);sculpture.add(knot);
+  const small=new THREE.Mesh(new THREE.SphereGeometry(.16,24,16),new THREE.MeshPhysicalMaterial({color:0xffffff,metalness:.05,roughness:.08,clearcoat:1}));small.position.set(-1.65,-.95,.4);sculpture.add(small);
+  const resize=()=>{const w=heroArt.clientWidth,h=heroArt.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false)};
+  const resizeObserver=new ResizeObserver(resize);resizeObserver.observe(heroArt);
+  const visibleObserver=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible&&!raf)animate();if(!visible&&raf){cancelAnimationFrame(raf);raf=0;renderer.render(scene,camera)}},{threshold:.01});let visible=true,raf=0,frame=0;
+  const animate=()=>{if(!visible)return;frame+=.006;sculpture.rotation.y=frame*.55;sculpture.rotation.x=Math.sin(frame*.5)*.12;ring.rotation.z+=.0018;orbit.rotation.x+=.0012;knot.rotation.x+=.004;knot.rotation.y+=.003;sculpture.position.y=Math.sin(frame)*.13;renderer.render(scene,camera);raf=requestAnimationFrame(animate)};
+  const pointer=e=>{const r=heroArt.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5;const y=(e.clientY-r.top)/r.height-.5;sculpture.rotation.x+=y*.025;sculpture.rotation.y+=x*.025};heroArt.addEventListener("pointermove",pointer,{passive:true});
+  fallback.hidden=true;animate();
+ }).catch(()=>{canvas.hidden=true;});
+}
+</script>
+</body>
+</html>
