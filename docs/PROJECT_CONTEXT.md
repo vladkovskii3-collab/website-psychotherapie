@@ -329,3 +329,8 @@ The responsive layout, adaptive 3D framing, and seven coordinated palette themes
 ## M4 manual geometry selector decision — 2026-12-25
 
 The user confirmed the latest responsive 3D framing now looks acceptable on phone and desktop; text is fine and must not be changed in this iteration. Add a manual-only geometry selector with sphere, cube, tetrahedron, diamond/octahedron-like form, and torus. No automatic shape cycling and no additional interaction mechanics. Keep every shape inside the 3D viewport without overlapping text. This decision is recorded; implementation is pending. M4 remains in progress and is not accepted. Immediate scope remains completing the 12 psychologist concepts before broader platform features.
+
+
+## M4 manual geometry selector implementation — 2026-12-25
+
+Implemented manual-only 3D geometry selection in `public/sites/m4/index.html`: sphere, rounded cube, tetrahedron, diamond/octahedron and torus. The user can choose the shape using native buttons; no automatic cycling or extra interactions. Existing page text, responsive layout, palette controls and surrounding orbital sculpture were kept intact. The cube uses Three.js RoundedBoxGeometry. Reduced-motion mode retains static 3D rendering and manual switching. If Three.js imports fail, the static fallback remains and shape controls are disabled. Source-level readback checks passed; real browser/WebGL and mobile/desktop visual QA remain pending. M4 is not accepted.
