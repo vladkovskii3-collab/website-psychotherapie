@@ -91,3 +91,18 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Checks: reviewed five supplied screenshots and sampled the uploaded 27.6-second M4 screen recording. Not checked: browser console, source implementation details, cross-site navigation behavior, or exact visual fidelity of the 3D model.
 - Notion: added clarification to existing working-history page. No new Notion page created.
 - Next: inventory current M1–M4 features and navigation, then propose a system map and implementation sequence. No deletion or concept redesign in this entry.
+
+
+## PSY-2026-12-25-010 — Source inventory of M1–M4 and navigation
+
+- Date/time: 2026-12-25T18:18:00+01:00 (Europe/Berlin).
+- Checked source files in design/12-sites-gallery via GitHub Contents/Raw API. This is source inspection only, not live browser QA.
+- M1: 8 CSS theme definitions; geometry selector with 4 levels (none, lines, layer, free form); source header links to M1/M2/M3/M4.
+- M2: same 8 CSS theme definitions; photo selection and separate image-shape/treatment selector with 4 modes (straight, wave, side-cut, offset); source header links to M1/M2/M3/M4.
+- M3: palette swatches; separate photographic-room/concept-room mode; 9 artwork/image choices; source header links to M1/M2/M3/M4.
+- M4: 4 themes (chalk, rose, sage, graphite); DE/RU; Three.js scene with icosahedron, torus rings, torus-knot and small sphere, pointer interaction and fallback. Header has M3 and M4 only; missing direct M1/M2 links. No independent geometry-density control or scene/object/image selector found in source.
+- Root public/index.html is already a central catalog listing M1–M4 and marking later concepts In Arbeit.
+- Important correction: source code contradicts the assumption that M1/M2 have no links to M3/M4. Those links are present in their header. If not visible/working on user's phone, likely causes to investigate include deployed version/cache or navigation visibility; do not assume without runtime test. M4's navigation is demonstrably incomplete in source.
+- Next: test live mobile navigation and deployed version; then unify navigation visually and functionally. Audit exact visible palette controls and define shared configurable palette model. Do not change concepts until inventory is complete.
+- Not checked: live browser/mobile runtime, cache behavior, WebGL runtime or console errors. No code was changed in this audit.
+- Notion: inventory appended to existing project working-history page.
