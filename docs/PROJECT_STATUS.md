@@ -163,3 +163,10 @@ Important distinction: GitHub Actions deployment is confirmed successful and art
 ### Art direction note
 
 The main concept is based on the user's 11414.jpg screenshot (grand foyer, ornate staircase, worn plaster, patterned floor). The current deployed code recreates this direction as an original vector scene rather than embedding the exact screenshot. If the exact photograph is needed later, request an original clean image or separately process and upload the user's screenshot; the screenshot crop is not yet included as a repository image asset.
+
+
+### M3 five-building selector deployment — 2026-12-25
+
+- Published feature commit `c5abc3ce6b493cc9a6d293be67207fe8f84ef9cc` from `design/m3-art-space` via main workflow-trigger commit `3cdf67a5774caee9097703ae92f3cf4220a21c49`.
+- GitHub Actions run #32: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51788467520 — completed, conclusion success; Checkout, Configure Pages, Upload gallery and Deploy all passed.
+- Public M3 URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m3/ . Deployment success is confirmed. The web browsing checker could not open the Pages URL, so independent live visual verification is still pending; user device QA remains required.
