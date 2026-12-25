@@ -130,3 +130,15 @@ This section supersedes any earlier interpretation that M4 must be discarded or 
 - **Project ambition:** portfolio-worthy first major web project and a reusable, extensible visual-system builder. Assistant's role is to turn the user's ideas into precise specifications and reliable implementations; do not claim the user's ideas as assistant-authored or silently simplify them.
 - **Communication:** routine replies should not include GitHub repository/code/documentation links. Share live site links/previews when relevant or explicitly requested.
 - **Next:** inventory current M1–M4 features and navigation, identify what works and what is missing, then propose an implementation sequence. No M4 deletion or B1/L1 work until the user agrees on next steps.
+
+
+## Source inventory of existing M1–M4 controls and navigation (2026-12-25)
+
+Source inspection of the current `design/12-sites-gallery` branch (not live browser QA):
+- M1: 8 CSS theme definitions; 4 geometry levels (none, lines, layer, free form); header source includes links to M1–M4.
+- M2: 8 CSS theme definitions; photo choice plus separate 4-mode image treatment (straight, wave, side-cut, offset); header source includes links to M1–M4.
+- M3: palette swatches; separate photographic-room/concept-room selector; 9 artwork/image options; header source includes links to M1–M4.
+- M4: 4 themes (chalk, rose, sage, graphite); Three.js animated scene (icosahedron, torus rings, torus-knot, small sphere), pointer interaction and fallback; current header only links M3 and M4, missing direct M1/M2 navigation. No geometry-density or scene/image selection controls found in source.
+- Root `public/index.html` is already a central catalog listing M1–M4 and later concepts as in progress.
+- Source therefore does not support the claim that M1/M2 lack links to M3/M4; their header links exist. The reported mobile problem needs live runtime/cache/visibility testing. M4 navigation is incomplete in source.
+- This is source-only inspection. Do not claim browser QA, deployed behavior, or WebGL runtime validation. Next: test live mobile navigation, then unify the navigation layer; audit visible palette controls and define shared palette architecture.
