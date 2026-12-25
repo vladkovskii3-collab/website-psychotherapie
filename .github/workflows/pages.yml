@@ -66,3 +66,5 @@ jobs:
 # Redeploy requested 2026-12-25: use the final complete M3 room asset after correcting the embedded WebP payload.
 
 # Redeploy requested 2026-12-25: publish M3 artwork inset fitted to the original frame aperture; keep source-photo geometry identical on mobile and desktop.
+
+# Redeploy requested 2026-12-25: remove the misaligned selectable-art overlay from the photographic room; preserve the original room photo and physical empty frame.
