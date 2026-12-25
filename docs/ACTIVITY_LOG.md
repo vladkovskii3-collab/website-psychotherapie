@@ -25,3 +25,18 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Checks: Notion pages and repository metadata/files/workflow were inspected. No source code or production website file was changed during this action.
 - Not checked: Real browser rendering of the published M4 page; no browser/device visual QA was performed in this reconstruction step.
 - Next: establish repository operating documentation on an isolated branch; then perform evidence-based M4 visual diagnosis.
+
+## PSY-2026-12-25-002 — Repository documentation system created
+
+- Date/time: 2026-12-25T17:34:27+01:00
+- Status: completed
+- Action: Created the mandatory repository documentation system on an isolated branch and opened a Draft PR.
+- Purpose: Make project rules, verified context, decisions and action history durable in GitHub without modifying the current Pages deployment source or default branch.
+- Branch: `docs/project-operating-system`, based on `main`.
+- Files created/updated: `AGENTS.md`, `README.md`, `docs/README.md`, `docs/OPERATING_PROTOCOL.md`, `docs/PROJECT_CONTEXT.md`, `docs/DECISIONS.md`, `docs/ACTIVITY_LOG.md`.
+- Commit before this log append: `2cbd098d141ffadce0eb15aace447137929ceb9e`.
+- Draft PR: [#6 — docs: establish project operating protocol and audit trail](https://github.com/vladkovskii3-collab/website-psychotherapie/pull/6).
+- Verification: fetched the created files back from GitHub and checked their contents; PR reports 7 changed files, 474 additions, 0 deletions.
+- Safety: no production HTML, images, Pages workflow, M4 source branch or default branch was modified; no deployment was triggered; PR remains Draft and unmerged.
+- Not checked: full diff review by the owner; browser QA is not applicable to documentation-only changes.
+- Next: synchronize the new mandatory protocol and this activity record to the existing Notion project pages, then continue M4 diagnosis.
