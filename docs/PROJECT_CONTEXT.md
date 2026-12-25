@@ -319,3 +319,8 @@ Palette design references: Figma on palette harmony and color combinations:
 - https://www.figma.com/resource-library/color-combinations/
 
 These changes are a repair iteration, not M4 acceptance. Actual browser rendering and desktop/mobile visual QA after deployment remain pending.
+
+
+## M4 palette/responsive repair deployment — 2026-12-25
+
+The responsive layout, adaptive 3D framing, and seven coordinated palette themes are now published. GitHub Actions run #62 (`51825677846`) completed successfully. This confirms deployment only; it does not confirm visual correctness in a real desktop/mobile browser. M4 remains under review and is not accepted.
