@@ -69,6 +69,28 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 @media(max-width:760px){.reference-layout{grid-template-columns:1fr;gap:20px;margin-top:0}.reference-photo{grid-row:auto}.reference-photo img{height:clamp(320px,88vw,520px)}.artwork-preview img{height:clamp(220px,62vw,360px)}.photo-caption{flex-direction:column;gap:4px}.reference-intro h2{font-size:38px}.artwork-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.art-meta{padding:7px}.art-meta strong{font-size:12px}.art-meta small,.art-meta em{font-size:8px}.artwork-note{grid-column:1}}
 @media(prefers-reduced-motion:reduce){.artwork-card{transition:none}}
 
+
+/* M3: wall-mounted artwork scene */
+.wall{z-index:0}
+.floor{z-index:1}
+.window{z-index:2}
+.curtain{z-index:3}
+.art-wall{z-index:4}
+.art-frame{padding:10px;background:linear-gradient(135deg,#8d806c,#d8c9ae 18%,#746653 22%,#e0d5c4 26%,#b8a68c);box-shadow:0 10px 22px #433b3040,5px 7px 0 #9c907f}
+.artwork{background:#e8dfd3;padding:7px}
+.artwork img{display:block;width:100%;height:100%;object-fit:contain;background:#d8d0c6;box-shadow:0 1px 8px #302d2a40}
+.room-label{margin-top:8px}
+.poster-controls{margin-top:14px}
+@media(max-width:760px){
+ .room{height:470px}
+ .art-wall{left:7%;top:9%;width:51%;height:33%}
+ .window{right:4%;top:6%;width:29%;height:57%}
+ .sofa{left:6%;bottom:10%;width:55%;height:22%}
+ .armchair{right:5%;bottom:10%;width:22%;height:24%}
+ .art-frame{padding:6px}
+ .artwork{padding:4px}
+}
+
 </style>
 </head>
 <body>
@@ -88,32 +110,33 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 </div>
 <p class="intro-note" data-de="Ein Raum für Begegnung, Ruhe und neue Perspektiven." data-ru="Пространство для встречи, спокойствия и новых перспектив.">Ein Raum für Begegnung, Ruhe und neue Perspektiven.</p>
 </div>
-<section class="reference-layout" aria-labelledby="reference-title">
-<div class="reference-photo">
-<img src="https://images.unsplash.com/photo-1653463174231-3911539cfdd9?auto=format&fit=crop&w=2200&q=88" alt="Светлый интерьер с мебелью и большим окном — визуальный референс, не помещение практики в Майнце">
-<div class="photo-caption"><span data-de="Raumreferenz · keine Aufnahme der Praxis in Mainz" data-ru="Референс интерьера · не фотография кабинета в Майнце">Raumreferenz · keine Aufnahme der Praxis in Mainz</span><a href="https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-large-window-2pia6OAe5rA" target="_blank" rel="noopener">Foto: Annie Spratt / Unsplash</a></div>
+<section class="room-wrap" aria-labelledby="room-title">
+<div class="room-label"><span id="room-title" data-de="Raumvisualisierung · Kunst an der Wand" data-ru="Визуализация интерьера · картина на стене">Raumvisualisierung · Kunst an der Wand</span><span data-de="Entwurf, kein Foto der Praxis" data-ru="Концепт, не фотография кабинета">Entwurf, kein Foto der Praxis</span></div>
+<div class="room" role="img" aria-label="Konzeptioneller heller Therapieraum mit großem Fenster, Sofa und einem wechselbaren Gemälde an der Wand">
+ <div class="wall"></div>
+ <div class="floor"></div>
+ <div class="window"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt=""></div>
+ <div class="curtain"></div>
+ <div class="art-wall" aria-label="Ausgewähltes Kunstwerk an der Wand">
+  <div class="art-frame"><div class="artwork"><img id="wall-artwork" src="https://ids.si.edu/ids/deliveryService?id=SAAM-1968.19.1_1&max=1600" alt="Valley Falls I von H. Lyman Saÿen, 1915"></div></div>
+ </div>
+ <div class="room-rug"></div>
+ <div class="sofa"><div class="sofa-back"></div><div class="sofa-seat"></div><div class="sofa-arm left"></div><div class="sofa-arm right"></div><div class="cushion one"></div><div class="cushion two"></div></div>
+ <div class="armchair"><div class="chair-back"></div><div class="chair-seat"></div><div class="chair-arm left"></div><div class="chair-arm right"></div></div>
+ <div class="table"><div class="table-top"></div><div class="table-leg"></div><div class="tissue"></div></div>
+ <div class="plant"><div class="pot"></div><div class="leaves"></div></div>
 </div>
-<div class="reference-intro">
-<p class="eyebrow" data-de="Kunst unabhängig vom Raum" data-ru="Искусство отдельно от интерьера">Kunst unabhängig vom Raum</p>
-<h2 id="reference-title" data-de="Mögliche Kunstwerke" data-ru="Варианты произведений искусства">Mögliche Kunstwerke</h2>
-<p data-de="Hier zeigen wir echte Werke aus einer Museumssammlung. Sie sind Vorschläge zur Orientierung — keine Behauptung, dass sie bereits in der Praxis hängen." data-ru="Здесь представлены настоящие произведения из музейной коллекции. Это варианты для обсуждения, а не утверждение, что они уже находятся в кабинете.">Hier zeigen wir echte Werke aus einer Museumssammlung. Sie sind Vorschläge zur Orientierung — keine Behauptung, dass sie bereits in der Praxis hängen.</p>
+<p class="photo-caption" data-de="Die ausgewählte Arbeit hängt in dieser Visualisierung direkt an der Wand. Raum und Einrichtung sind ein Designkonzept, keine Aufnahme der Praxis in Mainz." data-ru="Выбранная картина висит непосредственно на стене в этой визуализации. Интерьер — дизайн-концепция, а не фотография кабинета в Майнце.">Die ausgewählte Arbeit hängt in dieser Visualisierung direkt an der Wand. Raum und Einrichtung sind ein Designkonzept, keine Aufnahme der Praxis in Mainz.</p>
+<div class="poster-controls">
+ <div><p class="control-title" data-de="Kunstwerk an der Wand auswählen" data-ru="Выбрать картину на стене">Kunstwerk an der Wand auswählen</p>
+  <div class="poster-options" role="group" aria-label="Kunstwerk auswählen">
+   <button class="poster-choice" type="button" data-artwork="valley" aria-pressed="true">Valley Falls I</button>
+   <button class="poster-choice" type="button" data-artwork="sundown" aria-pressed="false">Sundown</button>
+   <button class="poster-choice" type="button" data-artwork="evening" aria-pressed="false">Evening Tones</button>
+  </div>
+ </div>
+ <p class="poster-status" id="artwork-note" aria-live="polite" data-de="Ausgewählt: Valley Falls I · H. Lyman Saÿen · 1915" data-ru="Выбрано: Вэлли-Фоллс I · Х. Лайман Сайен · 1915">Ausgewählt: Valley Falls I · H. Lyman Saÿen · 1915</p>
 </div>
-<figure class="artwork-preview"><img id="selected-artwork-preview" src="https://ids.si.edu/ids/deliveryService?id=SAAM-1968.19.1_1&max=1600" alt="Valley Falls I, Gemälde von H. Lyman Saÿen, 1915"><figcaption id="selected-artwork-caption">Valley Falls I · H. Lyman Saÿen · 1915</figcaption></figure>
-<div class="artwork-grid" role="group" aria-label="Kunstwerke zur Auswahl">
-<button class="artwork-card" type="button" data-artwork="valley" aria-pressed="true">
-<img src="https://ids.si.edu/ids/deliveryService?id=SAAM-1968.19.1_1&max=960" alt="Valley Falls I, Gemälde von H. Lyman Saÿen, 1915">
-<span class="art-meta"><strong>Valley Falls I</strong><small>H. Lyman Saÿen · 1915</small><em>Smithsonian · Free to use</em></span>
-</button>
-<button class="artwork-card" type="button" data-artwork="sundown" aria-pressed="false">
-<img src="https://ids.si.edu/ids/deliveryService?id=SAAM-1909.7.32_1&max=960" alt="Sundown, Gemälde von George Inness, 1884">
-<span class="art-meta"><strong>Sundown</strong><small>George Inness · 1884</small><em>Smithsonian · Free to use</em></span>
-</button>
-<button class="artwork-card" type="button" data-artwork="evening" aria-pressed="false">
-<img src="https://ids.si.edu/ids/deliveryService?id=SAAM-2002.24_3&max=960" alt="Evening Tones, Gemälde von Oscar Bluemner, 1911–1917">
-<span class="art-meta"><strong>Evening Tones</strong><small>Oscar Bluemner · 1911–1917</small><em>Smithsonian · Free to use</em></span>
-</button>
-</div>
-<p class="artwork-note" id="artwork-note" aria-live="polite" data-de="Die ausgewählte Abbildung wird hier separat vergrößert — sie wird nicht in den Raum montiert." data-ru="Выбранная работа показывается здесь отдельно в увеличенном виде — она не помещается на стену интерьера.">Ausgewählt: Valley Falls I. Die Auswahl dient nur als Kunst-Inspiration.</p>
 </section>
 </main>
 <section class="content shell">
@@ -142,27 +165,23 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 let lang="de";
 const artCards=[...document.querySelectorAll("[data-artwork]")];
 const artworks={
- valley:{name:"Valley Falls I",artist:"H. Lyman Saÿen",year:"1915",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-1968.19.1_1&max=1600",alt:"Valley Falls I, Gemälde von H. Lyman Saÿen, 1915"},
- sundown:{name:"Sundown",artist:"George Inness",year:"1884",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-1909.7.32_1&max=1600",alt:"Sundown, Gemälde von George Inness, 1884"},
- evening:{name:"Evening Tones",artist:"Oscar Bluemner",year:"1911–1917",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-2002.24_3&max=1600",alt:"Evening Tones, Gemälde von Oscar Bluemner, 1911–1917"}
+ valley:{name:"Valley Falls I",artist:"H. Lyman Saÿen",year:"1915",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-1968.19.1_1&max=1600",alt:"Valley Falls I von H. Lyman Saÿen, 1915"},
+ sundown:{name:"Sundown",artist:"George Inness",year:"1884",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-1909.7.32_1&max=1600",alt:"Sundown von George Inness, 1884"},
+ evening:{name:"Evening Tones",artist:"Oscar Bluemner",year:"1911–1917",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-2002.24_3&max=1600",alt:"Evening Tones von Oscar Bluemner, 1911–1917"}
 };
-const artNames=Object.fromEntries(Object.entries(artworks).map(([key,item])=>[key,item.name]));
-const preview=document.getElementById("selected-artwork-preview");
-const previewCaption=document.getElementById("selected-artwork-caption");
+const wallArtwork=document.getElementById("wall-artwork");
 const note=document.getElementById("artwork-note");
 function selectArtwork(key,writeUrl=true){
- if(!artNames[key]) key="valley";
+ if(!artworks[key]) key="valley";
  artCards.forEach(card=>card.setAttribute("aria-pressed",String(card.dataset.artwork===key)));
  const artwork=artworks[key];
- preview.src=artwork.src;
- preview.alt=artwork.alt;
- previewCaption.textContent=artwork.name+" · "+artwork.artist+" · "+artwork.year;
- note.textContent=lang==="de"?"Ausgewählt: "+artwork.name+". Die Arbeit wird separat gezeigt, nicht in den Raum montiert.":"Выбрано: "+artwork.name+". Работа показана отдельно, не помещена на стену комнаты.";
+ wallArtwork.src=artwork.src;
+ wallArtwork.alt=artwork.alt;
+ note.textContent=lang==="de"?"An der Wand: "+artwork.name+" · "+artwork.artist+" · "+artwork.year:"На стене: "+artwork.name+" · "+artwork.artist+" · "+artwork.year;
  if(writeUrl){const u=new URL(location.href);u.searchParams.set("art",key);history.replaceState(null,"",u)}
 }
 artCards.forEach(card=>card.addEventListener("click",()=>selectArtwork(card.dataset.artwork)));
-let initialArt=new URLSearchParams(location.search).get("art")||"valley";
-selectArtwork(initialArt,false);
+selectArtwork(new URLSearchParams(location.search).get("art")||"valley",false);
 document.getElementById("lang").addEventListener("click",()=>{
  lang=lang==="de"?"ru":"de";
  document.documentElement.lang=lang;
