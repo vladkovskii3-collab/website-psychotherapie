@@ -1,11 +1,13 @@
 <!doctype html>
 <html lang="de" data-theme="opaline">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f6edef">
-<meta name="description" content="Dipl.-Psych. Ekaterina Drunk. Psychodynamische Gruppentherapie in Mainz.">
-<title>M2 · Geometrische Ruhe | Räume für innere Bewegung</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="description" content="Dipl.-Psych. Ekaterina Drunk. Psychologische Psychotherapeutin in Mainz.">
+<title>M2 · Image Minimalism | Räume für innere Bewegung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#f6edef;--surface:#fffaf9;--ink:#352d30;--muted:#6d6260;--accent:#a77d89;--line:#e4d4d8;--serif:"DM Serif Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;color-scheme:light}
@@ -16,115 +18,273 @@ html[data-theme="blue"]{--paper:#ece4be;--surface:#f7f2dc;--ink:#263d4c;--muted:
 html[data-theme="clay"]{--paper:#dce9e3;--surface:#eef4ef;--ink:#3b302b;--muted:#655b52;--accent:#a35f49;--line:#c4d2cb;color-scheme:light}
 html[data-theme="concrete"]{--paper:#8b9291;--surface:#9ba09f;--ink:#202526;--muted:#252b2c;--accent:#d6d8d5;--line:#aeb3b1;color-scheme:dark}
 html[data-theme="steel"]{--paper:#59666c;--surface:#718087;--ink:#f0f1ed;--muted:#e6e9e7;--accent:#c0c9c8;--line:#879398;color-scheme:dark}
-*{box-sizing:border-box}html{scroll-behavior:smooth;min-height:100%}body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.8 var(--sans)}
-a{color:inherit}button{font:inherit}.shell{width:min(1160px,calc(100% - 72px));margin:auto}
-header{height:82px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-bottom:1px solid var(--line);gap:20px}
-.wordmark{font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
-.header-index{font-size:10px;letter-spacing:.2em;color:var(--muted);text-align:center}
-.controls{display:flex;align-items:center;justify-content:flex-end;gap:18px}
-.palette{display:flex;gap:7px}.swatch{width:15px;height:15px;padding:0;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);border-radius:50%;cursor:pointer;position:relative}
-.swatch[aria-pressed=true]:after{content:"";position:absolute;inset:-4px;border:1px solid var(--ink);border-radius:50%}
-.lang{border:0;background:none;color:var(--ink);font-size:10px;letter-spacing:.08em;cursor:pointer}
-.hero{padding:100px 0 120px;display:grid;grid-template-columns:100px minmax(0,1fr) 150px;gap:28px;align-items:start;position:relative}
-.hero-index{font-size:10px;letter-spacing:.15em;color:var(--muted);padding-top:12px;display:flex;align-items:center;gap:10px}
-.hero-index:before{content:"";width:26px;height:1px;background:var(--accent)}
-.hero-main{max-width:820px}.eyebrow{font-size:10px;letter-spacing:.19em;text-transform:uppercase;color:var(--muted);margin:0 0 34px}
-h1{font:400 clamp(64px,9vw,116px)/.92 var(--serif);letter-spacing:-.05em;margin:0 0 34px;max-width:800px}
-.role{font-size:15px;line-height:1.75;color:var(--muted);max-width:530px;margin:0}
-.hero-mark{height:240px;position:relative;margin-top:8px}
-.hero-mark .frame{position:absolute;border:1px solid var(--line);width:142px;height:190px;right:4px;top:10px}
-.hero-mark .frame:before{content:"";position:absolute;inset:18px;border:1px solid var(--accent)}
-.hero-mark .dot{position:absolute;width:8px;height:8px;background:var(--accent);border-radius:50%;left:0;bottom:35px}
-.hero-mark .axis{position:absolute;width:1px;height:100px;background:var(--line);right:75px;bottom:-35px}
-.scroll-cue{display:flex;align-items:center;gap:14px;color:var(--muted);font-size:9px;letter-spacing:.17em;text-transform:uppercase;margin-top:54px}
-.scroll-cue:after{content:"";height:1px;width:62px;background:var(--accent)}
-.content{padding-bottom:110px}
-.content-section{border-top:1px solid var(--line);padding:76px 0;display:grid;grid-template-columns:100px minmax(0,1fr);gap:28px}
-.section-index{font-size:10px;letter-spacing:.15em;color:var(--muted);padding-top:12px;display:flex;gap:9px;align-items:flex-start}
-.section-index:before{content:"";width:7px;height:7px;border:1px solid var(--accent);border-radius:50%;margin-top:5px;flex:none}
-.section-copy{max-width:760px}.section-copy h2{font:400 clamp(38px,5vw,62px)/1.02 var(--serif);letter-spacing:-.035em;margin:0 0 30px}
-.section-copy h3{font:400 28px/1.15 var(--serif);margin:0 0 20px}
-.section-copy p{font-size:16px;line-height:1.9;margin:0 0 19px;max-width:740px}
-.section-copy .lead{font:400 clamp(22px,2.4vw,29px)/1.48 var(--serif);margin-bottom:30px}
-.fact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:40px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.fact{padding:24px 18px 24px 0;position:relative;font-size:12px;line-height:1.7;color:var(--muted)}
-.fact+.fact{padding-left:22px;border-left:1px solid var(--line)}
-.fact strong{display:block;color:var(--ink);font:400 25px/1.2 var(--serif);margin-bottom:8px}
-.audience-note{margin-top:28px!important;padding:18px 22px;border-left:2px solid var(--accent);background:var(--surface);font-size:14px!important;color:var(--muted)}
-.visit-card{display:grid;grid-template-columns:8px 1fr;gap:20px;padding:30px;background:var(--surface);border:1px solid var(--line)}
-.visit-card:before{content:"";width:8px;background:var(--accent);align-self:stretch}
-.visit-card h2{font:400 34px/1.1 var(--serif);margin:0 0 18px}
-.visit-card p{font-size:14px;line-height:1.8;margin:0}
-.hours{color:var(--muted);margin-top:18px!important}
-.contact-final{border-top:1px solid var(--line);margin-top:26px;padding-top:22px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
-.contact-label{font-size:10px!important;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);margin:0!important}
-.contact-final a{text-decoration:none;border-bottom:1px solid var(--accent);font-size:14px}
-footer{border-top:1px solid var(--line);padding:24px 0 32px;display:flex;justify-content:space-between;gap:18px;font-size:10px;color:var(--muted)}
+*{box-sizing:border-box}
+html{min-height:100%;scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);font-family:var(--sans)}
+a{color:inherit}
+.shell{width:min(1120px,calc(100% - 64px));margin:auto}
+header{min-height:88px;display:flex;align-items:center;justify-content:space-between;gap:28px;border-bottom:1px solid var(--line)}
+.wordmark{font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.controls{display:flex;align-items:center;gap:22px}
+.palette{display:flex;align-items:center;gap:8px}
+.swatch{width:17px;height:17px;padding:0;border:1px solid color-mix(in srgb,var(--ink) 22%,transparent);border-radius:50%;cursor:pointer;position:relative}
+.swatch[aria-pressed="true"]::after{content:"";position:absolute;inset:-4px;border:1px solid var(--ink);border-radius:50%}
+.lang{border:0;background:transparent;color:var(--ink);font:500 10px var(--sans);letter-spacing:.08em;padding:8px 0;cursor:pointer}
 :focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-@media(max-width:760px){.shell{width:calc(100% - 40px)}header{height:72px;grid-template-columns:1fr auto}.header-index{display:none}.controls{gap:10px}.palette{gap:4px}.swatch{width:12px;height:12px}
-.hero{padding:76px 0 84px;grid-template-columns:1fr 90px;gap:14px}.hero-index{grid-column:1/-1;padding:0 0 12px}.hero-main{grid-column:1}.hero-mark{grid-column:2;grid-row:2;height:160px}.hero-mark .frame{width:76px;height:122px;right:0}.hero-mark .frame:before{inset:10px}.hero-mark .axis{right:39px;height:70px}.hero-mark .dot{bottom:20px}.eyebrow{margin-bottom:25px}h1{font-size:clamp(54px,14vw,82px);margin-bottom:26px}.role{font-size:14px}.scroll-cue{margin-top:38px}
-.content-section{grid-template-columns:1fr;gap:20px;padding:56px 0}.section-index{padding:0}.section-copy h2{font-size:clamp(36px,10vw,50px);margin-bottom:24px}.section-copy p{font-size:15px;line-height:1.85}.fact-grid{grid-template-columns:1fr}.fact,.fact+.fact{padding:18px 0;border-left:0}.fact+.fact{border-top:1px solid var(--line)}.visit-card{padding:22px 18px;gap:14px}.visit-card h2{font-size:29px}footer{flex-direction:column;gap:8px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style></head>
+main{padding:92px 0 100px}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:end;margin-bottom:44px}
+.eyebrow{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 24px}
+h1{font:400 clamp(54px,7.5vw,96px)/.96 var(--serif);letter-spacing:-.045em;margin:0 0 22px;max-width:820px;text-wrap:balance}
+.role{font-size:14px;line-height:1.7;color:var(--muted);max-width:540px;margin:0}
+.control-area{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;margin:0 0 18px;padding-bottom:15px;border-bottom:1px solid var(--line)}
+.control-label{display:block;color:var(--muted);font-size:9px;letter-spacing:.16em;text-transform:uppercase;margin:0 0 10px}
+.photo-options{display:flex;flex-wrap:wrap;gap:8px}
+.photo-choice{appearance:none;border:1px solid var(--line);background:transparent;color:var(--muted);padding:9px 12px;font:500 10px var(--sans);letter-spacing:.04em;cursor:pointer;transition:background-color .18s,color .18s,border-color .18s}
+.photo-choice[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.shape-control{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.shape-control label{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.shape-control select{min-width:140px;border:1px solid var(--line);border-radius:0;background:var(--surface);color:var(--ink);padding:10px 28px 10px 11px;font:500 10px var(--sans);cursor:pointer}
+.shape-control select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.photo-stage{position:relative;width:100%;height:clamp(380px,57vw,700px);overflow:visible;background:var(--surface)}
+.photo-window{position:absolute;inset:0;overflow:hidden;clip-path:none;transition:clip-path .35s ease}
+.photo-window img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 52%;transition:opacity .2s ease}
+.photo-stage[data-shape="wave"] .photo-window{clip-path:url(#waveClip)}
+.photo-stage[data-shape="split"] .photo-window{clip-path:url(#splitClip)}
+.photo-stage[data-shape="frame"] .photo-window{inset:22px;outline:1px solid var(--accent);outline-offset:12px}
+.photo-stage[data-shape="split"]::after{content:"";position:absolute;left:50%;top:5%;bottom:5%;width:1px;background:rgba(255,255,255,.85);box-shadow:0 0 0 1px rgba(30,35,32,.12);pointer-events:none}
+.photo-stage[data-shape="wave"]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--line)}
+.photo-meta{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:15px 0 0;color:var(--muted);font-size:10px;letter-spacing:.06em}
+.photo-meta a{text-decoration:none;border-bottom:1px solid var(--line)}
+.photo-meta a:hover{text-decoration:none;border-color:var(--accent)}
+.content{display:block;padding:24px 0 112px}
+.content-section{padding:76px 0;border-top:1px solid var(--line)}
+.section-grid{display:grid;grid-template-columns:minmax(150px,.55fr) minmax(0,1.45fr);gap:8vw}
+.section-label{margin:8px 0 0;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.section-copy{max-width:720px}
+.section-copy h2{font:400 clamp(38px,5vw,62px)/1.02 var(--serif);letter-spacing:-.035em;margin:0 0 30px;text-wrap:balance}
+.section-copy h3{font:400 clamp(25px,3vw,34px)/1.12 var(--serif);margin:0 0 22px}
+.section-copy p{font:400 16px/1.85 var(--sans);letter-spacing:0;text-transform:none;color:var(--ink);margin:0 0 18px}
+.section-copy .lead{font:400 clamp(22px,2.5vw,30px)/1.45 var(--serif);color:var(--ink);margin-bottom:28px}
+.group-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:42px;padding-top:26px;border-top:1px solid var(--line)}
+.fact{font-size:12px;line-height:1.7;color:var(--muted)}
+.fact strong{display:block;font:400 20px/1.3 var(--serif);color:var(--ink);margin-bottom:7px}
+.audience-note{max-width:700px;margin-top:32px;padding-left:18px;border-left:1px solid var(--accent);font-size:13px;line-height:1.8;color:var(--muted)}
+.organization{background:var(--surface);padding:42px clamp(24px,5vw,58px);border:1px solid var(--line)}
+.organization h2{font:400 34px/1.1 var(--serif);margin:0 0 20px}
+.organization p{font-size:14px;line-height:1.8;letter-spacing:0;text-transform:none;color:var(--ink);margin:0}
+.organization .hours{margin-top:20px;color:var(--muted);font-size:12px}
+.contact-final{margin-top:34px;padding-top:26px;border-top:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.contact-final .contact-label{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.contact-final a{font-size:14px;line-height:1.6;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:3px}
+.contact-final a:hover,.contact-final a:focus-visible{border-bottom-width:2px}
+footer{border-top:1px solid var(--line);min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:18px;color:var(--muted);font-size:10px}
+footer span:last-child{text-align:right}
+@media(max-width:760px){
+ .shell{width:calc(100% - 40px)}
+ header{min-height:unset;padding:16px 0;align-items:flex-start;flex-direction:column;gap:14px}
+ .controls{width:100%;justify-content:space-between;gap:10px;flex-wrap:wrap}
+ .palette{gap:5px}
+ .swatch{width:13px;height:13px}
+ main{padding:62px 0 70px}
+ .intro{grid-template-columns:1fr;gap:22px;margin-bottom:34px}
+ h1{font-size:clamp(48px,12.5vw,72px);line-height:.98}
+ .control-area{grid-template-columns:1fr;gap:16px}
+ .photo-options{gap:6px}
+ .photo-choice{padding:8px 9px;font-size:9px}
+ .shape-control{justify-content:space-between}
+ .shape-control select{flex:1;max-width:190px}
+ .photo-stage{height:clamp(330px,112vw,540px)}
+ .photo-stage[data-shape="frame"] .photo-window{inset:14px}
+ .photo-stage[data-shape="frame"] .photo-window{outline-offset:7px}
+ .photo-stage[data-shape="split"]::after{top:4%;bottom:4%}
+ .photo-meta{font-size:9px;align-items:flex-start;line-height:1.5}
+ .content{padding:0 0 64px}
+ .content-section{padding:56px 0}
+ .section-grid{grid-template-columns:1fr;gap:24px}
+ .section-label{margin:0}
+ .section-copy h2{margin-bottom:24px}
+ .section-copy p{font-size:15px;line-height:1.8}
+ .group-facts{grid-template-columns:1fr;gap:18px;margin-top:30px}
+ .organization{padding:28px 22px}
+ footer{padding:18px 0;align-items:flex-start;line-height:1.6}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
 <body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+ <defs>
+  <clipPath id="waveClip" clipPathUnits="objectBoundingBox"><path d="M0,.12 C.22,-.02 .62,.02 1,.18 V1 H0 Z"/></clipPath>
+  <clipPath id="splitClip" clipPathUnits="objectBoundingBox"><path d="M0,0 H.49 V.94 H1 V1 H0 Z"/></clipPath>
+ </defs>
+</svg>
 <header class="shell">
-<a class="wordmark" href="../../">Praxis Ekaterina Drunk</a>
-<div class="header-index">DESIGNSTUDIE · M2</div>
-<div class="controls"><div class="palette" role="group" aria-label="Farbthema wählen">
-<button class="swatch" data-theme-choice="opaline" aria-label="Opalrosa und warmes Weiß" aria-pressed="true" style="background:linear-gradient(135deg,#be9ea8 50%,#f5f1ed 50%)"></button>
-<button class="swatch" data-theme-choice="sage" aria-label="Salbei und Creme" aria-pressed="false" style="background:linear-gradient(135deg,#738d75 50%,#f0f2ec 50%)"></button>
-<button class="swatch" data-theme-choice="night-teal" aria-label="Nachttürkis und heller Stein" aria-pressed="false" style="background:linear-gradient(135deg,#183b3a 50%,#d6d2c7 50%)"></button>
-<button class="swatch" data-theme-choice="wine" aria-label="Weinbraun und Mandel" aria-pressed="false" style="background:linear-gradient(135deg,#4c3038 50%,#bda68a 50%)"></button>
-<button class="swatch" data-theme-choice="blue" aria-label="Architekturblau und Perlg elb" aria-pressed="false" style="background:linear-gradient(135deg,#35607b 50%,#ece4be 50%)"></button>
-<button class="swatch" data-theme-choice="clay" aria-label="Ton und Lichtpetrol" aria-pressed="false" style="background:linear-gradient(135deg,#986655 50%,#b4cac4 50%)"></button>
-<button class="swatch" data-theme-choice="concrete" aria-label="Betongrau und Graphit" aria-pressed="false" style="background:linear-gradient(135deg,#777d7e 50%,#202526 50%)"></button>
-<button class="swatch" data-theme-choice="steel" aria-label="Stahlblau und kühles Silber" aria-pressed="false" style="background:linear-gradient(135deg,#59666c 50%,#c0c9c8 50%)"></button>
-</div><button class="lang" id="language" type="button" aria-label="Sprache wechseln">DE / RU</button></div>
+ <a class="wordmark" href="../../">Praxis Ekaterina Drunk</a>
+ <div class="controls">
+  <div class="palette" role="group" aria-label="Farbthema wählen">
+   <button class="swatch" type="button" data-theme-choice="opaline" aria-label="Opalrosa und warmes Weiß" aria-pressed="true" style="background:linear-gradient(135deg,#be9ea8 50%,#f5f1ed 50%)"></button>
+   <button class="swatch" type="button" data-theme-choice="sage" aria-label="Salbei und Creme" aria-pressed="false" style="background:linear-gradient(135deg,#738d75 50%,#f0f2ec 50%)"></button>
+   <button class="swatch" type="button" data-theme-choice="night-teal" aria-label="Nachttürkis und helles Stein" aria-pressed="false" style="background:linear-gradient(135deg,#183b3a 50%,#d6d2c7 50%)"></button>
+   <button class="swatch" type="button" data-theme-choice="wine" aria-label="Weinbraun und Mandel" aria-pressed="false" style="background:linear-gradient(135deg,#4c3038 50%,#bda68a 50%)"></button>
+   <button class="swatch" type="button" data-theme-choice="blue" aria-label="Architekturblau und Perlg gelb" aria-pressed="false" style="background:linear-gradient(135deg,#35607b 50%,#ece4be 50%)"></button>
+   <button class="swatch" type="button" data-theme-choice="clay" aria-label="Ton und Lichtpetrol" aria-pressed="false" style="background:linear-gradient(135deg,#986655 50%,#b4cac4 50%)"></button>
+   <button class="swatch" type="button" data-theme-choice="concrete" aria-label="Betongrau und Graphit" aria-pressed="false" style="background:linear-gradient(135deg,#777d7e 50%,#202526 50%)"></button>
+   <button class="swatch" type="button" data-theme-choice="steel" aria-label="Stahlblau und kühles Silber" aria-pressed="false" style="background:linear-gradient(135deg,#59666c 50%,#c0c9c8 50%)"></button>
+  </div>
+  <button class="lang" id="language" type="button" aria-label="Sprache wechseln">DE / RU</button>
+ </div>
 </header>
 <main class="shell">
-<section class="hero" aria-labelledby="title">
-<div class="hero-index">02 / 12</div>
-<div class="hero-main">
-<p class="eyebrow" data-de="Psychotherapeutische Praxis · Mainz" data-ru="Психотерапевтическая практика · Майнц">Psychotherapeutische Praxis · Mainz</p>
-<h1 id="title">Räume für<br>innere Bewegung</h1>
-<p class="role" data-de="Dipl.-Psych. Ekaterina Drunk<br>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie" data-ru="Дипломированный психолог Екатерина Друнк<br>Психологический психотерапевт, глубинно-психологически ориентированная психотерапия">Dipl.-Psych. Ekaterina Drunk<br>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie</p>
-<div class="scroll-cue" data-de="Weiter entdecken" data-ru="Продолжить знакомство">Weiter entdecken</div>
-</div>
-<div class="hero-mark" aria-hidden="true"><span class="frame"></span><span class="dot"></span><span class="axis"></span></div>
-</section>
+ <div class="intro">
+  <div>
+   <p class="eyebrow" data-de="Psychotherapeutische Praxis · Mainz" data-ru="Психотерапевтическая практика · Майнц">Psychotherapeutische Praxis · Mainz</p>
+   <h1 id="title">Räume für innere Bewegung</h1>
+   <p class="role" data-de="Dipl.-Psych. Ekaterina Drunk<br>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie" data-ru="Дипломированный психолог Екатерина Друнк<br>Психологический психотерапевт, глубинно-психологически ориентированная психотерапия">Dipl.-Psych. Ekaterina Drunk<br>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie</p>
+  </div>
+ </div>
+ <div class="control-area">
+  <div>
+   <span class="control-label" data-de="Bild auswählen" data-ru="Выбрать фотографию">Bild auswählen</span>
+   <div class="photo-options" role="group" aria-label="Fotografie auswählen">
+    <button class="photo-choice" type="button" data-photo="courtyard" aria-pressed="true" data-de="Innenhof" data-ru="Двор">Innenhof</button>
+    <button class="photo-choice" type="button" data-photo="lawn" aria-pressed="false" data-de="Wiese" data-ru="Газон">Wiese</button>
+    <button class="photo-choice" type="button" data-photo="trees" aria-pressed="false" data-de="Bäume" data-ru="Деревья">Bäume</button>
+    <button class="photo-choice" type="button" data-photo="greenhouse" aria-pressed="false" data-de="Orangerie" data-ru="Оранжерея">Orangerie</button>
+    <button class="photo-choice" type="button" data-photo="lost" aria-pressed="false" data-de="Lost Place" data-ru="Заброшенное место">Lost Place</button>
+   </div>
+  </div>
+  <div class="shape-control">
+   <label for="photoShape" data-de="Bildform" data-ru="Форма фото">Bildform</label>
+   <select id="photoShape">
+    <option value="straight" data-de="01 · Gerade" data-ru="01 · Прямая">01 · Gerade</option>
+    <option value="wave" data-de="02 · Welle" data-ru="02 · Волна">02 · Welle</option>
+    <option value="split" data-de="03 · Geteilt" data-ru="03 · Разделение">03 · Geteilt</option>
+    <option value="frame" data-de="04 · Rahmen" data-ru="04 · Рамка">04 · Rahmen</option>
+   </select>
+  </div>
+ </div>
+ <figure class="photo-stage" id="photoStage" data-shape="straight">
+  <div class="photo-window"><img id="heroPhoto" src="https://images.unsplash.com/photo-1783315943625-6c00dc4b265b?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=2400" alt="Minimalistischer Innenhof mit Beton, Pflanzen und natürlichem Licht" width="2400" height="1600" fetchpriority="high"></div>
+ </figure>
+ <div class="photo-meta">
+  <span id="photoDescription" data-de="Architektur und Garten · Innenhof" data-ru="Архитектура и сад · внутренний двор">Architektur und Garten · Innenhof</span>
+  <a id="photoCredit" href="https://unsplash.com/photos/minimalist-concrete-courtyard-with-white-furniture-plants-and-geometric-shadows-poEga0PVyPs" target="_blank" rel="noopener noreferrer">Foto: Miguel Picq / Unsplash</a>
+ </div>
 </main>
-<div class="content shell">
-<section class="content-section" id="gruppenpsychotherapie">
-<div class="section-index">01</div><div class="section-copy">
-<h2 data-de="Psychodynamische Gruppentherapie" data-ru="Психодинамическая групповая терапия">Psychodynamische Gruppentherapie</h2>
-<p class="lead" data-de="Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können." data-ru="Группа — это больше, чем место для общения. Это пространство отношений, в котором во взаимодействии с другими могут проявляться внутренние конфликты и привычные модели отношений, чтобы их можно было по-новому осмыслить.">Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können.</p>
-<p data-de="Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie." data-ru="Одно из основных направлений моей практики — психодинамическая групповая терапия.">Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.</p>
-<p data-de="In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar." data-ru="В группе встречаются люди с разными жизненными историями и опытом. В совместном переживании и общении становятся заметны личные темы, внутренние конфликты и повторяющиеся модели отношений.">In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar.</p>
-<p data-de="Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken." data-ru="Отношения внутри группы дают возможность по-новому воспринимать себя и других, а также замечать связи в собственных переживаниях, которые раньше оставались непонятными.">Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken.</p>
-<p data-de="So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden." data-ru="Так возникает пространство, в котором становятся возможны личное развитие, новый опыт и внутренние изменения.">So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden.</p>
-</div></section>
-<section class="content-section" id="teilnahme"><div class="section-index">02</div><div class="section-copy">
-<h2 data-de="Informationen zur Teilnahme" data-ru="Информация об участии">Informationen zur Teilnahme</h2>
-<p data-de="Geplant sind eigenständige Gruppen auf Russisch und auf Deutsch. Die Gruppen finden jeweils in einer Sprache statt." data-ru="Планируются отдельные группы на русском и немецком языках. Каждая группа будет проходить на одном языке.">Geplant sind eigenständige Gruppen auf Russisch und auf Deutsch. Die Gruppen finden jeweils in einer Sprache statt.</p>
-<p data-de="Das Angebot richtet sich besonders an russischsprachige Menschen in Deutschland, darunter Menschen aus der Ukraine und Russland. Auch deutschsprachige Interessierte sind willkommen." data-ru="Предложение в первую очередь адресовано русскоязычным людям в Германии, в том числе выходцам из Украины и России. Оно также открыто для немецкоязычных участников.">Das Angebot richtet sich besonders an russischsprachige Menschen in Deutschland, darunter Menschen aus der Ukraine und Russland. Auch deutschsprachige Interessierte sind willkommen.</p>
-<div class="fact-grid">
-<div class="fact"><strong data-de="18+" data-ru="18+">18+</strong><span data-de="Für Erwachsene" data-ru="Для взрослых">Für Erwachsene</span></div>
-<div class="fact"><strong data-de="3–9 Personen" data-ru="3–9 участников">3–9 Personen</strong><span data-de="Vorgesehene Gruppengröße" data-ru="Предусмотренный размер группы">Vorgesehene Gruppengröße</span></div>
-<div class="fact"><strong data-de="Nach Bedarf" data-ru="По мере набора">Nach Bedarf</strong><span data-de="Beginn, sobald genügend Teilnehmende zusammenkommen" data-ru="Начало после набора необходимого числа участников">Beginn, sobald genügend Teilnehmende zusammenkommen</span></div>
-</div>
-<p class="audience-note" data-de="Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest." data-ru="Перед участием проводится индивидуальная предварительная встреча. Группа начинает работу после набора необходимого числа участников. Конкретные даты начала пока не определены.">Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest.</p>
-</div></section>
-<section class="content-section" id="besuch"><div class="section-index">03</div><div class="section-copy">
-<div class="visit-card"><div><h2 data-de="Wartezimmer und Türöffnung" data-ru="Зал ожидания и вход">Wartezimmer und Türöffnung</h2>
-<p data-de="Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend." data-ru="В моей практике нет зала ожидания. Пожалуйста, позвоните в звонок к согласованному времени. Я сразу же открою Вам.">Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend.</p>
-<p class="hours" data-de="Telefonische Erreichbarkeit: montags von 12:00 bis 13:40 Uhr." data-ru="Время для телефонных обращений: по понедельникам с 12:00 до 13:40.">Telefonische Erreichbarkeit: montags von 12:00 bis 13:40 Uhr.</p>
-<div class="contact-final"><p class="contact-label" data-de="Kontakt" data-ru="Контакты">Kontakt</p><a href="tel:+4915736236259">0157 362 362 59</a><a href="mailto:praxis-drunk@proton.me">praxis-drunk@proton.me</a></div>
-</div></div></div></section>
-</div>
-<footer class="shell"><span>Alle Kassen und privat</span><span data-de="Telefonische Erreichbarkeit · Montag 12:00–13:40" data-ru="Телефонные обращения · понедельник 12:00–13:40">Telefonische Erreichbarkeit · Montag 12:00–13:40</span></footer>
+<section class="content shell" aria-label="Informationen zur Gruppentherapie">
+ <section class="content-section" id="gruppenpsychotherapie">
+  <div class="section-grid">
+   <p class="section-label" data-de="Gruppenpsychotherapie" data-ru="Групповая психотерапия">Gruppenpsychotherapie</p>
+   <div class="section-copy">
+    <h2 data-de="Psychodynamische Gruppentherapie" data-ru="Психодинамическая групповая терапия">Psychodynamische Gruppentherapie</h2>
+    <p class="lead" data-de="Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können." data-ru="Группа — это больше, чем место для общения. Это пространство отношений, в котором во взаимодействии с другими могут проявляться внутренние конфликты и привычные модели отношений, чтобы их можно было по-новому осмыслить.">Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können.</p>
+    <p data-de="Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie." data-ru="Одно из основных направлений моей практики — психодинамическая групповая терапия.">Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.</p>
+    <p data-de="In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar." data-ru="В группе встречаются люди с разными жизненными историями и опытом. В совместном переживании и общении становятся заметны личные темы, внутренние конфликты и повторяющиеся модели отношений.">In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar.</p>
+    <p data-de="Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken." data-ru="Отношения внутри группы дают возможность по-новому воспринимать себя и других, а также замечать связи в собственных переживаниях, которые раньше оставались непонятными.">Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken.</p>
+    <p data-de="So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden." data-ru="Так возникает пространство, в котором становятся возможны личное развитие, новый опыт и внутренние изменения.">So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden.</p>
+   </div>
+  </div>
+ </section>
+ <section class="content-section" id="teilnahme">
+  <div class="section-grid">
+   <p class="section-label" data-de="Sprachen und Teilnahme" data-ru="Языки и участие">Sprachen und Teilnahme</p>
+   <div class="section-copy">
+    <h2 data-de="Informationen zur Teilnahme" data-ru="Информация об участии">Informationen zur Teilnahme</h2>
+    <p data-de="Geplant sind eigenständige Gruppen auf Russisch und auf Deutsch. Die Gruppen finden jeweils in einer Sprache statt." data-ru="Планируются отдельные группы на русском и немецком языках. Каждая группа будет проходить на одном языке.">Geplant sind eigenständige Gruppen auf Russisch und auf Deutsch. Die Gruppen finden jeweils in einer Sprache statt.</p>
+    <p data-de="Das Angebot richtet sich besonders an russischsprachige Menschen in Deutschland, darunter Menschen aus der Ukraine und Russland. Auch deutschsprachige Interessierte sind willkommen." data-ru="Предложение в первую очередь адресовано русскоязычным людям в Германии, в том числе выходцам из Украины и России. Оно также открыто для немецкоязычных участников.">Das Angebot richtet sich besonders an russischsprachige Menschen in Deutschland, darunter Menschen aus der Ukraine und Russland. Auch deutschsprachige Interessierte sind willkommen.</p>
+    <div class="group-facts">
+     <div class="fact"><strong data-de="18+" data-ru="18+">18+</strong><span data-de="Für Erwachsene" data-ru="Для взрослых">Für Erwachsene</span></div>
+     <div class="fact"><strong data-de="3–9 Personen" data-ru="3–9 участников">3–9 Personen</strong><span data-de="Vorgesehene Gruppengröße" data-ru="Предусмотренный размер группы">Vorgesehene Gruppengröße</span></div>
+     <div class="fact"><strong data-de="Nach Bedarf" data-ru="По мере набора">Nach Bedarf</strong><span data-de="Beginn, sobald genügend Teilnehmende zusammenkommen" data-ru="Начало после набора необходимого числа участников">Beginn, sobald genügend Teilnehmende zusammenkommen</span></div>
+    </div>
+    <p class="audience-note" data-de="Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest." data-ru="Перед участием проводится индивидуальная предварительная встреча. Группа начинает работу после набора необходимого числа участников. Конкретные даты начала пока не определены.">Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest.</p>
+   </div>
+  </div>
+ </section>
+ <section class="content-section" id="kontakt-und-besuch">
+  <div class="section-grid">
+   <p class="section-label" data-de="Organisatorisches" data-ru="Организационная информация">Organisatorisches</p>
+   <div class="section-copy">
+    <div class="organization">
+     <h2 data-de="Wartezimmer und Türöffnung" data-ru="Зал ожидания и вход">Wartezimmer und Türöffnung</h2>
+     <p data-de="Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend." data-ru="В моей практике нет зала ожидания. Пожалуйста, позвоните в звонок к согласованному времени. Я сразу же открою Вам.">Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend.</p>
+     <p class="hours" data-de="Telefonische Erreichbarkeit: montags von 12:00 bis 13:40 Uhr." data-ru="Время для телефонных обращений: по понедельникам с 12:00 до 13:40.">Telefonische Erreichbarkeit: montags von 12:00 bis 13:40 Uhr.</p>
+     <div class="contact-final" aria-label="Kontakt">
+      <p class="contact-label" data-de="Kontakt" data-ru="Контакты">Kontakt</p>
+      <a href="tel:+4915736236259">0157 362 362 59</a>
+      <a href="mailto:praxis-drunk@proton.me">praxis-drunk@proton.me</a>
+     </div>
+    </div>
+   </div>
+  </div>
+ </section>
+</section>
+
+<footer class="shell">
+ <span>Alle Kassen und privat</span>
+ <span data-de="Telefonisch erreichbar montags · 12:00–13:40" data-ru="Телефонные обращения по понедельникам · 12:00–13:40">Telefonisch erreichbar montags · 12:00–13:40</span>
+</footer>
 <script>
-const root=document.documentElement;const swatches=[...document.querySelectorAll('[data-theme-choice]')];
-swatches.forEach(button=>button.addEventListener('click',()=>{const theme=button.dataset.themeChoice;root.dataset.theme=theme;swatches.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));try{localStorage.setItem('m2-theme',theme)}catch(e){}}));
+const root=document.documentElement;
+const swatches=[...document.querySelectorAll('[data-theme-choice]')];
+swatches.forEach(button=>button.addEventListener('click',()=>{
+ const theme=button.dataset.themeChoice;root.dataset.theme=theme;
+ swatches.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+ try{localStorage.setItem('m2-theme',theme)}catch(e){}
+}));
 try{const saved=localStorage.getItem('m2-theme');const active=swatches.find(item=>item.dataset.themeChoice===saved);if(active)active.click()}catch(e){}
-let language='de';document.getElementById('language').addEventListener('click',()=>{language=language==='de'?'ru':'de';root.lang=language;document.getElementById('language').textContent=language==='de'?'DE / RU':'RU / DE';document.querySelectorAll('[data-de][data-ru]').forEach(element=>{const value=element.dataset[language];if(element.classList.contains('role'))element.innerHTML=value;else element.textContent=value;});});
-</script></body></html>
+const photos={
+ courtyard:{src:"https://images.unsplash.com/photo-1783315943625-6c00dc4b265b?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=2400",altDe:"Minimalistischer Innenhof mit Beton, Pflanzen und natürlichem Licht",altRu:"Минималистичный внутренний двор с бетоном, растениями и естественным светом",descDe:"Architektur und Garten · Innenhof",descRu:"Архитектура и сад · внутренний двор",credit:"Foto: Miguel Picq / Unsplash",url:"https://unsplash.com/photos/minimalist-concrete-courtyard-with-white-furniture-plants-and-geometric-shadows-poEga0PVyPs"},
+ lawn:{src:"https://images.unsplash.com/photo-1761244962051-4dd93a77279c?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=2400",altDe:"Modernes Haus mit grüner Rasenfläche und Bäumen",altRu:"Современный дом с зелёным газоном и деревьями",descDe:"Landschaft und Architektur · Wiese",descRu:"Ландшафт и архитектура · газон",credit:"Foto: Alexander Mass / Unsplash",url:"https://unsplash.com/photos/white-house-with-green-lawn-and-trees-Mlf0yNXb_j0"},
+ trees:{src:"https://images.unsplash.com/photo-1773193120813-2ff5e5b8d8d8?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=2400",altDe:"Üppige grüne Pflanzen und Palmen in einem Garten",altRu:"Пышная зелень и пальмы в саду",descDe:"Pflanzen und Landschaft · Bäume",descRu:"Растения и ландшафт · деревья",credit:"Foto: Long Chung / Unsplash",url:"https://unsplash.com/photos/lush-green-plants-and-palm-trees-in-a-garden-MgdjUq4su5g"},
+ greenhouse:{src:"https://images.unsplash.com/photo-1794135334600-9b6facc734a4?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=2400",altDe:"Gläsernes Gewächshaus in einem botanischen Garten",altRu:"Стеклянная оранжерея в ботаническом саду",descDe:"Botanischer Garten · Orangerie",descRu:"Ботанический сад · оранжерея",credit:"Foto: Aleksandrs Zeltisevs / Unsplash",url:"https://unsplash.com/photos/glass-greenhouse-in-botanical-garden-hWXoIl72Gi8"},
+ lost:{src:"https://images.unsplash.com/photo-1759604091506-3e2762052b25?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=2400",altDe:"Verlassenes Gebäude, das von grünen Pflanzen überwuchert wird",altRu:"Заброшенное здание, заросшее зелёными растениями",descDe:"Verlassene Architektur · Lost Place",descRu:"Заброшенная архитектура · Lost Place",credit:"Foto: Valentin Klopfenstein / Unsplash",url:"https://unsplash.com/photos/abandoned-building-overgrown-with-lush-green-plants-U2tqeeLU8Ck"}
+};
+const photoButtons=[...document.querySelectorAll("[data-photo]")];
+const photo=document.getElementById("heroPhoto");
+const stage=document.getElementById("photoStage");
+const description=document.getElementById("photoDescription");
+const credit=document.getElementById("photoCredit");
+const shape=document.getElementById("photoShape");
+let language="de";
+function updateAddress(){
+ const params=new URLSearchParams(location.search);
+ params.set("photo",photoButtons.find(b=>b.getAttribute("aria-pressed")==="true")?.dataset.photo||"courtyard");
+ params.set("shape",shape.value);
+ history.replaceState(null,"",location.pathname+"?"+params.toString());
+}
+function selectPhoto(key,save=true){
+ const item=photos[key]||photos.courtyard;
+ photo.src=item.src;photo.alt=item[language==="de"?"altDe":"altRu"];
+ description.textContent=item[language==="de"?"descDe":"descRu"];
+ credit.textContent=item.credit;credit.href=item.url;
+ photoButtons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.photo===key)));
+ if(save){try{localStorage.setItem("m2-photo",key)}catch(e){}updateAddress()}
+}
+photoButtons.forEach(button=>button.addEventListener("click",()=>selectPhoto(button.dataset.photo)));
+shape.addEventListener("change",()=>{
+ stage.dataset.shape=shape.value;
+ try{localStorage.setItem("m2-shape",shape.value)}catch(e){}
+ updateAddress();
+});
+let params=new URLSearchParams(location.search);
+let initialPhoto=params.get("photo");
+let initialShape=params.get("shape");
+try{initialPhoto=initialPhoto||localStorage.getItem("m2-photo");initialShape=initialShape||localStorage.getItem("m2-shape")}catch(e){}
+selectPhoto(initialPhoto||"courtyard",false);
+if(["straight","wave","split","frame"].includes(initialShape)){shape.value=initialShape;stage.dataset.shape=initialShape}
+let languageButton=document.getElementById("language");
+languageButton.addEventListener("click",()=>{
+ language=language==="de"?"ru":"de";root.lang=language;
+ languageButton.textContent=language==="de"?"DE / RU":"RU / DE";
+ document.querySelectorAll("[data-de][data-ru]").forEach(element=>{
+  const value=element.dataset[language];
+  if(element.tagName==="OPTION")element.textContent=value;
+  else if(element.classList.contains("role"))element.innerHTML=value;
+  else element.textContent=value;
+ });
+ selectPhoto(photoButtons.find(b=>b.getAttribute("aria-pressed")==="true")?.dataset.photo||"courtyard",false);
+});
+</script>
+</body>
+</html>
