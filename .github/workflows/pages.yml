@@ -42,3 +42,5 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+
+# Redeploy requested 2026-12-25: publish five selectable abandoned architecture concepts in M3.
