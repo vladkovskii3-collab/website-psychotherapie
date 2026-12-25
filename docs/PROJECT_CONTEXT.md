@@ -108,3 +108,77 @@ The architectural images supplied in the 2026-12-25 conversation are design refe
 - [Pages workflow](https://github.com/vladkovskii3-collab/website-psychotherapie/blob/main/.github/workflows/pages.yml)
 - [M4 implementation branch](https://github.com/vladkovskii3-collab/website-psychotherapie/tree/design/m4-experimental-minimalism)
 - [M4 published page](https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/)
+
+
+## 10. Psychologist-confirmed content and operational constraints — recovered from Notion
+
+The working-history page contains the primary source text and a current content passport dated 2026-12-25. This section is a compact implementation summary; before publishing copy, consult the original Notion text and obtain any required approval.
+
+### Professional identity and language
+
+- Name used in the supplied materials: **Dipl.-Psych. Ekaterina Drunk**.
+- Professional designation in the content passport: **Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie**.
+- Languages: Russian and German. She does not speak Ukrainian.
+- Audience: adults 18+. Russian-language and German-language groups are separate; do not mix them or describe the service as Ukrainian-language therapy.
+- Practice / project name: **Räume für innere Bewegung**.
+
+### Group psychotherapy — confirmed details
+
+- Central offer: psychodynamic group psychotherapy.
+- Group size: 3–9 participants. Around 5 is the psychologist's expectation, not a guaranteed fixed size.
+- Group starts as soon as the required number of participants has been recruited.
+- Before joining, there is a preliminary individual meeting / meetings with the psychologist. The number of meetings is not specified.
+- September 2027 (Russian group) and October 2027 (German group) were mentioned only as tentative ideas. Do not publish these months as confirmed start dates.
+- The owner decided not to ask the psychologist again about the already-answered preliminary meeting or the phrase “Alle Kassen und privat”. Do not reopen closed questions without a real reason.
+- Do not promise specific insurance reimbursement for a particular group beyond the wording supplied by the psychologist.
+
+### Original group text supplied by the psychologist
+
+Keep the German original distinct from any translation or assistant-edited version:
+
+> Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.
+>
+> In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar.
+>
+> Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken.
+>
+> So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden.
+
+Short original accent:
+
+> Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können.
+
+The short version may be used as an accent; it does not replace the extended original. Any Russian translation remains an editorial translation until approved.
+
+### Professional approach and content boundaries
+
+- The psychologist identifies with psychoanalytic psychotherapy and depth psychology; do not present these terms as exact legal/professional synonyms in every context.
+- Introspection / capacity for self-reflection is an important suitability condition for psychodynamic therapy. Explain this respectfully if it is included; do not use stigmatizing wording.
+- Do not invent an explanatory paragraph in the psychologist's voice.
+- The individual-therapy description and 50-minute session details in Notion refer to individual depth-psychologically oriented conversations. Do not imply those terms automatically apply to the future groups or that individual appointments are currently available.
+- No FAQ is wanted.
+- Keep biography and personal detail minimal.
+- Do not add testimonials, outcome promises, unconfirmed credentials, additional services or marketing slogans.
+
+### Contacts and form
+
+- Email: **praxis-drunk@proton.me**.
+- Phone: **0157 362 362 59**.
+- Known telephone availability: Monday, 12:00–13:40. This is not a full set of practice opening hours.
+- No online booking is required.
+- People may express interest in a group by email or phone.
+- A simple free-text contact form is agreed in principle. It must send to the psychologist's email and must not create a site-side CRM, inquiry database or persistent copy of messages.
+- Warn visitors not to submit diagnoses, illness details, treatment history or other sensitive health information.
+- Do not claim that email providers do not retain messages. Document the real provider and data flow in the privacy notice.
+
+### Other details requiring care
+
+- The psychologist supplied the wording **“Alle Kassen und privat”**. Keep it as supplied; do not expand it into unverified promises about coverage for every future group.
+- The psychologist requested the organizational note “Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend.” Place it only in an appropriate lower-page organizational section and confirm that it applies to the actual group venue before publication.
+- Exact practice / group venue address, final group schedule, final copy approval, contact-form provider/data flow, Impressum details and Datenschutzerklärung details remain open.
+- Visual preferences recorded in Notion: minimalism, little biography, and possible inspiration from Lost Places, old red-brick factories or an abandoned villa. These are references, not mandatory imagery. Do not copy the colleague reference site or its identity.
+- The first M1 hero was strongly liked by the owner and was to be preserved as an original backup while M1 Extended was developed. Do not alter M1 during M4 work.
+
+### Historical-note precedence
+
+The Notion working page contains older records with earlier concept names, color-family assumptions, and old “do not start M3/M4” gates. Those are historical snapshots, not current instructions. Use the current owner-provided 12-concept structure and the latest dated project status above. Do not delete the historical records; record any future reconciliation as a new decision.
