@@ -106,3 +106,20 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Next: test live mobile navigation and deployed version; then unify navigation visually and functionally. Audit exact visible palette controls and define shared configurable palette model. Do not change concepts until inventory is complete.
 - Not checked: live browser/mobile runtime, cache behavior, WebGL runtime or console errors. No code was changed in this audit.
 - Notion: inventory appended to existing project working-history page.
+
+
+## PSY-2026-12-25-011 — Расширение проекта до универсальной визуальной системы
+
+- Date/time: 2026-12-25T18:30:00+01:00 (Europe/Berlin).
+- Trigger: user explicitly expanded project intent beyond the psychologist website toward a reusable visual platform adaptable to companies in different industries, with the psychologist site as the first client case and portfolio foundation.
+- New global axis: typography. Curated library of 3–5 typefaces/pairs, not dozens. Define roles and verify Latin/Cyrillic/German diacritics, license, loading and fallback. Reference 11424 was praised by Ekaterina for readable/calm typography; exact font family is not identified. Do not guess it.
+- Color: multiple extensible palette presets, including 3-color combinations. Warm light orange-brown direction is a preference; candidate descriptors amber/ochre/caramel/copper/terracotta/burnt orange, not approved HEX values. Keep neutral and darker combinations available.
+- New candidate axes: shadows/light/depth and optional greenery/natural elements. Greenery is a reusable optional module, not mandatory decoration on every site.
+- Reference 11481: warm reddish-brown textured architectural hero, dark translucent overlay panel and light typography. Study its compositional/material principles; do not copy brand identity.
+- Separate product layers: (1) psychologist-specific 12 concepts and content; (2) reusable visual system with tokens, font/palette library, modules and interaction patterns adaptable to other industries. Never carry client-specific content/assets into unrelated sites.
+- Target window: user hopes to complete meaningful project work by New Year, with 2027-01-07 as a fallback target. Treat as a planning target, not a promise that the entire platform will be finished.
+- User reported working all night without sleep and underestimating scope. Avoid encouraging night marathons; break work into stages and defer major decisions when sleep-deprived.
+- Method: capture candidate ideas first, then evaluate purpose, independence, industry fit, accessibility, performance, licensing and testability before implementation. No code changed in this entry.
+- Checks: reviewed both newly uploaded 707×1536 reference screenshots; read the project page and work history; confirmed the exact font name is not present in the Notion search excerpts. Full Web Design Guidelines reference command.md was read. Frontend Design Skill was loaded. UI/UX Pro Max remains archived and is not used.
+- Notion: update planned for existing project main/work-history pages only; no new Notion pages or databases.
+- Next: create a first system map covering design tokens, 3–5 typeface candidates, palette architecture, shadows/light, optional greenery, image treatments, geometry/space and motion/3D; then a realistic staged plan through 2026-12-31 and 2027-01-07.
