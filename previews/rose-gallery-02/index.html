@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6efed">
+<meta name="description" content="Psychotherapeutische Praxis in Mainz. Psychodynamische Gruppentherapie.">
+<title>Räume für innere Bewegung | Konzept 02</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ead6d3;--pink-deep:#d9bfbb;--white:#fbf8f4;--paper:#f4eeea;--ink:#342b2b;--muted:#796d6c;--line:#cdbab5;--serif:'DM Serif Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);font-family:var(--sans);font-weight:300}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.site{overflow:hidden}
+header{height:68px;padding:0 5.5vw;display:flex;align-items:center;justify-content:space-between;background:var(--white);border-bottom:1px solid #cdbab544;position:relative;z-index:3}
+.brand,.eyebrow,.section-no,.micro{font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+.brand{font-weight:400}
+nav{display:flex;align-items:center;gap:26px;font-size:11px;color:var(--muted)}
+.lang{border:1px solid var(--line);background:transparent;padding:8px 11px;font-size:9px;letter-spacing:.1em;cursor:pointer}
+.hero{background:var(--pink);padding:clamp(54px,8vw,110px) 5.5vw 0;position:relative}
+.hero-top{max-width:1180px;margin:0 auto 44px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:30px}
+.hero h1{font:400 clamp(58px,8.5vw,124px)/.91 var(--serif);letter-spacing:-.045em;max-width:960px;margin:22px 0 0}
+.hero-intro{max-width:220px;font-size:13px;line-height:1.75;color:#756563;margin:0 0 7px}
+.panorama{height:clamp(260px,43vw,560px);position:relative;overflow:hidden;background:linear-gradient(180deg,#f3e5e0 0%,#e6d1cc 68%,#d6bdb8 100%);isolation:isolate}
+.panorama:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 0 27%,#fff8 27.2%,transparent 28%),linear-gradient(0deg,#b99c9633,transparent 36%);z-index:3;pointer-events:none}
+.room{position:absolute;bottom:0;transform-origin:50% 100%;border:1px solid #a989844d;border-bottom:0;border-radius:48% 48% 0 0;background:linear-gradient(100deg,#fff9,#f7e9e4a8 50%,#d7c0bb55);box-shadow:inset 12px 0 24px #fff5}
+.room:after{content:"";position:absolute;inset:9% 12% 0;border:1px solid #fff8;border-bottom:0;border-radius:48% 48% 0 0}
+.room-a{height:94%;width:26%;left:5%;opacity:.68}
+.room-b{height:84%;width:25%;left:25%;opacity:.84}
+.room-c{height:74%;width:24%;left:45%;z-index:1}
+.room-d{height:64%;width:23%;left:65%;opacity:.8}
+.room-e{height:55%;width:22%;left:84%;opacity:.58}
+.floor{position:absolute;bottom:0;left:0;right:0;height:18%;background:linear-gradient(176deg,transparent 0 42%,#fff5 43%,transparent 44%),linear-gradient(180deg,transparent,#a9878030)}
+.panorama-label{position:absolute;right:5.5vw;bottom:22px;z-index:4;font:italic 17px var(--serif);color:#705c59}
+.hero-foot{display:flex;justify-content:space-between;padding:18px 0 20px;color:#846f6b}
+.hero-foot span{font-size:8px;letter-spacing:.17em;text-transform:uppercase}
+.intro{padding:clamp(100px,14vw,180px) 9vw;background:var(--white);text-align:center}
+.intro .eyebrow{color:#987c78}
+.intro h2{font:400 clamp(40px,6vw,78px)/1.04 var(--serif);max-width:900px;margin:25px auto 36px}
+.intro-copy{max-width:650px;margin:auto;font-size:15px;line-height:1.95;color:var(--muted);text-align:left}
+.intro-copy p{margin:0 0 19px}
+.intro-copy p:last-child{margin-bottom:0}
+.threshold{min-height:450px;background:var(--paper);display:grid;grid-template-columns:1.1fr .9fr;align-items:center;position:relative;overflow:hidden;padding:90px 9vw;gap:8vw}
+.threshold-art{height:300px;position:relative}
+.plane{position:absolute;inset:0 15% 0 0;background:linear-gradient(125deg,#e8d5d0,#f8f1ed);clip-path:polygon(13% 0,100% 0,78% 100%,0 100%)}
+.plane:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#fff9 36%,transparent 38%)}
+.threshold-portal{position:absolute;left:28%;bottom:0;width:38%;height:90%;border:1px solid #a98a844f;border-bottom:0;border-radius:50% 50% 0 0;box-shadow:0 0 0 16px #fff3,inset 8px 0 22px #fff8}
+.threshold-copy h2{font:400 clamp(38px,4.6vw,62px)/1.03 var(--serif);margin:18px 0}
+.threshold-copy p{max-width:430px;color:var(--muted);font-size:14px;line-height:1.9}
+.group{background:var(--pink);padding:clamp(90px,12vw,150px) 9vw}
+.group-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:65px}
+.group-head h2{font:400 clamp(42px,6vw,76px)/1 var(--serif);max-width:660px;margin:18px 0 0}
+.group-head p{font-size:12px;line-height:1.8;color:#786765;max-width:230px}
+.group-panels{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #a88b864d;border-bottom:1px solid #a88b864d}
+.panel{padding:26px 26px 32px 0;min-height:245px}
+.panel+.panel{border-left:1px solid #a88b864d;padding-left:26px}
+.panel .num{font-size:9px;letter-spacing:.18em;color:#987b76}
+.panel h3{font:italic 400 30px/1.1 var(--serif);margin:32px 0 15px}
+.panel p{font-size:13px;line-height:1.8;color:#756765;max-width:300px}
+.contact{padding:110px 8vw 100px;text-align:center;background:var(--white)}
+.contact h2{font:400 clamp(44px,6.5vw,82px)/1 var(--serif);margin:20px auto 25px;max-width:850px}
+.contact p{font-size:14px;line-height:1.8;color:var(--muted)}
+.contact a{display:inline-block;margin-top:22px;border:1px solid #987b76;padding:14px 22px;font-size:10px;letter-spacing:.12em}
+footer{padding:22px 5.5vw;background:#493e3d;color:#f5ece8;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){
+ header{height:60px;padding:0 6vw}.brand{font-size:8px;letter-spacing:.12em}nav{gap:10px}nav a{display:none}
+ .hero{padding:55px 6vw 0}.hero-top{display:block;margin-bottom:28px}.hero h1{font-size:clamp(56px,14vw,82px);line-height:.94;margin:18px 0 20px;max-width:600px}.hero-intro{max-width:320px;font-size:13px}
+ .panorama{height:310px;margin:0 -6vw}.room-a{left:-5%;width:32%}.room-b{left:16%;width:31%}.room-c{left:38%;width:30%}.room-d{left:61%;width:29%}.room-e{left:83%;width:27%}.panorama-label{right:6vw;bottom:15px;font-size:14px}
+ .hero-foot{padding:15px 0 17px}.hero-foot span{font-size:7px;letter-spacing:.12em}
+ .intro{padding:88px 8vw}.intro h2{font-size:43px;margin:20px auto 27px}.intro-copy{font-size:14px;line-height:1.85}
+ .threshold{grid-template-columns:1fr;padding:76px 8vw 85px;gap:22px}.threshold-art{height:210px;order:2}.threshold-copy h2{font-size:42px}.threshold-copy p{font-size:13px}
+ .group{padding:82px 8vw}.group-head{display:block;margin-bottom:38px}.group-head h2{font-size:46px}.group-head p{margin-top:20px}.group-panels{grid-template-columns:1fr}.panel{min-height:0;padding:24px 0 28px}.panel+.panel{border-left:0;border-top:1px solid #a88b864d;padding-left:0}.panel h3{margin:18px 0 10px;font-size:28px}.panel p{font-size:13px;margin:0}
+ .contact{padding:80px 8vw}.contact h2{font-size:48px}footer{padding:20px 8vw;flex-direction:column;gap:9px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div class="site">
+<header><a class="brand" href="#start">Psychotherapeutische Praxis · Mainz</a><nav aria-label="Hauptnavigation"><a href="#praxis" data-de="Praxis" data-ru="Практика">Praxis</a><a href="#gruppe" data-de="Gruppentherapie" data-ru="Групповая терапия">Gruppentherapie</a><a href="#kontakt" data-de="Kontakt" data-ru="Контакт">Kontakt</a><button class="lang" id="lang" type="button">DE / RU</button></nav></header>
+<main>
+<section class="hero" id="start">
+<div class="hero-top"><div><div class="eyebrow" data-de="Psychotherapeutische Praxis in Mainz" data-ru="Психотерапевтическая практика в Майнце">Psychotherapeutische Praxis in Mainz</div><h1 data-de="Räume für innere Bewegung" data-ru="Пространство для внутреннего движения">Räume für innere Bewegung</h1></div><p class="hero-intro" data-de="Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie." data-ru="Особое направление моей практики — психодинамическая групповая терапия.">Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.</p></div>
+<div class="panorama" role="img" aria-label="Abstrakte Folge heller architektonischer Räume mit Licht und Perspektive"><div class="room room-a"></div><div class="room room-b"></div><div class="room room-c"></div><div class="room room-d"></div><div class="room room-e"></div><div class="floor"></div><div class="panorama-label" data-de="Licht verbindet die Räume." data-ru="Свет соединяет пространства.">Licht verbindet die Räume.</div></div>
+<div class="hero-foot"><span>Konzept 02 · Architektur des Lichts</span><span>01 / 04 · Rosa und Weiss</span></div>
+</section>
+<section class="intro reveal" id="praxis"><div class="eyebrow" data-de="Psychodynamische Gruppentherapie" data-ru="Психодинамическая групповая терапия">Psychodynamische Gruppentherapie</div><h2 data-de="Unterschiedliche Lebensgeschichten begegnen sich." data-ru="Встречаются разные истории жизни.">Unterschiedliche Lebensgeschichten begegnen sich.</h2><div class="intro-copy"><p data-de="In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar." data-ru="В группе встречаются люди с разными историями жизни и опытом. В совместном переживании и общении становятся ощутимыми личные темы, внутренние конфликты и повторяющиеся модели отношений.">In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar.</p><p data-de="Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken." data-ru="Отношения внутри группы позволяют по-новому воспринимать себя и других, а также открывать ранее не вполне понятные взаимосвязи собственного опыта.">Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken.</p><p data-de="So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden." data-ru="Так возникает пространство, в котором становятся возможны личностное развитие, новый опыт и внутренние изменения.">So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden.</p></div></section>
+<section class="threshold reveal"><div class="threshold-art" aria-hidden="true"><div class="plane"></div><div class="threshold-portal"></div></div><div class="threshold-copy"><div class="eyebrow" data-de="Ein anderer Blick" data-ru="Другой взгляд">Ein anderer Blick</div><h2 data-de="Was im Miteinander sichtbar wird." data-ru="То, что становится заметным во взаимодействии.">Was im Miteinander sichtbar wird.</h2><p data-de="Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum. Im Kontakt mit anderen können vertraute Muster und innere Konflikte wahrnehmbar werden." data-ru="Группа — это больше, чем место для общения. Это пространство отношений. В контакте с другими могут становиться заметными привычные модели поведения и внутренние конфликты.">Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum. Im Kontakt mit anderen können vertraute Muster und innere Konflikte wahrnehmbar werden.</p></div></section>
+<section class="group reveal" id="gruppe"><div class="group-head"><div><div class="eyebrow" data-de="Psychodynamische Gruppentherapie" data-ru="Психодинамическая групповая терапия">Psychodynamische Gruppentherapie</div><h2 data-de="Ein gemeinsamer Raum für neue Perspektiven." data-ru="Общее пространство для новых перспектив.">Ein gemeinsamer Raum für neue Perspektiven.</h2></div><p data-de="Im gemeinsamen Erleben können sich neue Sichtweisen entwickeln." data-ru="В совместном опыте могут возникать новые способы понимания.">Im gemeinsamen Erleben können sich neue Sichtweisen entwickeln.</p></div>
+<div class="group-panels"><article class="panel"><span class="num">01 / WAHRNEHMEN</span><h3 data-de="Erfahrungen teilen" data-ru="Делиться опытом">Erfahrungen teilen</h3><p data-de="Unterschiedliche Perspektiven und Lebensgeschichten kommen miteinander in Kontakt." data-ru="Разные точки зрения и истории жизни встречаются и соприкасаются.">Unterschiedliche Perspektiven und Lebensgeschichten kommen miteinander in Kontakt.</p></article><article class="panel"><span class="num">02 / VERSTEHEN</span><h3 data-de="Muster erkennen" data-ru="Замечать закономерности">Muster erkennen</h3><p data-de="Wiederkehrende Beziehungserfahrungen können im Gruppengeschehen verständlicher werden." data-ru="Повторяющийся опыт отношений может становиться понятнее в процессе группового взаимодействия.">Wiederkehrende Beziehungserfahrungen können im Gruppengeschehen verständlicher werden.</p></article><article class="panel"><span class="num">03 / ENTWICKELN</span><h3 data-de="Neues erproben" data-ru="Пробовать новое">Neues erproben</h3><p data-de="Neue Erfahrungen können entstehen und den Blick auf sich selbst erweitern." data-ru="Может появиться новый опыт и расшириться взгляд на себя.">Neue Erfahrungen können entstehen und den Blick auf sich selbst erweitern.</p></article></div></section>
+<section class="contact reveal" id="kontakt"><div class="eyebrow" data-de="Kontakt" data-ru="Контакт">Kontakt</div><h2 data-de="Ein erster Kontakt." data-ru="Первый контакт.">Ein erster Kontakt.</h2><p data-de="Bei Fragen zur Praxis und zur psychodynamischen Gruppentherapie." data-ru="По вопросам о практике и психодинамической групповой терапии.">Bei Fragen zur Praxis und zur psychodynamischen Gruppentherapie.</p><a href="mailto:praxis-drunk@proton.me" data-de="E-Mail schreiben" data-ru="Написать по электронной почте">E-Mail schreiben</a></section>
+</main>
+<footer><span>Psychotherapeutische Praxis · Mainz</span><span>Konzept 02 · 2026</span></footer>
+</div>
+<script>
+(()=>{const button=document.getElementById('lang');let language='de';button.addEventListener('click',()=>{language=language==='de'?'ru':'de';document.documentElement.lang=language;button.textContent=language==='de'?'DE / RU':'RU / DE';document.querySelectorAll('[data-de][data-ru]').forEach(node=>{node.textContent=node.dataset[language]})});
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;const items=[...document.querySelectorAll('.reveal')];if(!reduced&&'IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});items.forEach(item=>observer.observe(item))}else items.forEach(item=>item.classList.add('visible'));})();
+</script>
+</body>
+</html>
