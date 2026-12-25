@@ -76,3 +76,18 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Checks: read existing project overview and working history; inspected all 10 images attached in this turn; fetched current GitHub project context and activity log before editing.
 - Not checked: browser rendering, any code deletion, new M4 implementation, legal permission for use of supplied photos, or final choice between the two M4 visual directions.
 - Next: compare the two M4 directions and define the exact independent controls; only then prepare a safe M4-only cleanup and implementation plan. User-facing replies should include only live site links when a site preview is relevant; do not send GitHub/code links.
+
+
+## PSY-2026-12-25-009 — Palette system, M4 reassessment and unified navigation
+
+- Date/time: 2026-12-25T18:13:00+01:00 (Europe/Berlin).
+- Status: requirements clarified and documented; no implementation changes in this entry.
+- User clarified that color exploration should be much broader than two simple themes; three-color palettes are under consideration. Do not hardcode a two-palette limit. Distinguish multiple palette presets from the number of colors in each palette and semantic color roles. Exact counts/roles remain open.
+- M4 status clarified: user says the fourth site is not bad and should be improved. The previous M4 was created by the assistant. Its animated 3D sphere/rings are visible in the supplied 27.6-second screen recording. Treat it as a useful prototype/variant to audit, not as accepted final design and not as disposable code. Preserve good parts until a deliberate refactor decision.
+- Existing concept controls reaffirmed: M1 geometry levels; M2 image choice plus image-treatment/display mode; M3 minimalist room plus independently changing central artwork; M4 current animated 3D sphere/rings and spatial composition to be refined.
+- New system requirement: create consistent, unified navigation/catalog so M1 and M2 can reach M3/M4 and all concepts are accessible from one place. Navigation should be a separate system layer and should not require redesigning each concept.
+- Project intent: portfolio-worthy first major web project and foundation for an extensible, reusable visual builder. User supplies product/design concepts; assistant should translate them into a clear specification and reliable implementation, not claim authorship or silently simplify.
+- Communication: no GitHub/code links in routine replies; provide live site previews only when relevant or explicitly requested.
+- Checks: reviewed five supplied screenshots and sampled the uploaded 27.6-second M4 screen recording. Not checked: browser console, source implementation details, cross-site navigation behavior, or exact visual fidelity of the 3D model.
+- Notion: added clarification to existing working-history page. No new Notion page created.
+- Next: inventory current M1–M4 features and navigation, then propose a system map and implementation sequence. No deletion or concept redesign in this entry.
