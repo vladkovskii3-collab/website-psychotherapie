@@ -101,3 +101,5 @@ jobs:
 # Redeploy requested 2026-12-25: publish M4 responsive layout, complete 7-theme palettes and dynamic 3D material colors.
 
 # Redeploy requested 2026-12-25: fresh Pages run after duplicate-artifact retry issue; deploy M4 palette and responsive fixes.
+
+# Redeploy requested 2026-12-25: publish M4 manual 3D geometry selector.
