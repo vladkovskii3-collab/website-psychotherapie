@@ -193,3 +193,12 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - This is an Actions/Pages artifact lookup failure, not a reported HTML/CSS build failure.
 - Retried only the failed Deploy job using GitHub Actions rerun; run attempt 2 was queued at last check.
 - No claim of publication until retry reports success and the published URL is rechecked.
+
+
+## PSY-2026-12-25-017 — Fresh Pages deployment after duplicate artifact retry
+
+- Date/time: 2026-12-25T19:00:00+01:00 (Europe/Berlin; approximate).
+- Run #61 attempt 2 failed because rerunning the failed Deploy job re-executed artifact upload and left two artifacts named `github-pages`; deploy-pages rejects multiple matching artifacts.
+- Started a fresh workflow run via a new comment-only commit to `main`: `80752f60e83509a14a9cb33b0ce9b7b756d17e3c`.
+- New run #62 / ID `51825677846` was queued at last check. This new run should have a single artifact; verify its final result before claiming publication.
+- No changes to site source were made for this retry; M4 source remains at `4e46437638a6aa42aff673ee64f9b5e08cd4d677`.
