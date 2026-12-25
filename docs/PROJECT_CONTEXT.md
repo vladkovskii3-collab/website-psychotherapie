@@ -58,3 +58,19 @@ Group facts recorded in Notion:
 ## Acceptance
 
 A commit is not acceptance. A successful Pages run is not visual acceptance. Check real browser rendering at mobile and desktop, theme switching, M3↔M4 navigation, reduced motion, 3D fallback, content and console errors. M4 remains unaccepted until the owner reviews the live result.
+
+
+## Current M4 implementation — 2026-12-25
+
+- Working branch: `design/12-sites-gallery`.
+- M4 page: `public/sites/m4/index.html`.
+- Gallery: `public/index.html`.
+- M3 page copied into this branch from `design/m3-art-space` with only the requested M4 navigation link added: `public/sites/m3/index.html`.
+- M3 local image asset copied unchanged: `public/sites/m3/assets/therapy-room-front-v2.webp`.
+- M4 concept: **White Spatial Minimalism**, Level 4. Oversized type, white spatial composition, a restrained Three.js sculpture (icosahedron, torus forms and knot), floating rotation, reveal transitions, four theme options and DE/RU switch.
+- Reduced-motion disables the Three.js animation and CSS motion; a CSS sculpture remains as a fallback if the Three.js module cannot load.
+- Original German group-therapy text and the psychologist's individual-conversation text are included. Russian strings are editorial translations, not approved original copy.
+- The separate suitability phrase uses the psychologist's supplied wording; an assistant-written explanatory sentence was removed.
+- Pages workflow on `main` now checks out `design/12-sites-gallery` and publishes its `public/` directory.
+- Workflow run #58 completed successfully; run #59 was triggered after the final copy correction and was queued at the time of this record.
+- **Acceptance:** not accepted. No actual browser/mobile visual QA has yet been performed. The user must review the live result.

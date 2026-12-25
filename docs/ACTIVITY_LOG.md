@@ -15,3 +15,24 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Checks before implementation: branch and tree inventory; confirmed M4 directory is absent from the 12-sites-gallery branch; confirmed public catalog currently marks M3/M4 as in progress.
 - Not checked: browser rendering, WebGL support, actual mobile performance, deployment.
 - Next: implement M4 and the requested navigation/catalog wiring; then run source checks and deploy through the Pages workflow after switching its source to the existing 12-sites branch.
+
+
+## PSY-2026-12-25-006 — M4 first implementation and gallery wiring
+
+- Date/time: 2026-12-25T17:49:05.067+01:00
+- Status: implementation completed; deployment verification pending.
+- Action: Implemented the first new M4 Level 4 concept on the existing `design/12-sites-gallery` branch; added the M3 → M4 link and activated M3/M4 in the gallery.
+- Purpose: Follow the user's correction that M4 is not finished and Level 4 includes restrained 3D, floating elements, transitions and motion while remaining minimalist.
+- Branch commits:
+  - `f6d59823f937230bb5397c24bd03e7cac8d34414` — initial M4 page, M3 page copy/navigation, M3 local image asset, and project docs.
+  - `6605474aebcd5963df98454913c29a9f9fa214ed` — gallery links and repository README.
+  - `768ccdf59e308b64cc6a5adde0247aaac97feebb` — removed an unapproved assistant-written explanatory sentence; retained the psychologist's exact wording.
+- Main workflow commits:
+  - `9a012aba8624b1cf1e8ad211638e5f5b5d068c9a` — Pages source switched from `design/m3-art-space` to `design/12-sites-gallery`.
+  - `eb7c216d15f74f844cd0618b37800a171c144bd3` — redeploy latest M4 revision.
+- Files changed on gallery branch: `public/sites/m4/index.html`, `public/sites/m3/index.html`, `public/sites/m3/assets/therapy-room-front-v2.webp`, `public/index.html`, `README.md`, `docs/PROJECT_CONTEXT.md`, `docs/ACTIVITY_LOG.md`.
+- M1/M2 source files were not changed. M3 design was not redesigned; the copied M3 page only received the requested M4 navigation link.
+- Static checks: verified M1/M2/M3/M4 directories in the target branch; verified M3→M4 link; verified gallery M3/M4 links; verified copied M3 image asset; verified original group and individual text strings; verified 4 theme controls and reduced-motion handling.
+- CI: Pages run #58 completed successfully. Run #59 was queued after the final copy correction; completion still pending.
+- Not checked: real browser rendering, WebGL behaviour on actual Android, responsive visual quality, console errors and user acceptance.
+- Next: verify run #59, then inspect the live M4 page on mobile/desktop. M4 remains unaccepted; do not begin M5.
