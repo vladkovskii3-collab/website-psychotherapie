@@ -183,3 +183,13 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Contrast calculation (WCAG relative luminance) for small muted text against page backgrounds: Atelier 4.89:1; Terracotta 4.94:1; Rose 4.76:1; Botanical 4.83:1; Silver 4.74:1; Noir Signal 8.82:1; Deep Forest 8.15:1.
 - Not yet verified: actual desktop/mobile rendering after deployment, browser console, WebGL behaviour on the user's device, Google Translate interference, and whether every section now fits at the user's exact viewport.
 - Next: wait for run #61; ask user to reopen M4 after deployment and capture the same desktop/mobile positions. Iterate from those screenshots. Do not alter M1–M3 in this pass.
+
+
+## PSY-2026-12-25-016 — GitHub Pages deployment retry
+
+- Date/time: 2026-12-25T18:59:00+01:00 (Europe/Berlin; approximate).
+- Run #61 / ID `51825530444` attempted to deploy the updated gallery branch.
+- Checkout, Pages configuration and artifact upload succeeded. The Deploy step failed because the GitHub Pages action API returned `Found 0 artifact(s)` immediately after upload, despite the upload step confirming artifact `github-pages` (ID `17863633026`) was finalized successfully.
+- This is an Actions/Pages artifact lookup failure, not a reported HTML/CSS build failure.
+- Retried only the failed Deploy job using GitHub Actions rerun; run attempt 2 was queued at last check.
+- No claim of publication until retry reports success and the published URL is rechecked.
