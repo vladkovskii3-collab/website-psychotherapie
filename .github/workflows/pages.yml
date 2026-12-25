@@ -3,6 +3,7 @@ name: Deploy M1–M3 design gallery to GitHub Pages
 # The published static site is sourced from the reviewed design branch.
 # Keep application/site content changes on design branches; this workflow only selects the deploy source.
 # Redeploy requested 2026-12-25: publish latest reviewed M1–M3 gallery.
+# Redeploy requested 2026-12-25: publish M3 selector fix and larger window reference.
 
 on:
   push:
