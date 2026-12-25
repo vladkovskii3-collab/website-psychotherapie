@@ -339,3 +339,8 @@ Implemented manual-only 3D geometry selection in `public/sites/m4/index.html`: s
 ## M4 Three.js module import correction — 2026-12-25
 
 Added an import map mapping the bare module specifier `three` to the same pinned Three.js 0.180.0 CDN module. This is required by the RoundedBoxGeometry example module. Source commit: `8a3208491fff466dc3508be469542e68c5f5932b`. A fresh Pages run #64 (ID `51827526408`) was queued after the fix; run #63 success predates this correction and is not treated as proof of publishing the latest source. Confirm #64 and inspect live output before requesting visual review.
+
+
+## M4 geometry selector deployment — 2026-12-25
+
+Pages run #64 (`51827526408`) completed successfully; deploy job succeeded and the Pages artifact exists. Latest source readback confirms import map plus five shape controls (sphere, rounded cube, tetrahedron, diamond/octahedron, torus). Published at https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/. Automated source/deployment checks only: external browser inspection was unavailable, so real WebGL/addon behavior and desktop/mobile visual QA remain pending. M4 remains under review and is not accepted.
