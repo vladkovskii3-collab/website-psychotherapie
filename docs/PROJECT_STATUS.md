@@ -179,3 +179,21 @@ The main concept is based on the user's 11414.jpg screenshot (grand foyer, ornat
 - Feature commit: `131182aa3a8586a19cd37be8aa9d6dbcbf19e24c`; content blob matches restored reference `cfaf2c7a7d999e5679d6f63d4d4faa5179acf84a`.
 - Static checks: JavaScript syntax passed; room elements and wall-mounted artwork present; all three artwork options present; no building selector or SVG building scene remains.
 - Deployment trigger commit on main: `c623508f9a66941958e8435f84c020e426c9b97a`; workflow run #33 ID `51788963485`, queued at time of record. Public update not yet confirmed.
+
+
+## M3 — expanded artwork selector — 2026-12-25
+
+- User instruction: keep the existing room scene exactly as it is; add five abandoned-architecture photographs plus one separate dark Cologne Cathedral option. The uploaded staircase/palace image is the default selection.
+- Updated `public/sites/m3/index.html` on `design/m3-art-space`:
+  - Kept the room scene and furniture markup/CSS unchanged.
+  - Replaced the three-button selector with a nine-card artwork selector: five abandoned-architecture choices (palace, chapel, corridor, old staircase, abandoned villa), one Cologne Cathedral at night, and the three existing Smithsonian artworks.
+  - Selecting a card updates only the artwork in the existing wall frame, the selected state, status text and `?art=` URL value. Default is the abandoned palace.
+  - Mobile grid switches to two columns; desktop uses three columns.
+- Commits:
+  - Gallery: `0560b5e41faf0b35cb080008bd10eacb0f15a0bb`.
+  - Corrected Cologne night image source: `633ec56bf28133e6f13ec6fc5bb723c41ee2440a`.
+- Image sources currently load remotely. The palace source matches the user's reference photograph, but it is hosted by a third-party image site; the remaining abandoned-building images are also external. Confirm permission/attribution and test actual image loading before official commercial launch. Cologne night image uses Wikimedia Commons' Kölner Dom nachts 2013 (Thomas Wolf, CC BY-SA 3.0 DE); add a visible credit/license link in the final commercial build.
+- Static verification: 9 artwork cards present; JS syntax check passed; no placeholder Getty URL remains; Cologne source points to Wikimedia Commons.
+- Not yet verified: actual external image loads, live browser interaction/visual QA on Android and desktop, keyboard/touch, console/network errors, final image rights/credits.
+- GitHub Pages deployment trigger: main commit `d09a9a745ba88165b87a0cc856539d5327600511`; run #35 ID `51791087402` was queued at the last check. Do not mark the latest revision live until the run completes successfully.
+- Public M3 URL: https://vladkovskii3.github.io/website-psychotherapie/sites/m3/
