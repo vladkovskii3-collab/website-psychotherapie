@@ -103,3 +103,5 @@ jobs:
 # Redeploy requested 2026-12-25: fresh Pages run after duplicate-artifact retry issue; deploy M4 palette and responsive fixes.
 
 # Redeploy requested 2026-12-25: publish M4 manual 3D geometry selector.
+
+# Redeploy requested 2026-12-25: include M4 RoundedBoxGeometry import-map fix.
