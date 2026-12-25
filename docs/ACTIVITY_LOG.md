@@ -137,3 +137,13 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - No website code changed. This is a planning map, not an approved final UI or delivery guarantee.
 - Notion existing work-history and project pages updated; no new Notion pages/databases.
 - Next: identify the exact 11424 typeface if possible, then prepare 3–5 licensed font candidates and 3–5 color palette directions with semantic roles before implementation.
+
+
+## PSY-2026-12-25-013 — Первичный shortlist типографики
+
+- Date/time: 2026-12-25T18:38:00+01:00 (Europe/Berlin).
+- Prepared four typeface candidates: Cormorant Garamond (display serif), Lora (screen-oriented text serif), Manrope (neutral sans), Onest (variable modern sans).
+- Verified preliminary script/weight/license metadata from font repositories and developer sources. All are candidates, not selected production fonts.
+- Reference 11424 exact font remains unidentified. No guess is presented as fact.
+- Next: create side-by-side DE/RU specimen with H1, 16–18px body and UI labels; compare readability and visual character before selecting 3–5 font families for the global selector.
+- No website code changed; shortlist and sources documented in Project Context.
