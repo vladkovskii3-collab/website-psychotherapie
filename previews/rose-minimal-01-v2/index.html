@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5eeeb">
+<meta name="description" content="Psychotherapeutische Praxis in Mainz. Ein besonderer Schwerpunkt liegt in der psychodynamischen Gruppentherapie.">
+<title>Räume für innere Bewegung — Dipl.-Psych. Ekaterina Drunk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#ead7d3;--rose-deep:#d9bdb8;--paper:#f8f4ef;--cream:#f0e8e2;--ink:#38302f;--muted:#786e6a;--line:#cdbab4;--accent:#98736e;--serif:'DM Serif Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300}
+a{color:inherit;text-decoration:none}
+header{height:72px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(126,99,93,.2);background:var(--paper)}
+.brand{font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+.nav{display:flex;gap:30px;align-items:center;font-size:12px}
+.nav a{color:var(--muted)}
+.lang{border:1px solid var(--line);background:transparent;padding:9px 13px;font:inherit;font-size:10px;cursor:pointer;color:var(--ink)}
+.hero{background:var(--rose);padding:clamp(72px,10vw,138px) 10vw 0;overflow:hidden}
+.hero-copy{max-width:1000px;margin:0 auto}
+.kicker,.section-tag{font-size:10px;letter-spacing:.19em;text-transform:uppercase;color:var(--accent)}
+h1{font:400 clamp(58px,8.5vw,112px)/.99 var(--serif);letter-spacing:-.035em;margin:28px 0 24px;max-width:900px}
+.lead{font-size:clamp(15px,1.4vw,18px);line-height:1.75;color:#6e605d;max-width:580px;margin:0}
+.architecture{height:clamp(260px,38vw,470px);max-width:1200px;margin:64px auto 0;position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(248,244,239,.18),rgba(213,188,180,.28));border-top:1px solid rgba(152,115,110,.18)}
+.architecture:before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 0 18%,rgba(255,255,255,.48) 18.2% 18.8%,transparent 19%),linear-gradient(90deg,rgba(255,255,255,.2),transparent 35% 65%,rgba(255,255,255,.28))}
+.passage{position:absolute;inset:0;display:flex;justify-content:center;align-items:flex-end;gap:clamp(8px,2vw,24px);perspective:900px}
+.frame{height:88%;width:19%;border:1px solid rgba(151,111,105,.34);border-bottom:0;border-radius:48% 48% 0 0;position:relative;background:linear-gradient(90deg,rgba(255,255,255,.32),rgba(255,255,255,.02) 40%,rgba(177,137,129,.1));box-shadow:inset 12px 0 18px rgba(255,255,255,.2)}
+.frame:nth-child(2){height:76%;width:16%;opacity:.78}
+.frame:nth-child(3){height:64%;width:13%;opacity:.58}
+.frame:nth-child(4){height:52%;width:10%;opacity:.4}
+.frame:after{content:"";position:absolute;inset:9% 12% 0;border:1px solid rgba(255,255,255,.45);border-bottom:0;border-radius:48% 48% 0 0}
+.floor{position:absolute;bottom:0;left:0;right:0;height:24%;background:linear-gradient(174deg,transparent 0 15%,rgba(255,255,255,.35) 15.5%,transparent 16%),linear-gradient(180deg,transparent,rgba(154,119,111,.12))}
+.intro{padding:clamp(80px,11vw,150px) 10vw;display:grid;grid-template-columns:.75fr 1.25fr;gap:10vw;background:var(--paper)}
+.intro h2{font:400 clamp(34px,4.4vw,58px)/1.08 var(--serif);letter-spacing:-.025em;margin:18px 0 0}
+.body-copy{font-size:15px;line-height:1.9;color:#6e6561;max-width:680px}
+.body-copy p{margin:0 0 22px}
+.body-copy p:last-child{margin-bottom:0}
+.group-note{padding:76px 10vw;background:var(--cream);display:grid;grid-template-columns:.75fr 1.25fr;gap:10vw;align-items:center}
+.group-note blockquote{margin:0;font:italic clamp(27px,3.3vw,42px)/1.25 var(--serif);color:#856b66}
+.group-note p{font-size:14px;line-height:1.85;color:var(--muted);margin:0;max-width:580px}
+.contact{padding:100px 10vw 110px;text-align:center;background:var(--paper)}
+.contact h2{font:400 clamp(42px,6vw,72px)/1 var(--serif);margin:18px 0 28px}
+.contact .details{font-size:14px;line-height:1.9;color:var(--muted)}
+.mail{display:inline-block;margin-top:24px;padding:14px 22px;border:1px solid var(--accent);font-size:11px;letter-spacing:.08em;color:#765c59}
+.notice{font-size:12px;line-height:1.7;color:var(--muted);margin:30px auto 0;max-width:560px}
+.waiting{font-size:12px;line-height:1.75;color:var(--muted);margin:36px auto 0;max-width:560px}
+footer{padding:24px 6vw;background:#493e3b;color:#f1e7e2;display:flex;justify-content:space-between;font-size:10px;letter-spacing:.08em}
+@media(max-width:760px){
+ header{height:62px;padding:0 6vw}.brand{font-size:8px;letter-spacing:.11em}.nav{gap:12px}.nav a{display:none}
+ .hero{padding:76px 8vw 0}.hero-copy{max-width:560px}h1{font-size:clamp(52px,14vw,76px);margin:22px 0 18px}.lead{font-size:14px;line-height:1.8}
+ .architecture{height:300px;margin-top:48px}.passage{gap:7px}.frame{width:24%;height:88%}.frame:nth-child(2){width:20%;height:76%}.frame:nth-child(3){width:16%;height:64%}.frame:nth-child(4){width:12%;height:52%}
+ .intro{padding:78px 8vw;grid-template-columns:1fr;gap:28px}.intro h2{font-size:38px;margin-top:14px}.body-copy{font-size:14px;line-height:1.85}.body-copy p{margin-bottom:18px}
+ .group-note{padding:70px 8vw;grid-template-columns:1fr;gap:20px}.group-note blockquote{font-size:29px}
+ .contact{padding:78px 8vw}.contact h2{font-size:48px}footer{padding:22px 8vw;gap:10px;flex-direction:column}
+}
+@media(prefers-reduced-motion:no-preference){.passage{animation:arrive 1s ease-out both}@keyframes arrive{from{transform:translateY(12px);opacity:.7}to{transform:translateY(0);opacity:1}}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#">Räume für innere Bewegung</a>
+<nav class="nav" aria-label="Hauptnavigation">
+<a href="#praxis" data-de="Praxis" data-ru="Практика">Praxis</a>
+<a href="#gruppe" data-de="Gruppentherapie" data-ru="Групповая терапия">Gruppentherapie</a>
+<a href="#kontakt" data-de="Kontakt" data-ru="Контакт">Kontakt</a>
+<button class="lang" id="lang" type="button">DE / RU</button>
+</nav>
+</header>
+<main>
+<section class="hero">
+<div class="hero-copy">
+<div class="kicker" data-de="Psychotherapeutische Praxis in Mainz" data-ru="Психотерапевтическая практика в Майнце">Psychotherapeutische Praxis in Mainz</div>
+<h1>Räume für innere Bewegung</h1>
+<p class="lead" data-de="Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie." data-ru="Одно из особых направлений моей практики — психодинамическая групповая терапия.">Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.</p>
+</div>
+<div class="architecture" role="img" aria-label="Abstrakte architektonische Perspektive mit Bögen und weichem Tageslicht">
+<div class="passage"><span class="frame"></span><span class="frame"></span><span class="frame"></span><span class="frame"></span></div><div class="floor"></div>
+</div>
+</section>
+<section class="intro" id="praxis">
+<div>
+<div class="section-tag" data-de="Gruppentherapie" data-ru="Групповая терапия">Gruppentherapie</div>
+<h2 data-de="In der Gruppe begegnen sich unterschiedliche Lebensgeschichten." data-ru="В группе встречаются люди с разными историями жизни.">In der Gruppe begegnen sich unterschiedliche Lebensgeschichten.</h2>
+</div>
+<div class="body-copy">
+<p data-de="In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar." data-ru="В группе встречаются люди с разными историями жизни и опытом. Благодаря совместному переживанию и общению становятся ощутимыми личные темы, внутренние конфликты и повторяющиеся модели отношений.">In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar.</p>
+<p data-de="Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken." data-ru="Отношения внутри группы позволяют по-новому взглянуть на себя и других, а также обнаружить взаимосвязи собственного опыта, которые раньше оставались не до конца понятными.">Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken.</p>
+<p data-de="So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden." data-ru="Так возникает пространство, в котором становятся возможны личностное развитие, новый опыт и внутренние изменения.">So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden.</p>
+</div>
+</section>
+<section class="group-note" id="gruppe">
+<blockquote data-de="Die Gruppe ist ein Beziehungsraum." data-ru="Группа — это пространство отношений.">Die Gruppe ist ein Beziehungsraum.</blockquote>
+<p data-de="In ihm können sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden." data-ru="В совместном опыте здесь могут проявляться внутренние конфликты и привычные модели отношений. Это даёт возможность понять их по-новому.">In ihm können sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden.</p>
+</section>
+<section class="contact" id="kontakt">
+<div class="section-tag" data-de="Kontakt" data-ru="Контакт">Kontakt</div>
+<h2 data-de="Ekaterina Drunk" data-ru="Екатерина Друнк">Ekaterina Drunk</h2>
+<div class="details">Dipl.-Psych. Ekaterina Drunk<br>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie<br><br>Alle Kassen und privat<br>Mainz<br><br><a href="mailto:praxis-drunk@proton.me">praxis-drunk@proton.me</a><br><a href="tel:+4915736236259">0157 362 362 59</a></div>
+<p class="details" data-de="Telefonisch erreichbar montags von 12:00 bis 13:40 Uhr." data-ru="По телефону можно связаться по понедельникам с 12:00 до 13:40.">Telefonisch erreichbar montags von 12:00 bis 13:40 Uhr.</p>
+<a class="mail" href="mailto:praxis-drunk@proton.me" data-de="E-Mail schreiben" data-ru="Написать по электронной почте">E-Mail schreiben</a>
+<p class="notice" data-de="Bitte senden Sie keine Angaben zu Erkrankungen, Diagnosen, Behandlungen oder andere sensible persönliche Informationen per E-Mail." data-ru="Пожалуйста, не отправляйте по электронной почте сведения о заболеваниях, диагнозах, лечении и другую чувствительную личную информацию.">Bitte senden Sie keine Angaben zu Erkrankungen, Diagnosen, Behandlungen oder andere sensible persönliche Informationen per E-Mail.</p>
+<p class="waiting"><strong>Wartezimmer und Türöffnung</strong><br>Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend.</p>
+</section>
+</main>
+<footer><span>Dipl.-Psych. Ekaterina Drunk</span><span>Psychotherapie · Mainz</span></footer>
+<script>
+const languageButton=document.getElementById('lang');
+let currentLanguage='de';
+languageButton.addEventListener('click',()=>{
+ currentLanguage=currentLanguage==='de'?'ru':'de';
+ document.documentElement.lang=currentLanguage;
+ languageButton.textContent=currentLanguage==='de'?'DE / RU':'RU / DE';
+ document.querySelectorAll('[data-de][data-ru]').forEach(element=>{
+  element.textContent=element.dataset[currentLanguage];
+ });
+});
+</script>
+</body>
+</html>
