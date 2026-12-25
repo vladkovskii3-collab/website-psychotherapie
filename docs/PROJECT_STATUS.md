@@ -226,5 +226,6 @@ User clarified that the warm photographic room shown in the previous preview mus
 ### GitHub
 
 - Implementation commit: `238c586889956d1907c8cea4e120d0bab3c93e54`.
-- Published URL (after next deployment): https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m3/
+- GitHub Actions run #36: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51793624623 — completed / success. Checkout, Configure Pages, Upload gallery and Deploy all succeeded; publication is confirmed.
+- Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m3/
 - Keep PR #5 open/draft and do not merge without user's visual approval.
