@@ -50,3 +50,29 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Verification: GitHub workflow run status fetched; branch head and M4/M3/catalog files fetched; Notion main page and working-history updates returned successful responses.
 - Not checked: real browser visual QA on Android/desktop, WebGL behaviour on physical devices, browser console, visual acceptance.
 - Next: owner reviews the live M4 page; collect concrete visual defects and iterate. M4 remains unaccepted; do not start M5.
+
+
+## PSY-2026-12-25-008 — Visual-system architecture reset and M4 rejected
+
+- Date/time: 2026-12-25T18:04:10+01:00 (Europe/Berlin).
+- Status: documentation updated; implementation reset not started.
+- Action: Recorded the user's new architecture decision in the existing Notion working-history page and superseded the previous M4 implementation direction in project documentation.
+- Purpose: The project is not merely 12 static websites. It is evolving into a reusable visual-system builder with independent configuration axes inside each concept.
+- Decisions recorded:
+  - Color is one independent setting, not the only customization. M4 starts with two palettes; architecture should permit three or more later.
+  - Geometry / visual density is independently adjustable (from minimal to more blocks, walls, spheres or other geometry).
+  - Image choice and image presentation are independent settings where imagery is used.
+  - Architecture / room selection and central artwork selection remain independent where relevant; preserve the M3 room/art separation.
+  - Motion and 3D are concept-specific, restrained and subject to performance and reduced-motion handling.
+  - M1–M4 Minimalism, B1–B4 Brutalism, L1–L4 Lost Places remain three directions × four complexity levels. Brutalism follows M4; Lost Places follows Brutalism.
+  - Minimalism is smoother/lighter; Brutalism is more material, concrete/metal and block-oriented. Lost Places is its own later direction; do not make abandoned buildings the M4 theme.
+  - The user supplied architectural references including abandoned corridors/rooms, concrete spaces, church/cathedral images and exterior architecture. They are references, not approved production assets.
+  - Екатерина liked the corridor concept and a concept with text over photography. A colleague's nearly blank white page is considered too bare, not the target.
+  - M4 previous implementation is rejected. Two directions remain to compare before implementation: White Spatial Minimalism with restrained 3D geometry, and Experimental Minimalism with editorial/photo-led composition. These may be two variants in one demonstrator, not automatically two separate sites.
+  - Do not delete M4 code until the new concept and cleanup scope are agreed and the current branch/files are checked. Do not modify M1/M2/M3.
+  - The editor is primarily a design-selection tool for showing Екатерина combinations. The final public site may use one fixed selected composition without editor controls; decide later.
+- Files changed: documentation only (docs/ACTIVITY_LOG.md, docs/PROJECT_CONTEXT.md) on design/12-sites-gallery. No website code, branch, deployment workflow, M1/M2/M3 files or M4 implementation were deleted or changed.
+- Notion: updated the existing working-history page https://app.notion.com/p/44189dc36bd1818e9001dc59b28375a8; no new Notion pages created.
+- Checks: read existing project overview and working history; inspected all 10 images attached in this turn; fetched current GitHub project context and activity log before editing.
+- Not checked: browser rendering, any code deletion, new M4 implementation, legal permission for use of supplied photos, or final choice between the two M4 visual directions.
+- Next: compare the two M4 directions and define the exact independent controls; only then prepare a safe M4-only cleanup and implementation plan. User-facing replies should include only live site links when a site preview is relevant; do not send GitHub/code links.
