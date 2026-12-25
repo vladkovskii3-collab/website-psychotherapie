@@ -314,6 +314,13 @@ function drawPhotoPerspective(image){
  const bx=(frame.bl.x-frame.tl.x)/art.height;
  const by=(frame.bl.y-frame.tl.y)/art.height;
  ctx.save();
+ ctx.beginPath();
+ ctx.moveTo(frame.tl.x,frame.tl.y);
+ ctx.lineTo(frame.tr.x,frame.tr.y);
+ ctx.lineTo(frame.br.x,frame.br.y);
+ ctx.lineTo(frame.bl.x,frame.bl.y);
+ ctx.closePath();
+ ctx.clip();
  ctx.transform(ax,ay,bx,by,frame.tl.x,frame.tl.y);
  ctx.drawImage(art,0,0);
  ctx.restore();
