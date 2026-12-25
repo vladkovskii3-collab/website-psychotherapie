@@ -89,3 +89,5 @@ jobs:
 # Redeploy M3: use frontal room photo with direct rectangular artwork placement (no CSS perspective/WebGL).
 
 # Redeploy after replacing the invalid M3 room asset with a valid WebP and aligning artwork to the frame.
+
+# Redeploy cache-busted M3 room asset.
