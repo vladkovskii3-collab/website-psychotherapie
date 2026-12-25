@@ -229,3 +229,15 @@ User clarified that the warm photographic room shown in the previous preview mus
 - GitHub Actions run #36: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51793624623 — completed / success. Checkout, Configure Pages, Upload gallery and Deploy all succeeded; publication is confirmed.
 - Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m3/
 - Keep PR #5 open/draft and do not merge without user's visual approval.
+
+
+## M3 — fix photo-room artwork preview and missing chapel thumbnail — 2026-12-25
+
+- User reported that artwork selection appeared not to change in the photographic room, and one gallery image was broken.
+- Kept the photographic room image untouched. Added a separate selected-artwork preview beside/below the photo-room description; selecting any gallery card now updates this preview and its title. In the authored concept room, selection still changes only the artwork inside the wall frame.
+- Replaced the broken chapel thumbnail/source with Pixabay image lost-places-1646374_1280.jpg; added a visible credit link to photographer Tama66 / Pixabay. Pixabay page states free use under Pixabay Content License; photographer requests a portfolio reference, now included.
+- Source: https://pixabay.com/photos/lost-places-church-chapel-man-1646374/
+- Main implementation commit: 0d96b7decf326175a43f1e9abdcab0f247ace89a.
+- Attribution follow-up commit: 9e1b985f762f0eab6e942f04a5ece98d6469915b.
+- Static checks: JS syntax passed; selected preview image/title updates are present; nine artwork cards and independent room/art URL parameters remain.
+- Not yet verified: real browser image loading and mobile/desktop visual QA.
