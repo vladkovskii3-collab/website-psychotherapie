@@ -91,6 +91,21 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
  .artwork{padding:4px}
 }
 
+
+.gallery-controls{display:block;margin-top:22px;padding:24px 0}
+.gallery-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:16px}
+.gallery-description{margin:0;max-width:430px;color:var(--muted);font-size:12px;line-height:1.65}
+.artwork-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.artwork-card{display:block;padding:0;border:1px solid var(--line);background:#e5ded4;color:var(--ink);text-align:left;cursor:pointer;min-width:0;transition:border-color .2s,transform .2s}
+.artwork-card[aria-pressed=true]{border:2px solid var(--ink);transform:translateY(-2px)}
+.artwork-card img{display:block;width:100%;height:clamp(125px,17vw,205px);object-fit:cover;background:#d7d0c5}
+.art-meta{display:flex;flex-direction:column;gap:5px;padding:10px}
+.art-meta strong{font:400 16px/1.2 var(--serif)}
+.art-meta small{font:normal 9px/1.45 var(--sans);color:var(--muted)}
+.gallery-controls .poster-status{max-width:none;text-align:left;margin:16px 0 0}
+@media(max-width:760px){.gallery-heading{display:block}.gallery-description{margin-top:8px}.artwork-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.artwork-card img{height:clamp(125px,35vw,190px)}.art-meta{padding:8px}.art-meta strong{font-size:14px}.gallery-controls .poster-status{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.artwork-card{transition:none}}
+
 </style>
 </head>
 <body>
@@ -118,7 +133,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
  <div class="window"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt=""></div>
  <div class="curtain"></div>
  <div class="art-wall" aria-label="Ausgewähltes Kunstwerk an der Wand">
-  <div class="art-frame"><div class="artwork"><img id="wall-artwork" src="https://ids.si.edu/ids/deliveryService?id=SAAM-1968.19.1_1&max=1600" alt="Valley Falls I von H. Lyman Saÿen, 1915"></div></div>
+  <div class="art-frame"><div class="artwork"><img id="wall-artwork" src="https://images.stroistyle.com/posts/618118-zabroshennyi-dvorets-2.jpg" alt="Заброшенный дворец с лестницей"></div></div>
  </div>
  <div class="room-rug"></div>
  <div class="sofa"><div class="sofa-back"></div><div class="sofa-seat"></div><div class="sofa-arm left"></div><div class="sofa-arm right"></div><div class="cushion one"></div><div class="cushion two"></div></div>
@@ -127,15 +142,23 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
  <div class="plant"><div class="pot"></div><div class="leaves"></div></div>
 </div>
 <p class="photo-caption" data-de="Die ausgewählte Arbeit hängt in dieser Visualisierung direkt an der Wand. Raum und Einrichtung sind ein Designkonzept, keine Aufnahme der Praxis in Mainz." data-ru="Выбранная картина висит непосредственно на стене в этой визуализации. Интерьер — дизайн-концепция, а не фотография кабинета в Майнце.">Die ausgewählte Arbeit hängt in dieser Visualisierung direkt an der Wand. Raum und Einrichtung sind ein Designkonzept, keine Aufnahme der Praxis in Mainz.</p>
-<div class="poster-controls">
- <div><p class="control-title" data-de="Kunstwerk an der Wand auswählen" data-ru="Выбрать картину на стене">Kunstwerk an der Wand auswählen</p>
-  <div class="poster-options" role="group" aria-label="Kunstwerk auswählen">
-   <button class="poster-choice" type="button" data-artwork="valley" aria-pressed="true">Valley Falls I</button>
-   <button class="poster-choice" type="button" data-artwork="sundown" aria-pressed="false">Sundown</button>
-   <button class="poster-choice" type="button" data-artwork="evening" aria-pressed="false">Evening Tones</button>
-  </div>
+<div class="poster-controls gallery-controls">
+ <div class="gallery-heading">
+  <p class="control-title" data-de="Kunstwerk an der Wand auswählen" data-ru="Выбрать картину на стене">Kunstwerk an der Wand auswählen</p>
+  <p class="gallery-description" data-de="Neun Motive zur Auswahl. Das ausgewählte Bild erscheint im selben Rahmen; der Raum bleibt unverändert." data-ru="Девять вариантов на выбор. Выбранная работа появляется в той же раме; интерьер остаётся без изменений.">Neun Motive zur Auswahl. Das ausgewählte Bild erscheint im selben Rahmen; der Raum bleibt unverändert.</p>
  </div>
- <p class="poster-status" id="artwork-note" aria-live="polite" data-de="Ausgewählt: Valley Falls I · H. Lyman Saÿen · 1915" data-ru="Выбрано: Вэлли-Фоллс I · Х. Лайман Сайен · 1915">Ausgewählt: Valley Falls I · H. Lyman Saÿen · 1915</p>
+ <div class="artwork-grid" role="group" aria-label="Kunstwerk auswählen">
+  <button class="artwork-card" type="button" data-artwork="palace" aria-pressed="true"><img src="https://images.stroistyle.com/posts/618118-zabroshennyi-dvorets-2.jpg" alt="Заброшенный дворец с лестницей"><span class="art-meta"><strong data-de="Verlassener Palast" data-ru="Заброшенный дворец">Заброшенный дворец</strong><small data-de="Hauptmotiv · Treppenhalle" data-ru="Главная работа · зал с лестницей">Главная работа · зал с лестницей</small></span></button>
+  <button class="artwork-card" type="button" data-artwork="chapel" aria-pressed="false"><img src="https://mega.ibxk.com.br/2017/10/11/11133045386191.jpg" alt="Заброшенная готическая часовня"><span class="art-meta"><strong data-de="Vergessene Kapelle" data-ru="Заброшенная часовня">Заброшенная часовня</strong><small data-de="Gotische Fenster · überwuchert" data-ru="Готические окна · природа">Готические окна · природа</small></span></button>
+  <button class="artwork-card" type="button" data-artwork="corridor" aria-pressed="false"><img src="https://festivation.com/images/authentic-palermo-neighborhoods.webp" alt="Старинный заброшенный коридор"><span class="art-meta"><strong data-de="Alter Korridor" data-ru="Старая галерея">Старая галерея</strong><small data-de="Gewölbe · verblasster Stein" data-ru="Своды · состаренный камень">Своды · состаренный камень</small></span></button>
+  <button class="artwork-card" type="button" data-artwork="staircase" aria-pressed="false"><img src="https://worldstrides.com/_next/image?q=75&url=https%3A%2F%2Fwst-p-001.sitecorecontenthub.cloud%2Fapi%2Fpublic%2Fcontent%2F4a79c9a71c2c41d6aa705c9b12b24725%3Fv%3D34f40e1c%26ampt%3D4x3w405&w=1920" alt="Заброшенная лестница с облупившейся краской"><span class="art-meta"><strong data-de="Verlassene Treppe" data-ru="Старая лестница">Старая лестница</strong><small data-de="Abgeblätterte Farbe · Tageslicht" data-ru="Старая краска · дневной свет">Старая краска · дневной свет</small></span></button>
+  <button class="artwork-card" type="button" data-artwork="mansion" aria-pressed="false"><img src="https://i.pinimg.com/originals/ca/67/35/ca6735d5a9bbf408babad3131fd03bf5.jpg" alt="Заброшенный особняк с парадным холлом"><span class="art-meta"><strong data-de="Verlassene Villa" data-ru="Заброшенный особняк">Заброшенный особняк</strong><small data-de="Große Halle · alte Details" data-ru="Парадный холл · старые детали">Парадный холл · старые детали</small></span></button>
+  <button class="artwork-card" type="button" data-artwork="cologne" aria-pressed="false"><img src="https://media.gettyimages.com/id/2150362587/photo/cologne-cathedral.jpg?s=2048x2048&w=gi&k=20&c=K6L3w5Jk5WjWJmZ9bq3vW9d3F6dQ2kJk7xK8y0X1Y2A=" alt="Кёльнский собор под тёмным небом"><span class="art-meta"><strong data-de="Kölner Dom" data-ru="Кёльнский собор">Кёльнский собор</strong><small data-de="Dunkler Himmel · gotische Silhouette" data-ru="Чёрное небо · готический силуэт">Чёрное небо · готический силуэт</small></span></button>
+  <button class="artwork-card" type="button" data-artwork="valley" aria-pressed="false"><img src="https://ids.si.edu/ids/deliveryService?id=SAAM-1968.19.1_1&max=900" alt="Valley Falls I von H. Lyman Saÿen"><span class="art-meta"><strong>Valley Falls I</strong><small>H. Lyman Saÿen · 1915</small></span></button>
+  <button class="artwork-card" type="button" data-artwork="sundown" aria-pressed="false"><img src="https://ids.si.edu/ids/deliveryService?id=SAAM-1909.7.32_1&max=900" alt="Sundown von George Inness"><span class="art-meta"><strong>Sundown</strong><small>George Inness · 1884</small></span></button>
+  <button class="artwork-card" type="button" data-artwork="evening" aria-pressed="false"><img src="https://ids.si.edu/ids/deliveryService?id=SAAM-2002.24_3&max=900" alt="Evening Tones von Oscar Bluemner"><span class="art-meta"><strong>Evening Tones</strong><small>Oscar Bluemner · 1911–1917</small></span></button>
+ </div>
+ <p class="poster-status" id="artwork-note" aria-live="polite" data-de="Ausgewählt: Verlassener Palast · Hauptmotiv" data-ru="Выбрано: Заброшенный дворец · главная работа">Выбрано: Заброшенный дворец · главная работа</p>
 </div>
 </section>
 </main>
@@ -165,23 +188,30 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 let lang="de";
 const artCards=[...document.querySelectorAll("[data-artwork]")];
 const artworks={
- valley:{name:"Valley Falls I",artist:"H. Lyman Saÿen",year:"1915",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-1968.19.1_1&max=1600",alt:"Valley Falls I von H. Lyman Saÿen, 1915"},
- sundown:{name:"Sundown",artist:"George Inness",year:"1884",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-1909.7.32_1&max=1600",alt:"Sundown von George Inness, 1884"},
- evening:{name:"Evening Tones",artist:"Oscar Bluemner",year:"1911–1917",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-2002.24_3&max=1600",alt:"Evening Tones von Oscar Bluemner, 1911–1917"}
+ palace:{name:"Verlassener Palast",ru:"Заброшенный дворец",artist:"Hauptmotiv",year:"",src:"https://images.stroistyle.com/posts/618118-zabroshennyi-dvorets-2.jpg",alt:"Заброшенный дворец с лестницей"},
+ chapel:{name:"Vergessene Kapelle",ru:"Заброшенная часовня",artist:"",year:"",src:"https://mega.ibxk.com.br/2017/10/11/11133045386191.jpg",alt:"Заброшенная готическая часовня"},
+ corridor:{name:"Alter Korridor",ru:"Старая галерея",artist:"",year:"",src:"https://festivation.com/images/authentic-palermo-neighborhoods.webp",alt:"Старинный заброшенный коридор"},
+ staircase:{name:"Verlassene Treppe",ru:"Старая лестница",artist:"",year:"",src:"https://worldstrides.com/_next/image?q=75&url=https%3A%2F%2Fwst-p-001.sitecorecontenthub.cloud%2Fapi%2Fpublic%2Fcontent%2F4a79c9a71c2c41d6aa705c9b12b24725%3Fv%3D34f40e1c%26ampt%3D4x3w405&w=1920",alt:"Заброшенная лестница с облупившейся краской"},
+ mansion:{name:"Verlassene Villa",ru:"Заброшенный особняк",artist:"",year:"",src:"https://i.pinimg.com/originals/ca/67/35/ca6735d5a9bbf408babad3131fd03bf5.jpg",alt:"Заброшенный особняк с парадным холлом"},
+ cologne:{name:"Kölner Dom",ru:"Кёльнский собор",artist:"",year:"",src:"https://media.gettyimages.com/id/2150362587/photo/cologne-cathedral.jpg?s=2048x2048&w=gi&k=20&c=K6L3w5Jk5WjWJmZ9bq3vW9d3F6dQ2kJk7xK8y0X1Y2A=",alt:"Кёльнский собор под тёмным небом"},
+ valley:{name:"Valley Falls I",ru:"Valley Falls I",artist:"H. Lyman Saÿen",year:"1915",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-1968.19.1_1&max=1600",alt:"Valley Falls I von H. Lyman Saÿen, 1915"},
+ sundown:{name:"Sundown",ru:"Sundown",artist:"George Inness",year:"1884",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-1909.7.32_1&max=1600",alt:"Sundown von George Inness, 1884"},
+ evening:{name:"Evening Tones",ru:"Evening Tones",artist:"Oscar Bluemner",year:"1911–1917",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-2002.24_3&max=1600",alt:"Evening Tones von Oscar Bluemner, 1911–1917"}
 };
 const wallArtwork=document.getElementById("wall-artwork");
 const note=document.getElementById("artwork-note");
 function selectArtwork(key,writeUrl=true){
- if(!artworks[key]) key="valley";
+ if(!artworks[key])key="palace";
  artCards.forEach(card=>card.setAttribute("aria-pressed",String(card.dataset.artwork===key)));
  const artwork=artworks[key];
  wallArtwork.src=artwork.src;
  wallArtwork.alt=artwork.alt;
- note.textContent=lang==="de"?"An der Wand: "+artwork.name+" · "+artwork.artist+" · "+artwork.year:"На стене: "+artwork.name+" · "+artwork.artist+" · "+artwork.year;
+ const title=lang==="de"?artwork.name:artwork.ru;
+ note.textContent=(lang==="de"?"An der Wand: ":"На стене: ")+title+(artwork.artist?" · "+artwork.artist:"")+(artwork.year?" · "+artwork.year:"");
  if(writeUrl){const u=new URL(location.href);u.searchParams.set("art",key);history.replaceState(null,"",u)}
 }
 artCards.forEach(card=>card.addEventListener("click",()=>selectArtwork(card.dataset.artwork)));
-selectArtwork(new URLSearchParams(location.search).get("art")||"valley",false);
+selectArtwork(new URLSearchParams(location.search).get("art")||"palace",false);
 document.getElementById("lang").addEventListener("click",()=>{
  lang=lang==="de"?"ru":"de";
  document.documentElement.lang=lang;
@@ -190,7 +220,7 @@ document.getElementById("lang").addEventListener("click",()=>{
   const val=el.dataset[lang];
   if(el.classList.contains("role"))el.innerHTML=val;else el.textContent=val;
  });
- selectArtwork(new URLSearchParams(location.search).get("art")||"valley",false);
+ selectArtwork(new URLSearchParams(location.search).get("art")||"palace",false);
 });
 </script>
 </body></html>
