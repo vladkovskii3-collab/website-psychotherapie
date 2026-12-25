@@ -1,6 +1,6 @@
 # Project status — website-psychotherapie
 
-Last reviewed: 2026-12-25 12:07 Europe/Berlin
+Last reviewed: 2026-12-25 12:32 Europe/Berlin
 Repository: https://github.com/vladkovskii3-collab/website-psychotherapie
 
 ## Purpose
@@ -65,6 +65,22 @@ Important distinction: GitHub Actions deployment is confirmed successful and art
 
 ## M3 implementation
 
+### M3 visual revision — 2026-12-25 12:32 Europe/Berlin
+
+- Replaced the CSS-drawn room and SVG posters with a real Unsplash photograph used strictly as an **interior reference**, not as the psychologist's actual practice room.
+- Added a separate selector with three real paintings from the Smithsonian American Art Museum: H. Lyman Saÿen, *Valley Falls I* (1915); George Inness, *Sundown* (1884); Oscar Bluemner, *Evening Tones* (1911–1917). The museum marks each work “Free to use”; source pages are linked in the implementation and should be rechecked before an actual commercial launch.
+- The selected artwork changes only the selected state; it is not composited into the room photograph. This avoids implying that a work already hangs in the practice.
+- The room photograph is credited to Mindy Jacobs / Unsplash and captioned as a reference image from another therapy office, not a photograph of the Mainz practice.
+- Artwork selection is reflected in the `?art=` URL parameter. Language toggle and mobile layout updated.
+- Commits: `667052c` (visual revision), `afd2e73` (language initialization fix).
+- The Unsplash photo is covered by the Unsplash License; artwork pages explicitly label the images “Free to use”. Unsplash notes that depicted works of art may require separate rights clearance, so the room photo is presented only as a reference and not repurposed as a depiction of the practice. See https://unsplash.com/license and https://unsplash.com/terms.
+
+### Navigation correction — 2026-12-25
+
+- Added M3 link to M1 and M2 variant navigation.
+- M1 commit: `4663d4f`; M2 commit: `5d1f7ba`.
+- All three design pages now have explicit M1/M2/M3 navigation in source. Public deployment still requires a new Pages run.
+
 - Branch: `design/m3-art-space`.
 - Main M3 commit: `d0f8eadcf9a08e121e794b9c68e38da2ab447632`.
 - Catalogue update commit: `3c22a399c87519a984d2ed3f1409313101be48f5`.
@@ -75,10 +91,10 @@ Important distinction: GitHub Actions deployment is confirmed successful and art
 ## Remaining QA
 
 1. Open the catalogue and M1/M2/M3 links in a real browser, mobile and desktop.
-2. Verify reverse navigation from M1 and M2 to M3, and all M1/M2/M3 transitions.
-3. Test M3 artwork selector and confirm furniture/window/layout remain unchanged.
+2. Verify reverse navigation from M1 and M2 to M3, and all M1/M2/M3 transitions after the next Pages deployment.
+3. Test M3 artwork selector, museum image loading, language toggle, and `?art=` URL state.
 4. Check keyboard navigation, visible focus, contrast, reduced motion, image loading and browser console/network errors.
-5. Check external Unsplash image availability and usage rights.
+5. Recheck Unsplash image availability/attribution and each museum artwork's current reuse statement before any official practice launch.
 6. Review PR #5 diff after the documentation commits; do not merge the diverged design branch wholesale into `main`.
 
 ## Release boundaries
