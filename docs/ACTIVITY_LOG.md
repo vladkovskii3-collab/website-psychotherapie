@@ -202,3 +202,14 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Started a fresh workflow run via a new comment-only commit to `main`: `80752f60e83509a14a9cb33b0ce9b7b756d17e3c`.
 - New run #62 / ID `51825677846` was queued at last check. This new run should have a single artifact; verify its final result before claiming publication.
 - No changes to site source were made for this retry; M4 source remains at `4e46437638a6aa42aff673ee64f9b5e08cd4d677`.
+
+
+## PSY-2026-12-25-018 — M4 fixes published
+
+- Date/time: 2026-12-25T19:01:00+01:00 (Europe/Berlin; approximate).
+- Fresh GitHub Pages run #62 / ID `51825677846` completed with conclusion `success`.
+- Deploy step completed successfully. The new M4 source from `design/12-sites-gallery` was included in the uploaded Pages artifact.
+- Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/
+- Run: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51825677846
+- Deployment is confirmed; live browser rendering is not independently accessible from the current inspection environment. User-side visual QA remains pending.
+- M4 is still not accepted. Request user to reload the URL and review the same desktop/mobile viewport positions after cache refresh.
