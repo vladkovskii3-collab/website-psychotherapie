@@ -74,3 +74,46 @@ A commit is not acceptance. A successful Pages run is not visual acceptance. Che
 - Pages workflow on `main` now checks out `design/12-sites-gallery` and publishes its `public/` directory.
 - Workflow run #58 completed successfully; run #59 was triggered after the final copy correction and was queued at the time of this record.
 - **Acceptance:** not accepted. No actual browser/mobile visual QA has yet been performed. The user must review the live result.
+
+
+## Architecture reset — configurable visual system (2026-12-25)
+
+The user's latest decision supersedes the earlier M4 direction and any wording that implied the previous M4 implementation was the chosen design.
+
+### Project model
+This is not only a gallery of 12 static websites. It is a reusable visual-system builder: each concept has a distinct base visual identity and may expose independent controls for relevant visual dimensions. Do not create a separate website for every combination. The system should be extensible and reusable for future projects.
+
+### Independent configuration dimensions
+- Palette: M4 begins with two color palettes; keep the architecture extensible to three or more later.
+- Geometry / density: a dedicated level control changes the amount and strength of geometric elements, blocks, walls, spheres or spatial structures, from sparse to dense.
+- Images: where used, image selection and image presentation are separate controls (crop, scale, placement, masks/framing and composition).
+- Architecture / spatial scene: choose a room/building independently when the concept supports it.
+- Central artwork: keep independent from the architecture scene, as in M3.
+- Motion / 3D: separate concept-specific motion and restrained 3D controls where meaningful; respect reduced motion and performance.
+
+Not every concept must expose every axis. Example mapping:
+- M1: geometry levels.
+- M2: image selection and image treatment.
+- M3: room/architecture selection and independent central artwork selection.
+- M4: two palettes, geometric density, restrained 3D forms and potentially editorial/photo-led composition.
+
+### Three directions
+- Minimalism: white/light, smooth, airy, refined typography and restrained geometry.
+- Brutalism: more material, concrete/metal, strong blocks and geometry; planned after M4.
+- Lost Places: abandoned architecture as its own direction after Brutalism. Do not turn M4 into a Lost Places concept.
+- Greenery and stronger concrete/metal expression are reserved for later directions unless explicitly approved for a specific concept.
+
+### User feedback and image references
+The user supplied references showing abandoned corridors and rooms, architectural interiors, concrete spaces, a church/cathedral and an illuminated exterior building. Екатерина herself raised abandoned buildings as a visual theme. She liked the corridor concept and a design with text over a photograph. A colleague's nearly blank white page is too bare and is not the target. Uploaded images are references only; permission for production use has not been established.
+
+### M4 reset
+The previous M4 implementation is rejected and is not an accepted design. Do not cosmetically continue it as the chosen direction. Compare:
+1. White Spatial Minimalism — white architectural composition, whitespace, refined typography, floating geometric/3D forms and adjustable geometry density.
+2. Experimental Minimalism — editorial composition, potentially large photography with overlaid text and a strong image-treatment system.
+They may be two options in one demonstrator; do not assume two separate websites. Decide before implementation. Do not delete M4 code until the selected concept and a safe M4-only cleanup plan are agreed and the current files/branch are checked. Preserve M1/M2/M3.
+
+### Editor vs public website
+The editor is primarily for presenting combinations and choosing a direction with Екатерина. The eventual public website may be delivered as a fixed selected composition without exposing all editor controls to visitors. Decide after the design selection.
+
+### Next step
+Prepare a concise M4 specification and compare the two directions, including exact independent controls. Only then perform M4-only cleanup and implementation. No Brutalism work before M4 is resolved.
