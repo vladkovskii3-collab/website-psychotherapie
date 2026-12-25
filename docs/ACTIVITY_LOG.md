@@ -225,3 +225,17 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Scope constraint: no additional interaction mechanics for now. Finish the 12 psychologist concepts first; defer advanced interactions and broader platform expansion.
 - Status: decision recorded; implementation of geometry selector is not yet done or deployed. M4 remains in progress, not accepted.
 - Next: implement only the manual geometry selector, verify each form's bounds on desktop and mobile, then publish and ask for review.
+
+
+## PSY-2026-12-25-020 — M4 manual 3D geometry selector
+
+- Date/time: 2026-12-25T19:12:00+01:00 (Europe/Berlin; approximate).
+- Implemented in `public/sites/m4/index.html` on `design/12-sites-gallery`.
+- Added five accessible native-button choices: sphere, softly rounded cube, tetrahedron, diamond/octahedron and torus. Selection is manual; no automatic shape cycling.
+- The selected central mesh geometry is replaced in-place while the existing orbital sculpture, materials, palette system, copy and page layout remain unchanged.
+- Added a restrained responsive control strip above the sculpture; active choice is exposed through `aria-pressed`, buttons support keyboard operation, and reduced-motion mode still permits static manual selection.
+- Three.js and RoundedBoxGeometry are loaded from the same pinned Three.js CDN version. If the imports fail, the existing static fallback remains and geometry controls are disabled rather than left misleadingly interactive.
+- GitHub commits: initial implementation `1c029f30626348ac4c2848f738da62a5445d77cd`; rounded cube/fallback correction `8bd7e42761bde264c5274d01d6bacaa8c7ac42b1`.
+- Source readback checks passed: all five controls and geometry constructors are present; native buttons and pressed-state updates are present; reduced-motion static render path is present; rounded cube constructor is present; existing copy remains.
+- Not yet verified: browser JavaScript execution, actual WebGL/addon CDN load, each geometry's visual framing on real desktop/mobile, and deployment. No claim of visual acceptance.
+- Next: trigger a fresh Pages deployment from `main`, verify the Actions run, then request user-side visual review. M4 remains in progress, not accepted.
