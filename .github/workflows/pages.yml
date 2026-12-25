@@ -1,8 +1,8 @@
-name: Deploy static site to GitHub Pages
+name: Deploy static site and branch preview to GitHub Pages
 
 on:
   push:
-    branches: ["main"]
+    branches: ["main", "design/lost-corridor-v1"]
   workflow_dispatch:
 
 permissions:
@@ -21,16 +21,38 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout main site
         uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main-site
+
+      - name: Checkout preview branch
+        if: github.ref_name != 'main'
+        uses: actions/checkout@v4
+        with:
+          ref: design/lost-corridor-v1
+          path: preview-site
+
+      - name: Assemble Pages artifact
+        run: |
+          mkdir -p _site
+          cp -a main-site/. _site/
+          if [ "${GITHUB_REF_NAME}" != "main" ]; then
+            mkdir -p _site/previews/lost-corridor-v1
+            cp -a preview-site/. _site/previews/lost-corridor-v1/
+          fi
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
+
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "."
+          path: "_site"
+
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
