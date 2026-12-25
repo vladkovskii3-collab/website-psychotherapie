@@ -147,3 +147,20 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Reference 11424 exact font remains unidentified. No guess is presented as fact.
 - Next: create side-by-side DE/RU specimen with H1, 16–18px body and UI labels; compare readability and visual character before selecting 3–5 font families for the global selector.
 - No website code changed; shortlist and sources documented in Project Context.
+
+
+## PSY-2026-12-25-014 — Возврат к приоритету 12 концепций для психолога
+
+- Date/time: 2026-12-25T18:45:00+01:00 (Europe/Berlin).
+- User decision supersedes the earlier roadmap for immediate development of a reusable visual platform and broad settings library.
+- Current priority: finish 12 independent concepts for Ekaterina first — M1–M4 Minimalism, B1–B4 Brutalism, L1–L4 Lost Places.
+- Settings now stay minimal and concept-specific. Do not spend time on global font libraries, dozens of palettes, shadows/greenery controls or a general website builder before the 12 concepts are complete.
+- Brutalism direction must explore black, metal, silver, concrete and industrial materials, with a small relevant settings set.
+- Lost Places concepts may have image/photo, crop, color and atmosphere settings.
+- M3 concept note: minimalist room/cabinet composition with a central replaceable artwork/picture; not an empty generic minimal page. Do not change M3 now without separate authorization.
+- Immediate next task: finish M4 as concept 4, including responsive layout and actual visual QA. A successful deployment alone is not acceptance.
+- After all 12: present them to Ekaterina, capture her choice, then develop the selected concept into the full client website.
+- Broad reusable visual system remains a later opportunity after client delivery; do not treat it as current scope.
+- Target: finish the 12 concepts by New Year or, if needed, by 2027-01-07; target only, not a quality waiver.
+- No website source code changed in this decision update.
+- Next: update existing Notion project pages, then resume M4. No new Notion pages/databases.
