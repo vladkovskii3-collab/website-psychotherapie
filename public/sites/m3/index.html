@@ -91,34 +91,6 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
  .artwork{padding:4px}
 }
 
-
-/* Internal concept editor: five distinct abandoned architectural environments */
-.building-room{background:#242321}
-.building-scene{position:absolute;inset:0;z-index:0;overflow:hidden}
-.building-scene svg{display:block;width:100%;height:100%}
-.building-room .art-wall{z-index:5;left:8%;top:10%;width:25%;height:35%;filter:drop-shadow(0 12px 16px #09080766)}
-.building-room .art-frame{padding:11px;background:linear-gradient(135deg,#42372c,#b7a17d 18%,#594b3b 24%,#d1bd9a 30%,#665644);box-shadow:0 10px 24px #0d0b0988,5px 8px 0 #332a22}
-.building-room .artwork{padding:7px;background:#ded2bf}
-.building-room .artwork img{object-fit:contain}
-.editor-controls{margin-top:18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0;display:grid;gap:22px}
-.editor-group{display:grid;grid-template-columns:220px 1fr;gap:20px;align-items:start}
-.editor-group .control-title{margin:10px 0 0}
-.building-options{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
-.building-options .poster-choice{display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left;min-height:66px}
-.building-options .poster-choice span{font-size:9px;letter-spacing:.15em;opacity:.65}
-.building-options .poster-choice b{font:400 14px/1.2 var(--serif)}
-.artwork-group .poster-options{align-items:center}
-@media(max-width:760px){
- .building-room{height:460px}
- .building-room .art-wall{left:7%;top:12%;width:34%;height:27%}
- .building-room .art-frame{padding:6px}
- .building-room .artwork{padding:4px}
- .editor-group{grid-template-columns:1fr;gap:10px}
- .editor-group .control-title{margin:0}
- .building-options{grid-template-columns:repeat(2,minmax(0,1fr))}
- .building-options .poster-choice:last-child{grid-column:1/-1}
-}
-
 </style>
 </head>
 <body>
@@ -140,33 +112,30 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 </div>
 <section class="room-wrap" aria-labelledby="room-title">
 <div class="room-label"><span id="room-title" data-de="Raumvisualisierung · Kunst an der Wand" data-ru="Визуализация интерьера · картина на стене">Raumvisualisierung · Kunst an der Wand</span><span data-de="Entwurf, kein Foto der Praxis" data-ru="Концепт, не фотография кабинета">Entwurf, kein Foto der Praxis</span></div>
-<div class="room building-room" aria-label="Interaktive Designvorschau mit fünf verlassenen historischen Innenräumen">
- <div class="building-scene" id="building-scene" aria-hidden="true"></div>
+<div class="room" role="img" aria-label="Konzeptioneller heller Therapieraum mit großem Fenster, Sofa und einem wechselbaren Gemälde an der Wand">
+ <div class="wall"></div>
+ <div class="floor"></div>
+ <div class="window"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt=""></div>
+ <div class="curtain"></div>
  <div class="art-wall" aria-label="Ausgewähltes Kunstwerk an der Wand">
   <div class="art-frame"><div class="artwork"><img id="wall-artwork" src="https://ids.si.edu/ids/deliveryService?id=SAAM-1968.19.1_1&max=1600" alt="Valley Falls I von H. Lyman Saÿen, 1915"></div></div>
  </div>
+ <div class="room-rug"></div>
+ <div class="sofa"><div class="sofa-back"></div><div class="sofa-seat"></div><div class="sofa-arm left"></div><div class="sofa-arm right"></div><div class="cushion one"></div><div class="cushion two"></div></div>
+ <div class="armchair"><div class="chair-back"></div><div class="chair-seat"></div><div class="chair-arm left"></div><div class="chair-arm right"></div></div>
+ <div class="table"><div class="table-top"></div><div class="table-leg"></div><div class="tissue"></div></div>
+ <div class="plant"><div class="pot"></div><div class="leaves"></div></div>
 </div>
-<p class="photo-caption" data-de="Fünf frei interpretierte Architektur-Entwürfe zur visuellen Abstimmung. Keine realen Praxisräume und keine dokumentarischen Aufnahmen." data-ru="Пять художественных концепций архитектурных пространств для выбора визуального направления. Это не реальные помещения практики и не документальные фотографии.">Fünf frei interpretierte Architektur-Entwürfe zur visuellen Abstimmung. Keine realen Praxisräume und keine dokumentarischen Aufnahmen.</p>
-<div class="editor-controls">
- <div class="editor-group">
-  <p class="control-title" data-de="01 · Architekturraum auswählen" data-ru="01 · Выбрать архитектурное пространство">01 · Architekturraum auswählen</p>
-  <div class="poster-options building-options" role="group" aria-label="Architekturraum auswählen">
-   <button class="poster-choice" type="button" data-building="mansion" aria-pressed="true"><span>01</span><b data-de="Altes Palais" data-ru="Старый дворец">Altes Palais</b></button>
-   <button class="poster-choice" type="button" data-building="gothic" aria-pressed="false"><span>02</span><b data-de="Kathedralgotik" data-ru="Готический собор">Kathedralgotik</b></button>
-   <button class="poster-choice" type="button" data-building="chapel" aria-pressed="false"><span>03</span><b data-de="Verlassene Kapelle" data-ru="Заброшенная часовня">Verlassene Kapelle</b></button>
-   <button class="poster-choice" type="button" data-building="rotunda" aria-pressed="false"><span>04</span><b data-de="Belle-Époque-Halle" data-ru="Зал эпохи Belle Époque">Belle-Époque-Halle</b></button>
-   <button class="poster-choice" type="button" data-building="cloister" aria-pressed="false"><span>05</span><b data-de="Alter Kreuzgang" data-ru="Старый монастырский двор">Alter Kreuzgang</b></button>
-  </div>
- </div>
- <div class="editor-group artwork-group">
-  <p class="control-title" data-de="02 · Bild an der Wand auswählen" data-ru="02 · Выбрать картину на стене">02 · Bild an der Wand auswählen</p>
+<p class="photo-caption" data-de="Die ausgewählte Arbeit hängt in dieser Visualisierung direkt an der Wand. Raum und Einrichtung sind ein Designkonzept, keine Aufnahme der Praxis in Mainz." data-ru="Выбранная картина висит непосредственно на стене в этой визуализации. Интерьер — дизайн-концепция, а не фотография кабинета в Майнце.">Die ausgewählte Arbeit hängt in dieser Visualisierung direkt an der Wand. Raum und Einrichtung sind ein Designkonzept, keine Aufnahme der Praxis in Mainz.</p>
+<div class="poster-controls">
+ <div><p class="control-title" data-de="Kunstwerk an der Wand auswählen" data-ru="Выбрать картину на стене">Kunstwerk an der Wand auswählen</p>
   <div class="poster-options" role="group" aria-label="Kunstwerk auswählen">
    <button class="poster-choice" type="button" data-artwork="valley" aria-pressed="true">Valley Falls I</button>
    <button class="poster-choice" type="button" data-artwork="sundown" aria-pressed="false">Sundown</button>
    <button class="poster-choice" type="button" data-artwork="evening" aria-pressed="false">Evening Tones</button>
   </div>
  </div>
- <p class="poster-status" id="editor-status" aria-live="polite">Altes Palais · Valley Falls I</p>
+ <p class="poster-status" id="artwork-note" aria-live="polite" data-de="Ausgewählt: Valley Falls I · H. Lyman Saÿen · 1915" data-ru="Выбрано: Вэлли-Фоллс I · Х. Лайман Сайен · 1915">Ausgewählt: Valley Falls I · H. Lyman Saÿen · 1915</p>
 </div>
 </section>
 </main>
@@ -194,53 +163,25 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 <footer class="shell"><span>Räume für innere Bewegung</span><span>Dipl.-Psych. Ekaterina Drunk · Mainz</span></footer>
 <script>
 let lang="de";
-const buildingButtons=[...document.querySelectorAll("[data-building]")];
-const artButtons=[...document.querySelectorAll("[data-artwork]")];
-const wallArtwork=document.getElementById("wall-artwork");
-const status=document.getElementById("editor-status");
-const buildings={
- mansion:{de:"Altes Palais",ru:"Старый дворец",svg:`<svg viewBox="0 0 1200 650" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="mwall" x2="0" y2="1"><stop stop-color="#827568"/><stop offset=".55" stop-color="#b5a18c"/><stop offset="1" stop-color="#4d4038"/></linearGradient><linearGradient id="mlight" x2="1" y2="1"><stop stop-color="#f4e4c8" stop-opacity=".9"/><stop offset="1" stop-color="#b48e63" stop-opacity="0"/></linearGradient><pattern id="mtile" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M21 0L42 21 21 42 0 21Z" fill="none" stroke="#b5a38b" stroke-width="2"/><circle cx="21" cy="21" r="5" fill="#8b6e59"/></pattern></defs><rect width="1200" height="650" fill="#2d2927"/><rect width="1200" height="520" fill="url(#mwall)"/><path d="M0 0H1200V100Q980 55 800 88T400 80T0 110Z" fill="#40352f"/><path d="M0 25L120 0 160 68 95 90 0 80M780 0L850 35 900 0M1030 0L1200 35V105L1110 72Z" fill="#302925" opacity=".7"/><path d="M0 150Q110 10 250 150V480H0Z" fill="#292321" stroke="#c1aa8b" stroke-width="14"/><path d="M22 170Q115 55 228 170V460H22Z" fill="#1d2223"/><path d="M270 120Q410 -5 550 120V500H270Z" fill="#4a3b32" stroke="#d0b99a" stroke-width="15"/><path d="M300 140Q410 38 520 140V460H300Z" fill="#252729"/><path d="M0 500H1200V650H0Z" fill="#5d4b3d"/><path d="M0 525H1200V650H0Z" fill="url(#mtile)" opacity=".85"/><path d="M550 520L730 175 900 520Z" fill="#a38c72" stroke="#d2b99a" stroke-width="15"/><path d="M610 500L740 235 850 500Z" fill="#3b302a"/><path d="M550 510L740 235 900 510" fill="none" stroke="#c8b18e" stroke-width="18"/><path d="M610 500L740 265 850 500" fill="none" stroke="#806b57" stroke-width="10"/><path d="M540 500L700 470 850 500 900 520 530 520Z" fill="#2e2927"/><path d="M700 490L730 470 760 490 790 470 820 490" fill="none" stroke="#c6ae8d" stroke-width="9"/><path d="M900 150Q1010 10 1120 150V500H900Z" fill="#392e28" stroke="#bca487" stroke-width="14"/><path d="M930 170Q1010 75 1090 170V460H930Z" fill="#1e2425"/><path d="M0 0L1200 0 1200 22 0 45Z" fill="#b19a7b" opacity=".3"/><path d="M100 115L180 90 235 140 195 175 120 160ZM1000 90L1080 65 1140 120 1100 155 1020 140Z" fill="#d7c3a1" opacity=".3"/><path d="M0 490L1200 490V520H0Z" fill="#d0b795" opacity=".45"/><path d="M0 0L1200 0V650H0Z" fill="url(#mlight)" opacity=".32"/><g fill="#d9c5a4" opacity=".5"><circle cx="90" cy="210" r="3"/><circle cx="185" cy="300" r="4"/><circle cx="400" cy="200" r="3"/><circle cx="1030" cy="250" r="3"/><circle cx="1120" cy="390" r="4"/></g></svg>`},
- gothic:{de:"Kathedralgotik",ru:"Готический собор",svg:`<svg viewBox="0 0 1200 650" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gstone" x2="0" y2="1"><stop stop-color="#292c30"/><stop offset="1" stop-color="#74675c"/></linearGradient><linearGradient id="glass" x2="0" y2="1"><stop stop-color="#4c91a2"/><stop offset=".45" stop-color="#d6a45f"/><stop offset="1" stop-color="#613d5c"/></linearGradient><radialGradient id="glow"><stop stop-color="#f5d99c" stop-opacity=".65"/><stop offset="1" stop-color="#f5d99c" stop-opacity="0"/></radialGradient></defs><rect width="1200" height="650" fill="#171b20"/><rect width="1200" height="650" fill="url(#gstone)"/><path d="M0 0H1200V650H0Z" fill="#22272d"/><g fill="#15191e" stroke="#766a5f" stroke-width="22"><path d="M60 650V80Q150 -35 240 80V650Z"/><path d="M280 650V30Q380 -95 480 30V650Z"/><path d="M720 650V30Q820 -95 920 30V650Z"/><path d="M960 650V80Q1050 -35 1140 80V650Z"/></g><g fill="none" stroke="#9b8d7c" stroke-width="12" opacity=".75"><path d="M150 0Q150 250 600 300Q1050 250 1050 0"/><path d="M380 0Q380 210 600 260Q820 210 820 0"/><path d="M0 210Q600 430 1200 210"/></g><g fill="url(#glass)" stroke="#b9a88d" stroke-width="10"><path d="M510 70Q600 -35 690 70V320H510Z"/><path d="M115 140Q150 80 185 140V370H115Z"/><path d="M1015 140Q1050 80 1085 140V370H1015Z"/><path d="M300 95Q380 10 460 95V390H300Z"/><path d="M740 95Q820 10 900 95V390H740Z"/></g><g stroke="#292b2c" stroke-width="8"><path d="M600 40V320M510 195H690M380 30V390M300 240H460M820 30V390M740 240H900M150 100V370M115 250H185M1050 100V370M1015 250H1085"/></g><path d="M0 540L1200 540V650H0Z" fill="#4b4239"/><path d="M600 280L250 650H950Z" fill="url(#glow)"/><path d="M0 610L600 420 1200 610" fill="none" stroke="#b5a28a" stroke-width="4" opacity=".35"/><g fill="#b9a68e"><path d="M40 500H80V650H40ZM210 500H250V650H210ZM950 500H990V650H950ZM1120 500H1160V650H1120Z"/></g><g fill="#d8c6a4" opacity=".25"><path d="M0 0L1200 0 1200 40 0 80Z"/><circle cx="600" cy="360" r="210" fill="url(#glow)"/></g></svg>`},
- chapel:{de:"Verlassene Kapelle",ru:"Заброшенная часовня",svg:`<svg viewBox="0 0 1200 650" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="cwall" x2="0" y2="1"><stop stop-color="#6c7167"/><stop offset=".55" stop-color="#9a927c"/><stop offset="1" stop-color="#3d4038"/></linearGradient><linearGradient id="cwindow" x2="0" y2="1"><stop stop-color="#91a9a0"/><stop offset="1" stop-color="#d3b77d"/></linearGradient></defs><rect width="1200" height="650" fill="#202723"/><rect width="1200" height="650" fill="url(#cwall)"/><path d="M0 0H1200V110L1020 75 900 120 730 55 560 100 400 55 210 120 0 80Z" fill="#343932"/><path d="M90 650V110Q210 -20 330 110V650M870 650V110Q990 -20 1110 110V650" fill="#222a27" stroke="#b5a88d" stroke-width="20"/><path d="M130 620V150Q210 55 290 150V620M910 620V150Q990 55 1070 150V620" fill="url(#cwindow)" stroke="#d0c3a6" stroke-width="8"/><g stroke="#53645b" stroke-width="8"><path d="M210 65V620M130 360H290M990 65V620M910 360H1070"/></g><path d="M0 550H1200V650H0Z" fill="#4b483c"/><path d="M0 585L1200 585M0 620L1200 620" stroke="#b3a68a" stroke-width="3" opacity=".4"/><g fill="#344b36"><path d="M0 650Q30 470 90 500Q130 390 180 510Q230 380 270 540Q310 440 360 580V650Z"/><path d="M870 650Q900 470 950 510Q990 390 1040 530Q1090 420 1140 560Q1170 490 1200 540V650Z"/></g><g stroke="#536b48" stroke-width="12" fill="none"><path d="M10 650Q100 500 70 350Q50 250 150 170M100 650Q180 500 160 400Q150 300 240 230M1180 650Q1080 480 1110 330Q1140 230 1040 160"/></g><g fill="#a79a7e" opacity=".45"><path d="M350 0L440 0 390 130 300 160ZM560 0L680 0 630 100 520 130ZM780 0L850 0 810 180 730 150Z"/></g><path d="M470 650V250Q600 90 730 250V650Z" fill="#2a302d" stroke="#b5a78b" stroke-width="18"/><path d="M515 620V275Q600 170 685 275V620Z" fill="#161f1d"/><path d="M0 0L1200 0V650H0Z" fill="#a5a28b" opacity=".08"/></svg>`},
- rotunda:{de:"Belle-Époque-Halle",ru:"Зал эпохи Belle Époque",svg:`<svg viewBox="0 0 1200 650" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="rwall" x2="0" y2="1"><stop stop-color="#b7a58d"/><stop offset=".55" stop-color="#877765"/><stop offset="1" stop-color="#4a4038"/></linearGradient><radialGradient id="rdome"><stop stop-color="#e9d7b2"/><stop offset=".65" stop-color="#a9a08d"/><stop offset="1" stop-color="#4b514c"/></radialGradient></defs><rect width="1200" height="650" fill="#282b28"/><rect width="1200" height="650" fill="url(#rwall)"/><path d="M130 290Q600 -170 1070 290V650H130Z" fill="url(#rdome)" stroke="#c4b294" stroke-width="20"/><path d="M210 280Q600 -70 990 280" fill="none" stroke="#443d37" stroke-width="14"/><g stroke="#c6b08d" stroke-width="12" fill="none"><path d="M600 0V275M370 90L450 300M830 90L750 300M200 245L330 390M1000 245L870 390M300 170L400 340M900 170L800 340"/></g><path d="M0 370Q600 260 1200 370V650H0Z" fill="#6d5b4d"/><g fill="#2c2b28" stroke="#c4ae8e" stroke-width="12"><path d="M60 650V340Q140 230 220 340V650ZM280 650V330Q360 220 440 330V650ZM760 650V330Q840 220 920 330V650ZM980 650V340Q1060 230 1140 340V650Z"/></g><g fill="#b7a58c" opacity=".55"><path d="M80 370Q140 290 200 370V560H80ZM300 360Q360 280 420 360V560H300ZM780 360Q840 280 900 360V560H780ZM1000 370Q1060 290 1120 370V560H1000Z"/></g><path d="M0 560Q600 480 1200 560V650H0Z" fill="#51473e"/><path d="M0 600H1200M0 630H1200" stroke="#c2ad8d" stroke-width="3" opacity=".4"/><g fill="none" stroke="#d3c1a0" stroke-width="5" opacity=".5"><path d="M400 410Q600 350 800 410M360 450Q600 390 840 450M320 490Q600 430 880 490"/></g><path d="M420 0L780 0 720 160 480 160Z" fill="#e4d1aa" opacity=".15"/></svg>`},
- cloister:{de:"Alter Kreuzgang",ru:"Старый монастырский двор",svg:`<svg viewBox="0 0 1200 650" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="kwall" x2="0" y2="1"><stop stop-color="#817b6c"/><stop offset="1" stop-color="#3b3d36"/></linearGradient><linearGradient id="klight" x2="0" y2="1"><stop stop-color="#e7d4a6" stop-opacity=".8"/><stop offset="1" stop-color="#e7d4a6" stop-opacity="0"/></linearGradient></defs><rect width="1200" height="650" fill="#252a27"/><rect width="1200" height="650" fill="url(#kwall)"/><path d="M0 0H1200V140Q900 30 600 160Q300 30 0 140Z" fill="#33362f"/><g fill="#252923" stroke="#b3a78e" stroke-width="16"><path d="M40 650V260Q120 150 200 260V650ZM260 650V220Q340 110 420 220V650ZM480 650V190Q560 80 640 190V650ZM700 650V220Q780 110 860 220V650ZM920 650V260Q1000 150 1080 260V650Z"/></g><g fill="#8e9a83" opacity=".8"><path d="M80 650V280Q120 220 160 280V650ZM300 650V240Q340 180 380 240V650ZM520 650V210Q560 150 600 210V650ZM740 650V240Q780 180 820 240V650ZM960 650V280Q1000 220 1040 280V650Z"/></g><path d="M0 520L1200 520V650H0Z" fill="#554d3e"/><path d="M0 560L1200 560M0 610L1200 610" stroke="#b6a98d" stroke-width="4" opacity=".45"/><path d="M0 0L600 180 1200 0V650H0Z" fill="url(#klight)" opacity=".35"/><path d="M0 650Q100 500 220 570Q300 470 400 580Q520 490 610 580Q720 480 830 580Q930 500 1030 570Q1120 490 1200 560V650Z" fill="#344c35"/><g stroke="#56744c" stroke-width="10" fill="none"><path d="M30 650Q110 540 90 400Q70 310 180 240M1150 650Q1060 530 1090 400Q1110 300 1010 230M300 650Q380 560 360 470"/></g><path d="M470 650L600 420 730 650Z" fill="#c8b38e" opacity=".12"/><path d="M550 650L600 480 650 650Z" fill="#e5d4ae" opacity=".18"/></svg>`}
-};
+const artCards=[...document.querySelectorAll("[data-artwork]")];
 const artworks={
  valley:{name:"Valley Falls I",artist:"H. Lyman Saÿen",year:"1915",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-1968.19.1_1&max=1600",alt:"Valley Falls I von H. Lyman Saÿen, 1915"},
  sundown:{name:"Sundown",artist:"George Inness",year:"1884",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-1909.7.32_1&max=1600",alt:"Sundown von George Inness, 1884"},
  evening:{name:"Evening Tones",artist:"Oscar Bluemner",year:"1911–1917",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-2002.24_3&max=1600",alt:"Evening Tones von Oscar Bluemner, 1911–1917"}
 };
-let selectedBuilding="mansion";
-let selectedArtwork="valley";
-function renderStatus(){
- const b=buildings[selectedBuilding],a=artworks[selectedArtwork];
- status.textContent=lang==="de"?b.de+" · "+a.name:b.ru+" · "+a.name;
-}
-function selectBuilding(key,writeUrl=true){
- if(!buildings[key])key="mansion";
- selectedBuilding=key;
- buildingButtons.forEach(btn=>btn.setAttribute("aria-pressed",String(btn.dataset.building===key)));
- document.getElementById("building-scene").innerHTML=buildings[key].svg;
- document.querySelector(".art-wall").style.left=key==="gothic"?"11%":key==="rotunda"?"14%":"8%";
- document.querySelector(".art-wall").style.top=key==="cloister"?"13%":"10%";
- renderStatus();
- if(writeUrl){const u=new URL(location.href);u.searchParams.set("building",key);history.replaceState(null,"",u)}
-}
+const wallArtwork=document.getElementById("wall-artwork");
+const note=document.getElementById("artwork-note");
 function selectArtwork(key,writeUrl=true){
- if(!artworks[key])key="valley";
- selectedArtwork=key;
- artButtons.forEach(btn=>btn.setAttribute("aria-pressed",String(btn.dataset.artwork===key)));
+ if(!artworks[key]) key="valley";
+ artCards.forEach(card=>card.setAttribute("aria-pressed",String(card.dataset.artwork===key)));
  const artwork=artworks[key];
  wallArtwork.src=artwork.src;
  wallArtwork.alt=artwork.alt;
- renderStatus();
+ note.textContent=lang==="de"?"An der Wand: "+artwork.name+" · "+artwork.artist+" · "+artwork.year:"На стене: "+artwork.name+" · "+artwork.artist+" · "+artwork.year;
  if(writeUrl){const u=new URL(location.href);u.searchParams.set("art",key);history.replaceState(null,"",u)}
 }
-buildingButtons.forEach(btn=>btn.addEventListener("click",()=>selectBuilding(btn.dataset.building)));
-artButtons.forEach(btn=>btn.addEventListener("click",()=>selectArtwork(btn.dataset.artwork)));
-const params=new URLSearchParams(location.search);
-selectBuilding(params.get("building")||"mansion",false);
-selectArtwork(params.get("art")||"valley",false);
+artCards.forEach(card=>card.addEventListener("click",()=>selectArtwork(card.dataset.artwork)));
+selectArtwork(new URLSearchParams(location.search).get("art")||"valley",false);
 document.getElementById("lang").addEventListener("click",()=>{
  lang=lang==="de"?"ru":"de";
  document.documentElement.lang=lang;
@@ -249,7 +190,7 @@ document.getElementById("lang").addEventListener("click",()=>{
   const val=el.dataset[lang];
   if(el.classList.contains("role"))el.innerHTML=val;else el.textContent=val;
  });
- renderStatus();
+ selectArtwork(new URLSearchParams(location.search).get("art")||"valley",false);
 });
 </script>
 </body></html>
