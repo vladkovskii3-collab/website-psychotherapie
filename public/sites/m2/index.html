@@ -45,7 +45,7 @@ h1{font:400 clamp(54px,7.5vw,96px)/.96 var(--serif);letter-spacing:-.045em;margi
 .shape-control label{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .shape-control select{min-width:140px;border:1px solid var(--line);border-radius:0;background:var(--surface);color:var(--ink);padding:10px 28px 10px 11px;font:500 10px var(--sans);cursor:pointer}
 .shape-control select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.photo-stage{position:relative;width:100%;height:clamp(380px,57vw,700px);overflow:visible;background:var(--surface)}
+.photo-stage{position:relative;width:100%;height:clamp(380px,57vw,700px);margin:0;overflow:visible;background:var(--surface)}
 .photo-window{position:absolute;inset:0;overflow:hidden;clip-path:none;transition:clip-path .35s ease}
 .photo-window img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 52%;transition:opacity .2s ease}
 .photo-stage[data-shape="wave"] .photo-window{clip-path:url(#waveClip)}
@@ -271,7 +271,7 @@ let params=new URLSearchParams(location.search);
 let initialPhoto=params.get("photo");
 let initialShape=params.get("shape");
 try{initialPhoto=initialPhoto||localStorage.getItem("m2-photo");initialShape=initialShape||localStorage.getItem("m2-shape")}catch(e){}
-selectPhoto(initialPhoto||"courtyard",false);
+selectPhoto(Object.prototype.hasOwnProperty.call(photos,initialPhoto)?initialPhoto:"courtyard",false);
 if(["straight","wave","split","frame"].includes(initialShape)){shape.value=initialShape;stage.dataset.shape=initialShape}
 let languageButton=document.getElementById("language");
 languageButton.addEventListener("click",()=>{
