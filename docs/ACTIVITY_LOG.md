@@ -123,3 +123,17 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Checks: reviewed both newly uploaded 707×1536 reference screenshots; read the project page and work history; confirmed the exact font name is not present in the Notion search excerpts. Full Web Design Guidelines reference command.md was read. Frontend Design Skill was loaded. UI/UX Pro Max remains archived and is not used.
 - Notion: update planned for existing project main/work-history pages only; no new Notion pages or databases.
 - Next: create a first system map covering design tokens, 3–5 typeface candidates, palette architecture, shadows/light, optional greenery, image treatments, geometry/space and motion/3D; then a realistic staged plan through 2026-12-31 and 2027-01-07.
+
+
+## PSY-2026-12-25-012 — Составлена карта универсальной визуальной системы v0.1
+
+- Date/time: 2026-12-25T18:35:00+01:00 (Europe/Berlin).
+- Added system layers: brand/context, foundations, visual modules, composition presets, interaction layer and delivery layer.
+- Added candidate axes: palette roles, 3–5 curated typefaces, shadows/light, geometry, image selection/treatment, architecture/space, optional greenery, materials, motion, 3D and navigation.
+- Clarified that three-color palettes mean three brand colors plus semantic neutrals/states, not only three total UI tokens.
+- Added typography validation requirements: mobile readability, German diacritics, Cyrillic/Latin coverage, variable weights, loading/fallback/CLS and license. Font in reference 11424 remains unidentified; no family name guessed.
+- Added quality requirements: independent state, reproducible presets, accessible controls, reduced motion, animation pause for long autoplay, mobile/desktop QA and asset licensing.
+- Added staged target plan: system map Dec 25–26; token/typography shortlist Dec 27–28; 1–2 high-value mechanisms Dec 29–31; QA and portfolio/second-industry transfer test Jan 1–7.
+- No website code changed. This is a planning map, not an approved final UI or delivery guarantee.
+- Notion existing work-history and project pages updated; no new Notion pages/databases.
+- Next: identify the exact 11424 typeface if possible, then prepare 3–5 licensed font candidates and 3–5 color palette directions with semantic roles before implementation.
