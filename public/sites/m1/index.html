@@ -30,6 +30,11 @@ a{color:inherit}
 header{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
 .wordmark{font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
 .controls{display:flex;align-items:center;gap:22px}
+.variant-switch{display:flex;align-items:center;gap:3px;padding:3px;border:1px solid var(--line);background:var(--surface)}
+.variant-switch a{display:inline-flex;align-items:center;justify-content:center;min-width:34px;padding:7px 9px;color:var(--muted);font:500 9px var(--sans);letter-spacing:.1em;text-decoration:none;transition:background-color .18s,color .18s}
+.variant-switch a[aria-current="page"]{background:var(--ink);color:var(--paper)}
+.variant-switch a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
 .palette{display:flex;align-items:center;gap:8px}
 .swatch{width:17px;height:17px;padding:0;border:1px solid color-mix(in srgb,var(--ink) 22%,transparent);border-radius:50%;cursor:pointer;position:relative}
 .swatch[aria-pressed="true"]::after{content:"";position:absolute;inset:-4px;border:1px solid var(--ink);border-radius:50%}
@@ -192,6 +197,7 @@ body[data-geometry="chaos"] .section-label{letter-spacing:.22em}
 <header class="shell">
  <a class="wordmark" href="../../">Praxis Ekaterina Drunk</a>
  <div class="controls">
+  <nav class="variant-switch" aria-label="Designvariante wechseln"><a href="../m1/" aria-current="page">M1</a><a href="../m2/">M2</a></nav>
   <div class="palette" role="group" aria-label="Farbthema wählen">
    <button class="swatch" type="button" data-theme-choice="opaline" aria-label="Opalrosa und warmes Weiß" aria-pressed="true" style="background:linear-gradient(135deg,#be9ea8 50%,#f5f1ed 50%)"></button>
    <button class="swatch" type="button" data-theme-choice="sage" aria-label="Salbei und Creme" aria-pressed="false" style="background:linear-gradient(135deg,#738d75 50%,#f0f2ec 50%)"></button>
