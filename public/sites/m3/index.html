@@ -333,7 +333,6 @@ function updatePhotoArtwork(src){
  photoArtworkLayer.onerror=()=>{
   note.textContent=lang==="de"?"Das ausgewählte Bild konnte nicht geladen werden.":"Не удалось загрузить выбранное изображение.";
  };
- photoArtworkLayer.onload=()=>{note.textContent="";};
  photoArtworkLayer.src=src;
 }
 function selectRoom(key,writeUrl=true){
