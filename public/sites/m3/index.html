@@ -121,6 +121,15 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 .gallery-section{margin-top:28px}
 @media(max-width:760px){.room-switch{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:4px}.room-choice{padding:10px 8px;font-size:10px}.photo-room{grid-template-columns:1fr;gap:16px}.photo-room-image img{height:clamp(280px,78vw,430px)}.photo-room-copy h2{font-size:34px}.gallery-section{margin-top:22px}}
 
+
+.photo-art-preview{grid-column:2;align-self:start;border-top:1px solid var(--line);padding-top:16px;margin-top:4px}
+.photo-art-preview .eyebrow{margin-bottom:10px}
+.photo-art-preview-inner{display:grid;grid-template-columns:112px 1fr;gap:14px;align-items:center}
+.photo-art-preview-inner img{display:block;width:112px;height:84px;object-fit:cover;background:#d9d1c5}
+.photo-art-preview-inner strong{font:400 19px/1.15 var(--serif)}
+.photo-art-preview-inner p{font-size:11px;line-height:1.55;color:var(--muted);margin:6px 0 0}
+@media(max-width:760px){.photo-art-preview{grid-column:1}.photo-art-preview-inner{grid-template-columns:96px 1fr}.photo-art-preview-inner img{width:96px;height:76px}}
+
 </style>
 </head>
 <body>
@@ -153,7 +162,14 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
   <p class="eyebrow" data-de="Raumkonzept 01 · fotografische Referenz" data-ru="Концепция 01 · фотографический референс">Raumkonzept 01 · fotografische Referenz</p>
   <h2 id="photo-room-title" data-de="Der ruhige, warme Praxisraum" data-ru="Спокойный тёплый кабинет">Der ruhige, warme Praxisraum</h2>
   <p data-de="Ein real fotografierter Innenraum mit warmen Holztönen, Sofa und ruhiger Atmosphäre. Das Bild dient als visuelle Referenz und zeigt nicht die tatsächlichen Praxisräume." data-ru="Фотография интерьера с тёплыми деревянными оттенками, диваном и спокойной атмосферой. Это визуальный референс, а не реальный кабинет практики.">Ein real fotografierter Innenraum mit warmen Holztönen, Sofa und ruhiger Atmosphäre. Das Bild dient als visuelle Referenz und zeigt nicht die tatsächlichen Praxisräume.</p>
+ <div class="photo-art-preview" aria-live="polite">
+  <p class="eyebrow" data-de="Ausgewähltes Kunstwerk" data-ru="Выбранное произведение">Ausgewähltes Kunstwerk</p>
+  <div class="photo-art-preview-inner">
+   <img id="photo-artwork-preview" src="https://images.stroistyle.com/posts/618118-zabroshennyi-dvorets-2.jpg" alt="Заброшенный дворец с лестницей">
+   <div><strong id="photo-artwork-title">Заброшенный дворец</strong><p data-de="Vorschau des ausgewählten Motivs — unabhängig vom fotografierten Raum." data-ru="Предпросмотр выбранной работы — отдельно от фотографии интерьера.">Предпросмотр выбранной работы — отдельно от фотографии интерьера.</p></div>
+  </div>
  </div>
+</div>
 </section>
 <section class="room-wrap room-panel" id="concept-room" aria-labelledby="room-title" hidden>
 <div class="room-label"><span id="room-title" data-de="Raumvisualisierung · Kunst an der Wand" data-ru="Визуализация интерьера · картина на стене">Raumvisualisierung · Kunst an der Wand</span><span data-de="Entwurf, kein Foto der Praxis" data-ru="Концепт, не фотография кабинета">Entwurf, kein Foto der Praxis</span></div>
@@ -182,7 +198,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
  </div>
  <div class="artwork-grid" role="group" aria-label="Kunstwerk auswählen">
   <button class="artwork-card" type="button" data-artwork="palace" aria-pressed="true"><img src="https://images.stroistyle.com/posts/618118-zabroshennyi-dvorets-2.jpg" alt="Заброшенный дворец с лестницей"><span class="art-meta"><strong data-de="Verlassener Palast" data-ru="Заброшенный дворец">Заброшенный дворец</strong><small data-de="Hauptmotiv · Treppenhalle" data-ru="Главная работа · зал с лестницей">Главная работа · зал с лестницей</small></span></button>
-  <button class="artwork-card" type="button" data-artwork="chapel" aria-pressed="false"><img src="https://mega.ibxk.com.br/2017/10/11/11133045386191.jpg" alt="Заброшенная готическая часовня"><span class="art-meta"><strong data-de="Vergessene Kapelle" data-ru="Заброшенная часовня">Заброшенная часовня</strong><small data-de="Gotische Fenster · überwuchert" data-ru="Готические окна · природа">Готические окна · природа</small></span></button>
+  <button class="artwork-card" type="button" data-artwork="chapel" aria-pressed="false"><img src="https://cdn.pixabay.com/photo/2016/09/05/12/04/lost-places-1646374_1280.jpg" alt="Заброшенная церковь с готической архитектурой"><span class="art-meta"><strong data-de="Vergessene Kapelle" data-ru="Заброшенная часовня">Заброшенная часовня</strong><small data-de="Gotische Fenster · überwuchert" data-ru="Готические окна · природа">Готические окна · природа</small></span></button>
   <button class="artwork-card" type="button" data-artwork="corridor" aria-pressed="false"><img src="https://festivation.com/images/authentic-palermo-neighborhoods.webp" alt="Старинный заброшенный коридор"><span class="art-meta"><strong data-de="Alter Korridor" data-ru="Старая галерея">Старая галерея</strong><small data-de="Gewölbe · verblasster Stein" data-ru="Своды · состаренный камень">Своды · состаренный камень</small></span></button>
   <button class="artwork-card" type="button" data-artwork="staircase" aria-pressed="false"><img src="https://worldstrides.com/_next/image?q=75&url=https%3A%2F%2Fwst-p-001.sitecorecontenthub.cloud%2Fapi%2Fpublic%2Fcontent%2F4a79c9a71c2c41d6aa705c9b12b24725%3Fv%3D34f40e1c%26ampt%3D4x3w405&w=1920" alt="Заброшенная лестница с облупившейся краской"><span class="art-meta"><strong data-de="Verlassene Treppe" data-ru="Старая лестница">Старая лестница</strong><small data-de="Abgeblätterte Farbe · Tageslicht" data-ru="Старая краска · дневной свет">Старая краска · дневной свет</small></span></button>
   <button class="artwork-card" type="button" data-artwork="mansion" aria-pressed="false"><img src="https://i.pinimg.com/originals/ca/67/35/ca6735d5a9bbf408babad3131fd03bf5.jpg" alt="Заброшенный особняк с парадным холлом"><span class="art-meta"><strong data-de="Verlassene Villa" data-ru="Заброшенный особняк">Заброшенный особняк</strong><small data-de="Große Halle · alte Details" data-ru="Парадный холл · старые детали">Парадный холл · старые детали</small></span></button>
@@ -238,6 +254,8 @@ const artworks={
  evening:{name:"Evening Tones",ru:"Evening Tones",artist:"Oscar Bluemner",year:"1911–1917",src:"https://ids.si.edu/ids/deliveryService?id=SAAM-2002.24_3&max=1600",alt:"Evening Tones von Oscar Bluemner, 1911–1917"}
 };
 const wallArtwork=document.getElementById("wall-artwork");
+const photoArtworkPreview=document.getElementById("photo-artwork-preview");
+const photoArtworkTitle=document.getElementById("photo-artwork-title");
 const note=document.getElementById("artwork-note");
 function selectRoom(key,writeUrl=true){
  if(key!=="concept")key="photo";
@@ -256,6 +274,9 @@ function selectArtwork(key,writeUrl=true){
  const artwork=artworks[key];
  wallArtwork.src=artwork.src;
  wallArtwork.alt=artwork.alt;
+ photoArtworkPreview.src=artwork.src;
+ photoArtworkPreview.alt=artwork.alt;
+ photoArtworkTitle.textContent=title;
  const title=lang==="de"?artwork.name:artwork.ru;
  note.textContent=(activeRoom==="concept"?(lang==="de"?"An der Wand: ":"На стене: "):(lang==="de"?"Ausgewählter Vorschlag: ":"Выбранный вариант: "))+title+(artwork.artist?" · "+artwork.artist:"")+(artwork.year?" · "+artwork.year:"");
  if(writeUrl){const u=new URL(location.href);u.searchParams.set("art",key);history.replaceState(null,"",u)}
