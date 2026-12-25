@@ -53,3 +53,26 @@ M2 ergänzt M1 um eine eigens entwickelte räumliche Illustration, eine zweite g
 ## Technische Grenzen
 
 Keine Änderung an `main`, `design/rose-minimal-site-01`, `design/02-architecture-of-light` oder bestehenden Lost-Place-/Korridor-Branches. M2 wird isoliert entwickelt und zunächst als eigener Preview-Pfad bereitgestellt.
+
+
+## QA-Nachtrag — 25.12.2026
+
+### Technische Nachbesserungen
+- Skip-Link zum Hauptinhalt ergänzt.
+- Sichtbare Tastatur-Fokusmarkierung mit `:focus-visible` ergänzt.
+- Sprungziele mit `scroll-margin-top` versehen.
+- Überschriften mit `text-wrap: balance` stabilisiert.
+- Mobile Navigation: Navigationslinks bleiben auf schmalen Viewports sichtbar; Header darf umbrechen.
+- Sprachumschalter meldet den Zustand zusätzlich über `aria-pressed`.
+- Touch-Verhalten und Tap-Hervorhebung für den Sprachumschalter festgelegt.
+- Vorhandene Reduced-Motion-Regel bleibt erhalten.
+
+### Verifikation
+- Datei nach dem Commit erneut aus GitHub gelesen.
+- Automatisierte Strukturchecks: Skip-Link, Main-Ziel, Fokuszustand, Mobile-Navigation, Sprachumschalter-Zustand, Reduced Motion, SVG, DE/RU-Marker und E-Mail-Kontakt vorhanden.
+- Branch-Vergleich: 3 Commits vor `main`, 0 Commits zurück; weiterhin nur die 2 vorgesehenen Dateien geändert.
+- GitHub Actions / Statuschecks: keine Läufe bzw. Statusmeldungen für diesen Commit gefunden.
+- **Visuelle Browserprüfung Desktop/Mobile: noch offen.** Keine Browser-Preview wurde in dieser Umgebung erfolgreich geöffnet; daher keine visuelle Abnahme behauptet.
+
+### Status
+M2 ist technisch nachgebessert, aber noch nicht final abgenommen. PR #4 bleibt Draft und wird nicht gemergt.
