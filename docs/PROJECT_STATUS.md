@@ -133,3 +133,33 @@ Important distinction: GitHub Actions deployment is confirmed successful and art
 - Published feature commit `9bb881e9c75fd662e5c03f88e4c3d085051ad5ea` from `design/m3-art-space` through workflow trigger commit `74125827ab8f7f903e519fe1dea17ec5c0ba82c9` on `main`.
 - GitHub Actions run #31: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51787012146 — completed, conclusion success. All deployment steps passed: Checkout, Configure Pages, Upload gallery, Deploy.
 - Public M3 URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m3/ . Deployment success is confirmed; live browser visual QA on user device remains pending.
+
+
+## M3 — редактор архитектурных направлений / пять заброшенных пространств — 2026-12-25
+
+### Уточнение назначения редактора
+
+- Пользователь уточнил, что визуальный редактор изначально предназначен для внутреннего согласования с психологом: Екатерина может сравнить интерьеры, картины, цветовые и геометрические решения и выбрать понравившееся направление. Это не обязательная функция для конечных посетителей сайта.
+- При этом редактор может остаться частью публичного сайта, если психологу понравится и она сама захочет его сохранить. Поэтому не удалять его как принципиально запрещённый; отделять его от базовой публичной версии и принимать решение после демонстрации.
+- Будущий основной сайт по умолчанию должен быть цельным и собранным на основании выбранных решений, без редакторских переключателей для посетителей, если Екатерина отдельно не попросит оставить интерактив.
+
+### Пять архитектурных концепций в M3
+
+- Добавлен selector из пяти пространств: (01) старый дворец с парадной лестницей — главный вариант, вдохновлён композицией пользовательского изображения 11414.jpg; (02) тёмная готическая соборная архитектура с настроением Кёльнского собора; (03) заброшенная часовня с высокими окнами и растительностью; (04) зал Belle Époque с куполом и фресками; (05) старый монастырский арочный коридор.
+- Переключение меняет архитектурную сцену, сохраняя выбранную картину в настенной раме. Выбор картины остаётся отдельным независимым контролом.
+- Для всех пяти сцен использованы встроенные SVG-концепции, чтобы не зависеть от внешних фото URL и не выдавать художественные концепты за документальные фотографии реальных зданий. Реализм не является целью; это инструмент выбора направления.
+- Состояния сохраняются в URL как `?building=` и `?art=`; первый запуск открывает главный вариант «старый дворец» и первую картину.
+- Mobile: selector раскладывается в две колонки; controls не должны перекрывать сцену.
+
+### GitHub
+
+- Branch: `design/m3-art-space`.
+- File: `public/sites/m3/index.html`.
+- Commit: `c5abc3ce6b493cc9a6d293be67207fe8f84ef9cc`.
+- Source readback blob: `db92ea834cd5c91df1e9bbcf7ed92dc54735e29d`.
+- Static checks: JS syntax passed; verified five scene definitions and five buttons, scene switching, wall-art overlay and image switching, independent URL parameters, mobile selector grid, and no duplicate HTML IDs.
+- Not yet checked: visual browser QA on Android/desktop, contrast/legibility on the darkest cathedral scene, whether the art frame visually sits on a plausible wall in every scene, and the final deployment.
+
+### Art direction note
+
+The main concept is based on the user's 11414.jpg screenshot (grand foyer, ornate staircase, worn plaster, patterned floor). The current deployed code recreates this direction as an original vector scene rather than embedding the exact screenshot. If the exact photograph is needed later, request an original clean image or separately process and upload the user's screenshot; the screenshot crop is not yet included as a repository image asset.
