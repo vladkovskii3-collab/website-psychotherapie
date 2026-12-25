@@ -126,3 +126,10 @@ Important distinction: GitHub Actions deployment is confirmed successful and art
 - Source readback SHA: `cfaf2c7a7d999e5679d6f63d4d4faa5179acf84a`.
 - Static checks: JavaScript syntax passed; source assertions confirmed wall, window, frame, selected image update, alt update, URL state, mobile frame sizing, and removal of the detached preview.
 - Not yet verified: live deployment, visual browser QA on desktop/mobile, external image loading, touch/keyboard behavior and console/network errors. The scene is CSS-composed and intentionally presented as a concept rather than a real room photograph.
+
+
+### M3 wall-mounted artwork deployment — 2026-12-25
+
+- Published feature commit `9bb881e9c75fd662e5c03f88e4c3d085051ad5ea` from `design/m3-art-space` through workflow trigger commit `74125827ab8f7f903e519fe1dea17ec5c0ba82c9` on `main`.
+- GitHub Actions run #31: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51787012146 — completed, conclusion success. All deployment steps passed: Checkout, Configure Pages, Upload gallery, Deploy.
+- Public M3 URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m3/ . Deployment success is confirmed; live browser visual QA on user device remains pending.
