@@ -1,5 +1,6 @@
 name: Deploy M1 design gallery to GitHub Pages
 # Gallery source: design/12-sites-gallery
+# Redeploy after M2 geometric study
 # Trigger redeploy after moving M1 contact details to page end
 
 on:
