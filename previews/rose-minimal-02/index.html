@@ -17,7 +17,12 @@
  --sans:'DM Sans',Arial,sans-serif;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+:focus-visible{outline:2px solid var(--copper);outline-offset:4px}
+:where(h1,h2,h3,[id]){scroll-margin-top:24px}
+h1,h2,h3{text-wrap:balance}
+.skip-link{position:absolute;left:16px;top:-60px;z-index:10;padding:12px 16px;background:var(--chalk);color:var(--pine);border:1px solid var(--pine)}
+.skip-link:focus{top:12px}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--chalk);color:var(--ink);font-family:var(--sans);font-weight:300}
 a{color:inherit;text-decoration:none}
 button{font:inherit}
@@ -26,7 +31,8 @@ header{height:76px;padding:0 6vw;display:flex;align-items:center;justify-content
 .nav{display:flex;align-items:center;gap:34px;font-size:11px;letter-spacing:.04em}
 .nav a{color:var(--muted)}
 .nav a:hover{color:var(--copper)}
-.lang{border:1px solid var(--pine);background:transparent;color:var(--pine);padding:9px 13px;font-size:10px;letter-spacing:.1em;cursor:pointer}
+.lang{border:1px solid var(--pine);background:transparent;color:var(--pine);padding:9px 13px;font-size:10px;letter-spacing:.1em;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.nav a,.lang{transition:color .2s ease,background-color .2s ease,border-color .2s ease}
 .hero{min-height:690px;padding:clamp(72px,9vw,132px) 7vw 70px;display:grid;grid-template-columns:minmax(0,.88fr) minmax(420px,1.12fr);gap:5vw;align-items:center;overflow:hidden}
 .hero-copy{max-width:590px;position:relative;z-index:1}
 .kicker,.tag{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--copper);font-weight:500}
@@ -75,7 +81,7 @@ footer{padding:24px 6vw;background:#192a26;color:var(--chalk);display:flex;justi
  .steps{padding:76px 8vw}
 }
 @media(max-width:600px){
- header{height:64px;padding:0 6vw}.brand{font-size:8px;max-width:160px}.nav{gap:12px}.nav a{display:none}
+ header{height:auto;min-height:64px;padding:14px 6vw 12px;gap:12px;flex-wrap:wrap}.brand{font-size:8px;max-width:none}.nav{width:100%;justify-content:space-between;gap:8px;font-size:10px}.nav a{display:inline-block}.lang{padding:7px 9px}
  .hero{padding:68px 7vw 50px;gap:34px}h1{font-size:clamp(54px,14vw,76px);margin:21px 0 18px}.lead{font-size:13px;line-height:1.85}
  .hero-note{margin-top:30px;font-size:8px}.atrium{min-height:350px}.atrium-label{left:16px;top:16px}.atrium-caption{right:15px;bottom:15px;font-size:15px}
  .intro{padding:70px 7vw;gap:23px}.intro h2{font-size:39px}.copy{font-size:13px;line-height:1.85}
@@ -93,16 +99,17 @@ footer{padding:24px 6vw;background:#192a26;color:var(--chalk);display:flex;justi
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main" data-de="Zum Inhalt springen" data-ru="Перейти к содержимому">Zum Inhalt springen</a>
 <header>
 <a class="brand" href="#">Räume für innere Bewegung</a>
 <nav class="nav" aria-label="Hauptnavigation">
 <a href="#praxis" data-de="Praxis" data-ru="Практика">Praxis</a>
 <a href="#gruppe" data-de="Gruppentherapie" data-ru="Групповая терапия">Gruppentherapie</a>
 <a href="#kontakt" data-de="Kontakt" data-ru="Контакт">Kontakt</a>
-<button class="lang" id="lang" type="button" aria-label="Sprache wechseln">DE / RU</button>
+<button class="lang" id="lang" type="button" aria-label="Sprache wechseln" aria-pressed="false">DE / RU</button>
 </nav>
 </header>
-<main>
+<main id="main">
 <section class="hero">
 <div class="hero-copy">
 <div class="kicker" data-de="Psychotherapeutische Praxis · Mainz" data-ru="Психотерапевтическая практика · Майнц">Psychotherapeutische Praxis · Mainz</div>
@@ -197,6 +204,7 @@ languageButton.addEventListener('click',()=>{
  currentLanguage=currentLanguage==='de'?'ru':'de';
  document.documentElement.lang=currentLanguage;
  languageButton.textContent=currentLanguage==='de'?'DE / RU':'RU / DE';
+ languageButton.setAttribute('aria-pressed',String(currentLanguage==='ru'));
  document.querySelectorAll('[data-de][data-ru]').forEach(element=>{
   element.textContent=element.dataset[currentLanguage];
  });
