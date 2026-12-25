@@ -56,3 +56,17 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Safety: no Notion database/schema was created; no existing history was deleted; no GitHub main branch, website source or Pages workflow was modified.
 - Not checked: a separate post-write fetch/readback of the Notion pages was not performed because the update tools returned success without warnings.
 - Next: continue M4 visual diagnosis; keep PR #6 Draft until the owner reviews it.
+
+## PSY-2026-12-25-004 — Confirmed psychologist content recovered into GitHub context
+
+- Date/time: 2026-12-25T17:36:18.429+01:00
+- Status: completed
+- Action: Read the current Notion content passport and psychologist questionnaire/group-format clarifications; expanded `docs/PROJECT_CONTEXT.md` with confirmed copy, audience, language, group conditions, contacts and publication constraints.
+- Purpose: Make the factual content needed for M4 and future website implementation available beside the code, while preserving the original German wording and avoiding invented claims.
+- Notion source: working history page, especially “Актуальный контентный паспорт сайта — 25.12.2026”, the original questionnaire, group-format clarification and user decisions dated 25.12.2026.
+- GitHub file: `docs/PROJECT_CONTEXT.md`, branch `docs/project-operating-system`.
+- Commit: `45992165b9231e8af3018a037c8011d617fc5e94`.
+- Captured: separate RU/DE groups; adults 18+; 3–9 participants; preliminary individual meeting(s); launch by enrollment; tentative 2027 dates not publishable as confirmed; psychologist's original German group text; contacts and telephone window; contact form must not persist inquiries on the website; no FAQ; no unsupported credentials, testimonials, outcome promises or insurance guarantees.
+- Checks: the relevant Notion sections were extracted and reviewed; the GitHub update succeeded.
+- Not checked: final publication approval of all copy; address/venue, final dates, legal details and actual contact-form provider remain open.
+- Next: use this context when diagnosing M4, but do not modify any user-supplied reference images without permission.
