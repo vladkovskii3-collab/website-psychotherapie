@@ -334,3 +334,8 @@ The user confirmed the latest responsive 3D framing now looks acceptable on phon
 ## M4 manual geometry selector implementation — 2026-12-25
 
 Implemented manual-only 3D geometry selection in `public/sites/m4/index.html`: sphere, rounded cube, tetrahedron, diamond/octahedron and torus. The user can choose the shape using native buttons; no automatic cycling or extra interactions. Existing page text, responsive layout, palette controls and surrounding orbital sculpture were kept intact. The cube uses Three.js RoundedBoxGeometry. Reduced-motion mode retains static 3D rendering and manual switching. If Three.js imports fail, the static fallback remains and shape controls are disabled. Source-level readback checks passed; real browser/WebGL and mobile/desktop visual QA remain pending. M4 is not accepted.
+
+
+## M4 Three.js module import correction — 2026-12-25
+
+Added an import map mapping the bare module specifier `three` to the same pinned Three.js 0.180.0 CDN module. This is required by the RoundedBoxGeometry example module. Source commit: `8a3208491fff466dc3508be469542e68c5f5932b`. A fresh Pages run #64 (ID `51827526408`) was queued after the fix; run #63 success predates this correction and is not treated as proof of publishing the latest source. Confirm #64 and inspect live output before requesting visual review.
