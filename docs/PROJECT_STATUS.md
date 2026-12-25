@@ -241,3 +241,5 @@ User clarified that the warm photographic room shown in the previous preview mus
 - Attribution follow-up commit: 9e1b985f762f0eab6e942f04a5ece98d6469915b.
 - Static checks: JS syntax passed; selected preview image/title updates are present; nine artwork cards and independent room/art URL parameters remain.
 - Not yet verified: real browser image loading and mobile/desktop visual QA.
+
+- GitHub Pages deployment: run #37 https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51794182655 — completed / success. Checkout, Configure Pages, Upload gallery and Deploy all succeeded. This confirms publication, not independent browser image-load QA.
