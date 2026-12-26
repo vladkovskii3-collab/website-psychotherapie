@@ -1,113 +1,237 @@
 <!doctype html>
-<html lang="de" class="notranslate" translate="no" data-place="corridor">
+<html lang="de" class="notranslate" translate="no" data-room="praxis">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="google" content="notranslate">
-<meta name="theme-color" content="#111210">
-<meta name="description" content="Lost Places — Räume für innere Bewegung. Eine visuelle Studie über verlassene Architektur.">
+<meta name="theme-color" content="#191b18">
+<meta name="description" content="Räume für innere Bewegung — Psychotherapeutische Praxis in Mainz.">
 <title>L2 — The Lost Threshold · Räume für innere Bewegung</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--black:#111210;--chalk:#e8e7df;--quiet:#aaa99f;--line:rgba(232,231,223,.22);--display:"Barlow Condensed",Impact,sans-serif;--body:"Manrope",Arial,sans-serif;--mono:"DM Mono",monospace}
-*{box-sizing:border-box}html{background:var(--black);scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--chalk);font-family:var(--body);min-height:100vh;overflow-x:hidden}button,a{font:inherit}button{color:inherit}a{color:inherit}
-.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--chalk);color:var(--black);padding:12px}.skip:focus{top:12px}
-.top{height:66px;padding:0 4vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:5}
-.brand{display:flex;align-items:center;gap:14px;text-decoration:none}.brand-mark{width:24px;height:24px;border:1px solid var(--chalk);display:grid;place-items:center;font:12px var(--mono)}.brand-name{font:500 11px var(--mono);letter-spacing:.13em;text-transform:uppercase}.top-right{display:flex;align-items:center;gap:24px}.edition{font:10px var(--mono);color:var(--quiet);letter-spacing:.12em}.lang{border:1px solid var(--line);background:transparent;padding:8px 10px;font:10px var(--mono);letter-spacing:.08em;cursor:pointer}.lang:hover,.lang:focus-visible{border-color:var(--chalk);outline:2px solid transparent;box-shadow:0 0 0 2px var(--chalk)}
-.shell{min-height:calc(100svh - 66px);display:grid;grid-template-columns:minmax(0,1fr) 292px;position:relative}
-.visual{min-height:calc(100svh - 66px);position:relative;overflow:hidden;background:#272722;isolation:isolate}
-.visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.42),transparent 55%),linear-gradient(0deg,rgba(0,0,0,.55),transparent 44%);pointer-events:none;z-index:1}
-.scene-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%;filter:saturate(.78);transform:scale(1.015);transition:opacity .45s ease,transform 1.1s cubic-bezier(.2,.7,.15,1),filter .6s ease;opacity:1}
-.visual.changing .scene-image{opacity:.18;transform:scale(1.08);filter:grayscale(1)}
-.visual.entered .scene-image{transform:scale(1.075)}
-.image-index{position:absolute;z-index:2;left:4vw;top:34px;font:10px var(--mono);letter-spacing:.16em;color:rgba(255,255,255,.82)}
-.image-credit{position:absolute;z-index:2;right:26px;top:34px;font:9px var(--mono);letter-spacing:.1em;color:rgba(255,255,255,.75);text-align:right}
-.hero-copy{position:absolute;z-index:2;left:4vw;bottom:8.5vh;max-width:min(720px,78%);pointer-events:none}
-.kicker{font:10px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.78);margin:0 0 14px}
-h1{font:600 clamp(76px,12vw,190px)/.76 var(--display);letter-spacing:-.035em;text-transform:uppercase;margin:0;max-width:760px;text-wrap:balance}
-.place-line{display:flex;align-items:center;gap:14px;margin-top:28px;font:10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.86)}
-.place-line:before{content:"";width:42px;height:1px;background:currentColor}
-.scene-action{position:absolute;z-index:3;right:32px;bottom:38px;border:1px solid rgba(255,255,255,.7);background:rgba(17,18,16,.22);backdrop-filter:blur(8px);padding:13px 17px;font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:background .25s,color .25s}
-.scene-action:hover,.scene-action:focus-visible{background:var(--chalk);color:var(--black);outline:2px solid var(--chalk);outline-offset:3px}
-.side{padding:34px 26px 26px;border-left:1px solid var(--line);display:flex;flex-direction:column;min-height:calc(100svh - 66px)}
-.side-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:1px solid var(--line)}
-.side-label{font:10px var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--quiet)}
-.count{font:10px var(--mono);color:var(--quiet)}
-.portals{display:flex;flex-direction:column;margin-top:8px}
-.portal{display:grid;grid-template-columns:42px 1fr 24px;gap:10px;align-items:center;text-align:left;padding:20px 0;border:0;border-bottom:1px solid var(--line);background:none;cursor:pointer;position:relative;transition:padding .25s ease,color .25s ease}
-.portal:before{content:"";position:absolute;left:-26px;top:0;bottom:0;width:2px;background:var(--chalk);transform:scaleY(0);transition:transform .25s ease}
-.portal[aria-pressed="true"]{padding-left:8px;color:#fff}
-.portal[aria-pressed="true"]:before{transform:scaleY(1)}
-.portal:hover{color:#fff}.portal:focus-visible{outline:1px solid var(--chalk);outline-offset:3px}
-.portal-no{font:10px var(--mono);color:var(--quiet)}.portal-name{font:600 19px/1 var(--display);letter-spacing:.025em;text-transform:uppercase}.portal-sub{display:block;font:9px var(--mono);letter-spacing:.06em;color:var(--quiet);margin-top:7px;text-transform:uppercase}.portal-arrow{font:18px var(--mono);color:var(--quiet)}
-.side-note{margin-top:auto;padding-top:24px}.note-title{font:10px var(--mono);letter-spacing:.15em;color:var(--quiet);text-transform:uppercase}.note-copy{font-size:12px;line-height:1.75;color:#c4c3ba;margin:12px 0 0}.side-contact{margin-top:22px;display:flex;flex-direction:column;gap:8px;font:10px var(--mono);letter-spacing:.04em}.side-contact a{text-decoration:none;color:var(--chalk);width:max-content;border-bottom:1px solid var(--line);padding-bottom:3px}.side-contact a:hover{border-color:var(--chalk)}
-.bottom{border-top:1px solid var(--line);padding:18px 4vw 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}.bottom-label{font:9px var(--mono);letter-spacing:.13em;color:var(--quiet);text-transform:uppercase}.bottom-links{display:flex;gap:22px;flex-wrap:wrap}.bottom-links a{font:9px var(--mono);letter-spacing:.08em;color:var(--quiet);text-decoration:none}.bottom-links a:hover{color:var(--chalk)}
-.credit-drawer{padding:20px 4vw 28px;border-top:1px solid var(--line);font:10px/1.8 var(--mono);color:var(--quiet)}.credit-drawer summary{cursor:pointer;color:var(--chalk);letter-spacing:.1em;text-transform:uppercase}.credit-drawer a{color:var(--chalk)}
-.contact-overlay{position:fixed;inset:0;z-index:15;background:rgba(10,11,10,.94);display:none;align-items:center;justify-content:center;padding:24px}.contact-overlay.open{display:flex}.contact-panel{width:min(560px,100%);border:1px solid var(--line);padding:clamp(24px,5vw,52px);position:relative;background:#171815}.contact-panel h2{font:600 clamp(44px,8vw,82px)/.85 var(--display);margin:20px 0 30px;text-transform:uppercase}.close{position:absolute;right:18px;top:18px;border:1px solid var(--line);background:none;padding:8px 12px;cursor:pointer;font:10px var(--mono)}.contact-details{display:grid;gap:14px;font:12px var(--mono)}.contact-details a{width:max-content;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:4px}
-@media(max-width:900px){.shell{grid-template-columns:1fr}.visual{min-height:72svh}.side{min-height:0;border-left:0;border-top:1px solid var(--line);padding:24px 4vw}.portals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}.portal{grid-template-columns:28px 1fr 18px;padding:17px 0}.portal:before{left:0}.portal[aria-pressed="true"]{padding-left:8px}.side-note{margin-top:24px}.side-contact{flex-direction:row;gap:18px;flex-wrap:wrap}}
-@media(max-width:560px){.top{height:58px;padding:0 18px}.brand-name{font-size:9px}.edition{display:none}.top-right{gap:10px}.shell{min-height:0}.visual{min-height:68svh}.image-index{left:18px;top:20px}.image-credit{right:18px;top:20px;font-size:8px;max-width:48%}.hero-copy{left:18px;bottom:12vh;max-width:90%}h1{font-size:clamp(68px,18vw,112px)}.kicker{font-size:9px}.place-line{margin-top:20px;font-size:9px}.scene-action{right:18px;bottom:18px;padding:11px 12px;font-size:9px}.side{padding:22px 18px}.portals{column-gap:14px}.portal-name{font-size:17px}.portal-sub{font-size:8px}.bottom{padding:16px 18px;align-items:flex-start;flex-direction:column}.bottom-links{gap:15px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+:root{color-scheme:light;--paper:#e9e9e2;--paper2:#f2f1eb;--ink:#1b1d1a;--muted:#62665f;--line:#c5c6bd;--charcoal:#191b18;--charcoal2:#272a25;--accent:#8d503b;--display:"Barlow Condensed",Impact,sans-serif;--body:"Manrope",Arial,sans-serif;--mono:"DM Mono",monospace}
+*{box-sizing:border-box}html{background:var(--charcoal);scroll-behavior:smooth}body{margin:0;background:var(--charcoal);color:var(--ink);font-family:var(--body);min-height:100vh;overflow-x:hidden}button,a{font:inherit}button{color:inherit}a{color:inherit}
+.skip{position:absolute;left:12px;top:-60px;z-index:30;background:var(--paper);color:var(--ink);padding:12px}.skip:focus{top:12px}
+.top{height:66px;padding:0 3.5vw;display:flex;align-items:center;justify-content:space-between;background:var(--charcoal);color:var(--paper);border-bottom:1px solid rgba(233,233,226,.18);position:relative;z-index:10}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}.brand-mark{width:26px;height:26px;border:1px solid rgba(233,233,226,.65);display:grid;place-items:center;font:10px var(--mono);letter-spacing:-.05em}.brand-name{font:500 10px var(--mono);letter-spacing:.14em;text-transform:uppercase}.top-right{display:flex;align-items:center;gap:20px}.edition{font:9px var(--mono);color:#aaa99f;letter-spacing:.14em}.lang{border:1px solid rgba(233,233,226,.35);background:transparent;color:var(--paper);padding:8px 11px;font:10px var(--mono);letter-spacing:.08em;cursor:pointer}.lang:hover,.lang:focus-visible{border-color:var(--paper);outline:2px solid var(--paper);outline-offset:3px}
+.layout{display:grid;grid-template-columns:226px minmax(0,1fr);min-height:calc(100svh - 66px)}
+.room-nav{background:var(--charcoal);color:var(--paper);padding:31px 20px 24px;display:flex;flex-direction:column;border-right:1px solid rgba(233,233,226,.16);position:relative;z-index:4}
+.nav-heading{display:flex;justify-content:space-between;align-items:center;padding:0 6px 21px;border-bottom:1px solid rgba(233,233,226,.2);font:9px var(--mono);letter-spacing:.15em;text-transform:uppercase;color:#b9b8af}
+.nav-heading span:last-child{color:#777a72}
+.room-list{display:flex;flex-direction:column;margin-top:8px}
+.room-link{border:0;border-bottom:1px solid rgba(233,233,226,.15);background:transparent;color:#aaa99f;display:grid;grid-template-columns:27px 1fr 17px;gap:9px;align-items:center;text-align:left;padding:19px 6px;cursor:pointer;position:relative;transition:color .22s ease,padding .22s ease}
+.room-link:before{content:"";position:absolute;left:-20px;top:0;bottom:0;width:2px;background:#d9a18a;transform:scaleY(0);transition:transform .22s ease}
+.room-link:hover{color:var(--paper)}.room-link[aria-pressed="true"]{color:var(--paper);padding-left:12px}.room-link[aria-pressed="true"]:before{transform:scaleY(1)}
+.room-link:focus-visible{outline:1px solid var(--paper);outline-offset:2px}
+.room-no{font:9px var(--mono);color:#777a72}.room-label{font:600 19px/1 var(--display);letter-spacing:.025em;text-transform:uppercase}.room-sub{display:block;font:8px var(--mono);color:#898b83;letter-spacing:.08em;text-transform:uppercase;margin-top:6px}.room-arrow{font:15px var(--mono);color:#8e9189}
+.nav-foot{margin-top:auto;padding:21px 6px 0;border-top:1px solid rgba(233,233,226,.16);font:9px/1.7 var(--mono);letter-spacing:.07em;color:#898b83}
+.room-stage{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(300px,.92fr);min-height:calc(100svh - 66px);background:var(--paper);--stage-ink:var(--ink)}
+.room-copy{background:var(--paper);padding:clamp(34px,5vw,76px) clamp(28px,5vw,78px) 48px;display:flex;flex-direction:column;justify-content:center;min-width:0;position:relative;z-index:1;transition:opacity .28s ease,transform .28s ease}
+.room-meta{display:flex;align-items:center;gap:12px;margin:0 0 24px;font:9px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.room-meta:before{content:"";display:inline-block;width:28px;height:1px;background:var(--accent)}
+h1{font:700 clamp(58px,7vw,112px)/.79 var(--display);letter-spacing:-.025em;text-transform:uppercase;margin:0 0 28px;max-width:740px;text-wrap:balance;color:var(--ink)}
+h1 .soft{font-weight:400;color:#777a72}
+.name{font:600 clamp(17px,1.7vw,22px)/1.3 var(--body);margin:0 0 8px}
+.designation{font:500 12px/1.7 var(--body);color:#51564f;max-width:440px;margin:0 0 18px}
+.lead{font:500 clamp(15px,1.45vw,19px)/1.7 var(--body);max-width:610px;margin:18px 0;color:#333831}
+.body-copy{font:400 13px/1.85 var(--body);color:#4b5049;max-width:610px;margin:0 0 14px}
+.body-copy p{margin:0 0 14px}.body-copy p:last-child{margin-bottom:0}
+.fact-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;margin-top:24px;border-top:1px solid var(--line);max-width:600px}
+.fact{padding:14px 0 13px;border-bottom:1px solid var(--line)}
+.fact-label{display:block;font:8px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:#777a72;margin-bottom:6px}
+.fact-value{font:600 12px/1.6 var(--body);color:var(--ink)}
+.cost-statement{font:700 clamp(34px,5vw,64px)/.9 var(--display);letter-spacing:.005em;text-transform:uppercase;margin:5px 0 22px;color:var(--ink)}
+.contact-list{display:grid;gap:17px;margin:24px 0 22px}
+.contact-item{display:flex;flex-direction:column;gap:5px}
+.contact-label{font:9px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#777a72}
+.contact-value,.contact-value a{font:600 14px/1.5 var(--body);text-decoration:none;border-bottom:1px solid var(--line);width:max-content;max-width:100%;padding-bottom:3px}
+.contact-value a:hover{border-color:var(--accent);color:var(--accent)}
+.room-visual{position:relative;min-width:0;min-height:100%;overflow:hidden;background:#4b4d47}
+.room-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(.76);transition:opacity .36s ease,transform .8s cubic-bezier(.2,.7,.15,1);transform:scale(1.015)}
+.room-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.62),transparent 38%),linear-gradient(90deg,rgba(0,0,0,.10),transparent 28%);pointer-events:none}
+.photo-caption{position:absolute;z-index:2;left:25px;right:22px;bottom:23px;display:flex;justify-content:space-between;gap:14px;align-items:end;color:#f3f1e9;font:8px/1.6 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.photo-caption a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.55);white-space:nowrap}
+.photo-caption a:hover{border-color:#fff}
+.photo-number{position:absolute;z-index:2;top:25px;right:24px;color:rgba(255,255,255,.8);font:9px var(--mono);letter-spacing:.14em}
+.stage-door{position:absolute;z-index:8;inset:0;pointer-events:none}
+.stage-door:before,.stage-door:after{content:"";position:absolute;top:0;bottom:0;width:50%;background:#151713;transform:scaleX(0);transition:transform .32s cubic-bezier(.7,0,.2,1)}
+.stage-door:before{left:0;transform-origin:left}.stage-door:after{right:0;transform-origin:right}
+.room-stage.is-switching .stage-door:before,.room-stage.is-switching .stage-door:after{transform:scaleX(1)}
+.room-stage.is-revealing .room-copy{opacity:0;transform:translateY(12px)}
+.room-stage.is-revealing .room-visual img{transform:scale(1.04);opacity:.84}
+.bottom{background:var(--charcoal);color:var(--paper);border-top:1px solid rgba(233,233,226,.17);padding:16px 3.5vw 20px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.bottom-label{font:8px var(--mono);letter-spacing:.14em;color:#8e9189;text-transform:uppercase}
+.bottom-links{display:flex;gap:20px;flex-wrap:wrap}
+.bottom-links a{font:8px var(--mono);letter-spacing:.08em;color:#aaa99f;text-decoration:none;text-transform:uppercase}.bottom-links a:hover{color:var(--paper)}
+.credits{background:var(--charcoal);color:#aaa99f;padding:0 3.5vw 24px;font:9px/1.8 var(--mono)}
+.credits summary{cursor:pointer;color:#d0cfc6;letter-spacing:.12em;text-transform:uppercase;padding:12px 0}
+.credits a{color:#e5e3d9}
+@media(max-width:980px){.layout{grid-template-columns:190px minmax(0,1fr)}.room-nav{padding-left:16px;padding-right:16px}.room-link:before{left:-16px}.room-stage{grid-template-columns:minmax(0,1fr) minmax(240px,.82fr)}.room-copy{padding:34px 30px}.room-label{font-size:18px}h1{font-size:clamp(54px,7vw,86px)}}
+@media(max-width:760px){
+ .top{height:58px;padding:0 18px}.edition{display:none}.brand-name{font-size:9px}.top-right{gap:10px}
+ .layout{display:flex;flex-direction:column;min-height:calc(100svh - 58px)}
+ .room-nav{position:sticky;top:0;z-index:7;display:block;padding:0 10px;border-right:0;border-bottom:1px solid rgba(233,233,226,.17)}
+ .nav-heading{display:none}
+ .room-list{display:flex;flex-direction:row;gap:4px;margin:0;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding:8px 0}
+ .room-list::-webkit-scrollbar{display:none}
+ .room-link{flex:0 0 auto;display:flex;align-items:center;gap:7px;padding:10px 11px;border:1px solid rgba(233,233,226,.15);min-height:40px}
+ .room-link:before{display:none}.room-link[aria-pressed="true"]{padding:10px 11px;background:#343831;border-color:#74786f;color:#fff}
+ .room-no{font-size:8px}.room-label{font-size:16px}.room-sub,.room-arrow{display:none}
+ .nav-foot{display:none}
+ .room-stage{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+ .room-copy{order:0;padding:27px 21px 30px;min-height:52svh;justify-content:flex-start}
+ .room-meta{margin-bottom:17px;font-size:8px}
+ h1{font-size:clamp(55px,15vw,86px);line-height:.8;margin-bottom:22px}
+ .name{font-size:17px}.designation{font-size:11px;line-height:1.6}
+ .lead{font-size:15px;line-height:1.65;margin:15px 0 12px}
+ .body-copy{font-size:12px;line-height:1.8}
+ .fact-list{margin-top:16px;gap:0 14px}.fact{padding:11px 0}
+ .fact-label{font-size:7px}.fact-value{font-size:11px}
+ .cost-statement{font-size:50px}
+ .contact-list{gap:14px;margin:18px 0}.contact-value,.contact-value a{font-size:13px}
+ .room-visual{order:1;height:30svh;min-height:220px;max-height:360px;flex:0 0 auto}
+ .photo-caption{left:18px;right:18px;bottom:15px;font-size:7px}.photo-number{top:17px;right:18px;font-size:8px}
+ .bottom{padding:15px 18px;align-items:flex-start;flex-direction:column;gap:10px}.bottom-links{gap:15px}
+ .credits{padding:0 18px 22px;font-size:8px}
+}
+@media(max-width:380px){.room-link{padding:9px 8px}.room-link[aria-pressed="true"]{padding:9px 8px}.room-label{font-size:15px}.room-copy{padding-left:18px;padding-right:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.room-stage.is-switching .stage-door:before,.room-stage.is-switching .stage-door:after{transform:scaleX(0)}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main" data-de="Zum Inhalt springen" data-ru="К содержанию">Zum Inhalt springen</a>
+<a class="skip" href="#roomCopy" data-de="Zum Inhalt springen" data-ru="К содержанию">Zum Inhalt springen</a>
 <header class="top">
 <a class="brand" href="../../" aria-label="Räume für innere Bewegung — Designstudien"><span class="brand-mark">L2</span><span class="brand-name">Räume für innere Bewegung</span></a>
-<div class="top-right"><span class="edition">FIELD STUDY / 02</span><button class="lang" id="lang" type="button" aria-label="Sprache wechseln">DE / RU</button></div>
+<div class="top-right"><span class="edition">THE LOST THRESHOLD / 05 RÄUME</span><button class="lang" id="lang" type="button" aria-label="Sprache auf Russisch umstellen">DE / RU</button></div>
 </header>
-<main id="main" class="shell">
-<section class="visual" id="visual" aria-live="polite">
-<img class="scene-image" id="sceneImage" src="../../assets/l2/corridor-whitchurch.jpg" alt="Long abandoned corridor in Whitchurch Hospital, Cardiff, with repeated door openings and a vanishing point" width="1600" height="1200" fetchpriority="high">
-<div class="image-index" id="imageIndex">THRESHOLD 04 / 04</div>
-<div class="image-credit" id="imageCredit">WHITCHURCH · CARDIFF<br>PUBLIC DOMAIN</div>
-<div class="hero-copy"><p class="kicker" id="kicker">ABANDONED ARCHITECTURE / 04</p><h1 id="title">THE<br>PASSAGE</h1><div class="place-line" id="placeLine">WHITCHURCH HOSPITAL · WALES</div></div>
-<button class="scene-action" id="contactOpen" type="button" data-de="Kontakt öffnen ↗" data-ru="Открыть контакты ↗">Kontakt öffnen ↗</button>
-</section>
-<aside class="side" aria-label="Place selector">
-<div class="side-head"><span class="side-label" data-de="Räume auswählen" data-ru="Выбрать пространство">Räume auswählen</span><span class="count" id="count">04 / 04</span></div>
-<nav class="portals" id="portals" aria-label="Lost places">
-<button class="portal" type="button" data-place="brick" aria-pressed="false"><span class="portal-no">01</span><span><span class="portal-name">Brickworks</span><span class="portal-sub" data-de="Ziegelfabrik · Rumänien" data-ru="Кирпичный завод · Румыния">Ziegelfabrik · Rumänien</span></span><span class="portal-arrow">↗</span></button>
-<button class="portal" type="button" data-place="monument" aria-pressed="false"><span class="portal-no">02</span><span><span class="portal-name">Sanatorium</span><span class="portal-sub" data-de="Sjögunnarsbo · Schweden" data-ru="Санаторий · Швеция">Sjögunnarsbo · Schweden</span></span><span class="portal-arrow">↗</span></button>
-<button class="portal" type="button" data-place="concrete" aria-pressed="false"><span class="portal-no">03</span><span><span class="portal-name">Concrete</span><span class="portal-sub" data-de="Industriehalle · USA" data-ru="Промышленный зал · США">Industriehalle · USA</span></span><span class="portal-arrow">↗</span></button>
-<button class="portal" type="button" data-place="corridor" aria-pressed="true"><span class="portal-no">04</span><span><span class="portal-name">Passage</span><span class="portal-sub" data-de="Whitchurch Hospital · Wales" data-ru="Больница Whitchurch · Уэльс">Whitchurch Hospital · Wales</span></span><span class="portal-arrow">↗</span></button>
+<div class="layout">
+<aside class="room-nav" aria-label="Raumnavigation">
+<div class="nav-heading"><span data-de="Die Räume" data-ru="Комнаты">Die Räume</span><span id="roomCount">01 — 05</span></div>
+<nav class="room-list" id="roomList">
+<button class="room-link" data-room="praxis" type="button" aria-pressed="true"><span class="room-no">01</span><span class="room-label" data-de="Praxis" data-ru="Практика">Praxis</span><span class="room-arrow">↗</span></button>
+<button class="room-link" data-room="therapie" type="button" aria-pressed="false"><span class="room-no">02</span><span class="room-label" data-de="Therapie" data-ru="Терапия">Therapie</span><span class="room-arrow">↗</span></button>
+<button class="room-link" data-room="gruppen" type="button" aria-pressed="false"><span class="room-no">03</span><span class="room-label" data-de="Gruppen" data-ru="Группы">Gruppen</span><span class="room-arrow">↗</span></button>
+<button class="room-link" data-room="kosten" type="button" aria-pressed="false"><span class="room-no">04</span><span class="room-label" data-de="Kosten" data-ru="Оплата">Kosten</span><span class="room-arrow">↗</span></button>
+<button class="room-link" data-room="kontakt" type="button" aria-pressed="false"><span class="room-no">05</span><span class="room-label" data-de="Kontakt" data-ru="Контакты">Kontakt</span><span class="room-arrow">↗</span></button>
 </nav>
-<div class="side-note"><div class="note-title" data-de="Räume für innere Bewegung" data-ru="Räume für innere Bewegung">Räume für innere Bewegung</div><p class="note-copy" data-de="Dipl.-Psych. Ekaterina Drunk<br>Psychologische Psychotherapeutin" data-ru="Дипломированный психолог Екатерина Друнк<br>Психологический психотерапевт">Dipl.-Psych. Ekaterina Drunk<br>Psychologische Psychotherapeutin</p><div class="side-contact"><a href="mailto:praxis-drunk@proton.me">praxis-drunk@proton.me</a><a href="tel:+4915736236259">+49 157 362 362 59</a></div></div>
+<div class="nav-foot">EIN ORT FÜR<br>INNERE BEWEGUNG<br><br>MAINZ · DE / RU</div>
 </aside>
+<main class="room-stage" id="roomStage">
+<div class="stage-door" aria-hidden="true"></div>
+<section class="room-copy" id="roomCopy" aria-live="polite" aria-atomic="true"></section>
+<figure class="room-visual">
+<img id="roomImage" src="../../assets/l2/sanatorium-sjogunnarsbo.jpg" alt="Monumentaler Treppenraum des verlassenen Sanatoriums Imereti in Tskaltubo" width="1404" height="2104" fetchpriority="high">
+<div class="photo-number" id="photoNumber">ARCHITECTURE / 01</div>
+<figcaption class="photo-caption"><span id="photoPlace">TSKALTUBO · GEORGIA</span><a id="photoSource" href="https://commons.wikimedia.org/wiki/File:Georgia,_Imereti,_Tskaltubo_-_Санаторий_Имерети_(Цхалтубо)_WMID7140613.jpg" target="_blank" rel="noreferrer">PHOTO SOURCE ↗</a></figcaption>
+</figure>
 </main>
-<footer class="bottom"><span class="bottom-label">L2 / THE LOST THRESHOLD</span><nav class="bottom-links"><a href="../l1/" data-de="L1 · Field Archive" data-ru="L1 · Фотоархив">L1 · Field Archive</a><a href="../../" data-de="Alle Konzepte" data-ru="Все концепции">Alle Konzepte</a><a href="#credits" data-de="Bildnachweise" data-ru="Источники фото">Bildnachweise</a></nav></footer>
-<details class="credit-drawer" id="credits"><summary>Bildnachweise / Photo credits</summary>
-<p><strong>01 — Brickworks:</strong> Dominik Landwehr, “Brick-factory-tirgu-mures-1997.jpg”, 2021, CC BY-SA 4.0. Historical photograph from 1997; the site was later redeveloped. <a href="https://commons.wikimedia.org/wiki/File:Brick-factory-tirgu-mures-1997.jpg" target="_blank" rel="noreferrer">Source</a>.</p>
-<p><strong>02 — Sanatorium:</strong> Puzzlingpossum14, “Sjögunnarsbo sanatorium 5.jpg”, 2018, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Sj%C3%B6gunnarsbo_sanatorium_5.jpg" target="_blank" rel="noreferrer">Source</a>.</p>
-<p><strong>03 — Concrete:</strong> Joshua Cooke, “Abandoned industrial hall interior, St. Louis, Missouri.jpg”, 2023, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Abandoned_industrial_hall_interior,_St._Louis,_Missouri.jpg" target="_blank" rel="noreferrer">Source</a>.</p>
-<p><strong>04 — Passage:</strong> Vaughan~commonswiki, “Whitchurch Hospital Corridor Abandoned West5 Ward.jpg”, 2005, released into the public domain. <a href="https://commons.wikimedia.org/wiki/File:Whitchurch_Hospital_Corridor_Abandoned_West5_Ward.jpg" target="_blank" rel="noreferrer">Source</a>.</p>
-<p>CC BY-SA images are shared under their respective licenses. The design prototype does not imply that any building is open to visitors.</p>
-</details>
-<div class="contact-overlay" id="contactOverlay" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
-<div class="contact-panel"><button class="close" id="contactClose" type="button" data-de="Schließen ✕" data-ru="Закрыть ✕">Schließen ✕</button><p class="kicker">RÄUME FÜR INNERE BEWEGUNG</p><h2 id="contactTitle" data-de="Kontakt" data-ru="Контакты">Kontakt</h2><div class="contact-details"><span>Dipl.-Psych. Ekaterina Drunk</span><span>Psychologische Psychotherapeutin</span><a href="mailto:praxis-drunk@proton.me">praxis-drunk@proton.me</a><a href="tel:+4915736236259">+49 157 362 362 59</a><span>Mainz · Deutschland</span></div></div>
 </div>
+<footer class="bottom"><span class="bottom-label">L2 / THE LOST THRESHOLD</span><nav class="bottom-links"><a href="../l1/" data-de="L1 · Field Archive" data-ru="L1 · Фотоархив">L1 · Field Archive</a><a href="../../" data-de="Alle Konzepte" data-ru="Все концепции">Alle Konzepte</a><a href="#credits" data-de="Bildnachweise" data-ru="Источники фото">Bildnachweise</a></nav></footer>
+<details class="credits" id="credits"><summary>Bildnachweise / Photo credits</summary>
+<p><strong>Praxis — Sanatorium Imereti:</strong> Yarkolp, “Georgia, Imereti, Tskaltubo - Санаторий Имерети (Цхалтубо) WMID7140613.jpg”, 30 August 2017, CC BY-SA 3.0. <a href="https://commons.wikimedia.org/wiki/File:Georgia,_Imereti,_Tskaltubo_-_Санаторий_Имерети_(Цхалтубо)_WMID7140613.jpg">Original and license</a>.</p>
+<p><strong>Therapie — Whitchurch Hospital:</strong> Vaughan~commonswiki, “Whitchurch Hospital Corridor Abandoned West5 Ward.jpg”, 2005, Public Domain. <a href="https://commons.wikimedia.org/wiki/File:Whitchurch_Hospital_Corridor_Abandoned_West5_Ward.jpg">Original and source</a>.</p>
+<p><strong>Gruppen — Fabianowo Brickworks:</strong> SagbataMaesho, “Wnętrze Starej Cegielni Fabianowo, Poznań.jpg”, 30 August 2025, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Wnętrze_Starej_Cegielni_Fabianowo,_Poznań.jpg">Original and license</a>.</p>
+<p><strong>Kosten — St. Louis industrial hall:</strong> Joshua Cooke, “Abandoned industrial hall interior, St. Louis, Missouri.jpg”, 2 April 2023, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Abandoned_industrial_hall_interior,_St._Louis,_Missouri.jpg">Original and license</a>.</p>
+<p><strong>Kontakt — Sanatorium Meshakhte:</strong> Yarkolp, “Georgia, Imereti - Meshakhte Sanatorium Building (Tskaltubo) WMID7140709.jpg”, 30 August 2017, CC BY-SA 3.0. <a href="https://commons.wikimedia.org/wiki/File:Georgia,_Imereti_-_Meshakhte_Sanatorium_Building_(Tskaltubo)_WMID7140709.jpg">Original and license</a>.</p>
+<p>Creative Commons images are used under their stated terms. Photographs are architectural references; no claim is made that any location is open to visitors.</p>
+</details>
 <script>
-const places={
-brick:{image:"../../assets/l2/brickworks-tirgu-mures.jpg",alt:"Abandoned brick factory in Târgu Mureș, Romania, photographed in 1997",title:"THE<br>BRICKWORKS",line:"TÂRGU MUREȘ · ROMANIA",credit:"DOMINIK LANDWEHR · 1997",kicker:"MASONRY / 01",de:"Ziegelfabrik · Rumänien",ru:"Кирпичный завод · Румыния"},
-monument:{image:"../../assets/l2/sanatorium-sjogunnarsbo.jpg",alt:"Interior of the abandoned Sjögunnarsbo sanatorium in Sweden",title:"THE<br>SANATORIUM",line:"SJÖGUNNARSBO · SWEDEN",credit:"PUZZLINGPOSSUM14 · 2018",kicker:"INSTITUTION / 02",de:"Sjögunnarsbo · Schweden",ru:"Санаторий · Швеция"},
-concrete:{image:"../../assets/l2/concrete-stlouis.jpg",alt:"Abandoned industrial hall in St. Louis with concrete beams and daylight",title:"THE<br>CONCRETE",line:"ST. LOUIS · MISSOURI",credit:"JOSHUA COOKE · 2023",kicker:"INDUSTRY / 03",de:"Industriehalle · USA",ru:"Промышленный зал · США"},
-corridor:{image:"../../assets/l2/corridor-whitchurch.jpg",alt:"Long abandoned corridor in Whitchurch Hospital, Cardiff, with repeated door openings and a vanishing point",title:"THE<br>PASSAGE",line:"WHITCHURCH HOSPITAL · WALES",credit:"VAUGHAN · 2005",kicker:"THRESHOLD / 04",de:"Whitchurch Hospital · Wales",ru:"Больница Whitchurch · Уэльс"}
-};
-let lang="de",active="corridor";
-const visual=document.getElementById("visual"),img=document.getElementById("sceneImage");
-function selectPlace(key,writeUrl=true){
- if(!places[key]||key===active)return;
- const p=places[key];visual.classList.add("changing");
- window.setTimeout(()=>{img.src=p.image;img.alt=p.alt;document.getElementById("title").innerHTML=p.title;document.getElementById("placeLine").textContent=p.line;document.getElementById("imageCredit").innerHTML=p.credit;document.getElementById("kicker").textContent=p.kicker;document.getElementById("imageIndex").textContent="THRESHOLD 0"+(Object.keys(places).indexOf(key)+1)+" / 04";document.getElementById("count").textContent="0"+(Object.keys(places).indexOf(key)+1)+" / 04";active=key;document.documentElement.dataset.place=key;document.querySelectorAll(".portal").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.place===key)));visual.classList.remove("changing");if(writeUrl){const u=new URL(location.href);u.searchParams.set("place",key);history.replaceState({}, "",u)}},220);
+const rooms={
+praxis:{
+ number:"01",title:"Ekaterina<br><span class='soft'>Drunk</span>",titleRu:"Екатерина<br><span class='soft'>Друнк</span>",
+ kicker:{de:"DIE PRAXIS · MAINZ",ru:"ПРАКТИКА · МАЙНЦ"},
+ image:"../../assets/l2/sanatorium-sjogunnarsbo.jpg",alt:{de:"Monumentaler Treppenraum des verlassenen Sanatoriums Imereti in Tskaltubo",ru:"Монументальный лестничный зал заброшенного санатория Имерети в Цхалтубо"},
+ place:"SANATORIUM IMERETI · GEORGIA",source:"https://commons.wikimedia.org/wiki/File:Georgia,_Imereti,_Tskaltubo_-_Санаторий_Имерети_(Цхалтубо)_WMID7140613.jpg",width:1404,height:2104,
+ content:{
+ de:`<p class="name">Dipl.-Psych. Ekaterina Drunk</p><p class="designation">Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie</p><p class="body-copy">Psychotherapeutische Praxis in Mainz</p><p class="lead">Räume für innere Bewegung.</p><p class="body-copy">Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.</p>`,
+ ru:`<p class="name">Дипломированный психолог Екатерина Друнк</p><p class="designation">Психологический психотерапевт, специалист по глубинно-психологически обоснованной психотерапии</p><p class="body-copy">Психотерапевтическая практика в Майнце</p><p class="lead">Пространства для внутреннего движения.</p><p class="body-copy">Особое место в моей практике занимает психодинамическая групповая терапия.</p>`
+ }
+},
+therapie:{
+ number:"02",title:"Tiefenpsychologische<br><span class='soft'>Therapie</span>",titleRu:"Глубинная<br><span class='soft'>терапия</span>",
+ kicker:{de:"DER THERAPEUTISCHE ANSATZ",ru:"ТЕРАПЕВТИЧЕСКИЙ ПОДХОД"},
+ image:"../../assets/l2/corridor-whitchurch.jpg",alt:{de:"Langer Korridor im verlassenen Whitchurch Hospital mit wiederholten Türöffnungen",ru:"Длинный коридор заброшенной больницы Whitchurch с повторяющимися дверными проёмами"},
+ place:"WHITCHURCH HOSPITAL · WALES",source:"https://commons.wikimedia.org/wiki/File:Whitchurch_Hospital_Corridor_Abandoned_West5_Ward.jpg",width:1600,height:1200,
+ content:{
+ de:`<p class="lead">Ich biete tiefenpsychologisch fundierte Gespräche an.</p><div class="body-copy"><p>Im Mittelpunkt steht dabei zunächst Ihr Anliegen und das, was Sie beschäftigt. Ich höre Ihnen aufmerksam zu und richte meine Aufmerksamkeit sowohl auf das ausdrücklich Gesagte als auch auf mögliche Bedeutungen, Zusammenhänge und innere Konflikte, die sich darin zeigen können.</p><p>Durch meine Rückmeldungen und Interventionen möchte ich Ihnen ermöglichen, diese Aspekte bewusster wahrzunehmen und besser zu verstehen.</p></div><p class="body-copy">Die vollständige Beschreibung des therapeutischen Ansatzes kann im persönlichen Gespräch vertieft werden.</p>`,
+ ru:`<p class="lead">Я предлагаю психотерапевтические беседы, основанные на глубинно-психологическом подходе.</p><div class="body-copy"><p>В центре внимания находится ваш запрос и то, что вас занимает. Я внимательно слушаю и обращаю внимание как на сказанное напрямую, так и на возможные значения, взаимосвязи и внутренние конфликты, которые могут в этом проявляться.</p><p>С помощью своих откликов и интервенций я стремлюсь помочь вам осознаннее замечать и лучше понимать эти аспекты.</p></div><p class="body-copy">Подробности терапевтического подхода можно обсудить лично.</p>`
+ }
+},
+gruppen:{
+ number:"03",title:"Psychodynamische<br><span class='soft'>Gruppen</span>",titleRu:"Психодинамическая<br><span class='soft'>группа</span>",
+ kicker:{de:"GRUPPENTHERAPIE",ru:"ГРУППОВАЯ ТЕРАПИЯ"},
+ image:"../../assets/l2/brickworks-tirgu-mures.jpg",alt:{de:"Innenraum der verlassenen Fabianowo-Ziegelei in Poznań mit Ziegelmauerwerk",ru:"Интерьер заброшенного кирпичного завода Fabianowo в Познани"},
+ place:"FABIANOWO BRICKWORKS · POZNAŃ",source:"https://commons.wikimedia.org/wiki/File:Wnętrze_Starej_Cegielni_Fabianowo,_Poznań.jpg",width:3960,height:2970,
+ content:{
+ de:`<div class="body-copy"><p>Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.</p><p>In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar.</p><p>Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken.</p><p>So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden.</p></div><div class="fact-list"><div class="fact"><span class="fact-label">SPRACHEN</span><span class="fact-value">Getrennte Gruppen auf Deutsch und Russisch</span></div><div class="fact"><span class="fact-label">ALTER</span><span class="fact-value">Erwachsene ab 18 Jahren</span></div><div class="fact"><span class="fact-label">GRÖSSE</span><span class="fact-value">3–9 Teilnehmende</span></div><div class="fact"><span class="fact-label">BEGINN</span><span class="fact-value">Nach ausreichender Gruppenbildung</span></div></div><p class="body-copy" style="margin-top:17px">Vor der Teilnahme ist ein persönliches Vorgespräch vorgesehen.</p>`,
+ ru:`<div class="body-copy"><p>Особое место в моей практике занимает психодинамическая групповая терапия.</p><p>В группе встречаются люди с разными историями жизни и опытом. В совместном переживании и общении становятся заметнее личные темы, внутренние конфликты и повторяющиеся модели отношений.</p><p>Отношения внутри группы открывают возможность по-новому воспринимать себя и других, а также обнаруживать ранее не до конца понятные взаимосвязи собственного внутреннего опыта.</p><p>Так возникает пространство, в котором становятся возможны личное развитие, новый опыт и внутренние изменения.</p></div><div class="fact-list"><div class="fact"><span class="fact-label">ЯЗЫКИ</span><span class="fact-value">Отдельные группы на немецком и русском</span></div><div class="fact"><span class="fact-label">ВОЗРАСТ</span><span class="fact-value">Для взрослых от 18 лет</span></div><div class="fact"><span class="fact-label">РАЗМЕР ГРУППЫ</span><span class="fact-value">3–9 участников</span></div><div class="fact"><span class="fact-label">СТАРТ</span><span class="fact-value">После набора достаточного числа участников</span></div></div><p class="body-copy" style="margin-top:17px">Перед участием предусмотрена личная предварительная встреча.</p>`
+ }
+},
+kosten:{
+ number:"04",title:"Kosten &<br><span class='soft'>Kassen</span>",titleRu:"Оплата и<br><span class='soft'>страхование</span>",
+ kicker:{de:"RAHMEN DER KOSTEN",ru:"УСЛОВИЯ ОПЛАТЫ"},
+ image:"../../assets/l2/concrete-stlouis.jpg",alt:{de:"Verlassene Industriehalle in St. Louis mit Betonträgern und Tageslicht",ru:"Заброшенный промышленный зал в Сент-Луисе с бетонными балками и дневным светом"},
+ place:"INDUSTRIAL HALL · ST. LOUIS",source:"https://commons.wikimedia.org/wiki/File:Abandoned_industrial_hall_interior,_St._Louis,_Missouri.jpg",width:3072,height:4080,
+ content:{
+ de:`<p class="cost-statement">Alle Kassen<br><span class="soft">und privat</span></p><p class="body-copy">Die Kosten- und Versicherungsangabe wird in der von der Psychologin bestätigten Form wiedergegeben.</p>`,
+ ru:`<p class="cost-statement">Все кассы<br><span class="soft">и частная оплата</span></p><p class="body-copy">Информация об оплате и страховании приведена в формулировке, подтверждённой психологом.</p>`
+ }
+},
+kontakt:{
+ number:"05",title:"Kontakt &<br><span class='soft'>Ankommen</span>",titleRu:"Контакт и<br><span class='soft'>встреча</span>",
+ kicker:{de:"DER WEG IN DIE PRAXIS",ru:"КАК СВЯЗАТЬСЯ"},
+ image:"../../assets/l2/sanatorium-meshakhte.jpg",alt:{de:"Monumentaler Saal des verlassenen Meshakhte-Sanatoriums in Tskaltubo",ru:"Монументальный зал заброшенного санатория Meshakhte в Цхалтубо"},
+ place:"SANATORIUM MESHAKHTE · GEORGIA",source:"https://commons.wikimedia.org/wiki/File:Georgia,_Imereti_-_Meshakhte_Sanatorium_Building_(Tskaltubo)_WMID7140709.jpg",width:2090,height:1411,
+ content:{
+ de:`<div class="contact-list"><div class="contact-item"><span class="contact-label">E-MAIL</span><span class="contact-value"><a href="mailto:praxis-drunk@proton.me">praxis-drunk@proton.me</a></span></div><div class="contact-item"><span class="contact-label">TELEFON</span><span class="contact-value"><a href="tel:+4915736236259">0157 362 362 59</a></span></div><div class="contact-item"><span class="contact-label">TELEFONISCHE ERREICHBARKEIT</span><span class="contact-value">Montags · 12:00–13:40 Uhr</span></div></div><p class="body-copy"><strong>Wartezimmer und Türöffnung</strong><br>„Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend.“</p><p class="body-copy">Mainz · Deutschland</p>`,
+ ru:`<div class="contact-list"><div class="contact-item"><span class="contact-label">ЭЛЕКТРОННАЯ ПОЧТА</span><span class="contact-value"><a href="mailto:praxis-drunk@proton.me">praxis-drunk@proton.me</a></span></div><div class="contact-item"><span class="contact-label">ТЕЛЕФОН</span><span class="contact-value"><a href="tel:+4915736236259">0157 362 362 59</a></span></div><div class="contact-item"><span class="contact-label">ВРЕМЯ ТЕЛЕФОННЫХ ОБРАЩЕНИЙ</span><span class="contact-value">По понедельникам · 12:00–13:40</span></div></div><p class="body-copy"><strong>Ожидание и вход в практику</strong><br>Зала ожидания нет. Пожалуйста, позвоните в дверь к согласованному времени. Я сразу открою вам.</p><p class="body-copy">Майнц · Германия</p>`
+ }
 }
-document.querySelectorAll(".portal").forEach(b=>b.addEventListener("click",()=>selectPlace(b.dataset.place)));
-document.getElementById("lang").addEventListener("click",()=>{lang=lang==="de"?"ru":"de";document.documentElement.lang=lang;document.querySelectorAll("[data-de][data-ru]").forEach(el=>{el.innerHTML=el.dataset[lang]});document.getElementById("lang").textContent=lang==="de"?"DE / RU":"RU / DE";});
-const overlay=document.getElementById("contactOverlay");
-document.getElementById("contactOpen").addEventListener("click",()=>{overlay.classList.add("open");document.getElementById("contactClose").focus()});
-document.getElementById("contactClose").addEventListener("click",()=>{overlay.classList.remove("open");document.getElementById("contactOpen").focus()});
-overlay.addEventListener("click",e=>{if(e.target===overlay){overlay.classList.remove("open");document.getElementById("contactOpen").focus()}});
-document.addEventListener("keydown",e=>{if(e.key==="Escape"&&overlay.classList.contains("open")){overlay.classList.remove("open");document.getElementById("contactOpen").focus()}});
-const params=new URLSearchParams(location.search);const requested=params.get("place");if(requested&&places[requested]&&requested!=="corridor"){active="corridor";selectPlace(requested,false)}
+};
+let lang="de",activeRoom="praxis",transitionToken=0;
+const stage=document.getElementById("roomStage"),copy=document.getElementById("roomCopy"),img=document.getElementById("roomImage");
+const roomButtons=[...document.querySelectorAll(".room-link")];
+function renderRoom(key){
+ const room=rooms[key];activeRoom=key;
+ document.documentElement.dataset.room=key;
+ copy.innerHTML=`<p class="room-meta">${room.kicker[lang]} <span>· ${room.number} / 05</span></p><h1>${lang==="de"?room.title:room.titleRu}</h1>${room.content[lang]}`;
+ img.src=room.image;img.alt=room.alt[lang];img.width=room.width;img.height=room.height;
+ document.getElementById("photoNumber").textContent="ARCHITECTURE / "+room.number;
+ document.getElementById("photoPlace").textContent=room.place;
+ document.getElementById("photoSource").href=room.source;
+ roomButtons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.room===key)));
+ document.getElementById("roomCount").textContent=room.number+" — 05";
+ if(lang==="de")document.title="L2 — The Lost Threshold · "+room.kicker.de;
+ else document.title="L2 — The Lost Threshold · "+room.kicker.ru;
+}
+function setLanguage(next){
+ lang=next;document.documentElement.lang=lang;
+ document.querySelectorAll("[data-de][data-ru]").forEach(el=>{el.textContent=el.dataset[lang]});
+ const langButton=document.getElementById("lang");
+ langButton.textContent=lang==="de"?"DE / RU":"RU / DE";
+ langButton.setAttribute("aria-label",lang==="de"?"Sprache auf Russisch umstellen":"Переключить язык на немецкий");
+ renderRoom(activeRoom);
+}
+function selectRoom(key,updateUrl=true){
+ if(!rooms[key]||key===activeRoom)return;
+ const token=++transitionToken;
+ stage.classList.remove("is-revealing");
+ stage.classList.add("is-switching");
+ const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ window.setTimeout(()=>{
+  if(token!==transitionToken)return;
+  renderRoom(key);
+  if(updateUrl){const u=new URL(location.href);u.searchParams.set("room",key);history.pushState({room:key},"",u)}
+  stage.classList.remove("is-switching");stage.classList.add("is-revealing");
+  window.setTimeout(()=>{if(token===transitionToken)stage.classList.remove("is-revealing")},reduced?0:380);
+ },reduced?0:320);
+}
+roomButtons.forEach(button=>button.addEventListener("click",()=>selectRoom(button.dataset.room)));
+document.getElementById("lang").addEventListener("click",()=>setLanguage(lang==="de"?"ru":"de"));
+window.addEventListener("popstate",()=>{const key=new URLSearchParams(location.search).get("room");if(rooms[key]){transitionToken++;stage.classList.remove("is-switching","is-revealing");renderRoom(key)}});
+const initialRoom=new URLSearchParams(location.search).get("room");
+if(initialRoom&&rooms[initialRoom])renderRoom(initialRoom);else renderRoom("praxis");
 </script>
 </body></html>
