@@ -177,6 +177,15 @@ footer{display:flex;justify-content:space-between;gap:18px;padding:18px 0 30px;f
  .hero-media,.hero-media img{min-height:clamp(320px,92vw,430px)}
 }
 
+
+/* Shared navigation across all twelve design concepts */
+.concept-directory{width:min(1200px,calc(100% - 40px));margin:0 auto 24px;display:flex;align-items:center;gap:5px;overflow-x:auto;overscroll-behavior-x:contain;white-space:nowrap;padding:7px 0 9px;border-bottom:1px solid var(--line);scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.concept-directory a{flex:0 0 auto;min-width:31px;padding:6px 8px;border:1px solid var(--line);color:var(--muted);background:transparent;text-align:center;text-decoration:none;font:inherit;font-size:10px;letter-spacing:.08em;transition:background-color .18s,color .18s,border-color .18s}
+.concept-directory a[aria-current=page],.concept-directory a:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.concept-directory a[data-pending=true]{border-style:dashed;opacity:.62}
+.concept-directory a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:600px){.concept-directory{width:calc(100% - 28px);gap:4px;margin-bottom:16px;padding:5px 0 7px}.concept-directory a{min-width:29px;padding:5px 7px;font-size:9px}}
+
 </style>
 </head>
 <body class="notranslate" translate="no">
@@ -200,6 +209,9 @@ footer{display:flex;justify-content:space-between;gap:18px;padding:18px 0 30px;f
 <button class="lang" id="language" type="button" aria-label="Sprache wechseln">DE / RU</button>
 </div>
 </header>
+<nav class="concept-directory" aria-label="Alle 12 Designkonzepte / Все 12 концепций">
+<a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/">M3</a><a href="../m4/">M4</a><a href="../b1/">B1</a><a href="../b2/" aria-current="page">B2</a><a href="../b3/">B3</a><a href="../b4/">B4</a><a href="../l1/">L1</a><a href="../../#concept-l2" data-pending="true" aria-label="L2 · In Arbeit / В разработке">L2</a><a href="../../#concept-l3" data-pending="true" aria-label="L3 · In Arbeit / В разработке">L3</a><a href="../../#concept-l4" data-pending="true" aria-label="L4 · In Arbeit / В разработке">L4</a>
+</nav>
 <main class="shell" id="main">
 <section class="hero" aria-labelledby="title">
 <div class="hero-copy">
@@ -234,7 +246,6 @@ footer{display:flex;justify-content:space-between;gap:18px;padding:18px 0 30px;f
 <div class="therapy-kicker"><span>01</span><span data-de="Gruppenpsychotherapie" data-ru="Групповая психотерапия">Gruppenpsychotherapie</span></div>
 <div class="therapy-heading"><h2 id="therapyTitle" data-de="Psychodynamische Gruppentherapie" data-ru="Психодинамическая групповая терапия">Psychodynamische Gruppentherapie</h2></div>
 <div class="therapy-quote">
-<p data-de="Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können." data-ru="Группа — это больше, чем место для общения. Это пространство отношений, в котором во взаимодействии с другими могут проявляться внутренние конфликты и привычные модели отношений, чтобы их можно было по-новому осмыслить.">Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können.</p>
 </div>
 <div class="therapy-copy">
 <p data-de="Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie." data-ru="Одно из основных направлений моей практики — психодинамическая групповая терапия.">Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.</p>

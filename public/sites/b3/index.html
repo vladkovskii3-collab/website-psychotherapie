@@ -69,6 +69,15 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:22px 0 30px;f
 @media(max-width:900px){.shell{width:min(100% - 40px,720px)}.topbar{align-items:flex-start;padding:20px 0;flex-direction:column}.controls{width:100%;justify-content:space-between;gap:10px;flex-wrap:wrap}.hero{grid-template-columns:minmax(0,1fr);padding:44px 0 50px;min-height:0;gap:28px}.hero-copy{order:0}.stage-column{order:1}.shape-controls{gap:6px}.shape-controls-label{width:100%;margin-bottom:3px}.hero-copy{gap:45px;padding:10px 0}.spatial-stage{min-height:480px}.intro-band{grid-template-columns:1fr;gap:18px;padding:78px 0}.therapy-head{grid-template-columns:1fr;gap:10px}.contact-inner{width:min(100% - 40px,720px);grid-template-columns:1fr;gap:12px}.geometry-strip{grid-template-columns:1fr}.geometry-card,.geometry-card:nth-child(2),.geometry-card:nth-child(3){clip-path:none;min-height:230px}.geometry-card .shape{width:90px;height:90px}.geometry-card:nth-child(2) .shape{width:88px;height:76px;right:-12px;bottom:-16px}}
 @media(max-width:600px){body{font-size:15px}.shell{width:calc(100% - 32px)}.wordmark{font-size:13px}.variant-switch{gap:2px}.variant-switch a{padding:6px 6px;font-size:9px}.palette{gap:5px}.swatch{width:16px;height:16px}.lang{padding:8px 9px}.hero{padding-top:28px;gap:18px}.eyebrow{font-size:9px}h1{font-size:clamp(38px,9vw,58px);margin:26px 0 18px;letter-spacing:-.075em;max-width:100%}.hero-intro{font-size:14px;max-width:330px}.hero-meta{font-size:8px}.spatial-stage{min-height:350px;clip-path:polygon(10% 0,100% 0,100% 90%,83% 100%,0 100%,0 14%)}.stage-number{top:14px;right:14px;font-size:9px}.stage-caption{font-size:8px}.shape-controls button{padding:7px 8px;font-size:9px}.floating-triangle{right:12%;top:15%;border-left-width:24px;border-right-width:24px;border-bottom-width:42px}.diagonal-band{height:70px;margin-top:-22px}.intro-band{padding:64px 0 74px}.intro-band h2,.therapy h2,.contact h2{font-size:clamp(38px,10vw,52px)}.intro-band p{font-size:15px}.geometry-card{padding:26px;min-height:210px}.therapy{padding:72px 0 80px}.therapy-head{margin-bottom:34px}.therapy-head p{font-size:15px}.metrics{margin:34px 0 28px}.metric{padding:18px 8px 18px 0}.metric+.metric{padding-left:12px}.metric strong{font-size:38px}.metric span{font-size:10px;line-height:1.35}.language-pair{grid-template-columns:1fr;gap:12px}.language-card{min-height:180px;padding:26px 24px}.language-card h3{font-size:22px;margin-top:20px}.frame-note{margin-left:0;padding-left:16px;font-size:13px}.contact{padding:85px 0 70px;clip-path:polygon(0 5%,100% 0,100% 100%,0 100%)}.contact-inner{width:calc(100% - 32px)}.contact-links{flex-direction:column;gap:12px}.contact-links a{font-size:21px}footer{width:calc(100% - 32px);margin:auto;flex-direction:column;gap:8px;font-size:9px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Shared navigation across all twelve design concepts */
+.concept-directory{width:min(1200px,calc(100% - 40px));margin:0 auto 24px;display:flex;align-items:center;gap:5px;overflow-x:auto;overscroll-behavior-x:contain;white-space:nowrap;padding:7px 0 9px;border-bottom:1px solid var(--line);scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.concept-directory a{flex:0 0 auto;min-width:31px;padding:6px 8px;border:1px solid var(--line);color:var(--muted);background:transparent;text-align:center;text-decoration:none;font:inherit;font-size:10px;letter-spacing:.08em;transition:background-color .18s,color .18s,border-color .18s}
+.concept-directory a[aria-current=page],.concept-directory a:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.concept-directory a[data-pending=true]{border-style:dashed;opacity:.62}
+.concept-directory a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:600px){.concept-directory{width:calc(100% - 28px);gap:4px;margin-bottom:16px;padding:5px 0 7px}.concept-directory a{min-width:29px;padding:5px 7px;font-size:9px}}
+
 </style>
 </head>
 <body>
@@ -91,6 +100,9 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:22px 0 30px;f
 <button class="lang" id="language" type="button" aria-label="Sprache wechseln">DE / RU</button>
 </div>
 </header>
+<nav class="concept-directory" aria-label="Alle 12 Designkonzepte / Все 12 концепций">
+<a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/">M3</a><a href="../m4/">M4</a><a href="../b1/">B1</a><a href="../b2/">B2</a><a href="../b3/" aria-current="page">B3</a><a href="../b4/">B4</a><a href="../l1/">L1</a><a href="../../#concept-l2" data-pending="true" aria-label="L2 · In Arbeit / В разработке">L2</a><a href="../../#concept-l3" data-pending="true" aria-label="L3 · In Arbeit / В разработке">L3</a><a href="../../#concept-l4" data-pending="true" aria-label="L4 · In Arbeit / В разработке">L4</a>
+</nav>
 <main>
 <section class="hero shell" aria-labelledby="title">
 <div class="hero-copy">
