@@ -364,3 +364,8 @@ GitHub Pages run #66 (`51936226977`) succeeded. Downloaded Pages artifact `17907
 ## M4 palette alignment — 2026-12-26
 
 Replaced the M4-specific Atelier/Terracotta/Rose/Botanical/Silver/Noir/Forest themes with the shared eight-theme palette used by M1–M3: Opaline (default), Sage, Night Teal, Wine, Blue, Clay, Concrete and Steel. Matched the shared paper/surface/ink/muted/line/accent tokens and swatch design; retained M4-specific 3D material variables harmonized to each palette. Updated theme metadata and fallback. Source commit: `af9ad10cc683178593529efdccc37530d0191760`. M1–M3 were not modified.
+
+
+## M4 shared palette deployment — 2026-12-26
+
+GitHub Pages run #67 (`51936872965`) succeeded. Downloaded artifact `17908340091` and inspected its nested `sites/m4/index.html`: deployed palette IDs match M1's eight options in exact order (opaline, sage, night-teal, wine, blue, clay, concrete, steel), with all theme definitions present. Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/. Deployment/artifact confirmed; user visual review pending.
