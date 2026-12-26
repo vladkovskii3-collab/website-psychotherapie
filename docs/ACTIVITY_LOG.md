@@ -449,3 +449,29 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Checks passed: source readback confirms factory default, six gallery image slots, special four subtle Drapetsona placements, and safe fallback for shorter series. Deployment workflow's asset download, configure Pages, upload artifact and deploy all succeeded.
 - Not checked: real browser rendering on Android/desktop, exact visual comparison against user-supplied references, console/network errors and user acceptance. Deploy success is not visual QA.
 - Next: user opens L1 after a hard refresh; first tab should be Drapetsona. Inspect hero, two transitions, group section and unchanged six-image gallery.
+
+
+## PSY-2026-12-26-L1-DRAPETSONA-003 — Добавлены два выбранных кадра к существующей серии из шести
+
+- Date/time: 2026-12-26T20:14:47+01:00 (Europe/Berlin).
+- Status: completed; deployment not yet triggered.
+- Action: сохранены два дополнительных кадра Drapetsona (выборы пользователя №38 и №46) как локальные оптимизированные WebP-ресурсы; существующие шесть фотографий в серии не заменялись.
+- Scope: branch `design/12-sites-gallery`; `public/assets/drapetsona/07-photo38-silo.webp.b64`, `public/assets/drapetsona/08-photo46-interior.webp.b64`, `public/sites/l1/index.html`.
+- Gallery result: factory series now contains eight photos total. Added two gallery figures and responsive layout slots; updated asset map and captions/credits. Corrected duplicate `const C` declaration encountered in the source so the script has a single declaration.
+- Asset commits: photo 38 final content commit `d6c382b248e673cac5c40f291628d784c1b765cc`; photo 46 final content commit `b49375360b790b5c704232c9b0f02ab909218a21`. Source commit: `1c661d3c33e37983fd0034d522349f78185f5588`.
+- Validation: GitHub readback confirms both local asset text files exist (9,232 and 9,100 Base64 characters); source readback confirms eight Drapetsona entries, two extra mosaic figures, both asset mappings, and exactly one `const C` declaration.
+- Failed attempt retained: initial Base64 payloads were truncated by the tool transport; both assets were re-encoded smaller and rewritten. Photo 46 was then corrected again after a repeated-payload mistake; final readback confirms distinct content SHAs for the two assets.
+- Not checked: decoded image bytes from the repository, original Commons file-page verification, browser rendering, network loading, mobile/desktop layout, accessibility, deployment and user acceptance.
+- Next: trigger the existing Pages workflow from `main` (which checks out `design/12-sites-gallery`), verify the run/artifact/public URL, then ask owner to inspect L1.
+
+## PSY-2026-12-26-L1-DRAPETSONA-004 — План публикации восьми фотографий
+
+- Date/time: 2026-12-26T20:14:47+01:00 (Europe/Berlin).
+- Status: started.
+- Action: prepare a controlled Pages redeployment so the published L1 gallery includes the complete eight-photo Drapetsona series.
+- Purpose: fulfill the owner's explicit request to upload all six previously selected photos plus the two additional selected photos to the website.
+- Scope: deployment trigger on `main` only; source remains `design/12-sites-gallery`, artifact path `./public`; no design branch merge and no deployment workflow-source change planned.
+- Evidence: source commit `1c661d3c33e37983fd0034d522349f78185f5588`; final asset commits `d6c382b248e673cac5c40f291628d784c1b765cc` and `b49375360b790b5c704232c9b0f02ab909218a21`; workflow inspected and confirmed to check out `design/12-sites-gallery`.
+- Checks: static source readback only; no browser or deployed-site verification yet.
+- Not checked: Actions run, artifact contents, live image loading, mobile/desktop rendering and owner acceptance.
+- Next: append a deployment-trigger comment to the existing Pages workflow on `main`, then verify the resulting run.
