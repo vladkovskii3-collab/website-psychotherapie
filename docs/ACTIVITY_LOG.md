@@ -698,3 +698,13 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Artifact `17917536241` downloaded and inspected. Published `sites/b4/index.html` contains all eight theme-specific material token sets, palette-driven 3D facets/shards and the motion pause integration.
 - Updated B4 URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b4/.
 - Deployment and artifact contents verified. Actual browser rendering, GPU/scroll profiling and subjective device performance remain unverified; user needs to check whether the sculpture changes color with each palette and whether scrolling is smoother.
+
+
+## PSY-2026-12-26-B4-004 — Restore floating details
+
+- User confirmed the B4 palette/material update and noted the page now scrolls without the previous lag, but the small floating details across the page were part of the concept and should return.
+- Restored all 9 page-wide debris elements and all 6 stage fragments on desktop and mobile in `public/sites/b4/index.html`.
+- Kept performance-oriented changes: no drop-shadow filters on moving details/facets, slower motion timings, paint/layout containment, and reduced-motion support. Palette-linked 3D material colors remain intact.
+- Commit: `46e0981438d0255081361192cb0b7d1142d682c1`.
+- Static source checks: 9 debris and 6 stage fragments are present; hide rules removed; filter removal and palette tokens preserved. Device performance after restoring details is not yet verified.
+- Next: deploy and have user confirm the detail density/performance, then proceed to L1 as the next concept.
