@@ -351,3 +351,9 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Not verified: live GitHub Pages deployment, browser behavior on Android/Chrome, visual fit of the longer Russian title, and complete text-by-text QA of every localized label. The available GitHub actions integration does not expose a workflow-dispatch action in this session; no deployment is claimed.
 - M1–M4/B1 visual layouts and other controls were not intentionally changed. No B2–B4/L pages existed in this current set and were not touched.
 - Next: trigger the repository's existing Pages publishing workflow, then test native RU mode on each live page and correct any untranslated labels or mobile overflow.
+
+
+### PSY-2026-12-26-030 addendum — localized footer names
+
+- Follow-up source readback found the practice name still hardcoded in the footer of M3, M4 and B1. Added DE/RU data attributes so these footer instances also switch to «Пространство для внутренних измерений» in Russian mode.
+- Additional commits: M3 `ab00954bacc293c59a5c38fd793cc1678c4f0e5a`; M4 `b7e80d088b7290ddeff3e936e737660d2634299f`; B1 `aae5801067b3b45cc8fc19b278a04b21cef82ed1`.
