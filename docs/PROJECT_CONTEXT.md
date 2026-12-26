@@ -344,3 +344,8 @@ Added an import map mapping the bare module specifier `three` to the same pinned
 ## M4 geometry selector deployment — 2026-12-25
 
 Pages run #64 (`51827526408`) completed successfully; deploy job succeeded and the Pages artifact exists. Latest source readback confirms import map plus five shape controls (sphere, rounded cube, tetrahedron, diamond/octahedron, torus). Published at https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/. Automated source/deployment checks only: external browser inspection was unavailable, so real WebGL/addon behavior and desktop/mobile visual QA remain pending. M4 remains under review and is not accepted.
+
+
+## M4 interaction repair — 2026-12-26
+
+User-reported mobile issue: tapping geometry choices sometimes left the central 3D object as a sphere; lower divider had a moving orbit motif but no variants. Source diagnosis found geometry click handlers were attached only after asynchronous Three.js CDN imports. Taps before module initialization were dropped. Fixed by registering handlers immediately, storing the selected geometry, and replaying the latest choice after mesh creation. Added five manual lower-divider variants (orbits, waves, rings, geometry, particle) with DE/RU labels, accessible pressed states, responsive controls and reduced-motion support. Source commit: d933db90b0d1b4fb5838e988a0740fadd3a2fa6c. Source-level checks passed; real browser/WebGL and mobile/desktop visual QA still pending. M1–M3 and the separate app were not changed. M4 remains under review, not accepted.
