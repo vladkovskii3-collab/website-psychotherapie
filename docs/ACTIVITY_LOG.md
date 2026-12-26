@@ -397,3 +397,13 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Trigger commit on `main`: `b5a6aad2824519fa02414b2e633dac5348694de8`. Workflow source remains `design/12-sites-gallery`; artifact path remains `./public`.
 - Not checked: browser rendering, actual image loading, Android device layout, desktop regression, runtime console, accessibility. Prior deployment was visibly broken; this correction still requires owner verification after publication.
 - Next: verify Pages run and ask owner to recheck L1 at phone width, especially below 420px.
+
+
+## PSY-2026-12-26-L1-012 — Повторное исправление опубликовано
+
+- Date/time: 2026-12-26T18:46:00+01:00 (Europe/Berlin; approximate minute).
+- Status: deployment completed successfully.
+- Pages run #106 / ID `51984452920` concluded `success`; checkout, Pages configuration, artifact upload and deploy all succeeded.
+- Trigger commit: `b5a6aad2824519fa02414b2e633dac5348694de8`; source branch `design/12-sites-gallery`, L1 source commit `593f3448787008010e15380c871b38aab051a01c`.
+- Public URL remains https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
+- Browser/device QA has not been performed. Deployment success does not prove that the visual layout is correct. Owner recheck is required before closing L1 mobile work.
