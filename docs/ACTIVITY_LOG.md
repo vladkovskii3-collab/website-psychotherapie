@@ -214,3 +214,15 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Deployment trigger: main workflow comment-only commit `cd8bdd31fec8546a7d4112dc9c619bb8ee9f1a0f`; Pages run #92 / `51972653659` was queued at readback.
 - Not checked: deployment completion, live browser rendering, mobile/desktop layout, image loading or accessibility QA.
 - Next: verify Pages run #92 and then inspect the deployed B2 page; no other design page changed in this correction.
+
+
+## PSY-2026-12-26-034 — Verify B2 hero identity deployment
+
+- Date/time: 2026-12-26T17:07:00+01:00 (Europe/Berlin; approximate minute).
+- Status: deployment completed successfully; browser QA pending.
+- Action: Verified the GitHub Pages deployment triggered by the B2 hero correction.
+- Evidence: main trigger commit `cd8bdd31fec8546a7d4112dc9c619bb8ee9f1a0f`; Pages run #92 / ID `51972653659`, conclusion `success`; deploy job and Checkout, Configure Pages, Upload gallery and Deploy steps all completed successfully.
+- Deployed source: workflow checks out `design/12-sites-gallery` and uploads `./public`.
+- Source readback: B2 hero displays “Räume für innere Bewegung” with Dipl.-Psych. Ekaterina Drunk and her confirmed professional designation. The four original German group-therapy paragraphs remain in the page.
+- Not checked: real mobile/desktop browser rendering, live visual appearance, touch behavior, runtime console, image loading or accessibility audit. Deployment success is not user acceptance.
+- Next: owner checks B2 on the phone and confirms the first screen; report any visual adjustment needed.
