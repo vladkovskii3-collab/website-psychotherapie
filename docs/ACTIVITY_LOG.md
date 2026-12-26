@@ -545,3 +545,14 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Source commit: 1541eb8eb9252c2c968c4b609d6ff53d64ad49a5.
 - Статическая проверка исходника: 8 theme buttons; 8 diagonal gradients; square swatches; existing theme keys and switching script preserved. Другие концепты не изменялись.
 - Следующий шаг: опубликовать B2, проверить артефакт Pages и заморозить B2 после подтверждения пользователя. Затем перейти к B3.
+
+
+#### B2 palette alignment — deployment confirmed and concept frozen
+
+- GitHub Pages run #82 / `51954342623` completed SUCCESS. Deploy job and Deploy step both succeeded.
+- Trigger commit in main: `7c963808abc960d9dc8e3b2ec38a7419f771fb48`; source branch remains `design/12-sites-gallery`, no design-branch merge into main.
+- Artifact `17914786284` downloaded and inspected. Published `sites/b2/index.html` contains 8 palette controls, 8 diagonal split gradients, square swatches and shared spacing/selected-state styling. Existing B2 theme names, colors, default Limestone selection, theme switching and persistence remain intact.
+- B2 URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/.
+- User approved B2's design and requested only the palette presentation to match earlier sites. B2 is now frozen; no further changes without explicit request. Next concept: B3.
+- Deployment and artifact contents verified. No live browser screenshot, touch test or device-level rendering test was performed by the agent. User has already checked the live B2 layout; this final palette update was verified through the published artifact.
+- Source commit: `1541eb8eb9252c2c968c4b609d6ff53d64ad49a5`; Activity Log commit preceding this confirmation: `dd7c773b74669b908922a9184949789293e2aef0`; Project Context commit preceding this confirmation: `4b662b700dc48a517bdfadb69cd93ec47df29c93`.
