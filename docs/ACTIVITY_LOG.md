@@ -465,3 +465,17 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Artifact `17913021355` downloaded and inspected. `artifact.tar` contains B2 and M1–M4/B1. Confirmed revised B2 Limestone default, three photo sets, photo controls, both paired image targets, native DE/RU, no-translate, and new story/framework lower layout. Confirmed `href="../b2/"` in M1, M2, M3, M4 and B1.
 - Published B2: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/ · Catalog: https://vladkovskii3-collab.github.io/website-psychotherapie/.
 - Artifact/deployment confirmed. Real browser rendering, Android touch behavior, live CDN image availability and screen-reader testing remain unverified. B2 is still pending user review.
+
+## PSY-2026-12-26-036 — B2 visual redesign after mobile review
+
+- Date: 2026-12-26 (Europe/Berlin).
+- User reviewed B2 on Android and requested a more distinctive lower-page grid than B1, a coordinated main + secondary architectural photo composition, selectable photos, a lighter warmer stone palette with stronger daylight/shadows, and verified navigation from other concepts.
+- Reframed B2 as **Light & Shadow Brutalism**. The first large image is now a warm, sunlit architectural passage; a second fixed wide image shows illuminated concrete balconies; a three-image selector switches the main hero photograph and caption without opening a separate viewer.
+- Replaced the previous repeated two-column text layout with a new composition: asymmetric hero, large photographic pair with dark text panel, image-selector strip, split editorial content, oversized single group-size statement with language-group cards, and separate contact block.
+- Default palette changed from cold concrete grey to warm limestone (#e9e3d8). Eight B2 palettes retained with warm-white, sand, sage, terracotta, night, blue-stone and charcoal alternatives. Primary foreground/background contrast measured 6.16:1 minimum across all eight palettes.
+- B2 imagery uses three separate Unsplash images, each with a distinct photo ID and photographer/source credit; none reuse B1 image URLs. Sources are marked free to use under Unsplash License: Anastashia Nadya Angkasa, Kto.to. Radek, Sylwia Bartyzel.
+- Navigation verification: catalog links to B2; M1, M2, M3, M4 and B1 each already contain a direct B2 navigation link; B2 links back to M1–M4 and B1. These existing links were verified and not duplicated or needlessly edited.
+- B2 source commit: 022f96214a42b3802d750f74b52db85dbff59308; gallery refinement commit: 8dc9e6f49fc1d6bf1706f5177b1f306f4b9e98b8.
+- Static checks: eight palette controls; three distinct photo IDs; native DE/RU switch; translated title/captions/alt text; no-translate metadata; B2 links across all six pages and catalog; responsive breakpoints; focus-visible; reduced motion; phone/email links. No B1 image IDs reused. Palette contrast checks passed.
+- Not performed: actual browser/Android test after this revision, CDN image load test on device, touch test, screen-reader test, and new GitHub Pages deployment. Current live B2 still shows the previous deployed version until the next deployment completes.
+- Next: deploy this revision, inspect the Pages artifact, then ask the user to re-check B2 on Android. M1–M4 and B1 source files were not changed.
