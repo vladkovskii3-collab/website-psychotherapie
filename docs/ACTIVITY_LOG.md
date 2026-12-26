@@ -383,3 +383,17 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
 - Browser/device QA remains unperformed. Deployment success does not prove the mobile rendering fix; owner confirmation is pending.
 - Next: owner rechecks the secondary photo block on Android. If correct, close L1 cosmetic work and move to Lost Places photo selection.
+
+
+## PSY-2026-12-26-L1-012 — Исправление повторного мобильного слома story-side
+
+- Date/time: 2026-12-26T18:44:00+01:00 (Europe/Berlin; approximate minute).
+- Status: code committed; deployment trigger committed, run pending.
+- Owner report after L1-011 deployment: portrait photo appeared with a blank area above it, overlapped the following mosaic, and the location note was pushed alongside it.
+- Root cause confirmed in CSS: the new mobile rule made the `.story-small` figure a grid container and centered its image as an auto-sized grid item; separately, the later `@media(max-width:420px)` rule reintroduced a two-column `.story-side` layout with a 170px first row, overriding the intended one-column layout. This second breakpoint had been missed in L1-011.
+- Corrected only `public/sites/l1/index.html` on `design/12-sites-gallery`: removed grid layout from the figure; positioned its image absolutely to fill the dedicated image area with `object-fit:contain`; removed the conflicting 420px two-column override. Kept the single-column story-side and mosaic rules unchanged.
+- Static checks passed: 850px mobile one-column rule present; figure no longer a grid container; image absolute-fill + contain; 420px override absent; mosaic rules unchanged.
+- Source commit: `593f3448787008010e15380c871b38aab051a01c`; blob SHA `d543b43001455cf241efbff3735b29acd0a94dec`.
+- Trigger commit on `main`: `b5a6aad2824519fa02414b2e633dac5348694de8`. Workflow source remains `design/12-sites-gallery`; artifact path remains `./public`.
+- Not checked: browser rendering, actual image loading, Android device layout, desktop regression, runtime console, accessibility. Prior deployment was visibly broken; this correction still requires owner verification after publication.
+- Next: verify Pages run and ask owner to recheck L1 at phone width, especially below 420px.
