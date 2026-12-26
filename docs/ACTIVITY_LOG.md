@@ -419,3 +419,18 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Checks so far: inspected actual L1 source, branch head and current Pages workflow; read project operating protocol, context, recent activity/decision logs and applicable Notion Skills. Direct external download from this execution container failed due unavailable DNS; investigating a controlled GitHub Actions import step so the runner can fetch and commit original bytes.
 - Not checked: original image bytes, local file integrity, browser image rendering, deployment and mobile/desktop QA.
 - Next: implement a constrained download/commit step in the existing Pages workflow, update L1 to use local assets, verify the workflow downloads and deployment, then mirror the outcome in Notion.
+
+
+## PSY-2026-12-26-L1-KROWIARKI-001 — Восемь оригиналов сохранены и опубликованы — completed
+
+- Date/time: 2026-12-26T19:06:11+01:00 (Europe/Berlin).
+- Status: completed; Pages deployment succeeded; browser/user acceptance pending.
+- Action: сопоставлены восемь кадров пользователя с оригинальными файлами Wikimedia Commons. В сайт не загружались пользовательские скриншоты.
+- Photo set/order: 1) Krowiarki (woj slaskie)-palace.jpg — Ctt at Polish Wikipedia, CC BY-SA 3.0 (главный кадр); 2) Krowiarki, brama do parku.jpg — LuzynaS, CC BY-SA 4.0; 3) Wnętrze pałacu Krowiarki.jpg — Kika868686, CC BY-SA 3.0 PL; 4) Pałac w krowiarkach - schody.jpg — ToAr, CC BY-SA 3.0; 5) Pałac w krowiarkach - schody 1.jpg — ToAr, CC BY-SA 3.0; 6) Pałac w krowiarkach - sala brunatna.jpg — ToAr, CC BY-SA 3.0; 7) Pałac w krowiarkach - ruiny ujeżdżalni.jpg — ToAr, CC BY-SA 3.0; 8) Pałac w krowiarkach - drzwi fornotwe.jpg — ToAr, CC BY-SA 3.0. Photo captions include author/license; each credit links to its Commons file page.
+- Scope: public/sites/l1/index.html; .github/workflows/pages.yml; public/assets/krowiarki/; branches design/12-sites-gallery and main.
+- Source commit: 42fa1d9bc9386bf45f1de810df20193f429079ae. Automated asset commit: 424da11a6ab53dfde4d1424da66d6cced2645cc5 (eight original JPEGs in public/assets/krowiarki/). Workflow commit: 4db66cfa74a4062c513cb0887904762571ef7bf3.
+- Asset validation: GitHub Actions downloaded each Commons original, required a non-empty file and verified MIME type image/jpeg. Repository readback confirmed all eight files: 01-main.jpg (292,535 B), 02-park-entrance.jpg (6,939,477 B), 03-interior-corridor.jpg (8,673,383 B), 04-staircase.jpg (33,401 B), 05-tower-stairs.jpg (42,022 B), 06-sala-brunatna.jpg (178,293 B), 07-riding-hall-ruins.jpg (313,726 B), 08-front-door.jpg (198,327 B). The Pages artifact log explicitly lists all eight files under assets/krowiarki/.
+- Deployment: GitHub Pages run #108 / ID 51987006151 completed completed / success; all steps including original-file import, JPEG validation, repository push, artifact upload and deploy succeeded. Artifact ID 17927695150; public URL https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
+- Checks passed: source readback confirms eight-image series, first photo mapped to hero, all other seven mapped into story/mosaic/lower photo slots, local asset paths and Commons credits. GitHub branch readback confirms all eight original JPEGs are committed. Pages artifact includes all eight local files.
+- Not checked: real browser rendering, image visual identity against all eight user screenshots, Android/desktop layout, browser console, accessibility and user acceptance. Successful deploy is not visual QA.
+- Next: owner checks Krowiarki on phone and desktop, especially the main hero, the gate and interior corridor, the three supporting detail images and the two lower atmospheric images. Fix only concrete mismatches.
