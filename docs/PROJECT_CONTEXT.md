@@ -577,3 +577,11 @@ Not yet checked: live browser rendering, real Android touch/photo switching, CDN
 - Artifact ID: 17913737576. Downloaded and inspected nested artifact.tar. Confirmed the actual hero heading, absence of old slogan, exact psychologist-authored German copy, distinct second photo and new B2 editorial grid.
 - Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/
 - Artifact verified; actual Android/browser rendering and touch/photo switching remain untested.
+
+### B2 hero responsive correction — 2026-12-26
+
+- User reviewed the live B2 on Android and reported two issues: on desktop the hero image covers/overlaps the heading; on mobile the heading “Psychodynamische Gruppentherapie” is too long/oversized.
+- Changed only `public/sites/b2/index.html` (source commit a706493d26b626947fe78c794553140d72034cfd).
+- Desktop grid now uses zero-minimum fractional columns and a narrower responsive title size to prevent the long word from overflowing into the image column. At tablet/mobile widths (<=900px), hero becomes a single-column stack, with the heading above the image. At <=600px, title scales down to 34–54px rather than the previous 52–82px; hero image height is responsive.
+- Trigger commit on main: 7c0bf9619fb3ee741347e7dbbd329677d56d7713. Pages run #81 / 51953158536 created and queued at time of log. Deployment not yet confirmed.
+- No other concept files modified. Next: verify run #81 and inspect artifact, then ask user to recheck B2 on phone and desktop.
