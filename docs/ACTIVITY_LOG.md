@@ -143,3 +143,21 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Checks before change: confirmed current Pages workflow deploys `public/` from `design/12-sites-gallery` after a `main` push; confirmed B2 already contains the full original four-paragraph text but currently leads with the optional short accent instead of the original opening sentence; confirmed existing site navs are inconsistent and omit several concepts; confirmed catalogue has no L1 page/link.
 - Not checked: implementation, HTML validation, live image availability, Pages deployment, browser rendering, mobile/desktop QA.
 - Next: implement all scoped files in one commit on the existing branch, then source-level validation and controlled Pages deployment.
+
+
+## PSY-2026-12-26-031 — L1 draft, B2 copy and shared navigation implemented
+
+- Date/time: 2026-12-26T17:01:31+01:00 (Europe/Berlin).
+- Status: implementation completed; deployment verification pending.
+- Action: Added the first L1 Lost Places page, activated its catalogue entry, corrected B2's primary therapy introduction, and added a shared twelve-concept navigation row to every existing concept page.
+- Branch: `design/12-sites-gallery`.
+- Commit: `4e3a98fe3f284e4733b4d44cebe64cda08c6d587` (L1, catalogue, eight existing pages); follow-up correction commit: `d8ce7a4b58e3c133bb49e22e02c59b8c09795177` (L1 source-copy markup).
+- Files: `public/sites/l1/index.html`; `public/index.html`; `public/sites/{m1,m2,m3,m4,b1,b2,b3,b4}/index.html`.
+- L1: four independent location options, one hero image per location (Krowiarki Palace / vacant factory in Duluth / Swanbourne Hospital / St Mary's, Shalalth); DE/RU switch; shared eight-theme palette; original psychologist group text; credits consolidated under Bildnachweise.
+- Image sources/licenses: Kika868686 — CC BY-SA 3.0 PL; McCIrishman — CC BY 4.0; Nate Robert — CC BY 2.0; Darren Kirby — CC BY-SA 2.0. No author captions appear under the hero image.
+- B2: replaced the optional short accent in the primary text position with the psychologist's original opening sentence; retained the complete four-paragraph original copy once, without paraphrase.
+- Navigation: each existing site now has all 12 concept links. M1–M4, B1–B4 and L1 open directly; unfinished L2–L4 lead to their anchored catalogue placeholders rather than nonexistent pages.
+- Deployment trigger: comment-only workflow commit on `main`, `3b1274b17cf77dac8885547fca735f57d09e4f3e`. A workflow run was not yet visible at the first readback.
+- Checks: GitHub readback of all 10 changed HTML files; confirmed one shared nav with 12 links and one current-page marker on each existing site; confirmed L1 has four location controls and four original group-text paragraphs; confirmed the four credit records and catalogue anchors; confirmed B2 no longer uses the short accent and retains all four original paragraphs; corrected a malformed paragraph closing fragment in L1 and re-read it.
+- Not checked: browser rendering, image redirect/load success, mobile/desktop layout, runtime console, actual Pages run completion, accessibility audit. Deployment success is not claimed.
+- Next: verify Pages workflow and public L1/B2/site navigation on mobile and desktop; collect owner visual feedback.
