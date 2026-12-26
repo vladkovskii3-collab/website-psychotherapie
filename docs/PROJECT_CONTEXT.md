@@ -684,3 +684,17 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Artifact `17916201725` downloaded and inspected. Published `sites/b3/index.html` contains all newly added Russian section/card labels, the Russian form-selector label, five geometry variants, and the card stacking/reduced-triangle CSS.
 - Updated preview: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b3/.
 - Deployment artifact is verified. Real browser/device visual testing is still pending; ask user to confirm the visible fixes on the live page.
+
+
+## PSY-2026-12-26-B4-001 — B4 Digital Brutalism first draft
+
+- Date: 2026-12-26 (Europe/Berlin).
+- User confirmed B3 is complete and asked to proceed to B4.
+- Direction: **Digital Brutalism / Kinetic Architecture** (Level 4). Distinguish from B1's exposed concrete structure, B2's photography-led material/light treatment and B3's static perspective geometry. B4 uses a constructed CSS 3D assembly of offset concrete/metal planes, a suspended crossbar and orbiting wire rings; slow motion and three user-selectable structural states (open, compressed, suspended) make motion/interaction the signature rather than another static hero object.
+- Source created: `public/sites/b4/index.html` on `design/12-sites-gallery`.
+- Gallery entry enabled in `public/index.html`.
+- Preserved eight shared palette choices and their order, native DE/RU switch, localized practice name, existing confirmed therapy copy/facts, contact details, responsive layout, visible focus, and reduced-motion fallback. No new services, dates, qualifications, promises or testimonials.
+- B4 uses CSS 3D and lightweight CSS motion; no external hero photo and no third-party image asset.
+- Source commits: B4 `047133de3ec078bf5c486fa09c580adc636b4087`; gallery link `015f86adb22919889ff194cc658f253006bd4675`; final RU label correction `c2c72ec8d40e86f121577112d7a2104165d41698`.
+- Static checks: eight palette controls, three structural states, CSS 3D transforms, slow motion keyframes, prefers-reduced-motion fallback, DE/RU labels, and gallery link present. No browser rendering, device interaction, keyboard or screen-reader QA performed yet.
+- Status: first draft, awaiting user visual review. Next: deploy and inspect the published artifact, then ask for mobile/desktop review before treating B4 as accepted.
