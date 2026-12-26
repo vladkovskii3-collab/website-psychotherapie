@@ -89,3 +89,17 @@ Every work session ends with:
 - browser/device QA status;
 - Notion synchronization status;
 - unresolved issues and the next concrete action.
+
+
+## 8. Asset recovery and image continuity gate
+
+For any task involving user-selected photographs, screenshots, archives or image references:
+
+1. Recover the exact prior selection from the current conversation, Notion project history and GitHub activity log before asking the owner to repeat anything. Preserve the original numbering and selection order.
+2. Build an explicit asset manifest before editing: selection number, intended role/order, exact source file/page, author, license/permission, original dimensions, destination path and current status. Never substitute a visually similar image for an exact selected image without approval.
+3. Treat screenshots as identification evidence, not production assets, unless the owner explicitly authorizes reuse. Prefer verified original files; preserve original bytes when appropriate and optimize only as a documented derivative.
+4. Verify each asset independently before wiring it into the page: file signature/decodability, dimensions, nonzero size, exact mapping, license/credit and destination path. A filename or successful upload is not proof that the image is valid.
+5. After wiring, check every image reference and the complete gallery order. Inspect the built Pages artifact and confirm it contains the exact expected assets. Then run browser/network and mobile/desktop visual QA where available.
+6. Do not claim “fixed” based only on commit, upload or deployment success. Separate source validation, artifact validation, browser rendering and owner acceptance.
+7. Do not ask the owner to re-send numbers, images or constraints already recoverable from project sources. If a source cannot be accessed, identify the exact missing source and ask one narrow question only.
+8. Keep the owner informed only when a decision or input is needed; do not send speculative progress claims. When asked to stay silent until completion, work silently and report only verified results.
