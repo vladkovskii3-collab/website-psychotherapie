@@ -665,3 +665,14 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Artifact `17916180401` (`github-pages`) created successfully.
 - Updated preview: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b3/.
 - Deployment status is confirmed. Browser rendering and actual Android/desktop interaction are not independently verified; user visual review remains necessary.
+
+
+### B3 — final RU labels and decorative triangle layering — 2026-12-26
+
+- User reviewed the new geometry selector and identified two remaining issues: several German UI labels remained visible in Russian mode, and the decorative triangle on the middle geometry card covered paragraph text.
+- Updated only `public/sites/b3/index.html` on `design/12-sites-gallery`.
+- Added DE/RU strings for remaining section indices, geometry-card indices, stage label, form selector label, and SVG accessible title/description. Existing text translations remain unchanged.
+- Moved decorative shapes behind card copy using explicit stacking order; reduced the center triangle and shifted it down/right with lower opacity. Text is now above decorative geometry at desktop and mobile widths.
+- Source commit: `545f86e822341e73875debb048ac5054d25e0b48`.
+- Static scan found remaining unpaired text only for navigation codes, neutral metadata, contact details, and numeric metrics (not untranslated German prose). No browser-based test performed yet.
+- Next: deploy, inspect artifact, then user visual QA before B4.
