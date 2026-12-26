@@ -1,31 +1,39 @@
 <!doctype html>
-<html lang="de" class="notranslate" translate="no" data-place="palace">
+<html lang="de" class="notranslate" translate="no" data-place="factory" data-theme="sage">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="google" content="notranslate">
-<meta name="theme-color" content="#171816">
+<meta name="theme-color" content="#f2f3ef">
 <meta name="description" content="Dipl.-Psych. Ekaterina Drunk · Psychologische Psychotherapeutin in Mainz.">
 <title>L1 — Räume für innere Bewegung · Lost Places</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#171816;--paper:#e9e5dc;--paper2:#d8d2c6;--acid:#d4ff58;--rust:#bd593a;--muted:#a9a69d;--line:rgba(233,229,220,.24);--sans:"DM Sans",Arial,sans-serif;--serif:"Playfair Display",Georgia,serif;--mono:"DM Mono",monospace}
+:root{--paper:#f2f3ef;--surface:#fbfcf8;--paper2:var(--surface);--ink:#29352d;--muted:#59685c;--line:#cbd4ca;--accent:#b7c8b0;--acid:var(--accent);--rust:var(--accent);--deep:#e5e9df;--deep-ink:#29352d;--sans:"DM Sans",Arial,sans-serif;--serif:"Cormorant Garamond",Georgia,serif;--mono:"DM Mono",monospace;color-scheme:light}
+html[data-theme="opaline"]{--paper:#f6edef;--surface:#fffaf9;--ink:#352d30;--muted:#6d6260;--line:#cdbdc1;--accent:#a77d89;--deep:#352d30;--deep-ink:#fffaf9;color-scheme:light}
+html[data-theme="sage"]{--paper:#f2f3ef;--surface:#fbfcf8;--ink:#29352d;--muted:#59685c;--line:#cbd4ca;--accent:#b7c8b0;--deep:#e5e9df;--deep-ink:#29352d;color-scheme:light}
+html[data-theme="night-teal"]{--paper:#183b3a;--surface:#204644;--ink:#f0eee6;--muted:#d0d7cf;--line:#496b67;--accent:#c5d5c8;--deep:#102c2b;--deep-ink:#f0eee6;color-scheme:dark}
+html[data-theme="wine"]{--paper:#4c3038;--surface:#5a3a43;--ink:#f4eadf;--muted:#e0cfc2;--line:#785c60;--accent:#d8b99c;--deep:#342027;--deep-ink:#f4eadf;color-scheme:dark}
+html[data-theme="blue"]{--paper:#ece4be;--surface:#f7f2dc;--ink:#263d4c;--muted:#536875;--line:#d4cba9;--accent:#35607b;--deep:#263d4c;--deep-ink:#f7f2dc;color-scheme:light}
+html[data-theme="clay"]{--paper:#dce9e3;--surface:#eef4ef;--ink:#3b302b;--muted:#655b52;--line:#c4d2cb;--accent:#a35f49;--deep:#3b302b;--deep-ink:#eef4ef;color-scheme:light}
+html[data-theme="concrete"]{--paper:#8b9291;--surface:#9ba09f;--ink:#202526;--muted:#252b2c;--line:#aeb3b1;--accent:#d6d8d5;--deep:#202526;--deep-ink:#f0f1ed;color-scheme:dark}
+html[data-theme="steel"]{--paper:#59666c;--surface:#718087;--ink:#f0f1ed;--muted:#e6e9e7;--line:#879398;--accent:#c0c9c8;--deep:#303b40;--deep-ink:#f0f1ed;color-scheme:dark}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;background:var(--ink)}
-body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);overflow-x:hidden}
+html{scroll-behavior:smooth;background:var(--paper);transition:background-color .25s,color .25s}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);overflow-x:hidden;transition:background-color .25s,color .25s}
 a{color:inherit}
 button{font:inherit}
 img{display:block;width:100%;height:100%;object-fit:cover}
-::selection{background:var(--acid);color:var(--ink)}
+::selection{background:var(--accent);color:var(--ink)}
 .skip{position:absolute;left:-9999px;top:10px;background:var(--acid);color:var(--ink);padding:12px;z-index:99}.skip:focus{left:10px}
-.topbar{position:relative;z-index:20;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:17px clamp(18px,4vw,64px);border-bottom:1px solid var(--line);background:var(--ink)}
+.topbar{position:relative;z-index:20;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:17px clamp(18px,4vw,64px);border-bottom:1px solid var(--line);background:var(--paper);color:var(--ink)}
 .brand{font:500 11px var(--mono);letter-spacing:.18em;text-transform:uppercase;text-decoration:none}
 .topnote{font:10px var(--mono);letter-spacing:.13em;color:var(--muted);text-transform:uppercase}
 .topright{display:flex;justify-content:flex-end;align-items:center;gap:14px}
-.lang{border:1px solid var(--line);background:transparent;color:var(--paper);padding:8px 11px;font:10px var(--mono);cursor:pointer}
-.palette{display:flex;gap:5px}.palette button{width:13px;height:13px;border:1px solid rgba(255,255,255,.3);border-radius:50%;padding:0;cursor:pointer}
+.lang{border:1px solid var(--line);background:transparent;color:var(--ink);padding:8px 11px;font:10px var(--mono);cursor:pointer}
+.palette{display:flex;gap:7px;align-items:center}.palette button{width:16px;height:16px;border:1px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:50%;padding:0;cursor:pointer;flex:0 0 auto}.palette button[aria-pressed=true]{outline:1px solid var(--ink);outline-offset:3px}
 .palette button[aria-pressed=true]{outline:1px solid var(--acid);outline-offset:3px}
 .concept-nav{display:flex;gap:4px;overflow-x:auto;padding:11px clamp(18px,4vw,64px);border-bottom:1px solid var(--line);scrollbar-width:none;white-space:nowrap}
 .concept-nav a{flex:0 0 auto;padding:7px 10px;border:1px solid var(--line);font:10px var(--mono);letter-spacing:.08em;text-decoration:none;color:var(--muted)}
@@ -37,43 +45,43 @@ main{width:100%;overflow:hidden}
 .hero{min-height:calc(100svh - 104px);position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(280px,.92fr);padding:clamp(28px,5vw,76px) clamp(24px,8vw,130px) 48px;gap:clamp(22px,5vw,80px);align-items:center}
 .hero-copy{position:relative;z-index:3;max-width:740px}
 .kicker,.micro{font:10px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--acid)}
-.hero h1{font:500 clamp(54px,9vw,140px)/.87 var(--serif);letter-spacing:-.055em;margin:28px 0 26px;max-width:820px}
-.hero h1 em{color:var(--acid);font-weight:500}
-.identity{max-width:490px;border-left:2px solid var(--rust);padding:3px 0 3px 16px;color:#c6c1b6;font-size:13px;line-height:1.75}
-.identity strong{display:block;color:var(--paper);font-weight:600}
+.hero h1{font:600 clamp(60px,9.5vw,148px)/.82 var(--serif);letter-spacing:-.045em;margin:28px 0 26px;max-width:820px}
+.hero h1 em{color:var(--accent);font-weight:600}
+.identity{max-width:490px;border-left:2px solid var(--accent);padding:3px 0 3px 16px;color:var(--muted);font-size:13px;line-height:1.75}
+.identity strong{display:block;color:var(--ink);font-weight:600}
 .hero-actions{display:flex;align-items:center;gap:22px;margin-top:30px;flex-wrap:wrap}
 .primary-link{display:inline-flex;align-items:center;gap:18px;background:var(--acid);color:var(--ink);padding:15px 19px;text-decoration:none;font:500 10px var(--mono);letter-spacing:.12em;text-transform:uppercase}
 .primary-link:after{content:"↘";font-size:18px}
 .hero-visual{position:relative;min-height:540px;height:min(70vh,760px);isolation:isolate}
 .hero-visual:before{content:"";position:absolute;z-index:-1;inset:8% -9% -5% 13%;border:1px solid var(--rust);transform:rotate(3deg)}
 .hero-photo{position:absolute;inset:0;overflow:hidden;background:#292a25}
-.hero-photo img{filter:saturate(.62) contrast(1.05);transition:opacity .4s}
+.hero-photo img{filter:saturate(.78) contrast(1.04);transition:opacity .4s;object-position:center}
 .hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(0,0,0,.72))}
-.hero-stamp{position:absolute;z-index:2;right:-20px;top:24px;background:var(--acid);color:var(--ink);padding:12px 14px;font:10px var(--mono);letter-spacing:.1em;writing-mode:vertical-rl}
+.hero-stamp{position:absolute;z-index:2;right:-20px;top:24px;background:var(--accent);color:var(--ink);padding:12px 14px;font:10px var(--mono);letter-spacing:.1em;writing-mode:vertical-rl}
 .hero-caption{position:absolute;z-index:2;left:22px;right:22px;bottom:22px;display:flex;justify-content:space-between;gap:10px;font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase}
-.place-switch{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;padding:22px clamp(24px,8vw,130px);background:var(--paper);color:var(--ink)}
-.place-switch .micro{color:#69685f}
+.place-switch{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;padding:22px clamp(24px,8vw,130px);background:var(--surface);color:var(--ink)}
+.place-switch .micro{color:var(--muted)}
 .place-tabs{display:flex;flex-wrap:wrap;gap:7px}
-.place-tab{border:1px solid rgba(23,24,22,.35);background:transparent;color:var(--ink);padding:10px 14px;cursor:pointer;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
-.place-tab[aria-pressed=true]{background:var(--ink);color:var(--acid);border-color:var(--ink)}
+.place-tab{border:1px solid var(--line);background:transparent;color:var(--ink);padding:10px 14px;cursor:pointer;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.place-tab[aria-pressed=true]{background:var(--accent);color:var(--ink);border-color:var(--accent)}
 .chapter{padding:clamp(62px,9vw,132px) clamp(24px,8vw,130px);position:relative}
 .chapter-head{display:grid;grid-template-columns:1fr 2fr;gap:30px;align-items:start;margin-bottom:32px}
-.chapter-number{font:10px var(--mono);letter-spacing:.15em;color:var(--acid)}
+.chapter-number{font:10px var(--mono);letter-spacing:.15em;color:var(--accent)}
 .chapter h2{font:500 clamp(38px,6vw,82px)/.98 var(--serif);letter-spacing:-.04em;margin:0;max-width:900px}
-.chapter-intro{font-size:14px;line-height:1.8;color:#b9b5ab;max-width:570px;margin:18px 0 0}
+.chapter-intro{font-size:14px;line-height:1.8;color:var(--muted);max-width:570px;margin:18px 0 0}
 .story-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;align-items:stretch}
 .story-large{height:clamp(360px,55vw,680px);position:relative;overflow:hidden;background:#292a25}
 .story-large img{filter:saturate(.7);transition:opacity .35s}
 .story-large:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.68))}
 .story-large .overlay-copy{position:absolute;z-index:2;left:clamp(18px,3vw,42px);bottom:clamp(18px,3vw,42px);max-width:540px}
-.overlay-copy .micro{color:var(--acid)}
+.overlay-copy .micro{color:var(--accent)}
 .overlay-copy h3{font:500 clamp(30px,4.2vw,58px)/.98 var(--serif);margin:12px 0 0}
 .story-side{display:grid;grid-template-rows:1fr auto;gap:18px}
 .story-small{position:relative;min-height:220px;overflow:hidden;background:#292a25}
 .story-small img{filter:saturate(.62)}
 .story-small figcaption,.story-large figcaption{position:absolute;z-index:2;left:14px;bottom:12px;font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:white;text-shadow:0 1px 5px #000}
-.side-note{border-top:1px solid var(--line);padding:18px 0;color:#b9b5ab;font-size:12px;line-height:1.8}
-.side-note strong{display:block;color:var(--acid);font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.side-note{border-top:1px solid var(--line);padding:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
+.side-note strong{display:block;color:var(--accent);font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
 .image-mosaic{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(100px,8vw);gap:12px;margin-top:18px}
 .mosaic-item{position:relative;overflow:hidden;background:#292a25;margin:0}
 .mosaic-item img{filter:saturate(.62);transition:transform .7s,opacity .3s}
@@ -85,54 +93,54 @@ main{width:100%;overflow:hidden}
 .mosaic-item:nth-child(5){grid-column:span 4;grid-row:span 2}
 .mosaic-item:nth-child(6){grid-column:span 5;grid-row:span 2}
 .mosaic-item figcaption{position:absolute;left:12px;bottom:11px;color:#fff;font:9px var(--mono);text-shadow:0 1px 5px #000;letter-spacing:.1em;text-transform:uppercase}
-.quote-band{position:relative;min-height:620px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:clamp(40px,7vw,100px) clamp(24px,8vw,130px);background:var(--paper);color:var(--ink);overflow:hidden}
-.quote-image{position:absolute;inset:0 42% 0 0;opacity:.34}
-.quote-image:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,24,22,.2),var(--paper))}
+.quote-band{position:relative;min-height:620px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:clamp(40px,7vw,100px) clamp(24px,8vw,130px);background:var(--surface);color:var(--ink);overflow:hidden}
+.quote-image{position:absolute;inset:0 42% 0 0;opacity:.14}
+.quote-image:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--surface) 8%,transparent),var(--surface))}
 .quote-content{position:relative;z-index:2;grid-column:2}
-.quote-content .micro{color:#7a422e}
+.quote-content .micro{color:var(--accent)}
 .quote-content h2{font:500 clamp(38px,5vw,68px)/1 var(--serif);margin:16px 0 24px;letter-spacing:-.035em}
 .quote-content p{font-size:14px;line-height:1.9;max-width:640px;margin:0 0 14px}
 .quote-content p:first-of-type{font-weight:600}
-.details{display:grid;grid-template-columns:.75fr 1.25fr;gap:40px;padding:clamp(64px,9vw,130px) clamp(24px,8vw,130px);background:var(--rust);color:#fff4e7}
+.details{display:grid;grid-template-columns:.75fr 1.25fr;gap:40px;padding:clamp(64px,9vw,130px) clamp(24px,8vw,130px);background:var(--deep);color:var(--deep-ink)}
 .details h2{font:500 clamp(40px,6vw,78px)/.96 var(--serif);margin:12px 0;letter-spacing:-.04em}
-.details .micro{color:#211d19}
+.details .micro{color:var(--accent)}
 .details-main{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(255,255,255,.35);border:1px solid rgba(255,255,255,.35)}
-.detail-card{background:var(--rust);padding:24px;min-height:150px}
+.detail-card{background:var(--deep);padding:24px;min-height:150px}
 .detail-card strong{display:block;font:500 clamp(34px,4vw,54px) var(--serif);margin-bottom:10px}
 .detail-card span{font-size:12px;line-height:1.6}
-.detail-note{grid-column:1/-1;padding:20px 24px;background:var(--rust);font-size:12px;line-height:1.8}
+.detail-note{grid-column:1/-1;padding:20px 24px;background:var(--deep);font-size:12px;line-height:1.8}
 .contact-section{position:relative;min-height:640px;padding:clamp(60px,8vw,120px) clamp(24px,8vw,130px);display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:40px;overflow:hidden}
-.contact-bg{position:absolute;inset:0;opacity:.32}
-.contact-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,24,22,.95),rgba(23,24,22,.3)),linear-gradient(0deg,rgba(23,24,22,.7),transparent)}
+.contact-bg{position:absolute;inset:0;opacity:.16}
+.contact-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--paper) 94%,transparent),color-mix(in srgb,var(--paper) 30%,transparent)),linear-gradient(0deg,color-mix(in srgb,var(--paper) 55%,transparent),transparent)}
 .contact-copy,.contact-card{position:relative;z-index:2}
 .contact-copy h2{font:500 clamp(48px,8vw,108px)/.9 var(--serif);letter-spacing:-.05em;margin:20px 0}
-.contact-copy p{max-width:440px;color:#c4c0b6;font-size:13px;line-height:1.8}
-.contact-card{background:var(--acid);color:var(--ink);padding:clamp(24px,4vw,48px);max-width:500px;justify-self:end;width:100%}
-.contact-card .micro{color:#4b562c}
+.contact-copy p{max-width:440px;color:var(--muted);font-size:13px;line-height:1.8}
+.contact-card{background:var(--surface);color:var(--ink);border:1px solid var(--line);padding:clamp(24px,4vw,48px);max-width:500px;justify-self:end;width:100%}
+.contact-card .micro{color:var(--accent)}
 .contact-card h3{font:500 32px var(--serif);margin:12px 0 24px}
-.contact-link{display:block;text-decoration:none;border-top:1px solid rgba(23,24,22,.28);padding:14px 0;font:500 13px var(--mono);overflow-wrap:anywhere}
+.contact-link{display:block;text-decoration:none;border-top:1px solid var(--line);padding:14px 0;font:500 13px var(--mono);overflow-wrap:anywhere}
 .contact-meta{font-size:11px;line-height:1.7;margin-top:14px}
-.credits{padding:24px clamp(24px,8vw,130px) 44px;background:var(--ink);border-top:1px solid var(--line);color:#8e8d85}
-.credits summary{cursor:pointer;font:10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--paper)}
+.credits{padding:24px clamp(24px,8vw,130px) 44px;background:var(--paper);border-top:1px solid var(--line);color:var(--muted)}
+.credits summary{cursor:pointer;font:10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
 .credits-list{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 24px;padding-top:20px;font-size:10px;line-height:1.6}
-.credits-list a{color:var(--acid);text-underline-offset:3px}
-.footer{padding:16px clamp(24px,8vw,130px) 32px;display:flex;justify-content:space-between;gap:20px;color:#77776f;font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.credits-list a{color:var(--accent);text-underline-offset:3px}
+.footer{padding:16px clamp(24px,8vw,130px) 32px;display:flex;justify-content:space-between;gap:20px;background:var(--paper);color:var(--muted);font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase}
 @media(max-width:850px){
  .topbar{grid-template-columns:1fr auto}.topnote{display:none}.palette{display:none}
- .rail{display:none}.hero{grid-template-columns:1fr;padding:44px 22px 34px;min-height:auto;gap:34px}
+ .rail{display:none}.hero{grid-template-columns:1fr;padding:44px 22px 34px;min-height:0;height:auto;gap:28px}
  .hero h1{font-size:clamp(54px,15vw,100px);margin:20px 0}
- .hero-visual{height:115vw;min-height:390px;max-height:620px;margin:0 8px 0 14px}
+ .hero-visual{height:clamp(330px,105vw,480px);min-height:0;max-height:480px;margin:0 8px 0 14px}
  .place-switch{grid-template-columns:1fr;gap:14px;padding:20px 22px}
  .chapter{padding:62px 22px}.chapter-head{grid-template-columns:1fr;gap:14px}.chapter h2{font-size:clamp(40px,11vw,66px)}
- .story-grid{grid-template-columns:1fr}.story-large{height:105vw;max-height:560px}.story-side{grid-template-columns:1fr 1fr;grid-template-rows:210px auto}
+ .story-grid{grid-template-columns:1fr}.story-large{height:auto;aspect-ratio:4/5;max-height:520px}.story-side{grid-template-columns:1fr 1fr;grid-template-rows:190px auto}
  .side-note{grid-column:1/-1}
  .image-mosaic{grid-auto-rows:22vw;gap:7px}.mosaic-item:nth-child(1){grid-column:span 7;grid-row:span 2}.mosaic-item:nth-child(2){grid-column:span 5;grid-row:span 2}.mosaic-item:nth-child(3){grid-column:span 5;grid-row:span 2}.mosaic-item:nth-child(4){grid-column:span 7;grid-row:span 2}.mosaic-item:nth-child(5){grid-column:span 6;grid-row:span 2}.mosaic-item:nth-child(6){grid-column:span 6;grid-row:span 2}
- .quote-band{grid-template-columns:1fr;min-height:0;padding:72px 22px}.quote-image{inset:0;opacity:.18}.quote-image:after{background:linear-gradient(90deg,rgba(233,229,220,.7),var(--paper))}.quote-content{grid-column:1}
+ .quote-band{grid-template-columns:1fr;min-height:0;padding:72px 22px}.quote-image{inset:0;opacity:.18}.quote-image:after{background:linear-gradient(90deg,color-mix(in srgb,var(--surface) 18%,transparent),var(--surface))}.quote-content{grid-column:1}
  .details{grid-template-columns:1fr;padding:64px 22px;gap:24px}.details-main{grid-template-columns:1fr 1fr}
  .contact-section{grid-template-columns:1fr;min-height:0;padding:72px 22px;gap:30px}.contact-bg{inset:0}.contact-card{justify-self:stretch;max-width:none}
  .credits{padding:24px 22px 34px}.credits-list{grid-template-columns:1fr}.footer{padding:16px 22px 28px}
 }
-@media(max-width:420px){.topbar{padding:14px 16px}.brand{font-size:9px}.topright{gap:7px}.lang{padding:7px 8px}.concept-nav{padding:9px 16px}.story-side{grid-template-columns:1fr 1fr;grid-template-rows:180px auto}.details-main{grid-template-columns:1fr 1fr}.detail-card{padding:16px 13px;min-height:132px}.detail-card span{font-size:10px}}
+@media(max-width:420px){.topbar{padding:14px 16px}.brand{font-size:9px}.topright{gap:7px}.lang{padding:7px 8px}.concept-nav{padding:9px 16px}.story-side{grid-template-columns:1fr 1fr;grid-template-rows:170px auto}.details-main{grid-template-columns:1fr 1fr}.detail-card{padding:16px 13px;min-height:132px}.detail-card span{font-size:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -143,9 +151,14 @@ main{width:100%;overflow:hidden}
 <div class="topnote">L1 / Lost Places · Visual archive</div>
 <div class="topright">
 <div class="palette" aria-label="Farbvarianten">
-<button style="background:#d4ff58" data-theme="acid" aria-label="Acid palette" aria-pressed="true"></button>
-<button style="background:#bd593a" data-theme="oxide" aria-label="Oxide palette" aria-pressed="false"></button>
-<button style="background:#b7c8b0" data-theme="moss" aria-label="Moss palette" aria-pressed="false"></button>
+<button style="background:#f6edef" data-theme="opaline" aria-label="Opaline palette" aria-pressed="false"></button>
+<button style="background:#b7c8b0" data-theme="sage" aria-label="Sage palette" aria-pressed="true"></button>
+<button style="background:#183b3a" data-theme="night-teal" aria-label="Night teal palette" aria-pressed="false"></button>
+<button style="background:#4c3038" data-theme="wine" aria-label="Wine palette" aria-pressed="false"></button>
+<button style="background:#35607b" data-theme="blue" aria-label="Blue palette" aria-pressed="false"></button>
+<button style="background:#a35f49" data-theme="clay" aria-label="Clay palette" aria-pressed="false"></button>
+<button style="background:#8b9291" data-theme="concrete" aria-label="Concrete palette" aria-pressed="false"></button>
+<button style="background:#59666c" data-theme="steel" aria-label="Steel palette" aria-pressed="false"></button>
 </div>
 <button class="lang" id="lang" type="button" aria-label="Switch language">DE / RU</button>
 </div>
@@ -157,10 +170,10 @@ main{width:100%;overflow:hidden}
 <main id="main">
 <section class="hero">
 <div class="hero-copy">
-<p class="kicker" data-de="Ein Ort. Viele Schichten." data-ru="Одно место. Много слоёв.">Ein Ort. Viele Schichten.</p>
-<h1 data-de="Wo Räume<br><em>still werden.</em>" data-ru="Где пространство<br><em>обретает тишину.</em>">Wo Räume<br><em>still werden.</em></h1>
+<p class="kicker" data-de="Psychotherapeutische Praxis in Mainz." data-ru="Одно место. Много слоёв.">Ein Ort. Viele Schichten.</p>
+<h1 data-de="Räume für<br><em>innere Bewegung</em>" data-ru="Пространство для<br><em>внутренних измерений</em>">Wo Räume<br><em>still werden.</em></h1>
 <div class="identity"><strong>Dipl.-Psych. Ekaterina Drunk</strong>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie<br>Mainz · Erwachsene · Deutsch / Russisch</div>
-<div class="hero-actions"><a class="primary-link" href="#kontakt" data-de="Kontakt aufnehmen" data-ru="Связаться">Kontakt aufnehmen</a><span class="micro" data-de="Tiefenpsychologie · Gruppenpsychotherapie" data-ru="Глубинная психология · групповая психотерапия">Tiefenpsychologie · Gruppenpsychotherapie</span></div>
+<div class="hero-actions"><a class="primary-link" href="#kontakt" data-de="Kontakt aufnehmen" data-ru="Связаться">Kontakt aufnehmen</a></div>
 </div>
 <div class="hero-visual">
 <div class="hero-photo"><img id="heroImg" alt="Verlassene Architektur — ausgewählter Ort" fetchpriority="high"><div class="hero-caption"><span id="heroCaption">Krowiarki Palace · Poland</span><span>01 / 06</span></div></div>
@@ -168,24 +181,24 @@ main{width:100%;overflow:hidden}
 </div>
 </section>
 <section class="place-switch">
-<span class="micro" data-de="Ort / Serie wählen" data-ru="Выбрать место / серию">Ort / Serie wählen</span>
+<span class="micro" data-de="Aktuelle Fotoserie" data-ru="Текущая фотосерия">Ort / Serie wählen</span>
 <div class="place-tabs" role="group" aria-label="Photo series">
-<button class="place-tab" data-place="palace" aria-pressed="true" data-de="01 · Palast" data-ru="01 · Дворец">01 · Palast</button>
-<button class="place-tab" data-place="factory" aria-pressed="false" data-de="02 · Fabrik" data-ru="02 · Фабрика">02 · Fabrik</button>
-<button class="place-tab" data-place="hospital" aria-pressed="false" data-de="03 · Klinik" data-ru="03 · Больница">03 · Klinik</button>
-<button class="place-tab" data-place="church" aria-pressed="false" data-de="04 · Kirche" data-ru="04 · Церковь">04 · Kirche</button>
+
+<button class="place-tab" data-place="factory" aria-pressed="true" data-de="Drapetsona · Griechenland" data-ru="Драпецона · Греция">Drapetsona · Griechenland</button>
+
+
 </div>
 </section>
 <section class="chapter" id="ort">
 <div class="chapter-head">
-<div class="chapter-number">01 — THE PLACE / <span id="placeCount">06 FRAMES</span></div>
-<div><h2 data-de="Architektur bewahrt, was Worte nicht festhalten." data-ru="Архитектура хранит то, что не удержать словами.">Architektur bewahrt, was Worte nicht festhalten.</h2><p class="chapter-intro" data-de="Ein fotografischer Rundgang durch Räume, Übergänge und Spuren. Die Bilder gehören jeweils zu einem ausgewählten Ort — keine zufällige Sammlung ähnlicher Motive." data-ru="Фотографическое путешествие по пространствам, переходам и следам времени. Все изображения в серии относятся к одному выбранному объекту — это не случайная подборка похожих зданий.">Ein fotografischer Rundgang durch Räume, Übergänge und Spuren. Die Bilder gehören jeweils zu einem ausgewählten Ort — keine zufällige Sammlung ähnlicher Motive.</p></div>
+<div class="chapter-number">01 — DRAPETSONA / <span id="placeCount">06 FRAMES</span></div>
+<div><h2 data-de="Drapetsona Fertilizer Factory" data-ru="Завод удобрений Драпецона">Architektur bewahrt, was Worte nicht festhalten.</h2><p class="chapter-intro" data-de="Griechenland" data-ru="Греция">Ein fotografischer Rundgang durch Räume, Übergänge und Spuren. Die Bilder gehören jeweils zu einem ausgewählten Ort — keine zufällige Sammlung ähnlicher Motive.</p></div>
 </div>
 <div class="story-grid">
-<figure class="story-large"><img id="storyMain" alt="Architekturaufnahme des ausgewählten Ortes" loading="lazy"><div class="overlay-copy"><span class="micro" data-de="Perspektive / 02" data-ru="Перспектива / 02">Perspektive / 02</span><h3 id="storyTitle" data-de="Ein Blick in die Tiefe." data-ru="Взгляд в глубину.">Ein Blick in die Tiefe.</h3></div><figcaption id="storyCredit">Photo archive · Wikimedia Commons</figcaption></figure>
+<figure class="story-large"><img id="storyMain" alt="Architekturaufnahme des ausgewählten Ortes" loading="lazy"><div class="overlay-copy"><span class="micro" data-de="Fotografie / 02" data-ru="Перспектива / 02">Perspektive / 02</span><h3 id="storyTitle" data-de="Drapetsona" data-ru="Драпецона">Ein Blick in die Tiefe.</h3></div><figcaption id="storyCredit">Photo archive · Wikimedia Commons</figcaption></figure>
 <div class="story-side">
 <figure class="story-small"><img id="storySide" alt="Detail des ausgewählten Ortes" loading="lazy"><figcaption id="sideCaption">Detail / 03</figcaption></figure>
-<div class="side-note"><strong data-de="Raum lesen" data-ru="Читать пространство">Raum lesen</strong><span data-de="Licht, Material und Perspektive verändern, wie wir einen Raum wahrnehmen." data-ru="Свет, материал и перспектива меняют то, как мы воспринимаем пространство.">Licht, Material und Perspektive verändern, wie wir einen Raum wahrnehmen.</span></div>
+<div class="side-note"><strong>Drapetsona · Greece</strong><span data-de="Fotografie / 03" data-ru="Фотография / 03">Fotografie / 03</span></div>
 </div>
 </div>
 <div class="image-mosaic" aria-label="Weitere Fotografien des ausgewählten Ortes">
@@ -197,7 +210,7 @@ main{width:100%;overflow:hidden}
 <section class="quote-band" id="gruppenpsychotherapie">
 <div class="quote-image"><img id="quoteImg" alt="" loading="lazy"></div>
 <div class="quote-content">
-<p class="micro" data-de="02 — Gemeinsam erleben" data-ru="02 — Совместный опыт">02 — Gemeinsam erleben</p>
+<p class="micro" data-de="02 — Gruppentherapie" data-ru="02 — Групповая терапия">02 — Gemeinsam erleben</p>
 <h2 data-de="Psychodynamische Gruppentherapie" data-ru="Психодинамическая групповая терапия">Psychodynamische Gruppentherapie</h2>
 <p data-de="Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie." data-ru="Одно из основных направлений моей практики — психодинамическая групповая терапия.">Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.</p>
 <p data-de="In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar." data-ru="В группе встречаются люди с разными жизненными историями и опытом. В совместном переживании и общении становятся заметны личные темы, внутренние конфликты и повторяющиеся модели отношений.">In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar.</p>
@@ -206,7 +219,7 @@ main{width:100%;overflow:hidden}
 </div>
 </section>
 <section class="details" id="rahmen">
-<div><p class="micro" data-de="03 — Der Rahmen" data-ru="03 — Формат">03 — Der Rahmen</p><h2 data-de="Zwei Sprachen.<br>Ein geschützter Raum." data-ru="Два языка.<br>Безопасное пространство.">Zwei Sprachen.<br>Ein geschützter Raum.</h2></div>
+<div><p class="micro" data-de="03 — Der Rahmen" data-ru="03 — Формат">03 — Der Rahmen</p><h2 data-de="Rahmen der Gruppen" data-ru="Формат групп">Zwei Sprachen.<br>Ein geschützter Raum.</h2></div>
 <div class="details-main">
 <div class="detail-card"><strong>18+</strong><span data-de="Für Erwachsene" data-ru="Для взрослых">Für Erwachsene</span></div>
 <div class="detail-card"><strong>3–9</strong><span data-de="Teilnehmende pro Gruppe" data-ru="Участников в группе">Teilnehmende pro Gruppe</span></div>
@@ -217,7 +230,7 @@ main{width:100%;overflow:hidden}
 </section>
 <section class="contact-section" id="kontakt">
 <div class="contact-bg"><img id="contactImg" alt="" loading="lazy"></div>
-<div class="contact-copy"><p class="micro" data-de="04 — Der erste Schritt" data-ru="04 — Первый шаг">04 — Der erste Schritt</p><h2 data-de="Ein Gespräch<br>beginnt hier." data-ru="Разговор<br>начинается здесь.">Ein Gespräch<br>beginnt hier.</h2><p data-de="Wenn Sie sich für eine Gruppentherapie interessieren, können Sie Kontakt zur Praxis aufnehmen." data-ru="Если вас интересует групповая психотерапия, вы можете связаться с практикой.">Wenn Sie sich für eine Gruppentherapie interessieren, können Sie Kontakt zur Praxis aufnehmen.</p></div>
+<div class="contact-copy"><p class="micro" data-de="04 — Kontakt" data-ru="04 — Контакт">04 — Der erste Schritt</p><h2 data-de="Kontakt" data-ru="Контакт">Ein Gespräch<br>beginnt hier.</h2><p data-de="Psychotherapeutische Praxis in Mainz." data-ru="Психотерапевтическая практика в Майнце.">Wenn Sie sich für eine Gruppentherapie interessieren, können Sie Kontakt zur Praxis aufnehmen.</p></div>
 <div class="contact-card"><p class="micro" data-de="Räume für innere Bewegung" data-ru="Räume für innere Bewegung">Räume für innere Bewegung</p><h3 data-de="Kontakt zur Praxis" data-ru="Связаться с практикой">Kontakt zur Praxis</h3><a class="contact-link" href="mailto:praxis-drunk@proton.me">praxis-drunk@proton.me ↗</a><a class="contact-link" href="tel:+4915736236259">0157 362 362 59 ↗</a><div class="contact-meta" data-de="Telefonisch erreichbar montags · 12:00–13:40 Uhr<br>Alle Kassen und privat" data-ru="Телефонные обращения по понедельникам · 12:00–13:40<br>Все государственные кассы и частная оплата">Telefonisch erreichbar montags · 12:00–13:40 Uhr<br>Alle Kassen und privat</div></div>
 </section>
 <section class="credits">
@@ -262,7 +275,7 @@ const places={
  ["Kussen Church 6.jpg","Kirchenruine / Detail 06"]
  ]}
 };
-let active="palace",language="de";
+let active="factory",language="de";
 const byId=id=>document.getElementById(id);
 function setImage(id,photo){const el=byId(id);el.style.opacity="0";const src=F(photo[0]);const probe=new Image();probe.onload=()=>{el.src=src;el.alt=photo[1];el.style.opacity="1"};probe.onerror=()=>{el.alt="Image could not be loaded: "+photo[0];el.style.opacity="1"};probe.src=src}
 function setPlace(key){
@@ -288,12 +301,12 @@ byId("lang").addEventListener("click",()=>setLanguage(language==="de"?"ru":"de")
 document.querySelectorAll("[data-theme]").forEach(b=>b.addEventListener("click",()=>{
  const theme=b.dataset.theme;document.documentElement.dataset.theme=theme;
  const root=document.documentElement;
- if(theme==="acid"){root.style.setProperty("--acid","#d4ff58");root.style.setProperty("--rust","#bd593a")}
- if(theme==="oxide"){root.style.setProperty("--acid","#e7a078");root.style.setProperty("--rust","#9f402d")}
- if(theme==="moss"){root.style.setProperty("--acid","#b7c8b0");root.style.setProperty("--rust","#687b61")}
+ 
+ 
+ 
  document.querySelectorAll("[data-theme]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
 }));
-setPlace("palace");
+setPlace("factory");
 </script>
 </body>
 </html>
