@@ -370,3 +370,15 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Individual concepts: /sites/m1/ · /sites/m2/ · /sites/m3/ · /sites/m4/ · /sites/b1/.
 - Verified: workflow deployment and artifact contents. Not verified: live browser rendering, Android Chrome's actual translation UI behavior, tap-through language toggles and visual fit of long RU text. The Pages site could not be opened by the available browser reader in this session.
 - Localization task for the five existing pages is published. Next project step remains B1 visual review/finalization before advancing to B2; M1–M4 remain untouched beyond the approved localization changes.
+
+
+## PSY-2026-12-26-032 — B1 mobile RU title and M4 RU microcopy repair
+
+- Date/time: 2026-12-26 (Europe/Berlin; work performed after the user's mobile review around 13:03).
+- User-reported findings: B1 Russian hero title overflows/clips at the right edge on mobile; M4 has small labels and interface text that do not switch to Russian.
+- B1: added a Russian-language-specific heading scale and tighter tracking/line-height, with a separate mobile rule. German typography and other layout rules remain unchanged. Source commit: `37a109519c81f1a38a7946de50d5dc75a6b3e45d`.
+- M4: localized navigation labels, palette control accessible names, geometry control group name, hero caption, section indices, missing group-intro sentence, contact details label, waiting-room heading and note; translated the previously German-only individual-session paragraph. Added a shared language application routine for visible text and aria-labels. DE strings and the existing content/design/3D controls remain intact. Source commit: `6ca381279d39638d285be9a211066449d1e01d25`.
+- Branch: `design/12-sites-gallery`. Only `public/sites/b1/index.html` and `public/sites/m4/index.html` changed in this repair; M1–M3 were not touched.
+- Source readback checks: B1 RU and mobile CSS rules present; M4 language routine present; newly localized strings and labels present; the only equal DE/RU data pairs remaining are the language-neutral navigation identifiers `← M3` and `M4`.
+- Not yet verified: real-browser visual rendering after this change, Android Chrome width/font metrics, actual tap behavior, and Pages deployment. Do not mark the visual issue closed until the user checks the live mobile page.
+- Next: deploy the repaired source, inspect the Pages artifact, then ask the user to recheck B1 and M4 on phone.
