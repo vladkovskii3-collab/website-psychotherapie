@@ -584,3 +584,13 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Gallery link commit: `2bef0ead8bbc0d8bb830664ffb884b4d1e29afd2`.
 - Static authoring checks at creation: 8 palette controls; 30 DE text mappings; 9 polygon/clip-path declarations; one inline SVG architecture; no external hero image. Browser rendering, Android touch behavior, screen-reader/keyboard testing and Pages deployment are not yet verified.
 - B3 is a first draft for user visual review, not frozen or approved. Next: inspect the live draft on phone and desktop, then refine only against concrete feedback. Do not modify B1/B2 or M1–M4.
+
+
+#### B3 first draft — GitHub Pages deployment confirmed
+
+- Pages run #83 / `51956851029` completed with conclusion SUCCESS. Deploy job and Deploy step both succeeded.
+- Artifact `17915595990` (`github-pages`) was created for the successful run.
+- Published B3 URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b3/.
+- Published gallery URL: https://vladkovskii3-collab.github.io/website-psychotherapie/.
+- Source commit: `12a87f5fbda9a548d92d26de8a433eb1ee43a29f`; gallery link commit: `2bef0ead8bbc0d8bb830664ffb884b4d1e29afd2`; deploy trigger commit: `ddf9b311927330965461abffc85890200705be2e`.
+- Deployment success is confirmed by Actions status and job steps. Live browser visual rendering and real-device interaction have not been independently tested. User review is required before B3 can be accepted/frozen.
