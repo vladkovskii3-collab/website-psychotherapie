@@ -341,14 +341,21 @@ function setPlace(key){
  extra7.hidden=!p.photos[6];extra8.hidden=!p.photos[7];
  if(p.photos[6])setImage("mosaic4",p.photos[6]);
  if(p.photos[7])setImage("mosaic5",p.photos[7]);
- // Four subtle atmospheric placements for Drapetsona; the six-photo gallery above stays unchanged.
- setImage("heroBgImg",p.photos[0],.38);
+ // Background visibility is tuned per location; the gallery images remain unchanged.
+ const visibility=key==="factory"
+  ? {hero:.48,quote:.24,details:.21,contact:.26}
+  : (key==="hospital"||key==="church")
+   ? {hero:.43,quote:.19,details:.16,contact:.21}
+   : {hero:.38,quote:.14,details:.11,contact:.16};
+ setImage("heroBgImg",p.photos[0],visibility.hero);
+ byId("quoteImg").parentElement.style.opacity=String(visibility.quote);
+ byId("detailsImg").parentElement.style.opacity=String(visibility.details);
+ byId("contactImg").parentElement.style.opacity=String(visibility.contact);
  if(key==="factory"){
   setImage("detailsImg",p.photos[3]);
   setImage("contactImg",p.photos[4]);
   setImage("quoteImg",p.photos[5]);
  }else{
-  // Keep all four atmospheric image placements subtle for every location.
   setImage("quoteImg",p.photos[6]||p.photos[5]);
   setImage("detailsImg",p.photos[5]);
   setImage("contactImg",p.photos[7]||p.photos[p.photos.length-1]);
