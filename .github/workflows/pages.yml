@@ -209,3 +209,5 @@ jobs:
 
 # Redeploy requested 2026-12-26: publish user-selected eight-image Jałówka photo series in L1.
 # Krowiarki Commons originals are downloaded, validated as JPEGs and committed to the L1 source branch before Pages artifact upload.
+
+# Redeploy requested 2026-12-26: fix L1 Drapetsona six-photo selector and preserve four subtle image placements without changing the photo gallery.
