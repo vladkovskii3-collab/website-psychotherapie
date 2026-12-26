@@ -295,3 +295,12 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Pages artifact ID 17907437062 was downloaded and inspected. Nested artifact.tar contains ./sites/m4/index.html with the new five-mesh visibility switching, four orbiter elements and five style-specific motion keyframe groups.
 - Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/.
 - Deployment and artifact contents are confirmed. Actual browser touch/WebGL interaction and visual QA remain user-side checks; do not mark M4 accepted yet.
+
+
+## PSY-2026-12-26-026 — M4: общая палитра M1–M3 — 26.12.2026
+
+- User confirmed that the five 3D geometry options now switch correctly. The remaining requested change: use the same palette as M1/M2/M3 rather than M4's unrelated seven themes.
+- Compared M1, M2 and M3 source: shared palette is eight themes/buttons — Opaline (default), Sage, Night Teal, Wine, Blue, Clay, Concrete, Steel. M1/M2/M3 share the same palette tokens and swatch design.
+- Replaced M4's Atelier/Terracotta/Rose/Botanical/Silver/Noir/Forest palette with the exact shared theme names and the same paper/surface/ink/muted/line/accent values from M1–M3. Kept M4-only 3D model/metal/accent-2 variables harmonized with each shared theme, and updated swatches, default theme, theme-color metadata and saved-theme fallback.
+- M4 source commit: af9ad10cc683178593529efdccc37530d0191760. File: public/sites/m4/index.html, branch design/12-sites-gallery.
+- Next: verify eight palette controls and source tokens, trigger GitHub Pages, confirm deployed artifact. M1–M3 are read-only references and were not modified.
