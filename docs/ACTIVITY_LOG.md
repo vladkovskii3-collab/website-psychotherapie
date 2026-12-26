@@ -1,3 +1,18 @@
+## PSY-2026-12-26-031 — L1 Drapetsona photo series updated
+
+- Date/time: 2026-12-26T19:24:00+01:00 (Europe/Berlin; approximate session timestamp)
+- Status: source update committed; visual QA and publication pending.
+- User direction: use the first Wikimedia image with the chimney, birds and sunset as the main photograph; replace the prior Drapetsona photo sequence with verified photographs from the same factory complex.
+- Changed: `public/sites/l1/index.html` on `design/12-sites-gallery`.
+- Main image: `Lipasmata2.jpg` by RoyBatty8888, 3000×3000, CC BY-SA 4.0.
+- Supporting images: `Lipasmata1.jpg` by RoyBatty8888; two March 2022 images by Texniths; two 2020 images by FANPICGEO. All six file pages identify Drapetsona Fertilizer Factory and CC BY-SA 4.0.
+- Credits: added photographer and CC BY-SA 4.0 attribution to each photo caption in the gallery's source list; links point to each Commons file page.
+- Commit: `5a3241d2224191a650f4fb5a33c6d95614b5f976`.
+- Readback: GitHub fetch confirmed all six filenames and attribution captions are present in the committed L1 source.
+- Important limitation: binary images were not copied into `public/assets`; the existing L1 image loader still resolves Wikimedia Commons `Special:FilePath` URLs at runtime. The container could not reach Wikimedia's CDN for local download. Do not describe the images as locally hosted or uploaded into the repository.
+- Not checked: successful image loads in a browser, crop quality, mobile/desktop rendering, and live deployment. The branch does not currently have an open PR, and no deployment was triggered.
+- Next: verify the actual photo rendering; if local hosting is required, download the source files in a network-enabled environment, optimize them, then commit the binary assets and switch the L1 loader to local paths.
+
 # Project activity log
 
 All timestamps use Europe/Berlin. Append-only. Every meaningful project action must be mirrored to the existing Notion working-history page.
