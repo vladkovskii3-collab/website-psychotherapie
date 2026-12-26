@@ -359,3 +359,8 @@ The previous user retest showed the main 3D object still remained a sphere despi
 ## M4 revision deployment — 2026-12-26
 
 GitHub Pages run #66 (`51936226977`) succeeded. Downloaded Pages artifact `17907437062` and inspected its nested tar: published `sites/m4/index.html` contains the separate geometry meshes, explicit visibility switching, four orbiter elements and five style-specific motion keyframe groups. Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/. Deployment/artifact contents confirmed; actual browser touch/WebGL and visual QA remain pending. M4 is not accepted.
+
+
+## M4 palette alignment — 2026-12-26
+
+Replaced the M4-specific Atelier/Terracotta/Rose/Botanical/Silver/Noir/Forest themes with the shared eight-theme palette used by M1–M3: Opaline (default), Sage, Night Teal, Wine, Blue, Clay, Concrete and Steel. Matched the shared paper/surface/ink/muted/line/accent tokens and swatch design; retained M4-specific 3D material variables harmonized to each palette. Updated theme metadata and fallback. Source commit: `af9ad10cc683178593529efdccc37530d0191760`. M1–M3 were not modified.
