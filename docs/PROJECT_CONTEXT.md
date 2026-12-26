@@ -435,3 +435,12 @@ User confirmed that no German-language copy/UI should remain in M4's Russian vie
 ### M4 final RU text pass — deployment confirmed — 2026-12-26
 
 Pages run #75 (`51946300196`) completed SUCCESS; Deploy step succeeded. Trigger commit on `main`: `13b9e25b65674057d8639c0bd4b199e3f4ac3f47`. Artifact `17911800139` downloaded and inspected; the published M4 HTML contains all newly added RU strings for group headings, section labels 02/03/04 and credential labels. [M4 live](https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/). Source audit and artifact checks passed; real Android browser rendering remains to be checked by the user. M1–M3 and B1 unchanged.
+
+
+## PSY-2026-12-26-034 — M4/B1 accepted; B2 next
+
+The user reviewed the latest published versions and explicitly confirmed: “Всё супер. Закрываем м4 б1. Переходим дальше.” Treat M4 and B1 as accepted/closed for the current concept-gallery stage. Do not modify M1–M4 or B1 unless the user reports a concrete defect or explicitly requests a change.
+
+**Next active concept: B2 — Material Brutalism (Level 2).** Use the previously approved B1–B4 family direction: material/architectural brutalism, not recolored Minimalism. B2 should develop concrete/metal/graphite/steel surfaces, tactile material contrast, light/shadow and carefully chosen architectural imagery. Keep B2 clearly distinct from B1's simple rectangular grid. Do not add 3D/spatial complexity reserved for B3/B4. Retain the eight shared palettes in established order and native DE/RU switch. Keep the implementation focused; no broad visual-editor/platform feature expansion. Reference images supplied by the user are not production assets without permission. Use only confirmed psychologist content and facts.
+
+No B2 source file was changed in this status update. Next implementation target: public/sites/b2/index.html, gallery navigation entry, then source and browser QA followed by user review.
