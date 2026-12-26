@@ -517,3 +517,12 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Artifact ID: 17913203369. Downloaded and inspected nested artifact.tar. Published ./sites/b2/index.html contains the restored short and extended German psychologist copy, removed invented copy, the distinct secondary photo ID photo-1795257854646-866a15a7d5eb, new editorial therapy/group layout and all three photo selector IDs.
 - Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/
 - Artifact content verified. Real browser rendering, Android touch/photo switching and CDN image availability on the user's device remain untested.
+
+### B2 final hero copy adjustment and deployment — Pages run #80
+
+- Replaced the invented hero slogan “Licht formt den Raum” with the actual service title “Psychodynamische Gruppentherapie”; removed the duplicate short quote from the hero. The psychologist's short quote remains in the dedicated quote panel below the fold.
+- Source commit: 3c209a0aa87b857ddae1b03c33d43b1103f7080b.
+- Trigger commit on main: 444a96c4aef728b7e9c5a36331ff0b5bc8f6175e. GitHub Pages run #80 / 51952307611 completed SUCCESS; deploy job and Deploy step succeeded.
+- Artifact ID: 17913737576. Downloaded and inspected nested artifact.tar. Confirmed the actual hero heading, absence of old slogan, exact psychologist-authored German copy, distinct second photo and new B2 editorial grid.
+- Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/
+- Artifact verified; actual Android/browser rendering and touch/photo switching remain untested.
