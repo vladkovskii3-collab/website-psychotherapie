@@ -272,7 +272,15 @@ const LOCAL_ASSETS={
  "drapetsona-photo38.webp":"../drapetsona/07-photo38-silo.webp.b64",
  "drapetsona-photo46.webp":"../drapetsona/08-photo46-interior.webp.b64"
 };
-const F=(name)=>LOCAL_ASSETS[name]?"../../assets/krowiarki/"+LOCAL_ASSETS[name]:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(name)+"?width=1800";
+const DRAPETSONA_ORIGINALS={
+ "drapetsona-main.webp":"Lipasmata2.jpg",
+ "drapetsona-bridge.webp":"Lipasmata1.jpg",
+ "drapetsona-roof.webp":"Lipasmata, Drapetsona-2 (March 2022).jpg",
+ "drapetsona-interior.webp":"Lipasmata, Drapetsona (March 2022).jpg",
+ "drapetsona-exterior-dusk.webp":"ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 1.jpg",
+ "drapetsona-bw-interior.webp":"ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 2.jpg"
+};
+const F=(name)=>DRAPETSONA_ORIGINALS[name]?"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(DRAPETSONA_ORIGINALS[name])+"?width=2400":LOCAL_ASSETS[name]?"../../assets/krowiarki/"+LOCAL_ASSETS[name]:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(name)+"?width=1800";
 const C=(name)=>name.startsWith("drapetsona-")?"https://commons.wikimedia.org/wiki/Category:Drapetsona_Fertilizer_Factory":"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(name.replaceAll(" ","_"));
 
 const places={
@@ -340,6 +348,7 @@ function setPlace(key){
   setImage("contactImg",p.photos[4]);
   setImage("quoteImg",p.photos[5]);
  }else{
+  // Keep all four atmospheric image placements subtle for every location.
   setImage("quoteImg",p.photos[6]||p.photos[5]);
   setImage("detailsImg",p.photos[5]);
   setImage("contactImg",p.photos[7]||p.photos[p.photos.length-1]);
