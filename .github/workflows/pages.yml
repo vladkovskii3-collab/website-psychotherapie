@@ -20,7 +20,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages-l2-preview"
+  group: "pages"
   cancel-in-progress: true
 
 jobs:
@@ -92,8 +92,9 @@ jobs:
             file --mime-type "$target/$target_name" | grep -q "image/jpeg"
           }
 
-          fetch_commons "Brick-factory-tirgu-mures-1997.jpg" "brickworks-tirgu-mures.jpg"
-          fetch_commons "Sjögunnarsbo sanatorium 5.jpg" "sanatorium-sjogunnarsbo.jpg"
+          fetch_commons "Wnętrze Starej Cegielni Fabianowo, Poznań.jpg" "brickworks-tirgu-mures.jpg"
+          fetch_commons "Georgia, Imereti, Tskaltubo - Санаторий Имерети (Цхалтубо) WMID7140613.jpg" "sanatorium-sjogunnarsbo.jpg"
+          fetch_commons "Georgia, Imereti - Meshakhte Sanatorium Building (Tskaltubo) WMID7140709.jpg" "sanatorium-meshakhte.jpg"
           fetch_commons "Abandoned industrial hall interior, St. Louis, Missouri.jpg" "concrete-stlouis.jpg"
           fetch_commons "Whitchurch Hospital Corridor Abandoned West5 Ward.jpg" "corridor-whitchurch.jpg"
 
