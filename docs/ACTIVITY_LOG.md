@@ -186,3 +186,17 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Checks before change: compared the hero headings of M1–M4, B1–B4 and L1; confirmed B2 alone differs among M1–M4, B1 and L1. Confirmed B2 already contains the full original four-paragraph group-therapy copy in its body.
 - Not checked: implementation, HTML validation, deployment, browser rendering or responsive behavior.
 - Next: update only B2's hero identity block, verify bilingual copy and retained therapy text, then deploy through the existing Pages workflow.
+
+
+## PSY-2026-12-26-033 — Correct B2 hero identity heading (completed)
+
+- Date/time: 2026-12-26T17:06:14+01:00 (Europe/Berlin).
+- Status: implementation completed; deployment queued.
+- Action: Replaced B2's hero heading with the practice identity used across the other concepts: “Räume für innere Bewegung”. Restored the psychologist's name and confirmed professional designation directly beneath the heading.
+- Purpose: Remove the mismatch visible in the owner's screenshot; B2 should identify the practice consistently rather than presenting the therapy offer as the brand heading.
+- Branch/file: `design/12-sites-gallery`, `public/sites/b2/index.html`.
+- Commit: `24b16ed4d21221a0c219bbe69e5b649cd6358df2`.
+- Checks: GitHub readback confirms the updated bilingual hero heading, name and professional designation; the existing four-paragraph German original group-therapy text remains in the content section; all 12 concept-navigation links remain in B2. No photo, palette, layout or other concept page was changed in this correction.
+- Deployment: trigger commit on `main` `cd8bdd31fec8546a7d4112dc9c619bb8ee9f1a0f`; GitHub Pages run #92 / ID `51972653659` was queued at 17:06 Europe/Berlin. Do not claim publication until the run succeeds.
+- Not checked: browser rendering, actual mobile/desktop appearance, runtime console or accessibility audit.
+- Next: verify Pages run #92; then owner checks B2 on phone and confirms the first screen and navigation.
