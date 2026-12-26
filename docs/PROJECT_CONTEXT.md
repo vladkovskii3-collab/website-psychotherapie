@@ -461,3 +461,12 @@ No B2 source file was changed in this status update. Next implementation target:
 - Static checks: eight palette controls/default, DE/RU attributes/handler, title localization, no-translate metadata, responsive CSS, focus/reduced-motion, alt/dimensions, contact links and catalog entry confirmed. Primary theme foreground/background pairs measured above 4.5:1; muted text tokens use the foreground color.
 - Source commits: `08a59cbcec1e208c7a21cbb7f5e722dd11e0f0c7`, `674d7ebae20498500daa2a121f66b6de783bb6e0`, `8d8028fa0e3f561554bc6af6687b3a86b8d9b758`, `361a27ad34302414dca6305ec9fb3972653282ba`.
 - Not yet verified: browser rendering, Android Chrome, real touch behavior, external image loading, screen-reader behavior and GitHub Pages deployment. Do not treat B2 as accepted until user review.
+
+
+### PSY-2026-12-26-035 — B2 GitHub Pages deployment
+
+- GitHub Pages run #76 / `51948127405` completed with conclusion SUCCESS. Deploy job and Deploy step both succeeded.
+- Trigger commit on `main`: `7e88de57d32f49d102259ec397caeadce4fe1b40` (empty commit to start the controlled workflow; workflow checks out `design/12-sites-gallery`; no design branch merge into main).
+- Artifact `17912107505` downloaded and inspected. Nested `artifact.tar` contains `sites/b2/index.html`; verified eight palette controls, Russian practice name, hero image reference, no-translate metadata, skip link, and B2 link in the gallery index.
+- Published B2: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/ · Gallery: https://vladkovskii3-collab.github.io/website-psychotherapie/.
+- Deployment and artifact contents confirmed. Actual browser rendering, Android Chrome/touch behavior, image CDN loading and screen-reader testing are not confirmed. B2 remains a first draft pending user review.
