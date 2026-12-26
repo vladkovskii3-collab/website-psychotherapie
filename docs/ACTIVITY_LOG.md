@@ -237,3 +237,16 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Source readback: B2 hero displays “Räume für innere Bewegung” with Dipl.-Psych. Ekaterina Drunk and her confirmed professional designation. The original four-paragraph German group-therapy copy remains in the body. B2 retains all 12 navigation links. L1 has four location options; each of the nine existing pages M1–M4/B1–B4/L1 contains a 12-link concept directory. L2–L4 lead to catalogue placeholders until implemented.
 - Not checked: real mobile/desktop browser rendering, image loading from the live Pages URL, place-switch interaction, runtime console or accessibility audit. Deployment success is not user acceptance.
 - Next: owner opens L1 and B2 on the phone, checks the four locations and navigation; report concrete visual defects for focused correction.
+
+
+## PSY-2026-12-26-L1-005 — L1 image treatment and church replacement (started)
+
+- Date/time: 2026-12-26T18:02:18+01:00 (Europe/Berlin).
+- Status: started.
+- Action: Implement the owner's latest L1 image direction: retain Drapetsona and Beelitz-Heilstätten as selected image series; apply the subtle, low-visibility photo treatment to exactly four narrative areas (hero, two existing story-image blocks, and group-therapy section); keep the photo mosaic/gallery fully visible and do not add background images to transitions or contact section. Replace the rejected church series with a stronger documented abandoned-church candidate.
+- Purpose: Preserve the approved restrained image effect without washing out the gallery; replace the unsuitable church photos with a location that has a coherent, multi-image archive.
+- Scope: branch `design/12-sites-gallery`; file `public/sites/l1/index.html`; research on Wikimedia Commons.
+- Planned church candidate: Kussen Church, Vesnovo, Kaliningrad Oblast. Commons category lists 13 files, including ten numbered architectural views; verify individual file loading and credits before final use.
+- Checks before change: inspected current L1 source, current branch head and workflow definition; reviewed user-supplied photo groups; checked Commons category search results. User explicitly asked to use the selected photos.
+- Not checked: browser rendering, image requests, mobile/desktop layout, exact file licensing/attribution, deployment.
+- Next: apply the scoped code change, inspect diff/source readback, run static checks; then trigger Pages through the existing main-branch workflow and verify its run before claiming publication.
