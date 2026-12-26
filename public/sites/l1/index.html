@@ -278,16 +278,14 @@ const places={
  ["20220808 Chirurgie Beelitz-Heilstätten 07.jpg","Chirurgie / Raum 07"]
  ]},
  church:{name:"Jałówka · Poland",de:"Kirchenruine Jałówka · Polen",ru:"Руины церкви Святого Антония · Ялувка",category:"Ruins of Saint Anthony of Padua church in Jałówka",photos:[
- ["Fragment bramy wejściowej 1.jpg","Kirchenruine / Eingangsfragment"],
- ["Fragment bramy wejściowej 2.jpg","Kirchenruine / Mauerwerk"],
- ["Ruiny 1.JPG","Kirchenruine / Innenraum"],
- ["Ruiny kościoła św. Antoniego 4.jpg","Kirchenruine / Architekturdetail 04"],
- ["Ruiny kościoła św. Antoniego 5.jpg","Kirchenruine / Architekturdetail 05"],
- ["Ruiny Kościoła św. Antoniego w Jałówce 1.jpg","Kirchenruine / Perspektive 01"],
- ["Ruiny Kościoła św. Antoniego w Jałówce 2.jpg","Kirchenruine / Perspektive 02"],
- ["Ruiny Kościoła św. Antoniego w Jałówce 3.jpg","Kirchenruine / Perspektive 03"],
- ["Ruiny Kościoła św. Antoniego w Jałówce 4.jpg","Kirchenruine / Perspektive 04"],
- ["Ruiny Kościoła św. Antoniego w Jałówce 5.jpg","Kirchenruine / Perspektive 05"]
+ ["Ruiny kościoła św. Antoniego, Jałówka.jpg","Jałówka / Hauptansicht · Mateusz Koc · CC BY-SA 4.0"],
+ ["Ruiny Kościoła św. Antoniego w Jałówce 1.jpg","Jałówka / Innenraum · AnnaBanasiak · CC BY-SA 4.0"],
+ ["Ruiny kościoła św. Antoniego 1.jpg","Jałówka / Ruinenperspektive · Grażyna Adamczyk · CC BY 4.0"],
+ ["Ruiny 1.JPG","Jałówka / Architekturdetail · Danuta Ruminowicz · CC BY-SA 3.0 PL"],
+ ["Ruiny 2.JPG","Jałówka / Fenster und Mauerwerk · Danuta Ruminowicz · CC BY-SA 3.0 PL"],
+ ["Ruiny 3.JPG","Jałówka / Spitzbogen · Danuta Ruminowicz · CC BY-SA 3.0 PL"],
+ ["Ruiny 4.JPG","Jałówka / Innenraum · Danuta Ruminowicz · CC BY-SA 3.0 PL"],
+ ["Ruiny 5.JPG","Jałówka / Vertikale Perspektive · Danuta Ruminowicz · CC BY-SA 3.0 PL"]
  ]}
 };
 let active="factory",language="de";
@@ -299,7 +297,7 @@ function setPlace(key){
  setImage("heroImg",p.photos[0]);setImage("storyMain",p.photos[1]);setImage("storySide",p.photos[2]);
  setImage("mosaic1",p.photos[3]);setImage("mosaic2",p.photos[4]);setImage("mosaic3",p.photos[5]);
  // Reuse the already visible hero photograph as the subtle full-section background.
- setImage("heroBgImg",p.photos[0],.38);setImage("quoteImg",p.photos[4]);setImage("detailsImg",p.photos[4]);setImage("contactImg",p.photos[p.photos.length-1]);
+ setImage("heroBgImg",p.photos[0],.38);setImage("quoteImg",p.photos[6]);setImage("detailsImg",p.photos[5]);setImage("contactImg",p.photos[7]);
  byId("heroCaption").textContent=language==="de"?p.de:language==="ru"?p.ru:p.name;
  byId("storyTitle").textContent=language==="ru"?p.ru:language==="de"?p.de:p.name;
  byId("storyTitle").setAttribute("data-de",p.de);byId("storyTitle").setAttribute("data-ru",p.ru);
