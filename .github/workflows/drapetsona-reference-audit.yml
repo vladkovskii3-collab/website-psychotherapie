@@ -19,7 +19,7 @@ jobs:
       - name: Download the seven exact Commons originals
         run: |
           python - <<'PY'
-          import requests, json, hashlib
+          import requests, json, hashlib, time
           from pathlib import Path
           from PIL import Image
           from io import BytesIO
@@ -44,7 +44,16 @@ jobs:
           records=[]
           for title,name in files:
               ii=by_title[title]
-              raw=s.get(ii["url"],timeout=90); raw.raise_for_status()
+              raw=None
+              for attempt in range(6):
+                  raw=s.get(ii["url"],timeout=90)
+                  if raw.status_code==429:
+                      wait=int(raw.headers.get("Retry-After","10"))
+                      print("Wikimedia rate limit; waiting",wait,"seconds")
+                      time.sleep(wait+2)
+                      continue
+                  raw.raise_for_status(); break
+              if raw is None or raw.status_code==429: raise RuntimeError("Could not download "+title+" after retries")
               im=Image.open(BytesIO(raw.content)); im.verify()
               im=Image.open(BytesIO(raw.content))
               if im.format!="JPEG": raise RuntimeError(f"{title}: not JPEG ({im.format})")
@@ -59,6 +68,7 @@ jobs:
                 "source":"https://commons.wikimedia.org/wiki/"+("File:"+title).replace(" ","_")
               })
               print(name,ii["width"],"x",ii["height"],len(raw.content),"bytes")
+              time.sleep(5)
           doc=["# Drapetsona image source records","","Seven exact photographs selected from the user's Wikimedia Commons viewer references. The separate hero photograph is intentionally unchanged.","","All downloaded files are original JPEGs from Wikimedia Commons; no screenshots or low-resolution transfer copies are used.",""]
           for r in records:
               doc += [f"## {r['file']}",f"- Commons file: {r['commons_file']}",f"- Author: {r['author']}",f"- Dimensions: {r['width']} × {r['height']}",f"- Size: {r['bytes']} bytes",f"- SHA-256: {r['sha256']}",f"- License: {r['license']} ({r['license_url']})",f"- Source: {r['source']}",""]
