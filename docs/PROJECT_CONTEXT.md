@@ -369,3 +369,21 @@ Replaced the M4-specific Atelier/Terracotta/Rose/Botanical/Silver/Noir/Forest th
 ## M4 shared palette deployment — 2026-12-26
 
 GitHub Pages run #67 (`51936872965`) succeeded. Downloaded artifact `17908340091` and inspected its nested `sites/m4/index.html`: deployed palette IDs match M1's eight options in exact order (opaline, sage, night-teal, wine, blue, clay, concrete, steel), with all theme definitions present. Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/. Deployment/artifact confirmed; user visual review pending.
+
+
+## B1–B4 Brutalism direction — decision 2026-12-26
+
+The user approved a four-level material/architectural Brutalism family. This is not a recolored Minimalism family: the visual language is based on exposed structure, concrete, metal, mass, grid, hard edges, material contrast, light and shadow.
+
+- **B1 — Concrete Structure (Level 1):** deliberately simple. Clear rectangular grid, visible borders/divisions, concrete/stone and graphite surfaces, restrained typography, small palette accent. No 3D, no complex animation, no room/interior simulation, no extra interactive controls.
+- **B2 — Material Brutalism (Level 2):** later, introduce stronger concrete/metal material expression and carefully chosen architectural imagery.
+- **B3 — Spatial Brutalism (Level 3):** later, spatial composition, concrete rooms, perspective, light/shadow and layered architecture.
+- **B4 — Digital Brutalism (Level 4):** later, advanced spatial/3D composition and motion.
+
+The B1–B4 progression is a complexity progression, not a requirement to add visual chaos. The psychologist's liked concrete-room reference is a direction reference only; user-supplied reference photos are not production assets without permission.
+
+**Controls:** keep the same eight palette options/order used by M1–M4 (Opaline, Sage, Night Teal, Wine, Blue, Clay, Concrete, Steel). For B1 default to Concrete. Keep DE/RU. Defer additional concept-specific switches until later discussion; do not overload Level 1.
+
+**B1 first draft:** `public/sites/b1/index.html`; linked from `public/index.html`. Layout uses a 12-column editorial grid, visible 1–2px structural rules, graphite information panel, group facts, separate language blocks and a dark contact panel. Uses only existing psychologist-approved copy/facts from M1 content. No reference photograph, fabricated slogan, 3D or complex animation. M1–M4 source files remain unchanged.
+
+**Status:** first source draft created; not yet browser-reviewed or user-accepted. Static source checks confirm eight palette controls in the same order as M1, Concrete default, DE/RU switch, responsive breakpoint, focus-visible styling, reduced-motion handling, contact links, and absence of 3D/extra controls. Deployment and actual mobile/desktop browser QA are pending.
