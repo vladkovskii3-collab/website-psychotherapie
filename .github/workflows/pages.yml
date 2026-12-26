@@ -5,6 +5,7 @@ name: Deploy 12-concept design gallery to GitHub Pages
 # Redeploy requested 2026-12-25: publish the 12-concept gallery with M4 Level 4.
 # Redeploy requested 2026-12-26: publish B1 stylesheet parsing fix.
 # Redeploy requested 2026-12-26: complete B1 Russian localization for static interface labels.
+# Redeploy requested 2026-12-26: prevent browser machine translation from rewriting B1 bilingual copy.
 # Redeploy requested 2026-12-25: publish M3 selector fix and larger window reference.
 # Redeploy requested 2026-12-25: publish wall-mounted M3 artwork interaction.
 
