@@ -553,3 +553,10 @@ Only `public/sites/b2/index.html` changed. Commits:
 Static checks passed for original German copy, removal of assistant-created text, distinct second image, 3 unique selector images, responsive CSS, DE/RU, no-translate, reduced motion, skip link, image dimensions, links to other concepts, and unchanged B1 source.
 
 Not yet checked: live browser rendering, real Android touch/photo switching, CDN loading on device, and screen-reader behavior. New Pages deployment still pending.
+
+### B2 redeploy trigger — queued
+
+- Trigger commit on main: 891c9baf0af0e3cec3fed9f4a6b2effd81232d76 (comment-only tree; no design branch merge).
+- GitHub Pages run #79 / 51952083521: queued; deploy job queued. Not yet a successful deployment.
+- Run URL: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51952083521
+- Wait for run completion, inspect artifact, then update deployment status. Do not tell the user the live page is updated until success is confirmed.
