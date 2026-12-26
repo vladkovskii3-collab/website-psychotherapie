@@ -425,3 +425,8 @@ Only B1 and M4 source files changed; M1–M3 were not modified. Static source re
 ### B1/M4 localization repair — deployment confirmation — 2026-12-26
 
 GitHub Pages run #74 (`51945665292`) completed SUCCESS; Deploy step succeeded. Trigger commit on `main`: `d8ac37436bb65d0134d6ca9ff5f9c1632e3dc3b0`. Artifact `17911585890` was downloaded and inspected: nested `artifact.tar` contains updated `sites/b1/index.html` and `sites/m4/index.html`; B1 RU typography rules and M4 new Russian labels/translations/language handler are present. Published pages: [B1](https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1/) · [M4](https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/). Deployment/artifact verified; actual Android browser rendering and tap behavior remain to be checked by the user. M1–M3 were not modified.
+
+
+### M4 final RU text pass — 2026-12-26
+
+User confirmed that no German-language copy/UI should remain in M4's Russian view. Added RU translations for both language-group headings, section indices 02/03/04, and psychologist credential labels in hero/contact/footer. Personal name, email, brand and identifiers M3/M4 remain unchanged as proper names/identifiers. Source commit: `27afad2eef978cab07b6a328ab2ebb868452d180`. Static source audit: 53 DE/RU pairs; equal pairs only `← M3` and `M4`; no visible unlocalized German body text found. Browser QA and deployment pending at time of audit. M1–M3 and B1 unchanged.
