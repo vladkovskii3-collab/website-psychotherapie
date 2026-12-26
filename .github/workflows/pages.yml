@@ -164,3 +164,5 @@ jobs:
 # Redeploy requested 2026-12-26: complete L1 Russian UI localization, dynamic photo-series captions, and improve text contrast in the sage palette.
 
 # Redeploy requested 2026-12-26: align default German accessibility labels with L1's initial language while preserving RU switching.
+
+# Redeploy requested 2026-12-26: correct L1 mobile story-side portrait image layout and keep caption/gallery clear.
