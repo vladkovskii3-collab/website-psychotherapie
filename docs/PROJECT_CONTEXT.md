@@ -470,3 +470,18 @@ No B2 source file was changed in this status update. Next implementation target:
 - Artifact `17912107505` downloaded and inspected. Nested `artifact.tar` contains `sites/b2/index.html`; verified eight palette controls, Russian practice name, hero image reference, no-translate metadata, skip link, and B2 link in the gallery index.
 - Published B2: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/ · Gallery: https://vladkovskii3-collab.github.io/website-psychotherapie/.
 - Deployment and artifact contents confirmed. Actual browser rendering, Android Chrome/touch behavior, image CDN loading and screen-reader testing are not confirmed. B2 remains a first draft pending user review.
+
+
+## B2 visual revision — Light & Shadow Brutalism — 2026-12-26
+
+**Status:** revised first draft, pending user review. The previous version felt too similar to B1: it reused a comparable split editorial section and boxed fact tables, while mainly changing photographs. This revision changes the composition and design language.
+
+- B2 is now **Light & Shadow Brutalism**. Default surface is warm limestone/beige, not cold concrete grey. Visual emphasis: warm natural daylight, strong geometric shadows, concrete texture and depth.
+- Main hero image + paired secondary architectural photographs are composed as one sequence. Three selectable photo sets update the hero and both supporting images together, with synchronized captions and alt text.
+- Lower page is rebuilt: asymmetric editorial story block with oversized section marker; a separate framework heading and open metric row; two language-group cards with independent visual treatment; redesigned contact panel. It no longer reuses B1's lower section grid/table composition.
+- Eight palettes remain. Limestone replaces Concrete as the B2 default; Opaline, Sage, Night Teal, Wine, Blue, Clay and Steel remain available. Native DE/RU, Russian practice name, no-translate, approved factual content and contacts are preserved.
+- Added B2 link to navigation on M1, M2, M3, M4 and B1. Other page content was not intentionally changed.
+- Images are from credited Unsplash source pages: Anastashia Nadya Angkasa, Claudio Poggio, Margo Evardson and Sylwia Bartyzel. The source pages state free under Unsplash License; image files are served from Unsplash CDN, not stored locally.
+- Source commits: B2 `313389cf4d95d646f42e5e238ebd3289d79b0f85`; M1 `0529c04f479cd4c7253acaa418a3f6b114741f58`; M2 `d098818d4eb68b53415851b5ef7e954bbde64157`; M3 `dc72ff6327d1f78ae1a7725e7da96a127b6faa00`; M4 `3cbb8fc5e9db6e3e946c9f67ba92e7bda8b96828`; B1 `9e437c73cb741b74cddf418048dae90d67cf7de1`.
+- Static source checks passed for palette count/default, 3 photo sets/controls/targets, DE/RU, translation opt-out, responsive CSS, focus-visible, reduced motion, image alt/dimensions, distinct lower layout and B2 nav links on all five other concepts.
+- Pending: live Pages deployment and artifact verification, browser rendering, Android touch/photo-switch test, external image availability and screen-reader testing. B2 remains unaccepted until user visual review.
