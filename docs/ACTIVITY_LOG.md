@@ -226,3 +226,14 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Source readback: B2 hero displays “Räume für innere Bewegung” with Dipl.-Psych. Ekaterina Drunk and her confirmed professional designation. The four original German group-therapy paragraphs remain in the page.
 - Not checked: real mobile/desktop browser rendering, live visual appearance, touch behavior, runtime console, image loading or accessibility audit. Deployment success is not user acceptance.
 - Next: owner checks B2 on the phone and confirms the first screen; report any visual adjustment needed.
+
+## PSY-2026-12-26-034 — Verify B2 correction deployment (completed)
+
+- Date/time: 2026-12-26T17:06:51+01:00 (Europe/Berlin).
+- Status: deployment verified; owner browser QA pending.
+- Action: Verified the GitHub Pages deployment containing the B2 hero identity correction and the previously implemented L1/navigation changes.
+- Evidence: Pages run #92 / ID 51972653659 completed with conclusion success. Deploy job and all steps (checkout, configure, upload, deploy) succeeded. Artifact 17922040098 (github-pages, 92,450 bytes) was created.
+- Source: design branch commit 24b16ed4d21221a0c219bbe69e5b649cd6358df2; deployment trigger commit on main cd8bdd31fec8546a7d4112dc9c619bb8ee9f1a0f. Workflow checks out design/12-sites-gallery and uploads ./public.
+- Source readback: B2 hero displays “Räume für innere Bewegung” with Dipl.-Psych. Ekaterina Drunk and her confirmed professional designation. The original four-paragraph German group-therapy copy remains in the body. B2 retains all 12 navigation links. L1 has four location options; each of the nine existing pages M1–M4/B1–B4/L1 contains a 12-link concept directory. L2–L4 lead to catalogue placeholders until implemented.
+- Not checked: real mobile/desktop browser rendering, image loading from the live Pages URL, place-switch interaction, runtime console or accessibility audit. Deployment success is not user acceptance.
+- Next: owner opens L1 and B2 on the phone, checks the four locations and navigation; report concrete visual defects for focused correction.
