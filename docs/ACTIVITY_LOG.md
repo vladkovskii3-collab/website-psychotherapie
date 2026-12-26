@@ -200,3 +200,17 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Deployment: trigger commit on `main` `cd8bdd31fec8546a7d4112dc9c619bb8ee9f1a0f`; GitHub Pages run #92 / ID `51972653659` was queued at 17:06 Europe/Berlin. Do not claim publication until the run succeeds.
 - Not checked: browser rendering, actual mobile/desktop appearance, runtime console or accessibility audit.
 - Next: verify Pages run #92; then owner checks B2 on phone and confirms the first screen and navigation.
+
+
+## PSY-2026-12-26-033 — Correct B2 hero identity heading (source updated)
+
+- Date/time: 2026-12-26T17:05:25+01:00 (Europe/Berlin).
+- Status: source updated; deployment queued.
+- Action: Changed only the B2 hero identity block to match the practice name used by M1–M4, B1 and L1: “Räume für innere Bewegung”. Added the psychologist's name and confirmed professional designation beneath it, with DE/RU labels.
+- Purpose: Fix the exact mismatch visible in the user's screenshot. The earlier PSY-031 correction changed the therapy copy but did not change B2's hero heading.
+- Branch/file: `design/12-sites-gallery` / `public/sites/b2/index.html`.
+- Commit: `24b16ed4d21221a0c219bbe69e5b649cd6358df2`.
+- Checks: fetched the updated file back; confirmed the practice-name heading and professional identity block; confirmed all four original German group-therapy paragraphs remain present and the optional short quote is absent from B2.
+- Deployment trigger: main workflow comment-only commit `cd8bdd31fec8546a7d4112dc9c619bb8ee9f1a0f`; Pages run #92 / `51972653659` was queued at readback.
+- Not checked: deployment completion, live browser rendering, mobile/desktop layout, image loading or accessibility QA.
+- Next: verify Pages run #92 and then inspect the deployed B2 page; no other design page changed in this correction.
