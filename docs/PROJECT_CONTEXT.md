@@ -517,3 +517,39 @@ No B2 source file was changed in this status update. Next implementation target:
 - Artifact ID: 17912927774. Downloaded and inspected nested artifact.tar. Verified ./sites/b2/index.html (29,585 bytes) contains Light & Shadow hero, Limestone default palette, all three photo IDs, image selector, Russian practice name and links back to M1–M4/B1.
 - Published B2: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/
 - Deployment and artifact contents confirmed. Browser rendering and real Android/touch interaction after this revision remain untested.
+
+## B2 — content correction and distinct editorial layout — 2026-12-26
+
+The user approved the lighter limestone visual direction but rejected assistant-invented explanatory copy and noted that the lower grid still resembled B1 and the secondary photo appeared duplicated.
+
+### Content source
+The original short and extended German group-therapy copy was recovered from the project specification and restored verbatim:
+- “Die Gruppe ist mehr als ein Ort des Austauschs…”
+- “Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.”
+- Remaining three original paragraphs through “...innere Veränderung möglich werden.”
+Assistant-created B2 copy was removed. The Russian version is still an editorial translation and is not represented as a newly approved psychologist translation.
+
+### Composition
+B2 now has a different page grammar from B1:
+- asymmetrical photo-led hero;
+- separate architectural photo + narrow dark vertical index rail;
+- three-photo selector;
+- full-width therapy heading;
+- large dark quotation panel containing the psychologist's own short text;
+- extended copy in a two-column editorial block;
+- horizontal three-part metrics row;
+- offset paired language cards;
+- separate contact block.
+No B1-style left section-number rail is used in the therapy or group sections.
+
+### Photography
+Secondary photo replaced with a distinct Unsplash image by Kto.to. Radek: “A view through concrete pillars into a courtyard with dark walls and warm light” (Walden 7, Barcelona), photo ID photo-1795257854646-866a15a7d5eb. The creator is already credited in the page footer. The three hero selector photos remain unique. Removed the hidden duplicate gallery image node and set explicit dimensions on thumbnail images.
+
+### Implementation
+Only `public/sites/b2/index.html` changed. Commits:
+- d662a5df9377f6cada5b41cf84f4d349c6863f40
+- 4c5fed77195b423385877bcb0ea06429f466cd66
+
+Static checks passed for original German copy, removal of assistant-created text, distinct second image, 3 unique selector images, responsive CSS, DE/RU, no-translate, reduced motion, skip link, image dimensions, links to other concepts, and unchanged B1 source.
+
+Not yet checked: live browser rendering, real Android touch/photo switching, CDN loading on device, and screen-reader behavior. New Pages deployment still pending.
