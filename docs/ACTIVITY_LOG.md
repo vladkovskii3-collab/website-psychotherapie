@@ -335,3 +335,14 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Static readback checks: hero photo uses original full-strength filter/overlay; story-main and story-side use original full-strength filters/overlay; mosaic is back to original six-tile CSS and no seventh tile; identity background 10%; group-format background 11%; contact image assigned with existing 16% container opacity; no image assigned to psychotherapy text; group therapy and contact text preserved; seven Beelitz source images remain configured. Current blob SHA: `e6e616beb4b691d8042eb89eab73f6c95cf30043`.
 - Not checked: browser rendering, image request success, mobile/desktop layout, runtime console, accessibility, and full attribution/license review.
 - Next: trigger Pages from `main` without changing workflow behavior, verify run success, then ask owner to re-check the same mobile areas.
+
+
+## PSY-2026-12-26-L1-009 — Corrected L1 Pages run started
+
+- Date/time: 2026-12-26T18:14:00+01:00 (Europe/Berlin; approximate minute).
+- Status: deployment in progress.
+- Trigger commit: `4302daf15b3a96c8e4c8b2c45205e290b68f07af` on `main`; comment-only trigger, workflow behavior unchanged.
+- Source: `design/12-sites-gallery`, latest L1 correction commit `a399b4ec389251bd55c799cc2b756f46ae4d0b33`; workflow checks out the design branch and uploads `./public`.
+- Pages run #97 / ID `51980878278`: queued then in progress. Checkout, Configure Pages, and Upload gallery completed successfully; Deploy step was still in progress at last check.
+- Do not claim publication success until the run concludes successfully.
+- Next: verify run conclusion and deploy step; then record completion and send owner the URL for recheck.
