@@ -456,3 +456,12 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Static checks passed: 8 palettes; Limestone default; 3 photo sequences and 3 controls; all three image targets; DE/RU handler and text; no-translate metadata; responsive/mobile breakpoint; focus-visible; reduced motion; image alt/dimensions; new B2 layout distinct from B1; B2 links present in M1–M4 and B1.
 - Not performed yet: live browser visual QA after this revision, mobile touch/photo switching, actual CDN image availability in the user's browser, screen-reader test, and Pages deployment. Do not mark B2 accepted yet.
 - Next: deploy current `design/12-sites-gallery` through the controlled Pages workflow, inspect the artifact, then ask the user to review the revised B2 and confirm whether the warmer Limestone direction works.
+
+
+### PSY-2026-12-26-036 — revised B2 deployment evidence
+
+- GitHub Pages run #77 / `51949736616` completed with conclusion SUCCESS. Deploy job completed successfully.
+- Trigger commit on `main`: `ae1522aa8e20a856b5b233ea0572ff98c213bac4`. Workflow checks out `design/12-sites-gallery`; no design branch merge into main.
+- Artifact `17913021355` downloaded and inspected. `artifact.tar` contains B2 and M1–M4/B1. Confirmed revised B2 Limestone default, three photo sets, photo controls, both paired image targets, native DE/RU, no-translate, and new story/framework lower layout. Confirmed `href="../b2/"` in M1, M2, M3, M4 and B1.
+- Published B2: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/ · Catalog: https://vladkovskii3-collab.github.io/website-psychotherapie/.
+- Artifact/deployment confirmed. Real browser rendering, Android touch behavior, live CDN image availability and screen-reader testing remain unverified. B2 is still pending user review.
