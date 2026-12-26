@@ -166,3 +166,5 @@ jobs:
 # Redeploy requested 2026-12-26: align default German accessibility labels with L1's initial language while preserving RU switching.
 
 # Redeploy requested 2026-12-26: correct L1 mobile story-side portrait image layout and keep caption/gallery clear.
+
+# Redeploy requested 2026-12-26: fix L1 story portrait stacking and remove conflicting 420px grid override.
