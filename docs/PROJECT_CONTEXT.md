@@ -187,7 +187,7 @@ The Notion working page contains older records with earlier concept names, color
 ## L1 Lost Places — first implementation status (2026-12-26)
 
 - L1 is implemented in the existing `design/12-sites-gallery` branch; no separate branch was created.
-- Preview path: `/sites/l1/`; catalogue path: `/previews/concepts/` remains the root design gallery. The public L1 URL will be available after the Pages deployment is verified.
+- Preview path: `/sites/l1/`; catalogue path: `/previews/concepts/` remains the root design gallery. Pages run #90 (ID `51972099477`) completed successfully; public L1 URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
 - Four place options: Krowiarki Palace (Poland), a vacant factory in Duluth (USA), Swanbourne Hospital (Perth, Australia), and St Mary's abandoned church interior in Shalalth (Canada). Each location has one hero image, not a multi-angle gallery.
 - Image credits are grouped at the bottom in `Bildnachweise`; no photographer names appear under the hero image.
 - B2's primary intro now uses the psychologist's original opening sentence. The complete original four-paragraph group-therapy text remains intact.
