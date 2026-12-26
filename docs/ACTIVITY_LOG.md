@@ -382,3 +382,12 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Source readback checks: B1 RU and mobile CSS rules present; M4 language routine present; newly localized strings and labels present; the only equal DE/RU data pairs remaining are the language-neutral navigation identifiers `← M3` and `M4`.
 - Not yet verified: real-browser visual rendering after this change, Android Chrome width/font metrics, actual tap behavior, and Pages deployment. Do not mark the visual issue closed until the user checks the live mobile page.
 - Next: deploy the repaired source, inspect the Pages artifact, then ask the user to recheck B1 and M4 on phone.
+
+
+### PSY-2026-12-26-032 deployment confirmation
+
+- Pages trigger commit on `main`: `d8ac37436bb65d0134d6ca9ff5f9c1632e3dc3b0` (comment-only tree, no design branch merge).
+- GitHub Actions run #74 / ID `51945665292`: completed SUCCESS; Deploy step succeeded. Run: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51945665292.
+- Pages artifact `17911585890` downloaded and inspected. Nested `artifact.tar` contains B1 and M4; B1 includes both RU heading CSS rules, and M4 includes the new Russian labels, translated paragraphs and `applyLanguage()` handler.
+- Published B1: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1/ · M4: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/.
+- Deployment and artifact contents confirmed. Real-browser post-deploy rendering/touch QA is still pending; user must recheck the mobile result.
