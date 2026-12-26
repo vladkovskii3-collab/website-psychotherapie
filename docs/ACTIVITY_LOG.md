@@ -690,3 +690,11 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Source commit: `5b50a0f4c62a490c8a80dd48f9e89c847bbc58da`.
 - Static source checks passed: material token sets exist for all eight themes; facets and shards use palette variables; pause control now covers page-wide motion; reduced-motion and mobile fragment limits remain; all eight palette controls remain. No actual browser profiling, device GPU measurement or live visual verification has been performed.
 - Next: publish the update, then ask user to check whether the sculpture colors track the palette and whether scrolling feels smoother. Do not claim performance improvement is measured until device testing.
+
+
+#### B4 palette-linked 3D materials and motion optimization — deployment confirmed
+
+- GitHub Pages run #88 / `51961784000` completed SUCCESS; deploy job and Deploy step succeeded.
+- Artifact `17917536241` downloaded and inspected. Published `sites/b4/index.html` contains all eight theme-specific material token sets, palette-driven 3D facets/shards and the motion pause integration.
+- Updated B4 URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b4/.
+- Deployment and artifact contents verified. Actual browser rendering, GPU/scroll profiling and subjective device performance remain unverified; user needs to check whether the sculpture changes color with each palette and whether scrolling is smoother.
