@@ -721,3 +721,12 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Files changed: only `public/sites/l1/index.html` on `design/12-sites-gallery`. Latest commit: `739f5bfc48519d5842b4e912dd52140b473a1874`.
 - Static readback confirms the approved text and UI state. No browser/device screenshot test was available; mobile image appearance remains to be verified by the user.
 - Next: trigger Pages deployment. Do not add unapproved photos; wait for user's selected images.
+
+
+### L1 correction deployment — confirmed
+
+- GitHub Pages run #94 / `51976852008` completed SUCCESS. Checkout, Configure Pages, Upload gallery and Deploy all succeeded.
+- Artifact: `github-pages` / `17922972073` / 97,507 bytes.
+- Trigger commit: `9e1a8ad36a9b9486edc064889500bf1559adcc5c`; deployed source branch: `design/12-sites-gallery`; latest L1 code commit: `739f5bfc48519d5842b4e912dd52140b473a1874`.
+- URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
+- Deployment success does not confirm actual browser rendering or mobile image appearance. User review remains pending. Do not select replacement palace/hospital/church photos until the user supplies them.
