@@ -1,3 +1,12 @@
+## PSY-2026-12-26-032 — L1 Drapetsona gallery deployed
+
+- Date/time: 2026-12-26T19:27:00+01:00 (Europe/Berlin; approximate)
+- Status: GitHub Pages deployment completed successfully.
+- Workflow: [run #110](https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51989682876), run ID `51989682876`, conclusion `success`.
+- Deployment source: `design/12-sites-gallery`; published page: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
+- The workflow's selected-originals step, Pages configuration, artifact upload, and Deploy step all completed successfully.
+- The run also checked the selected Krowiarki originals; no additional asset commit was needed.
+- Deployment success confirms the artifact was published, not that every remote Wikimedia image was visually inspected in a browser. Visual QA on mobile/desktop remains pending; L1's Drapetsona files still load from Wikimedia Commons remote URLs.
 ## PSY-2026-12-26-031 — L1 Drapetsona photo series updated
 
 - Date/time: 2026-12-26T19:24:00+01:00 (Europe/Berlin; approximate session timestamp)
