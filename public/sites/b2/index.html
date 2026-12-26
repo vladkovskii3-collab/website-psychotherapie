@@ -155,6 +155,28 @@ footer{display:flex;justify-content:space-between;gap:18px;padding:18px 0 30px;f
  .frame-note{margin:24px 0 0;max-width:unset}
 }
 
+
+/* B2 hero responsive correction: prevent the long service title from entering the image column. */
+.hero{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(22px,3.2vw,48px)}
+.hero-copy{min-width:0}
+.hero h1{font-size:clamp(38px,4.35vw,68px);line-height:.9;letter-spacing:-.075em;max-width:100%;overflow-wrap:normal;hyphens:auto}
+.hero h1 span{max-width:100%}
+.hero-media{min-width:0}
+@media(max-width:900px){
+ .hero{grid-template-columns:minmax(0,1fr);gap:22px;padding-top:34px}
+ .hero-copy{min-height:0;gap:26px}
+ .hero h1{font-size:clamp(38px,8vw,60px);margin:24px 0 20px;max-width:100%}
+ .hero-meta{margin-top:24px}
+ .hero-media,.hero-media img{min-height:clamp(340px,68vw,540px)}
+}
+@media(max-width:600px){
+ .hero{padding:30px 0 22px;gap:18px}
+ .hero h1{font-size:clamp(34px,8.8vw,54px);line-height:.94;letter-spacing:-.07em;margin:22px 0 18px;max-width:100%}
+ .hero-meta{gap:10px;font-size:8px;line-height:1.5}
+ .hero-meta span:first-child{max-width:62%}
+ .hero-media,.hero-media img{min-height:clamp(320px,92vw,430px)}
+}
+
 </style>
 </head>
 <body class="notranslate" translate="no">
