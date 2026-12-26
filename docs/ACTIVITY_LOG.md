@@ -41,3 +41,14 @@
 - Not checked: actual browser rendering after deployment on Android or desktop; final heading line breaks at every viewport; image focal crop on real screens; runtime console/network; manual WCAG audit. Deployment and static checks do not prove visual quality.
 - Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l2/
 - Next: owner refreshes L2 on phone and desktop. Confirm whether mobile headings now fit and whether the full-screen desktop photo has the desired visual weight. Keep the iteration pending acceptance until owner feedback.
+
+
+## PSY-2026-12-27-L2-DESKTOP-PANEL-TOP-001 — completed
+
+- Date: 2026-12-27 (Europe/Berlin).
+- Owner feedback: current L2 full-bleed desktop composition approved as visually strong; requested one cosmetic adjustment only — move the text panel from vertical center to the upper part of the image, aligned with the level of the room navigation switches. Photo changes are explicitly deferred.
+- Change: desktop `.room-stage` alignment changed from `align-items:center` to `align-items:flex-start`. Existing stage top padding is retained to give the panel breathing room below the top bar. Mobile media query still explicitly sets `align-items:stretch`; mobile layout is unchanged.
+- Scope: `design/12-sites-gallery`, `public/sites/l2/index.html`. No photos or copy changed.
+- Source commit: `a573411be46f156acc0baab0e7cfe809c29ac253`; content SHA: `7441403b7934b943304627e77f6ff35c7461e72a`.
+- Deployment and post-deploy visual QA: pending.
+- Next: publish through existing GitHub Pages workflow; owner to check desktop panel position. Photo-to-room mapping is a separate later task.
