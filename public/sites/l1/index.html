@@ -291,14 +291,14 @@ const places={
 };
 let active="factory",language="de";
 const byId=id=>document.getElementById(id);
-function setImage(id,photo){const el=byId(id);el.style.opacity="0";const src=F(photo[0]);const probe=new Image();probe.onload=()=>{el.src=src;el.alt=photo[1];el.style.opacity="1"};probe.onerror=()=>{el.alt="Image could not be loaded: "+photo[0];el.style.opacity="1"};probe.src=src}
+function setImage(id,photo,visibleOpacity=1){const el=byId(id);el.style.opacity="0";const src=F(photo[0]);const probe=new Image();probe.onload=()=>{el.src=src;el.alt=photo[1];el.style.opacity=String(visibleOpacity)};probe.onerror=()=>{el.alt="Image could not be loaded: "+photo[0];el.style.opacity=String(visibleOpacity)};probe.src=src}
 function setPlace(key){
  const p=places[key];if(!p)return;active=key;document.documentElement.dataset.place=key;
  document.querySelectorAll(".place-tabs [data-place]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.place===key)));
  setImage("heroImg",p.photos[0]);setImage("storyMain",p.photos[1]);setImage("storySide",p.photos[2]);
  setImage("mosaic1",p.photos[3]);setImage("mosaic2",p.photos[4]);setImage("mosaic3",p.photos[5]);
  // Only the requested supporting areas get low-opacity images: hero identity, group format, and contact.
- setImage("identityImg",p.photos[3]);setImage("detailsImg",p.photos[4]);setImage("contactImg",p.photos[p.photos.length-1]);
+ setImage("identityImg",p.photos[3],.10);setImage("detailsImg",p.photos[4]);setImage("contactImg",p.photos[p.photos.length-1]);
  byId("heroCaption").textContent=language==="de"?p.de:language==="ru"?p.ru:p.name;
  byId("placeCount").textContent=p.photos.length.toString().padStart(2,"0")+" FRAMES";
  byId("storyCredit").textContent=p.name+" · Wikimedia Commons";
