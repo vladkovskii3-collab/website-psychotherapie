@@ -392,3 +392,9 @@ The B1–B4 progression is a complexity progression, not a requirement to add vi
 ## Unified DE/RU localization — 2026-12-26
 
 For the currently implemented concepts M1, M2, M3, M4 and B1, the native DE/RU switch is the only intended translation mechanism. Automatic Google/browser translation is opted out using page-level translation metadata and notranslate markers; the native JavaScript localization remains active. In RU mode, the practice name is rendered as **«Пространство для внутренних измерений»**, following the psychologist's preferred interpretation. The visible hero/brand title and browser tab title use the localized form. Source commits are recorded in `docs/ACTIVITY_LOG.md` under PSY-2026-12-26-030. Live deployment and mobile/desktop browser QA are still pending; do not claim the changes are live until the Pages workflow is confirmed.
+
+
+### PSY-2026-12-26-030 addendum — localized footer names
+
+- Follow-up source readback found the practice name still hardcoded in the footer of M3, M4 and B1. Added DE/RU data attributes so these footer instances also switch to «Пространство для внутренних измерений» in Russian mode.
+- Additional commits: M3 `ab00954bacc293c59a5c38fd793cc1678c4f0e5a`; M4 `b7e80d088b7290ddeff3e936e737660d2634299f`; B1 `aae5801067b3b45cc8fc19b278a04b21cef82ed1`.
