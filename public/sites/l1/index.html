@@ -276,20 +276,20 @@ const DRAPETSONA_ASSETS={
  "drapetsona-bg-contact.jpg":"drapetsona-bg-contact.jpg",
  "drapetsona-bg-quote.jpg":"drapetsona-bg-quote.jpg"
 };
-const DRAPETSONA_SOURCES={
- "drapetsona-night-entry.jpg":"ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 17.jpg",
- "drapetsona-roof-silhouette.jpg":"ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 5.jpg",
- "drapetsona-open-hall.jpg":"ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 6.jpg",
- "drapetsona-dark-channels.jpg":"ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 8.jpg",
- "drapetsona-wheel-other-view.jpg":"ΜΗΧΑΝΙΣΜΟΙ ΕΡΓΟΣΤΑΣΙΟΥ ΔΡΑΠΕΤΣΩΝΑΣ.jpg",
- "drapetsona-monochrome-hall.jpg":"Συγκρότημα Εργοστασίου Λιπασμάτων και Χημικών Προϊόντων («Λιπάσματα Δραπετσώνας»).jpg",
- "drapetsona-silo.jpg":"ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 7.jpg",
- "drapetsona-bg-details.jpg":"Lipasmata, Drapetsona (March 2022).jpg",
- "drapetsona-bg-contact.jpg":"ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 1.jpg",
- "drapetsona-bg-quote.jpg":"ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 2.jpg"
+const DRAPETSONA_SOURCE_PAGES={
+ "drapetsona-night-entry.jpg":95641009,
+ "drapetsona-roof-silhouette.jpg":95640984,
+ "drapetsona-open-hall.jpg":95640986,
+ "drapetsona-dark-channels.jpg":95640988,
+ "drapetsona-wheel-other-view.jpg":94867312,
+ "drapetsona-monochrome-hall.jpg":94867308,
+ "drapetsona-silo.jpg":95640987,
+ "drapetsona-bg-details.jpg":129558303,
+ "drapetsona-bg-contact.jpg":95640975,
+ "drapetsona-bg-quote.jpg":95640974
 };
 const F=(name)=>name==="drapetsona-main.webp"?"https://upload.wikimedia.org/wikipedia/commons/c/ce/Lipasmata2.jpg":DRAPETSONA_ASSETS[name]?"../../assets/drapetsona/"+DRAPETSONA_ASSETS[name]:LOCAL_ASSETS[name]?"../../assets/krowiarki/"+LOCAL_ASSETS[name]:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(name)+"?width=1800";
-const C=(name)=>DRAPETSONA_SOURCES[name]?"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(DRAPETSONA_SOURCES[name].replaceAll(" ","_")):name==="drapetsona-main.webp"?"https://commons.wikimedia.org/wiki/File:Lipasmata2.jpg":"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(name.replaceAll(" ","_"));
+const C=(name)=>DRAPETSONA_SOURCE_PAGES[name]?"https://commons.wikimedia.org/?curid="+DRAPETSONA_SOURCE_PAGES[name]:name==="drapetsona-main.webp"?"https://commons.wikimedia.org/wiki/File:Lipasmata2.jpg":"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(name.replaceAll(" ","_"));
 
 const places={
  palace:{name:"Krowiarki Palace · Poland",de:"Schloss Krowiarki · Polen",ru:"Дворец Кровярки · Польша",category:"Palace in Krowiarki",photos:[
