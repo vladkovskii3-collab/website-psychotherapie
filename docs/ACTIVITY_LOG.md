@@ -487,3 +487,18 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Artifact ID: 17912927774. Downloaded and inspected nested artifact.tar. Verified ./sites/b2/index.html (29,585 bytes) contains Light & Shadow hero, Limestone default palette, all three photo IDs, image selector, Russian practice name and links back to M1–M4/B1.
 - Published B2: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/
 - Deployment and artifact contents confirmed. Browser rendering and real Android/touch interaction after this revision remain untested.
+
+## PSY-2026-12-26-037 — B2: восстановление оригинального текста и новая editorial-сетка
+
+- Date: 2026-12-26, Europe/Berlin.
+- User feedback after Android review: the light limestone direction is approved in principle; assistant-invented copy replaced the psychologist's real text; the secondary architectural photo looked identical to the selected hero image; lower-page grid remained too close to B1.
+- Loaded and applied current Notion design skills: Brutalist & Neo-Brutalist Web Design, Grid Architect, Color System Designer, Typography Director, Visual Style & Material Designer, Web Art Director, Frontend Design, Accessibility Auditor, and Web Design Guidelines. Downloaded Web Design Guidelines bundled command.md and AGENTS.md.
+- Restored the exact German short and extended psychologist-authored group-therapy text from the project's content specification. Removed invented B2 promotional copy ("Material Brutalism — eine Studie…", "Schwere Formen. Leichtes Licht.", and "Die Architektur bleibt…"). Existing Russian text remains an editorial translation, not a newly approved psychologist translation.
+- Replaced the lower B1-like numbered side-rail sections with a distinct B2 editorial structure: full-width oversized therapy heading; dark quotation panel using the psychologist's short original paragraph; two-column extended copy; three-part horizontal metrics; offset paired language cards; separate note.
+- Replaced the fixed secondary image with a different photograph: Kto.to. Radek, “A view through concrete pillars into a courtyard with dark walls and warm light” (Walden 7, Barcelona), Unsplash photo ID photo-1795257854646-866a15a7d5eb. Hero image selector retains three unique photos; the second photo is now visibly distinct even when the hero is set to image 02. Photo creator credit already present in footer.
+- Main image remains selectable from three unique thumbnails; removed hidden duplicate gallery-main image node that unnecessarily loaded a repeated hero image. Added explicit width/height to all thumbnails.
+- Changed page title to “B2 · Licht und Raum” to remove redundant technical concept tagline from the browser title.
+- File: public/sites/b2/index.html only. Source commits: d662a5df9377f6cada5b41cf84f4d349c6863f40; 4c5fed77195b423385877bcb0ea06429f466cd66.
+- Static source checks passed: exact German original copy, removal of assistant-invented copy, distinct story image, three unique selector photos, no duplicate hidden gallery image, image dimensions, new grid differs structurally from B1, DE/RU switch, no-translate metadata, responsive breakpoints, reduced motion, skip link, navigation to M1–M4/B1 and catalog → B2. B1 source SHA unchanged.
+- Not yet performed: browser rendering after this revision, Android touch/photo switching test, external image fetch on device, screen-reader audit. No new GitHub Pages deployment at time of this entry.
+- Next: deploy current design branch, inspect Pages artifact, then user checks B2 on Android. Do not modify M1–M4 or B1.
