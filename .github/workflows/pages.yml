@@ -20,7 +20,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages-l2-rooms"
+  group: "pages"
   cancel-in-progress: true
 
 jobs:
@@ -278,3 +278,5 @@ jobs:
 # Redeploy requested 2026-12-26: publish L2 The Lost Threshold with locally stored Wikimedia Commons photographs.
 
 # Redeploy requested 2026-12-26: publish L2 five-room therapist-focused redesign, verified local photography and door transitions.
+
+# Redeploy requested 2026-12-26: serialize the L2 rooms release after cancelling the stalled prior Pages run.
