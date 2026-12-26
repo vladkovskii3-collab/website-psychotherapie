@@ -720,3 +720,11 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Source commit: `eec738a62a2657b9c90994576109645c37561970`.
 - Static source readback confirms the new facets/shards, 9 full-page debris elements, 6 stage fragments, 3 structure states, 8 palette controls, responsive stack and reduced-motion rules. This is source-level verification only; no actual browser/device render or motion-performance test has been performed.
 - Status: revised B4 draft, awaiting deployment and user review. Do not alter B1–B3 or M1–M4.
+
+
+#### B4 fragmented architecture redesign — Pages deployment confirmed
+
+- Pages run #87 / `51960845256` completed SUCCESS; deploy job and Deploy step succeeded.
+- Artifact `17916942019` downloaded and inspected. Published `sites/b4/index.html` is 35,712 bytes and contains 9 full-page drifting debris elements, the stage fragment layer, 4 faceted planes, 3 shards and reduced-motion rules.
+- Updated B4 URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b4/.
+- Deployment and artifact contents verified. Actual browser/device rendering, touch behavior, visual overlap and animation performance are still unverified and require user review.
