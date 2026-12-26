@@ -80,6 +80,7 @@ jobs:
           from html.parser import HTMLParser
           from pathlib import Path
           import subprocess
+          import re
 
           page = Path("public/sites/l2/index.html")
           source = page.read_text(encoding="utf-8")
@@ -102,25 +103,38 @@ jobs:
                   raise SystemExit(f"Missing room navigation/data: {room}")
 
           expected_assets = [
-              "sanatorium-sjogunnarsbo.jpg",
-              "corridor-whitchurch.jpg",
-              "brickworks-tirgu-mures.jpg",
-              "concrete-stlouis.jpg",
-              "sanatorium-meshakhte.jpg",
+              "generated-01-entrance.avif",
+              "generated-02-corridor.avif",
+              "generated-03-group.avif",
+              "generated-04-costs.avif",
+              "generated-05-exit.avif",
           ]
+          expected_room_mapping = {
+              "praxis": "generated-01-entrance.avif",
+              "therapie": "generated-02-corridor.avif",
+              "gruppen": "generated-03-group.avif",
+              "kosten": "generated-04-costs.avif",
+              "kontakt": "generated-05-exit.avif",
+          }
+          for room, name in expected_room_mapping.items():
+              room_block = re.search(rf"{room}:\\{{([\\s\\S]*?)\\n\\s*content:\\{{", source)
+              if not room_block or name not in room_block.group(1):
+                  raise SystemExit(f"Incorrect photo mapping for room {room}: expected {name}")
           for name in expected_assets:
               if f"assets/l2/{name}" not in source:
                   raise SystemExit(f"Page does not reference expected asset: {name}")
               asset = Path("public/assets/l2") / name
-              if not asset.is_file() or asset.stat().st_size < 4096:
+              if not asset.is_file() or asset.stat().st_size < 3000:
                   raise SystemExit(f"Missing or suspiciously small image: {asset}")
-              with asset.open("rb") as stream:
-                  if stream.read(3) != bytes([255, 216, 255]):
-                      raise SystemExit(f"Not a JPEG: {asset}")
+              data = asset.read_bytes()
+              if data[4:12] != b"ftypavif":
+                  raise SystemExit(f"Not a valid AVIF file signature: {asset}")
 
           if "prefers-reduced-motion" not in source or "aria-pressed" not in source:
               raise SystemExit("Missing reduced-motion or accessible room-selection support")
-          print(f"L2 validation passed: {len(required_rooms)} rooms, {len(expected_assets)} local JPEG assets, JavaScript syntax OK.")
+          if "commons.wikimedia.org" in source:
+              raise SystemExit("Old documentary photo attribution still appears in L2 HTML")
+          print(f"L2 validation passed: {len(required_rooms)} rooms, {len(expected_assets)} local AVIF assets, exact room mapping, JavaScript syntax OK.")
           PY
       - name: Configure Pages
         uses: actions/configure-pages@v5
