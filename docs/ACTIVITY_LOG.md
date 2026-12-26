@@ -311,3 +311,15 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Source commit: `d449715a685d88a4cb48d8f0af410527382e5193` on `design/12-sites-gallery`.
 - Not checked: run result or public image rendering.
 - Next: verify Pages run and all deploy steps.
+
+
+## PSY-2026-12-26-L1-008 — Redeploy L1 with seventh Beelitz frame (completed)
+
+- Date/time: 2026-12-26T18:07:00+01:00 (Europe/Berlin; approximate minute).
+- Status: deployment completed successfully.
+- Trigger commit: `84fefd2b3a94f5283a9a39aca89a7f64f0569d62` on `main`; comment-only workflow marker.
+- Source: `design/12-sites-gallery`, commit `d449715a685d88a4cb48d8f0af410527382e5193`; workflow checks out that branch and uploads `./public`.
+- Evidence: GitHub Pages run #96 / ID `51979862988` completed `success`; all deploy job steps succeeded. Artifact `github-pages` ID `17924253502`, 98,494 bytes.
+- Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
+- Not checked: browser rendering, image load success, mobile/desktop layout, runtime console, accessibility, and complete photo-license/attribution review. Deployment success is not visual acceptance.
+- Next: owner checks L1 on phone and desktop, including the seventh Beelitz image in the normal mosaic; then report exact defects.
