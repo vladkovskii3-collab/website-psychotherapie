@@ -647,3 +647,12 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Source commits: B4 `047133de3ec078bf5c486fa09c580adc636b4087`; gallery link `015f86adb22919889ff194cc658f253006bd4675`; final RU label correction `c2c72ec8d40e86f121577112d7a2104165d41698`.
 - Static checks: eight palette controls, three structural states, CSS 3D transforms, slow motion keyframes, prefers-reduced-motion fallback, DE/RU labels, and gallery link present. No browser rendering, device interaction, keyboard or screen-reader QA performed yet.
 - Status: first draft, awaiting user visual review. Next: deploy and inspect the published artifact, then ask for mobile/desktop review before treating B4 as accepted.
+
+
+#### B4 first draft — GitHub Pages deployment confirmed
+
+- Pages run #86 / `51960177217` completed SUCCESS; deploy job and Deploy step succeeded.
+- Artifact `17916966706` downloaded and inspected. The published archive contains `sites/b4/index.html` and the gallery link. Artifact checks: 8 palette controls, 3 structural-state controls, Russian label for the digital-brutalism stage, CSS 3D assembly, and reduced-motion fallback are present.
+- Published B4: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b4/.
+- Published gallery: https://vladkovskii3-collab.github.io/website-psychotherapie/.
+- Deployment and artifact contents are verified. Actual browser/device rendering, touch interactions and desktop/mobile visual QA remain pending user review.
