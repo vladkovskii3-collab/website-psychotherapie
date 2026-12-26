@@ -677,3 +677,16 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Artifact `17916942019` downloaded and inspected. Published `sites/b4/index.html` is 35,712 bytes and contains 9 full-page drifting debris elements, the stage fragment layer, 4 faceted planes, 3 shards and reduced-motion rules.
 - Updated B4 URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b4/.
 - Deployment and artifact contents verified. Actual browser/device rendering, touch behavior, visual overlap and animation performance are still unverified and require user review.
+
+
+## PSY-2026-12-26-B4-003 — Palette-linked 3D materials and motion optimization
+
+- Date: 2026-12-26 (Europe/Berlin).
+- User reviewed B4 on mobile across several palettes. The page composition was accepted, but the 3D assembly remained nearly the same grey/graphite color across themes; user also reported lag during fast scrolling/navigation and a ChatGPT app crash during review.
+- Changed only `public/sites/b4/index.html` on `design/12-sites-gallery`.
+- Added dedicated material tokens for all eight themes: metallic highlight, mid-tone, dark base, warm metal and ring tint. Applied these variables to the 3D core, four facets, three shards, orbital rings and floating stage fragments so the sculpture now follows the selected palette instead of staying grey.
+- Reduced rendering cost: removed drop-shadow filters from moving 3D/debris elements; reduced visible page debris to five; reduced visible stage fragments to three on desktop and two on mobile; slowed assembly/orbit/fragment motion; constrained the stage paint/layout area; and tied the page-wide decorative motion to the existing pause control. Existing reduced-motion support remains.
+- Kept the eight palettes, DE/RU, composition, structural states, content and all other concepts unchanged.
+- Source commit: `5b50a0f4c62a490c8a80dd48f9e89c847bbc58da`.
+- Static source checks passed: material token sets exist for all eight themes; facets and shards use palette variables; pause control now covers page-wide motion; reduced-motion and mobile fragment limits remain; all eight palette controls remain. No actual browser profiling, device GPU measurement or live visual verification has been performed.
+- Next: publish the update, then ask user to check whether the sculpture colors track the palette and whether scrolling feels smoother. Do not claim performance improvement is measured until device testing.
