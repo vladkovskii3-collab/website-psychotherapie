@@ -108,6 +108,59 @@ header,main,footer{position:relative;z-index:1}
 .stage.is-moving .assembly,.stage.is-moving .ring{animation:none!important}
 }
 
+
+/* Palette-linked 3D materials and lighter motion profile */
+:root{
+ --metal-light:#d3c7b5;--metal-mid:#89928b;--metal-dark:#343d38;
+ --metal-warm:#b77e58;--metal-cool:#71817d;--ring-color:rgba(211,199,181,.48);
+}
+html[data-theme="limestone"]{--metal-light:#e0d4c2;--metal-mid:#9b9d91;--metal-dark:#353d38;--metal-warm:#b77e58;--metal-cool:#77827c;--ring-color:rgba(224,212,194,.48)}
+html[data-theme="warm-white"]{--metal-light:#eee8dc;--metal-mid:#a9aaa0;--metal-dark:#3b403a;--metal-warm:#ad8a67;--metal-cool:#858e87;--ring-color:rgba(238,232,220,.5)}
+html[data-theme="sand"]{--metal-light:#d9c3a2;--metal-mid:#a58a69;--metal-dark:#40352b;--metal-warm:#956642;--metal-cool:#7d8174;--ring-color:rgba(217,195,162,.5)}
+html[data-theme="sage"]{--metal-light:#d8dfd0;--metal-mid:#91a18e;--metal-dark:#344238;--metal-warm:#9b8060;--metal-cool:#6c8871;--ring-color:rgba(216,223,208,.5)}
+html[data-theme="terracotta"]{--metal-light:#e1c4ad;--metal-mid:#b18a70;--metal-dark:#44332c;--metal-warm:#b36548;--metal-cool:#858b82;--ring-color:rgba(225,196,173,.5)}
+html[data-theme="night"]{--metal-light:#d5c3a8;--metal-mid:#89958d;--metal-dark:#18201d;--metal-warm:#d0a47c;--metal-cool:#607a72;--ring-color:rgba(213,195,168,.62)}
+html[data-theme="blue-stone"]{--metal-light:#d5e0dc;--metal-mid:#8da5a5;--metal-dark:#2d4144;--metal-warm:#9c8068;--metal-cool:#5e858b;--ring-color:rgba(213,224,220,.55)}
+html[data-theme="charcoal"]{--metal-light:#d7d9d1;--metal-mid:#9da9a3;--metal-dark:#202724;--metal-warm:#d2a47d;--metal-cool:#71847e;--ring-color:rgba(215,217,209,.58)}
+.core{background:linear-gradient(135deg,var(--metal-mid),var(--metal-dark) 58%,color-mix(in srgb,var(--metal-dark),#000 35%));box-shadow:inset -10px -9px 18px rgba(0,0,0,.3)}
+.facet{filter:none}
+.facet-a{background:linear-gradient(145deg,var(--metal-light),var(--metal-mid) 48%,var(--metal-dark))}
+.facet-b{background:linear-gradient(145deg,color-mix(in srgb,var(--metal-light),var(--metal-cool) 35%),var(--metal-cool) 52%,var(--metal-dark))}
+.facet-c{background:linear-gradient(135deg,color-mix(in srgb,var(--metal-warm),#fff 16%),var(--metal-warm) 58%,color-mix(in srgb,var(--metal-warm),#171b19 65%))}
+.facet-d{background:linear-gradient(115deg,var(--metal-light),var(--metal-cool) 52%,var(--metal-dark))}
+.shard{filter:none}
+.shard-a{background:linear-gradient(135deg,var(--metal-light),var(--metal-mid) 52%,var(--metal-dark))}
+.shard-b{background:linear-gradient(135deg,color-mix(in srgb,var(--metal-light),var(--metal-cool) 28%),var(--metal-cool) 52%,var(--metal-dark))}
+.shard-c{background:linear-gradient(135deg,var(--metal-warm),color-mix(in srgb,var(--metal-warm),var(--metal-dark) 68%))}
+.ring{border-color:var(--ring-color)}
+.ring-b{border-color:color-mix(in srgb,var(--metal-warm),transparent 30%)}
+.stage-fragments i{filter:none}
+.stage-fragments i:nth-child(1){background:linear-gradient(135deg,var(--metal-light),var(--metal-mid))}
+.stage-fragments i:nth-child(2){background:linear-gradient(135deg,var(--metal-warm),var(--metal-dark))}
+.stage-fragments i:nth-child(3){background:linear-gradient(90deg,var(--metal-cool),var(--metal-light))}
+.stage-fragments i:nth-child(n+4){display:none}
+.debris{filter:none;opacity:.34}
+.d1{background:linear-gradient(135deg,var(--metal-light),var(--metal-mid))}
+.d2{background:linear-gradient(140deg,var(--metal-warm),var(--metal-dark))}
+.d3,.d5,.d7,.d8{display:none}
+.d4{border-color:var(--metal-warm)}
+.d6{background:linear-gradient(135deg,var(--metal-warm),var(--metal-dark))}
+.d9{background:linear-gradient(135deg,var(--metal-cool),var(--metal-dark))}
+.stage{contain:layout paint style}
+.assembly{will-change:transform}
+.stage.is-moving .ring{animation-duration:38s}
+.stage.is-moving .assembly{animation-duration:24s}
+html.motion-enabled .debris{animation:debrisDrift 34s ease-in-out infinite alternate}
+html.motion-enabled .stage-fragments i{animation-duration:24s}
+html:not(.motion-enabled) .debris,html:not(.motion-enabled) .stage-fragments i{animation-play-state:paused}
+@media(max-width:620px){
+ .assembly{will-change:auto}
+ .stage-fragments i:nth-child(n+3){display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ .debris,.stage-fragments i,.stage.is-moving .assembly,.stage.is-moving .ring{animation:none!important}
+}
+
 </style></head>
 <body>
 <div class="debris-field" aria-hidden="true"><i class="debris d1"></i><i class="debris d2"></i><i class="debris d3"></i><i class="debris d4"></i><i class="debris d5"></i><i class="debris d6"></i><i class="debris d7"></i><i class="debris d8"></i><i class="debris d9"></i></div>
@@ -188,7 +241,7 @@ function setState(state){assembly.dataset.state=state;stateButtons.forEach(b=>b.
 stateButtons.forEach(b=>b.addEventListener("click",()=>setState(b.dataset.stateChoice)));
 const stage=document.getElementById("stage"),motion=document.getElementById("motion");
 let moving=!window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-function setMotion(on){moving=on&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches;stage.classList.toggle("is-moving",moving);motion.setAttribute("aria-pressed",String(moving));motion.textContent=language==="de"?(moving?"Bewegung pausieren":"Bewegung starten"):(moving?"Остановить движение":"Запустить движение");}
+function setMotion(on){moving=on&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches;root.classList.toggle("motion-enabled",moving);stage.classList.toggle("is-moving",moving);motion.setAttribute("aria-pressed",String(moving));motion.textContent=language==="de"?(moving?"Bewegung pausieren":"Bewegung starten"):(moving?"Остановить движение":"Запустить движение");}
 motion.addEventListener("click",()=>setMotion(!moving));
 try{const savedTheme=localStorage.getItem("b4-theme");if(savedTheme)setTheme(savedTheme,false);const savedState=localStorage.getItem("b4-state");if(savedState&&["open","compressed","suspended"].includes(savedState))setState(savedState)}catch(e){}
 let language="de";
