@@ -407,3 +407,15 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Trigger commit: `b5a6aad2824519fa02414b2e633dac5348694de8`; source branch `design/12-sites-gallery`, L1 source commit `593f3448787008010e15380c871b38aab051a01c`.
 - Public URL remains https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
 - Browser/device QA has not been performed. Deployment success does not prove that the visual layout is correct. Owner recheck is required before closing L1 mobile work.
+
+
+## PSY-2026-12-26-L1-KROWIARKI-001 — Импорт восьми оригинальных фотографий Krowiarki — started
+
+- Date/time: 2026-12-26T19:03:52+01:00 (Europe/Berlin).
+- Status: started.
+- Action/purpose: сопоставить восемь кадров из пользовательских скриншотов с оригинальными файлами Wikimedia Commons, сохранить оригиналы в репозитории и добавить их в фотосерию Krowiarki в L1. Скриншоты пользователя не использовать как изображения сайта.
+- Scope: исследование Commons; source public/sites/l1/index.html и workflow .github/workflows/pages.yml; target branch design/12-sites-gallery; deployment trigger branch main.
+- Evidence so far: найден архив Pałac w Krowiarkach и соответствующие страницы файлов; найдены совпадающие file pages для фасада Ctt, интерьера Kika868686 и кадров ToAr. Восемь файлов будут фиксироваться с Commons file-page credits/license.
+- Checks so far: inspected actual L1 source, branch head and current Pages workflow; read project operating protocol, context, recent activity/decision logs and applicable Notion Skills. Direct external download from this execution container failed due unavailable DNS; investigating a controlled GitHub Actions import step so the runner can fetch and commit original bytes.
+- Not checked: original image bytes, local file integrity, browser image rendering, deployment and mobile/desktop QA.
+- Next: implement a constrained download/commit step in the existing Pages workflow, update L1 to use local assets, verify the workflow downloads and deployment, then mirror the outcome in Notion.
