@@ -656,3 +656,16 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Published B4: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b4/.
 - Published gallery: https://vladkovskii3-collab.github.io/website-psychotherapie/.
 - Deployment and artifact contents are verified. Actual browser/device rendering, touch interactions and desktop/mobile visual QA remain pending user review.
+
+
+## PSY-2026-12-26-B4-002 — B4 concept and composition redesign
+
+- Date: 2026-12-26 (Europe/Berlin).
+- User reviewed the first B4 draft and said it felt too similar to B3 with one added 3D figure; the 3D assembly looked crude. User liked the general atmosphere but requested a stronger concept, better organization, and floating fragments/shapes across the site.
+- Reworked only `public/sites/b4/index.html` on `design/12-sites-gallery`.
+- New direction: **Fragmented Digital Brutalism** — a kinetic architectural installation. Replaced the crude stacked-slab assembly with a faceted 3D core, four hard-surface planes, three floating metallic/copper shards and intersecting orbital rings. Added six independent floating fragments within the hero stage and nine low-opacity drifting fragments distributed vertically through the full page.
+- Reorganized the hero grid to give title and 3D composition separate responsive space; reduced title scale and added robust wrapping; mobile/tablet layout explicitly stacks the title and stage to prevent overlap.
+- Kept the three structural states, eight shared palettes, native DE/RU, existing approved copy/facts, contact details, motion pause, and prefers-reduced-motion behavior. Floating pieces are decorative and pointer-inert; no external imagery or additional dependencies.
+- Source commit: `eec738a62a2657b9c90994576109645c37561970`.
+- Static source readback confirms the new facets/shards, 9 full-page debris elements, 6 stage fragments, 3 structure states, 8 palette controls, responsive stack and reduced-motion rules. This is source-level verification only; no actual browser/device render or motion-performance test has been performed.
+- Status: revised B4 draft, awaiting deployment and user review. Do not alter B1–B3 or M1–M4.
