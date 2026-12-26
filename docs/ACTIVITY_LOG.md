@@ -338,3 +338,16 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Not checked: browser rendering, actual touch behavior, visual quality at mobile/desktop widths, deployment, full WCAG audit.
 - M1–M4 and the separate app were not modified.
 - Next: publish B1 preview only after the deployment step is authorized/confirmed; then user reviews mobile first and desktop second.
+
+
+## PSY-2026-12-26-030 — Единая ручная локализация DE/RU для M1–M4 и B1
+
+- Date: 2026-12-26 (Europe/Berlin).
+- User clarification: убрать автоматический перевод Google; использовать только встроенный переключатель DE/RU на всех существующих концепциях. Русское название практики в локализации: «Пространство для внутренних измерений» — формулировка по видению психолога.
+- Updated files on `design/12-sites-gallery`: `public/sites/m1/index.html`, `m2/index.html`, `m3/index.html`, `m4/index.html`, `b1/index.html`.
+- Changes: added Google Translate opt-out metadata and `translate="no"` / `notranslate` markers to each page; preserved native DE/RU toggles; localized visible hero titles/brand labels and browser tab titles to «Пространство для внутренних измерений» in RU mode.
+- Commits: M1 `ec6a2c31232dc2dedcb9ab3f57fbbe35f16b32f3`; M2 `f2863ddae8838064e1bb517f26f298dad0ecd473`; M3 `1e00070021d8b57ec6b3d6188b46d74672d6cb45`; M4 `77177ff5a8daf16160d663d56b8f86468fcaed02`; B1 `a8f843eccf4ee22e291705f301148c77bb38d117`.
+- Source readback: all five pages contain the opt-out metadata/attributes, native language switch, Russian title string and document-title update.
+- Not verified: live GitHub Pages deployment, browser behavior on Android/Chrome, visual fit of the longer Russian title, and complete text-by-text QA of every localized label. The available GitHub actions integration does not expose a workflow-dispatch action in this session; no deployment is claimed.
+- M1–M4/B1 visual layouts and other controls were not intentionally changed. No B2–B4/L pages existed in this current set and were not touched.
+- Next: trigger the repository's existing Pages publishing workflow, then test native RU mode on each live page and correct any untranslated labels or mobile overflow.
