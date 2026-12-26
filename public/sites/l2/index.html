@@ -27,11 +27,11 @@
 .room-link:focus-visible{outline:1px solid var(--paper);outline-offset:2px}
 .room-no{font:9px var(--mono);color:#777a72}.room-label{font:600 19px/1 var(--display);letter-spacing:.025em;text-transform:uppercase}.room-sub{display:block;font:8px var(--mono);color:#898b83;letter-spacing:.08em;text-transform:uppercase;margin-top:6px}.room-arrow{font:15px var(--mono);color:#8e9189}
 .nav-foot{margin-top:auto;padding:21px 6px 0;border-top:1px solid rgba(233,233,226,.16);font:9px/1.7 var(--mono);letter-spacing:.07em;color:#898b83}
-.room-stage{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(300px,.92fr);min-height:calc(100svh - 66px);background:var(--paper);--stage-ink:var(--ink)}
-.room-copy{background:var(--paper);padding:clamp(34px,5vw,76px) clamp(28px,5vw,78px) 48px;display:flex;flex-direction:column;justify-content:center;min-width:0;position:relative;z-index:1;transition:opacity .28s ease,transform .28s ease}
+.room-stage{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:calc(100svh - 66px);padding:clamp(22px,3.2vw,52px);background:var(--paper);--stage-ink:var(--ink)}
+.room-copy{width:min(58%,760px);min-width:0;margin:0;padding:clamp(30px,4.2vw,68px);background:rgba(233,233,226,.96);backdrop-filter:blur(3px);display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2;transition:opacity .28s ease,transform .28s ease;box-shadow:0 18px 70px rgba(0,0,0,.13)}
 .room-meta{display:flex;align-items:center;gap:12px;margin:0 0 24px;font:9px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 .room-meta:before{content:"";display:inline-block;width:28px;height:1px;background:var(--accent)}
-h1{font:700 clamp(58px,7vw,112px)/.79 var(--display);letter-spacing:-.025em;text-transform:uppercase;margin:0 0 28px;max-width:740px;text-wrap:balance;color:var(--ink)}
+h1{font:700 clamp(58px,7vw,112px)/.84 var(--display);letter-spacing:-.035em;text-transform:uppercase;margin:0 0 28px;width:100%;max-width:100%;min-width:0;overflow-wrap:anywhere;hyphens:auto;text-wrap:balance;color:var(--ink)}
 h1 .soft{font-weight:400;color:#777a72}
 .name{font:600 clamp(17px,1.7vw,22px)/1.3 var(--body);margin:0 0 8px}
 .designation{font:500 12px/1.7 var(--body);color:#51564f;max-width:440px;margin:0 0 18px}
@@ -48,7 +48,7 @@ h1 .soft{font-weight:400;color:#777a72}
 .contact-label{font:9px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#777a72}
 .contact-value,.contact-value a{font:600 14px/1.5 var(--body);text-decoration:none;border-bottom:1px solid var(--line);width:max-content;max-width:100%;padding-bottom:3px}
 .contact-value a:hover{border-color:var(--accent);color:var(--accent)}
-.room-visual{position:relative;min-width:0;min-height:100%;overflow:hidden;background:#4b4d47}
+.room-visual{position:absolute;inset:0;margin:0;min-width:0;min-height:100%;overflow:hidden;background:#4b4d47;z-index:0}
 .room-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(.76);transition:opacity .36s ease,transform .8s cubic-bezier(.2,.7,.15,1);transform:scale(1.015)}
 .room-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.62),transparent 38%),linear-gradient(90deg,rgba(0,0,0,.10),transparent 28%);pointer-events:none}
 .photo-caption{position:absolute;z-index:2;left:25px;right:22px;bottom:23px;display:flex;justify-content:space-between;gap:14px;align-items:end;color:#f3f1e9;font:8px/1.6 var(--mono);letter-spacing:.1em;text-transform:uppercase}
@@ -80,10 +80,10 @@ h1 .soft{font-weight:400;color:#777a72}
  .room-link:before{display:none}.room-link[aria-pressed="true"]{padding:10px 11px;background:#343831;border-color:#74786f;color:#fff}
  .room-no{font-size:8px}.room-label{font-size:16px}.room-sub,.room-arrow{display:none}
  .nav-foot{display:none}
- .room-stage{display:flex;flex-direction:column;min-height:0;overflow:hidden}
- .room-copy{order:0;padding:27px 21px 30px;min-height:52svh;justify-content:flex-start}
- .room-meta{margin-bottom:17px;font-size:8px}
- h1{font-size:clamp(55px,15vw,86px);line-height:.8;margin-bottom:22px}
+ .room-stage{display:flex;flex-direction:column;align-items:stretch;min-height:0;overflow:hidden;padding:0}
+ .room-copy{order:0;width:100%;max-width:none;margin:0;padding:27px 21px 30px;min-height:0;justify-content:flex-start;box-shadow:none;backdrop-filter:none;background:var(--paper)}
+ .room-meta{margin-bottom:17px;font-size:8px;letter-spacing:.12em}
+ h1{font-size:clamp(43px,11.6vw,76px);line-height:.86;letter-spacing:-.035em;margin-bottom:22px;overflow-wrap:anywhere;hyphens:auto}
  .name{font-size:17px}.designation{font-size:11px;line-height:1.6}
  .lead{font-size:15px;line-height:1.65;margin:15px 0 12px}
  .body-copy{font-size:12px;line-height:1.8}
@@ -91,12 +91,12 @@ h1 .soft{font-weight:400;color:#777a72}
  .fact-label{font-size:7px}.fact-value{font-size:11px}
  .cost-statement{font-size:50px}
  .contact-list{gap:14px;margin:18px 0}.contact-value,.contact-value a{font-size:13px}
- .room-visual{order:1;height:30svh;min-height:220px;max-height:360px;flex:0 0 auto}
+ .room-visual{position:relative;inset:auto;order:1;width:100%;height:42svh;min-height:260px;max-height:520px;flex:0 0 auto;margin:0}
  .photo-caption{left:18px;right:18px;bottom:15px;font-size:7px}.photo-number{top:17px;right:18px;font-size:8px}
  .bottom{padding:15px 18px;align-items:flex-start;flex-direction:column;gap:10px}.bottom-links{gap:15px}
  .credits{padding:0 18px 22px;font-size:8px}
 }
-@media(max-width:380px){.room-link{padding:9px 8px}.room-link[aria-pressed="true"]{padding:9px 8px}.room-label{font-size:15px}.room-copy{padding-left:18px;padding-right:18px}}
+@media(max-width:380px){.room-link{padding:9px 8px}.room-link[aria-pressed="true"]{padding:9px 8px}.room-label{font-size:15px}.room-copy{padding-left:18px;padding-right:18px}h1{font-size:clamp(39px,11vw,52px);letter-spacing:-.04em}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.room-stage.is-switching .stage-door:before,.room-stage.is-switching .stage-door:after{transform:scaleX(0)}}
 </style>
 </head>
