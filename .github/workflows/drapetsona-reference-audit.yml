@@ -5,57 +5,70 @@ on:
       - tools/drapetsona-reference-audit
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   audit:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install audit dependencies
+        with:
+          ref: design/12-sites-gallery
+          fetch-depth: 0
+      - name: Install image verification dependencies
         run: python -m pip install requests pillow
-      - name: Download Commons category thumbnails and metadata
+      - name: Download the seven exact Commons originals
         run: |
           python - <<'PY'
-          import requests, json, time
+          import requests, json, hashlib
           from pathlib import Path
-          from PIL import Image, ImageDraw, ImageFont
+          from PIL import Image
           from io import BytesIO
-          out=Path('audit'); out.mkdir(exist_ok=True)
+          files = [
+            ("ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 17.jpg", "drapetsona-night-entry.jpg"),
+            ("ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 5.jpg", "drapetsona-roof-silhouette.jpg"),
+            ("ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 6.jpg", "drapetsona-open-hall.jpg"),
+            ("ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 8.jpg", "drapetsona-dark-channels.jpg"),
+            ("ΕΡΓΟΣΤΑΣΙΟ ΛΙΠΑΣΜΑΤΩΝ ΔΡΑΠΕΤΣΩΝΑΣ ΤΡΟΧΟΣ.jpg", "drapetsona-wheel.jpg"),
+            ("ΜΗΧΑΝΙΣΜΟΙ ΕΡΓΟΣΤΑΣΙΟΥ ΔΡΑΠΕΤΣΩΝΑΣ.jpg", "drapetsona-wheel-other-view.jpg"),
+            ("Συγκρότημα Εργοστασίου Λιπασμάτων και Χημικών Προϊόντων («Λιπάσματα Δραπετσώνας»).jpg", "drapetsona-monochrome-hall.jpg"),
+            ("ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 7.jpg", "drapetsona-silo.jpg"),
+          ]
           s=requests.Session()
-          s.headers['User-Agent']='DrapetsonaL1AssetAudit/1.0 (website project)'
-          api='https://commons.wikimedia.org/w/api.php'
-          params={'action':'query','generator':'categorymembers','gcmtitle':'Category:Drapetsona_Fertilizer_Factory','gcmtype':'file','gcmlimit':'100','prop':'imageinfo','iiprop':'url|size|extmetadata','iiurlwidth':'360','format':'json'}
-          resp=s.get(api,params=params,timeout=60); print('API status',resp.status_code,'bytes',len(resp.content),'type',resp.headers.get('content-type'))
-          resp.raise_for_status(); data=resp.json()
-          pages=data['query']['pages'].values()
-          items=sorted(pages,key=lambda p:p['title'].casefold())
-          rows=[]; thumbs=[]
-          for i,page in enumerate(items,1):
-              title=page['title']; ii=page['imageinfo'][0]; meta=ii.get('extmetadata',{})
-              row={'index':i,'title':title,'width':ii.get('width'),'height':ii.get('height'),'thumburl':ii.get('thumburl'),'description':meta.get('ImageDescription',{}).get('value',''),'artist':meta.get('Artist',{}).get('value',''),'license':meta.get('LicenseShortName',{}).get('value',''),'license_url':meta.get('LicenseUrl',{}).get('value',''),'description_page':'https://commons.wikimedia.org/wiki/'+title.replace(' ','_')}
-              rows.append(row)
-              try:
-                  b=s.get(ii['thumburl'],timeout=30).content
-                  im=Image.open(BytesIO(b)).convert('RGB'); thumbs.append((i,title,im))
-              except Exception as e: print('thumbnail failed',title,e)
-              time.sleep(.15)
-          (out/'commons-files.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
-          cellw=300; cellh=245; cols=4; W=cellw*cols
-          rowsn=(len(thumbs)+cols-1)//cols
-          sheet=Image.new('RGB',(W,rowsn*cellh),'white'); d=ImageDraw.Draw(sheet)
-          try: font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',13)
-          except: font=ImageFont.load_default()
-          for j,(idx,title,im) in enumerate(thumbs):
-              x=(j%cols)*cellw; y=(j//cols)*cellh; im.thumbnail((cellw-16,190))
-              sheet.paste(im,(x+(cellw-im.width)//2,y+4))
-              label=f'{idx}. {title}'
-              while d.textbbox((0,0),label,font=font)[2]>cellw-12 and len(label)>12: label=label[:-4]+'…'
-              d.text((x+6,y+198),label,fill='black',font=font)
-          sheet.save(out/'contact-sheet.jpg',quality=88)
-          print('Files:',len(rows))
+          s.headers["User-Agent"]="DrapetsonaL1AssetImport/1.0 (website project)"
+          api="https://commons.wikimedia.org/w/api.php"
+          titles="|".join("File:"+a for a,b in files)
+          params={"action":"query","titles":titles,"prop":"imageinfo","iiprop":"url|size|extmetadata","format":"json"}
+          response=s.get(api,params=params,timeout=60); response.raise_for_status()
+          pages=response.json()["query"]["pages"].values()
+          by_title={p["title"].removeprefix("File:"):p["imageinfo"][0] for p in pages}
+          out=Path("public/assets/drapetsona"); out.mkdir(parents=True,exist_ok=True)
+          records=[]
+          for title,name in files:
+              ii=by_title[title]
+              raw=s.get(ii["url"],timeout=90); raw.raise_for_status()
+              im=Image.open(BytesIO(raw.content)); im.verify()
+              im=Image.open(BytesIO(raw.content))
+              if im.format!="JPEG": raise RuntimeError(f"{title}: not JPEG ({im.format})")
+              path=out/name; path.write_bytes(raw.content)
+              meta=ii.get("extmetadata",{})
+              records.append({
+                "file":name,"commons_file":title,"width":ii["width"],"height":ii["height"],
+                "bytes":len(raw.content),"sha256":hashlib.sha256(raw.content).hexdigest(),
+                "author":meta.get("Artist",{}).get("value",""),
+                "license":meta.get("LicenseShortName",{}).get("value",""),
+                "license_url":meta.get("LicenseUrl",{}).get("value",""),
+                "source":"https://commons.wikimedia.org/wiki/"+("File:"+title).replace(" ","_")
+              })
+              print(name,ii["width"],"x",ii["height"],len(raw.content),"bytes")
+          doc=["# Drapetsona image source records","","Seven exact photographs selected from the user's Wikimedia Commons viewer references. The separate hero photograph is intentionally unchanged.","","All downloaded files are original JPEGs from Wikimedia Commons; no screenshots or low-resolution transfer copies are used.",""]
+          for r in records:
+              doc += [f"## {r['file']}",f"- Commons file: {r['commons_file']}",f"- Author: {r['author']}",f"- Dimensions: {r['width']} × {r['height']}",f"- Size: {r['bytes']} bytes",f"- SHA-256: {r['sha256']}",f"- License: {r['license']} ({r['license_url']})",f"- Source: {r['source']}",""]
+          Path("public/assets/drapetsona/SOURCES.md").write_text("\n".join(doc),encoding="utf-8")
           PY
-      - uses: actions/upload-artifact@v4
-        with:
-          name: drapetsona-commons-audit
-          path: audit/
-          retention-days: 3
+      - name: Commit originals to the L1 branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/assets/drapetsona
+          git commit -m "assets: add seven exact Drapetsona Commons originals"
+          git push origin HEAD:design/12-sites-gallery
