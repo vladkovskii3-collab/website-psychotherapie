@@ -433,3 +433,12 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Static source checks: B2 file exists; eight palette controls and Concrete default confirmed; DE/RU switch and page title localization present; Google/browser translation opt-out present; responsive breakpoint, focus-visible, reduced-motion, skip link, alt text, image dimensions, contact links and gallery link confirmed. Theme foreground/background pairs were checked for contrast; all eight primary pairs exceed 4.5:1. Muted text tokens were aligned to theme foreground colors.
 - Not performed: actual browser rendering, mobile/desktop interaction test, external image availability/performance verification, screen-reader test, and live Pages deployment. Do not mark B2 accepted yet.
 - Next: deploy the current gallery branch through the controlled Pages workflow, inspect the published artifact, then request user visual review. M1–M4 and B1 were not modified.
+
+
+### PSY-2026-12-26-035 — B2 GitHub Pages deployment
+
+- GitHub Pages run #76 / `51948127405` completed with conclusion SUCCESS. Deploy job and Deploy step both succeeded.
+- Trigger commit on `main`: `7e88de57d32f49d102259ec397caeadce4fe1b40` (empty commit to start the controlled workflow; workflow checks out `design/12-sites-gallery`; no design branch merge into main).
+- Artifact `17912107505` downloaded and inspected. Nested `artifact.tar` contains `sites/b2/index.html`; verified eight palette controls, Russian practice name, hero image reference, no-translate metadata, skip link, and B2 link in the gallery index.
+- Published B2: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/ · Gallery: https://vladkovskii3-collab.github.io/website-psychotherapie/.
+- Deployment and artifact contents confirmed. Actual browser rendering, Android Chrome/touch behavior, image CDN loading and screen-reader testing are not confirmed. B2 remains a first draft pending user review.
