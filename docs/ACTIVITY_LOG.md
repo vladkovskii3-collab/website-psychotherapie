@@ -536,3 +536,12 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - No other concept files modified. Next: verify run #81 and inspect artifact, then ask user to recheck B2 on phone and desktop.
 
 - Deployment follow-up: GitHub Pages run #81 / 51953158536 completed SUCCESS; deploy job and Deploy step succeeded. Artifact 17914535083 downloaded and inspected. Published B2 artifact contains desktop fractional columns with minmax(0), <=900px single-column stack, <=600px reduced heading clamp(34px,8.8vw,54px), and responsive image height. Published URL remains https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/. Static artifact checks passed; no actual browser screenshot was rendered in this environment.
+
+
+### B2 palette alignment and freeze — 2026-12-26 14:25 Europe/Berlin
+
+- Пользователь одобрил B2 и попросил перед заморозкой привести палитру к тому же виду, что на предыдущих сайтах.
+- Изменён только блок палитры в `public/sites/b2/index.html`: восемь существующих B2-тем сохранены, но swatches теперь квадратные, с диагональным разделением двух цветов, общими размерами/интервалами и обводкой выбранного варианта как в B1/M4. Текущие B2 цветовые значения и тема Limestone по умолчанию не менялись.
+- Source commit: 1541eb8eb9252c2c968c4b609d6ff53d64ad49a5.
+- Статическая проверка исходника: 8 theme buttons; 8 diagonal gradients; square swatches; existing theme keys and switching script preserved. Другие концепты не изменялись.
+- Следующий шаг: опубликовать B2, проверить артефакт Pages и заморозить B2 после подтверждения пользователя. Затем перейти к B3.
