@@ -280,7 +280,7 @@ const DRAPETSONA_ORIGINALS={
  "drapetsona-exterior-dusk.webp":"ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 1.jpg",
  "drapetsona-bw-interior.webp":"ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 2.jpg"
 };
-const F=(name)=>DRAPETSONA_ORIGINALS[name]?"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(DRAPETSONA_ORIGINALS[name])+"?width=2400":LOCAL_ASSETS[name]?"../../assets/krowiarki/"+LOCAL_ASSETS[name]:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(name)+"?width=1800";
+const F=(name)=>name==="drapetsona-main.webp"?"https://upload.wikimedia.org/wikipedia/commons/c/ce/Lipasmata2.jpg":DRAPETSONA_ORIGINALS[name]?"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(DRAPETSONA_ORIGINALS[name])+"?width=2400":LOCAL_ASSETS[name]?"../../assets/krowiarki/"+LOCAL_ASSETS[name]:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(name)+"?width=1800";
 const C=(name)=>name.startsWith("drapetsona-")?"https://commons.wikimedia.org/wiki/Category:Drapetsona_Fertilizer_Factory":"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(name.replaceAll(" ","_"));
 
 const places={
