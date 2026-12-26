@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de" data-theme="opaline">
+<html lang="de" data-theme="opaline" translate="no" class="notranslate" data-title-de="Räume für innere Bewegung | Ekaterina Drunk" data-title-ru="Пространство для внутренних измерений | Екатерина Друнк">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -192,8 +192,9 @@ body[data-geometry="chaos"] .section-label{letter-spacing:.22em}
 
 
 </style>
+  <meta name="google" content="notranslate">
 </head>
-<body>
+<body class="notranslate" translate="no">
 <header class="shell">
  <a class="wordmark" href="../../">Praxis Ekaterina Drunk</a>
  <div class="controls">
@@ -221,7 +222,7 @@ body[data-geometry="chaos"] .section-label{letter-spacing:.22em}
  <section class="hero" aria-labelledby="title">
   <div class="identity">
    <p class="eyebrow" data-de="Psychotherapeutische Praxis · Mainz" data-ru="Психотерапевтическая практика · Майнц">Psychotherapeutische Praxis · Mainz</p>
-   <h1 id="title">Räume für<br>innere Bewegung</h1>
+   <h1 id="title" data-de="Räume für innere Bewegung" data-ru="Пространство для внутренних измерений">Räume für<br>innere Bewegung</h1>
    <p class="role" data-de="Dipl.-Psych. Ekaterina Drunk<br>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie" data-ru="Дипломированный психолог Екатерина Друнк<br>Психологический психотерапевт, глубинно-психологически ориентированная психотерапия">Dipl.-Psych. Ekaterina Drunk<br>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie</p>
   </div>
  </section>
@@ -299,6 +300,7 @@ let language='de';
 document.getElementById('language').addEventListener('click',()=>{
  language=language==='de'?'ru':'de';
  root.lang=language;
+ document.title=root.dataset['title'+(language==='de'?'De':'Ru')];
  document.getElementById('language').textContent=language==='de'?'DE / RU':'RU / DE';
  document.querySelectorAll('[data-de][data-ru]').forEach(element=>{
   const value=element.dataset[language];
