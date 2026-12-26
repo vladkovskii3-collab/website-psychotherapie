@@ -92,6 +92,7 @@ main{width:100%;overflow:hidden}
 .mosaic-item:nth-child(4){grid-column:span 3;grid-row:span 2}
 .mosaic-item:nth-child(5){grid-column:span 4;grid-row:span 2}
 .mosaic-item:nth-child(6){grid-column:span 5;grid-row:span 2}
+.mosaic-item:nth-child(7){grid-column:span 4;grid-row:span 2}
 .mosaic-item figcaption{position:absolute;left:12px;bottom:11px;color:#fff;font:9px var(--mono);text-shadow:0 1px 5px #000;letter-spacing:.1em;text-transform:uppercase}
 .quote-band{position:relative;min-height:620px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:clamp(40px,7vw,100px) clamp(24px,8vw,130px);background:var(--surface);color:var(--ink);overflow:hidden}
 .quote-image{position:absolute;inset:0 42% 0 0;opacity:.17}
@@ -134,7 +135,7 @@ main{width:100%;overflow:hidden}
  .chapter{padding:62px 22px}.chapter-head{grid-template-columns:1fr;gap:14px}.chapter h2{font-size:clamp(40px,11vw,66px)}
  .story-grid{grid-template-columns:1fr}.story-large{height:auto;aspect-ratio:4/5;max-height:520px}.story-side{grid-template-columns:1fr 1fr;grid-template-rows:190px auto}
  .side-note{grid-column:1/-1}
- .image-mosaic{grid-auto-rows:22vw;gap:7px}.mosaic-item:nth-child(1){grid-column:span 7;grid-row:span 2}.mosaic-item:nth-child(2){grid-column:span 5;grid-row:span 2}.mosaic-item:nth-child(3){grid-column:span 5;grid-row:span 2}.mosaic-item:nth-child(4){grid-column:span 7;grid-row:span 2}.mosaic-item:nth-child(5){grid-column:span 6;grid-row:span 2}.mosaic-item:nth-child(6){grid-column:span 6;grid-row:span 2}
+ .image-mosaic{grid-auto-rows:22vw;gap:7px}.mosaic-item:nth-child(1){grid-column:span 7;grid-row:span 2}.mosaic-item:nth-child(2){grid-column:span 5;grid-row:span 2}.mosaic-item:nth-child(3){grid-column:span 5;grid-row:span 2}.mosaic-item:nth-child(4){grid-column:span 7;grid-row:span 2}.mosaic-item:nth-child(5){grid-column:span 6;grid-row:span 2}.mosaic-item:nth-child(6){grid-column:span 6;grid-row:span 2}.mosaic-item:nth-child(7){grid-column:span 6;grid-row:span 2}
  .quote-band{grid-template-columns:1fr;min-height:0;padding:72px 22px}.quote-image{inset:0;opacity:.18}.quote-image:after{background:linear-gradient(90deg,color-mix(in srgb,var(--surface) 18%,transparent),var(--surface))}.quote-content{grid-column:1}
  .details{grid-template-columns:1fr;padding:64px 22px;gap:24px}.details-main{grid-template-columns:1fr 1fr}
  .contact-section{grid-template-columns:1fr;min-height:0;padding:72px 22px;gap:30px}.contact-bg{inset:0}.contact-card{justify-self:stretch;max-width:none}
@@ -207,6 +208,7 @@ main{width:100%;overflow:hidden}
 <figure class="mosaic-item"><img id="mosaic1" alt="Fotografie 4 des ausgewählten Ortes" loading="lazy"><figcaption>04 / Fragment</figcaption></figure>
 <figure class="mosaic-item"><img id="mosaic2" alt="Fotografie 5 des ausgewählten Ortes" loading="lazy"><figcaption>05 / Structure</figcaption></figure>
 <figure class="mosaic-item"><img id="mosaic3" alt="Fotografie 6 des ausgewählten Ortes" loading="lazy"><figcaption>06 / Trace</figcaption></figure>
+<figure class="mosaic-item" id="mosaic4Wrap" hidden><img id="mosaic4" alt="Fotografie 7 des ausgewählten Ortes" loading="lazy"><figcaption>07 / Remnant</figcaption></figure>
 </div>
 </section>
 <section class="quote-band" id="gruppenpsychotherapie">
@@ -266,7 +268,8 @@ const places={
  ["20220808 Chirurgie Beelitz-Heilstätten 03.jpg","Chirurgie / Raum 03"],
  ["20220808 Chirurgie Beelitz-Heilstätten 04.jpg","Chirurgie / Raum 04"],
  ["20220808 Chirurgie Beelitz-Heilstätten 05.jpg","Chirurgie / Raum 05"],
- ["20220808 Chirurgie Beelitz-Heilstätten 06.jpg","Chirurgie / Raum 06"]
+ ["20220808 Chirurgie Beelitz-Heilstätten 06.jpg","Chirurgie / Raum 06"],
+ ["20220808 Chirurgie Beelitz-Heilstätten 07.jpg","Chirurgie / Raum 07"]
  ]},
  church:{name:"Jałówka · Poland",de:"Kirchenruine Jałówka · Polen",ru:"Руины церкви Святого Антония · Ялувка",category:"Ruins of Saint Anthony of Padua church in Jałówka",photos:[
  ["Fragment bramy wejściowej 1.jpg","Kirchenruine / Eingangsfragment"],
@@ -289,6 +292,7 @@ function setPlace(key){
  document.querySelectorAll(".place-tabs [data-place]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.place===key)));
  setImage("heroImg",p.photos[0]);setImage("storyMain",p.photos[1]);setImage("storySide",p.photos[2]);
  setImage("mosaic1",p.photos[3]);setImage("mosaic2",p.photos[4]);setImage("mosaic3",p.photos[5]);
+ const extra=byId("mosaic4Wrap");if(p.photos[6]){extra.hidden=false;setImage("mosaic4",p.photos[6])}else{extra.hidden=true}
  setImage("quoteImg",p.photos[3]);
  byId("heroCaption").textContent=language==="de"?p.de:language==="ru"?p.ru:p.name;
  byId("placeCount").textContent=p.photos.length.toString().padStart(2,"0")+" FRAMES";
