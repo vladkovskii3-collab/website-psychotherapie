@@ -130,3 +130,16 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Not verified: final Pages completion and live mobile browser behavior. The previous run #71 completed successfully but preceded this body-level guard.
 - Limitation: page metadata/class can discourage automatic translation, but cannot override a user explicitly invoking browser translation in every browser. Recommend Chrome site setting “Never translate this site” if manual translation is still applied.
 - Next: verify run #72 success, then user reloads B1 with a cache-busting query and uses only the native DE/RU switch.
+
+
+## PSY-2026-12-26-030 — L1, B2 copy and cross-concept navigation started
+
+- Date/time: 2026-12-26T16:58:19+01:00 (Europe/Berlin).
+- Status: started.
+- Action: Implement L1 Lost Places in the existing 12-concept gallery branch; correct B2's primary therapy introduction to use the psychologist's original extended copy; add consistent navigation between all 12 concept slots on every existing site.
+- Purpose: Make the Lost Places family tangible while fixing two usability/content gaps reported by the owner.
+- Scope planned: `design/12-sites-gallery`; `public/sites/l1/index.html`; `public/index.html`; `public/sites/{m1,m2,m3,m4,b1,b2,b3,b4}/index.html`; `docs/ACTIVITY_LOG.md` and existing Notion working history.
+- Constraints: no new branch; keep M1–M4 and B1–B4 visual compositions unchanged except shared navigation; B2 text must be the psychologist's exact German original; four different location categories only (palace, factory, hospital, church), one hero image per location; no author captions beneath photos; place complete image credits at the bottom.
+- Checks before change: confirmed current Pages workflow deploys `public/` from `design/12-sites-gallery` after a `main` push; confirmed B2 already contains the full original four-paragraph text but currently leads with the optional short accent instead of the original opening sentence; confirmed existing site navs are inconsistent and omit several concepts; confirmed catalogue has no L1 page/link.
+- Not checked: implementation, HTML validation, live image availability, Pages deployment, browser rendering, mobile/desktop QA.
+- Next: implement all scoped files in one commit on the existing branch, then source-level validation and controlled Pages deployment.
