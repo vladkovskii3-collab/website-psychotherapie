@@ -759,3 +759,16 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Commit: `46e0981438d0255081361192cb0b7d1142d682c1`.
 - Static source checks: 9 debris and 6 stage fragments are present; hide rules removed; filter removal and palette tokens preserved. Device performance after restoring details is not yet verified.
 - Next: deploy and have user confirm the detail density/performance, then proceed to L1 as the next concept.
+
+
+## L1 user review corrections — 2026-12-26
+
+- User approved the overall Lost Places editorial composition and the lower contact/structure section. Keep this visual direction; do not redesign from scratch.
+- User rejected the acidic yellow as the dominant accent and clarified the preferred default: the previous third light grey/sage swatch. The L1 default is now a light neutral sage-grey canvas; eight theme controls use the shared M1 palette family (opaline, sage, night-teal, wine, blue, clay, concrete, steel). Acid yellow is removed from the palette.
+- User approved the Drapetsona Fertilizer Factory photo series. It is now the only active/visible photo series and the default. Palace, hospital and church photos from the first draft are not approved; do not use them in the live composition. User will select the replacement photographs personally.
+- Restore the psychologist's exact approved title and text from the project source: “Räume für innere Bewegung”; “Psychotherapeutische Praxis in Mainz.”; and the full four-paragraph original group-therapy copy. No invented editorial/marketing slogans may replace this copy.
+- Display heading typography changed from Playfair Display to Cormorant Garamond; body remains DM Sans, archive labels DM Mono.
+- Mobile hero image sizing is constrained to a stable responsive height; story image uses a 4:5 ratio on mobile. Palette controls remain available on mobile.
+- Changed only `public/sites/l1/index.html`; commits: `26ff5904e468554fb6b357479470cfcf76d0fdcd`, `200dd653c5a1c5ed0c88240ebb61bfe6026d38c0`, `50c83c9b9fabe5766abe39bd1e670ad5aa22960c`, `739f5bfc48519d5842b4e912dd52140b473a1874`.
+- Static readback confirms original German four-paragraph copy, correct brand title, eight palette options, Drapetsona as default, and mobile sizing. Browser rendering and actual mobile image appearance still require user verification.
+- Next: deploy this update. Do not select or substitute photos for the palace/hospital/church until the user supplies exact files or links.
