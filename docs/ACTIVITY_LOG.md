@@ -408,3 +408,14 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Artifact `17911800139` downloaded and inspected. Published `sites/m4/index.html` contains the added Russian group headings, section labels 02/03/04 and localized credential labels.
 - M4 published at https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/.
 - Source audit and artifact checks passed. Real-browser visual/tap QA remains for the user's phone. M1–M3 and B1 unchanged.
+
+
+## PSY-2026-12-26-034 — M4 and B1 accepted; B2 started
+
+- Date: 2026-12-26 (Europe/Berlin).
+- User explicitly confirmed that M4 and B1 are satisfactory and should be closed; this is the acceptance point for both concepts.
+- Status: M1, M2, M3, M4, B1 — completed/accepted for the current 12-concept gallery stage. No further edits to these concepts unless the user reports a concrete defect or requests a change.
+- Next active concept: **B2 — Material Brutalism (Level 2)**.
+- Approved B1–B4 family direction remains: architectural/material brutalism, not a recolored minimalism theme. B2 should add stronger material expression (concrete, metal, graphite/steel, surface/light contrast) and carefully selected architectural imagery while staying distinct from B1's simple grid. Do not add 3D/spatial complexity reserved for B3/B4. Reuse the established eight palette options in the same order and DE/RU behavior; Concrete is a suitable default for the material concept.
+- Constraints: only one concept at a time; preserve psychologist's confirmed content; do not use user-supplied reference images as production assets without permission; no invented qualifications/services/dates/guarantees. Keep scope lean and avoid broad editor/platform features.
+- No B2 source file has been changed in this status update. Next implementation target: public/sites/b2/index.html, then gallery navigation, source/browser QA and user review.
