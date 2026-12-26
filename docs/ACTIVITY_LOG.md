@@ -358,3 +358,18 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
 - Not checked: browser rendering, image request success, mobile/desktop layout, runtime console, accessibility, and full photo attribution/license review. Successful deployment is not visual acceptance.
 - Next: owner rechecks mobile screenshots: hero photo normal; faint image under identity text; original six-tile gallery and normal story photos; no image behind psychotherapy copy; faint images in group-format and contact sections. Then correct any concrete remaining defect.
+
+
+
+## PSY-2026-12-26-L1-011 — Исправление мобильного отображения вертикальной фотографии
+
+- Date/time: 2026-12-26T18:40:00+01:00 (Europe/Berlin; approximate minute).
+- Status: code committed; Pages run #105 queued.
+- Owner report: mobile screenshots show the secondary portrait image in each L1 location series compressed into a narrow column and visually colliding with the section divider and location caption.
+- Root cause from source inspection: mobile breakpoint forced `.story-side` into two columns and a fixed 190px first row, while `.story-small` retained `min-height:220px`; the portrait image and its note therefore had conflicting grid sizing.
+- Changed only `public/sites/l1/index.html` on `design/12-sites-gallery`. Mobile `.story-side` now uses one column and two natural rows; the image gets a dedicated responsive area (280–440px), centered with `object-fit:contain` so portrait and landscape sources are not cropped; the location note is placed in its own row below. Desktop rules and the mosaic/gallery CSS were not changed.
+- Commit: `c669f2b9963fc71b3533ffd6dbbd30aa6ddd83ed`; blob SHA: `9efcb292cdb867b5b846aca0e4fb11e36a92f685`.
+- Static checks passed: single-column mobile story-side, dedicated image region, contain/no-crop, note separated, gallery CSS still present.
+- Pages trigger commit on `main`: `072d23e5f99d98da8da567d38754437fe25cc0b1`. Workflow source confirmed as `design/12-sites-gallery`, artifact `./public`. Run #105 / ID `51984211357` queued; deployment not yet verified.
+- Not checked: real browser rendering, image request success, Android device rendering, desktop regression, runtime console, accessibility. User acceptance pending.
+- Next: verify Pages run #105; ask owner to recheck L1 mobile.
