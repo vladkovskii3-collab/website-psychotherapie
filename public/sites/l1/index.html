@@ -94,6 +94,7 @@ main{width:100%;overflow:hidden}
 .mosaic-item:nth-child(4){grid-column:span 3;grid-row:span 2}
 .mosaic-item:nth-child(5){grid-column:span 4;grid-row:span 2}
 .mosaic-item:nth-child(6){grid-column:span 5;grid-row:span 2}
+.mosaic-item:nth-child(7),.mosaic-item:nth-child(8){grid-column:span 4;grid-row:span 2}
 .mosaic-item figcaption{position:absolute;left:12px;bottom:11px;color:#fff;font:9px var(--mono);text-shadow:0 1px 5px #000;letter-spacing:.1em;text-transform:uppercase}
 .quote-band{position:relative;min-height:620px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:clamp(40px,7vw,100px) clamp(24px,8vw,130px);background:var(--surface);color:var(--ink);overflow:hidden}
 .quote-image{position:absolute;inset:0 42% 0 0;opacity:.14}
@@ -140,6 +141,7 @@ main{width:100%;overflow:hidden}
  .chapter{padding:62px 22px}.chapter-head{grid-template-columns:1fr;gap:14px}.chapter h2{font-size:clamp(40px,11vw,66px)}
  .story-grid{grid-template-columns:1fr}.story-large{height:auto;aspect-ratio:4/5;max-height:520px}.story-side{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;gap:12px}.story-small{width:100%;height:clamp(280px,100vw,440px);min-height:0;margin:0}.story-small img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center}.side-note{grid-column:auto;margin:0}
  .image-mosaic{grid-auto-rows:22vw;gap:7px}.mosaic-item:nth-child(1){grid-column:span 7;grid-row:span 2}.mosaic-item:nth-child(2){grid-column:span 5;grid-row:span 2}.mosaic-item:nth-child(3){grid-column:span 5;grid-row:span 2}.mosaic-item:nth-child(4){grid-column:span 7;grid-row:span 2}.mosaic-item:nth-child(5){grid-column:span 6;grid-row:span 2}.mosaic-item:nth-child(6){grid-column:span 6;grid-row:span 2}
+ .mosaic-item:nth-child(7),.mosaic-item:nth-child(8){grid-column:span 6;grid-row:span 2}
  .quote-band{grid-template-columns:1fr;min-height:0;padding:72px 22px}.quote-image{inset:0;opacity:.18}.quote-image:after{background:linear-gradient(90deg,color-mix(in srgb,var(--surface) 18%,transparent),var(--surface))}.quote-content{grid-column:1}
  .details{grid-template-columns:1fr;padding:64px 22px;gap:24px}.details-main{grid-template-columns:1fr 1fr}
  .contact-section{grid-template-columns:1fr;min-height:0;padding:72px 22px;gap:30px}.contact-bg{inset:0}.contact-card{justify-self:stretch;max-width:none}
@@ -213,6 +215,8 @@ main{width:100%;overflow:hidden}
 <figure class="mosaic-item"><img id="mosaic1" alt="Fotografie 4 des ausgewählten Ortes" loading="lazy"><figcaption data-de="04 / Fragment" data-ru="04 / Фрагмент">04 / Fragment</figcaption></figure>
 <figure class="mosaic-item"><img id="mosaic2" alt="Fotografie 5 des ausgewählten Ortes" loading="lazy"><figcaption data-de="05 / Struktur" data-ru="05 / Конструкция">05 / Struktur</figcaption></figure>
 <figure class="mosaic-item"><img id="mosaic3" alt="Fotografie 6 des ausgewählten Ortes" loading="lazy"><figcaption data-de="06 / Spur" data-ru="06 / След">06 / Spur</figcaption></figure>
+<figure class="mosaic-item mosaic-extra" id="mosaicExtra7" hidden><img id="mosaic4" alt="Drapetsona · Silos am Wasser" loading="lazy"><figcaption data-de="07 / Silos am Wasser" data-ru="07 / Силосы у воды">07 / Silos am Wasser</figcaption></figure>
+<figure class="mosaic-item mosaic-extra" id="mosaicExtra8" hidden><img id="mosaic5" alt="Drapetsona · Schwarz-Weiß-Ansicht der Industriehalle" loading="lazy"><figcaption data-de="08 / Industriehalle in Schwarz-Weiß" data-ru="08 / Промышленный зал, чёрно-белый кадр">08 / Industriehalle in Schwarz-Weiß</figcaption></figure>
 
 </div>
 </section>
@@ -263,11 +267,13 @@ const LOCAL_ASSETS={
  "drapetsona-roof.webp":"../drapetsona/03-roof.webp.b64",
  "drapetsona-interior.webp":"../drapetsona/04-interior.webp.b64",
  "drapetsona-exterior-dusk.webp":"../drapetsona/05-exterior-dusk.webp.b64",
- "drapetsona-bw-interior.webp":"../drapetsona/06-bw-interior.webp.b64"
+ "drapetsona-bw-interior.webp":"../drapetsona/06-bw-interior.webp.b64",
+ "drapetsona-photo38.webp":"../drapetsona/07-photo38-silo.webp.b64",
+ "drapetsona-photo46.webp":"../drapetsona/08-photo46-interior.webp.b64"
 };
 const F=(name)=>LOCAL_ASSETS[name]?"../../assets/krowiarki/"+LOCAL_ASSETS[name]:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(name)+"?width=1800";
 const C=(name)=>name.startsWith("drapetsona-")?"https://commons.wikimedia.org/wiki/Category:Drapetsona_Fertilizer_Factory":"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(name.replaceAll(" ","_"));
-const C=(name)=>"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(name.replaceAll(" ","_"));
+
 const places={
  palace:{name:"Krowiarki Palace · Poland",de:"Schloss Krowiarki · Polen",ru:"Дворец Кровярки · Польша",category:"Palace in Krowiarki",photos:[
  ["Krowiarki (woj slaskie)-palace.jpg","Palace facade · Ctt at Polish Wikipedia · CC BY-SA 3.0"],
@@ -285,7 +291,9 @@ const places={
  ["drapetsona-roof.webp","Stahlträger und Dachkonstruktion der Industriehalle · FANPICGEO · CC BY-SA 4.0"],
  ["drapetsona-interior.webp","Innenraum mit industriellen Gräben · FANPICGEO · CC BY-SA 4.0"],
  ["drapetsona-exterior-dusk.webp","Außenansicht des Werks bei Dämmerung · FANPICGEO · CC BY-SA 4.0"],
- ["drapetsona-bw-interior.webp","Monochromer Innenraum der Fabrikhalle · Oculusrif · CC BY-SA 4.0"]
+ ["drapetsona-bw-interior.webp","Monochromer Innenraum der Fabrikhalle · Oculusrif · CC BY-SA 4.0"],
+ ["drapetsona-photo38.webp","Silos am Wasser · FANPICGEO · CC BY-SA 4.0"],
+ ["drapetsona-photo46.webp","Schwarz-Weiß-Aufnahme der Industriehalle · Oculusrif · CC BY-SA 4.0"]
  ]},
  hospital:{name:"Beelitz-Heilstätten · Germany",de:"Beelitz-Heilstätten · Deutschland",ru:"Больница Белица · Германия",category:"Chirurgie (Beelitz-Heilstätten)",photos:[
  ["20220808 Chirurgie Beelitz-Heilstätten 01.jpg","Chirurgie / Raum 01"],
@@ -320,6 +328,10 @@ function setPlace(key){
  document.querySelectorAll(".place-tabs [data-place]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.place===key)));
  setImage("heroImg",p.photos[0]);setImage("storyMain",p.photos[1]);setImage("storySide",p.photos[2]);
  setImage("mosaic1",p.photos[3]);setImage("mosaic2",p.photos[4]);setImage("mosaic3",p.photos[5]);
+ const extra7=byId("mosaicExtra7"),extra8=byId("mosaicExtra8");
+ extra7.hidden=!p.photos[6];extra8.hidden=!p.photos[7];
+ if(p.photos[6])setImage("mosaic4",p.photos[6]);
+ if(p.photos[7])setImage("mosaic5",p.photos[7]);
  // Four subtle atmospheric placements for Drapetsona; the six-photo gallery above stays unchanged.
  setImage("heroBgImg",p.photos[0],.38);
  if(key==="factory"){
