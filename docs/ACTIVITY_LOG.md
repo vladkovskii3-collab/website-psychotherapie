@@ -86,3 +86,19 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Checks: GitHub fetch/readback and Notion fetch/readback succeeded.
 - Not checked: owner review/approval of PR #6; real browser QA of M4.
 - Next: begin M4 visual diagnosis only after the actual published page can be inspected at the target mobile viewport; keep M5 blocked until M4 acceptance.
+
+
+## PSY-2026-12-26-001 — Complete B1 Russian interface localization
+
+- Date/time: 2026-12-26T12:39:00+01:00
+- Status: deployment queued; source readback verified
+- Action: Added missing DE/RU localization attributes to B1 static interface labels: variant navigation and palette accessible names, B1 concept label, level label, hero section label, section indices, language-control accessible name, and footer insurance/payment line.
+- Purpose: Ensure the native RU switch translates the whole interface, not only the main content blocks. The practice's German name remains unchanged as its brand name.
+- Design branch: `design/12-sites-gallery`.
+- File: `public/sites/b1/index.html`.
+- Commit: `0a83a846eed51130ed8a4c08890b1eb5e2d3b341`.
+- Deployment trigger: `main` commit `64a6e466e68a8b939ff90346774077dfb6b7ad60`; Pages run #70 (ID `51942342930`) was queued at readback.
+- Checks: fetched source after write; confirmed Russian attributes for B1/Concrete Structure, level, both section labels and footer; confirmed language switch still updates all `[data-de][data-ru]` elements and accessible labels.
+- Not checked: final published page and visual behavior in a real mobile browser; deployment was still queued at log time.
+- Skills: read Frontend Design and Web Design Guidelines references from Notion; applied localization completeness and accessible-label checks. UI/UX Pro Max record is archived; Web Design Guidelines requires bundled reference file not available in this pass, so no full compliance audit is claimed.
+- Next: verify Pages run #70 success, then user checks native RU toggle on mobile.
