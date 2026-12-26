@@ -304,3 +304,11 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Replaced M4's Atelier/Terracotta/Rose/Botanical/Silver/Noir/Forest palette with the exact shared theme names and the same paper/surface/ink/muted/line/accent values from M1–M3. Kept M4-only 3D model/metal/accent-2 variables harmonized with each shared theme, and updated swatches, default theme, theme-color metadata and saved-theme fallback.
 - M4 source commit: af9ad10cc683178593529efdccc37530d0191760. File: public/sites/m4/index.html, branch design/12-sites-gallery.
 - Next: verify eight palette controls and source tokens, trigger GitHub Pages, confirm deployed artifact. M1–M3 are read-only references and were not modified.
+
+
+## PSY-2026-12-26-027 — M4 shared palette deployed and verified
+
+- GitHub Pages run #67 / ID 51936872965 completed successfully; deploy job and all steps succeeded.
+- Pages artifact ID 17908340091 was downloaded and inspected. Its nested `sites/m4/index.html` contains the exact eight palette choice IDs in the same order as M1: opaline, sage, night-teal, wine, blue, clay, concrete, steel. All eight corresponding CSS theme definitions are present.
+- Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/.
+- Deployment and artifact contents confirmed. User visual review of all themes remains pending.
