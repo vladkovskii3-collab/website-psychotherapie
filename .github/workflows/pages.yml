@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -34,6 +34,44 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: design/12-sites-gallery
+      - name: Download and commit selected Krowiarki originals
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="public/assets/krowiarki"
+          mkdir -p "$target"
+
+          fetch_commons() {
+            local source_name="$1"
+            local target_name="$2"
+            local encoded
+            encoded="$(python3 -c 'import sys, urllib.parse; print(urllib.parse.quote(sys.argv[1], safe=""))' "$source_name")"
+            curl --fail --location --silent --show-error --retry 3 --retry-delay 2 \
+              -A "website-psychotherapie L1 image import" \
+              "https://commons.wikimedia.org/wiki/Special:FilePath/${encoded}" \
+              -o "$target/$target_name"
+            test -s "$target/$target_name"
+            file --mime-type "$target/$target_name" | grep -q "image/jpeg"
+          }
+
+          fetch_commons "Krowiarki (woj slaskie)-palace.jpg" "01-main.jpg"
+          fetch_commons "Krowiarki, brama do parku.jpg" "02-park-entrance.jpg"
+          fetch_commons "Wnętrze pałacu Krowiarki.jpg" "03-interior-corridor.jpg"
+          fetch_commons "Pałac w krowiarkach - schody.jpg" "04-staircase.jpg"
+          fetch_commons "Pałac w krowiarkach - schody 1.jpg" "05-tower-stairs.jpg"
+          fetch_commons "Pałac w krowiarkach - sala brunatna.jpg" "06-sala-brunatna.jpg"
+          fetch_commons "Pałac w krowiarkach - ruiny ujeżdżalni.jpg" "07-riding-hall-ruins.jpg"
+          fetch_commons "Pałac w krowiarkach - drzwi fornotwe.jpg" "08-front-door.jpg"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$target"
+          if git diff --cached --quiet; then
+            echo "Krowiarki originals already match the repository."
+          else
+            git commit -m "Add original Krowiarki Commons photo assets"
+            git push origin HEAD:design/12-sites-gallery
+          fi
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
@@ -170,3 +208,4 @@ jobs:
 # Redeploy requested 2026-12-26: fix L1 story portrait stacking and remove conflicting 420px grid override.
 
 # Redeploy requested 2026-12-26: publish user-selected eight-image Jałówka photo series in L1.
+# Krowiarki Commons originals are downloaded, validated as JPEGs and committed to the L1 source branch before Pages artifact upload.
