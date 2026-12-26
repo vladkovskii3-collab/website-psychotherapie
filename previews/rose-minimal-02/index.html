@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f1e9">
+<meta name="description" content="Psychotherapeutische Praxis in Mainz. Schwerpunkt psychodynamische Gruppentherapie.">
+<title>Räume für innere Bewegung — Atrium / Verzweigungen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+ --chalk:#f3f1e9;--chalk-2:#e8e7dc;--pine:#243a35;--pine-2:#38534b;
+ --copper:#b87555;--sage:#aebbb0;--ink:#252b29;--muted:#6d7771;
+ --line:rgba(36,58,53,.2);--serif:'DM Serif Display',Georgia,serif;
+ --sans:'DM Sans',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+:focus-visible{outline:2px solid var(--copper);outline-offset:4px}
+:where(h1,h2,h3,[id]){scroll-margin-top:24px}
+h1,h2,h3{text-wrap:balance}
+.skip-link{position:absolute;left:16px;top:-60px;z-index:10;padding:12px 16px;background:var(--chalk);color:var(--pine);border:1px solid var(--pine)}
+.skip-link:focus{top:12px}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--chalk);color:var(--ink);font-family:var(--sans);font-weight:300}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+header{height:76px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:var(--chalk);position:relative;z-index:3}
+.brand{font-size:10px;letter-spacing:.17em;text-transform:uppercase;font-weight:500;max-width:230px}
+.nav{display:flex;align-items:center;gap:34px;font-size:11px;letter-spacing:.04em}
+.nav a{color:var(--muted)}
+.nav a:hover{color:var(--copper)}
+.lang{border:1px solid var(--pine);background:transparent;color:var(--pine);padding:9px 13px;font-size:10px;letter-spacing:.1em;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.nav a,.lang{transition:color .2s ease,background-color .2s ease,border-color .2s ease}
+.hero{min-height:690px;padding:clamp(72px,9vw,132px) 7vw 70px;display:grid;grid-template-columns:minmax(0,.88fr) minmax(420px,1.12fr);gap:5vw;align-items:center;overflow:hidden}
+.hero-copy{max-width:590px;position:relative;z-index:1}
+.kicker,.tag{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--copper);font-weight:500}
+h1{font:400 clamp(58px,7vw,98px)/.98 var(--serif);letter-spacing:-.04em;margin:28px 0 25px;max-width:650px}
+.lead{font-size:15px;line-height:1.9;color:var(--muted);max-width:440px;margin:0}
+.hero-note{display:flex;align-items:center;gap:14px;margin-top:45px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--pine)}
+.hero-note:before{content:"";width:42px;height:1px;background:var(--copper)}
+.atrium{position:relative;min-height:470px;background:var(--pine);overflow:hidden;isolation:isolate}
+.atrium:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.07),transparent 42%),linear-gradient(0deg,rgba(8,19,16,.22),transparent 55%)}
+.atrium-label{position:absolute;left:25px;top:24px;color:rgba(243,241,233,.62);font-size:8px;letter-spacing:.18em;text-transform:uppercase;z-index:2}
+.atrium svg{position:absolute;inset:0;width:100%;height:100%}
+.atrium-caption{position:absolute;right:24px;bottom:22px;color:var(--chalk);font:italic 17px var(--serif);z-index:2}
+.intro{padding:clamp(84px,11vw,148px) 10vw;display:grid;grid-template-columns:.8fr 1.2fr;gap:11vw;align-items:start}
+.intro h2{font:400 clamp(36px,4.6vw,60px)/1.08 var(--serif);letter-spacing:-.03em;margin:18px 0 0;max-width:470px}
+.copy{max-width:650px;font-size:14px;line-height:1.95;color:var(--muted)}
+.copy p{margin:0 0 22px}
+.copy p:last-child{margin:0}
+.connection{background:var(--chalk-2);padding:clamp(72px,9vw,118px) 10vw;display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:center}
+.connection-graphic{height:300px;position:relative;border:1px solid rgba(36,58,53,.18);background:var(--chalk);overflow:hidden}
+.connection-graphic svg{width:100%;height:100%}
+.connection-copy h2{font:400 clamp(34px,4.2vw,54px)/1.08 var(--serif);margin:18px 0 22px}
+.connection-copy p{font-size:14px;line-height:1.9;color:var(--muted);max-width:480px}
+.steps{padding:90px 10vw 105px;background:var(--pine);color:var(--chalk)}
+.steps-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px}
+.steps h2{font:400 clamp(38px,5vw,62px)/1 var(--serif);margin:15px 0 0;max-width:540px}
+.steps-intro{font-size:12px;line-height:1.8;color:rgba(243,241,233,.65);max-width:260px}
+.step-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(243,241,233,.25);border-bottom:1px solid rgba(243,241,233,.25)}
+.step{padding:24px 26px 28px 0;min-height:170px}
+.step+.step{border-left:1px solid rgba(243,241,233,.2);padding-left:26px}
+.step-no{font-size:9px;letter-spacing:.16em;color:var(--sage)}
+.step h3{font:italic 26px/1.1 var(--serif);font-weight:400;margin:28px 0 12px}
+.step p{font-size:12px;line-height:1.8;color:rgba(243,241,233,.66);max-width:280px;margin:0}
+.contact{padding:105px 8vw 112px;text-align:center;background:var(--chalk)}
+.contact h2{font:400 clamp(46px,6vw,76px)/1 var(--serif);margin:18px 0 25px}
+.details{font-size:13px;line-height:2;color:var(--muted)}
+.mail{display:inline-block;margin-top:25px;padding:14px 22px;border:1px solid var(--copper);color:var(--pine);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.notice{font-size:11px;line-height:1.75;color:var(--muted);margin:28px auto 0;max-width:550px}
+.waiting{font-size:11px;line-height:1.8;color:var(--muted);margin:30px auto 0;max-width:550px}
+footer{padding:24px 6vw;background:#192a26;color:var(--chalk);display:flex;justify-content:space-between;font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:850px){
+ .hero{grid-template-columns:1fr;gap:48px;padding:76px 8vw 62px}
+ .hero-copy{max-width:650px}h1{font-size:clamp(58px,11vw,88px)}
+ .atrium{min-height:410px}
+ .intro{padding:80px 8vw;grid-template-columns:1fr;gap:28px}
+ .connection{padding:75px 8vw;grid-template-columns:1fr;gap:35px}
+ .steps{padding:76px 8vw}
+}
+@media(max-width:600px){
+ header{height:auto;min-height:64px;padding:14px 6vw 12px;gap:12px;flex-wrap:wrap}.brand{font-size:8px;max-width:none}.nav{width:100%;justify-content:space-between;gap:8px;font-size:10px}.nav a{display:inline-block}.lang{padding:7px 9px}
+ .hero{padding:68px 7vw 50px;gap:34px}h1{font-size:clamp(54px,14vw,76px);margin:21px 0 18px}.lead{font-size:13px;line-height:1.85}
+ .hero-note{margin-top:30px;font-size:8px}.atrium{min-height:350px}.atrium-label{left:16px;top:16px}.atrium-caption{right:15px;bottom:15px;font-size:15px}
+ .intro{padding:70px 7vw;gap:23px}.intro h2{font-size:39px}.copy{font-size:13px;line-height:1.85}
+ .connection{padding:66px 7vw}.connection-graphic{height:235px}.connection-copy h2{font-size:38px}
+ .steps{padding:68px 7vw}.steps-head{display:block;margin-bottom:35px}.steps-intro{margin-top:20px}.steps h2{font-size:43px}
+ .step-grid{grid-template-columns:1fr}.step{min-height:0;padding:22px 0}.step+.step{border-left:0;border-top:1px solid rgba(243,241,233,.2);padding-left:0}.step h3{margin:16px 0 9px;font-size:24px}
+ .contact{padding:75px 7vw 82px}.contact h2{font-size:48px}
+ footer{padding:22px 7vw;gap:10px;flex-direction:column}
+}
+@media(prefers-reduced-motion:no-preference){
+ .atrium svg{animation:appear 1.2s ease-out both}
+ @keyframes appear{from{opacity:.55;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main" data-de="Zum Inhalt springen" data-ru="Перейти к содержимому">Zum Inhalt springen</a>
+<header>
+<a class="brand" href="#">Räume für innere Bewegung</a>
+<nav class="nav" aria-label="Hauptnavigation">
+<a href="#praxis" data-de="Praxis" data-ru="Практика">Praxis</a>
+<a href="#gruppe" data-de="Gruppentherapie" data-ru="Групповая терапия">Gruppentherapie</a>
+<a href="#kontakt" data-de="Kontakt" data-ru="Контакт">Kontakt</a>
+<button class="lang" id="lang" type="button" aria-label="Sprache wechseln" aria-pressed="false">DE / RU</button>
+</nav>
+</header>
+<main id="main">
+<section class="hero">
+<div class="hero-copy">
+<div class="kicker" data-de="Psychotherapeutische Praxis · Mainz" data-ru="Психотерапевтическая практика · Майнц">Psychotherapeutische Praxis · Mainz</div>
+<h1 data-de="Ein Ort für neue Zusammenhänge." data-ru="Пространство для новых взаимосвязей.">Ein Ort für neue Zusammenhänge.</h1>
+<p class="lead" data-de="In der psychodynamischen Gruppentherapie werden persönliche Erfahrungen im Kontakt mit anderen Menschen auf neue Weise sichtbar." data-ru="В психодинамической групповой терапии личный опыт становится видимым по-новому — через взаимодействие с другими людьми.">In der psychodynamischen Gruppentherapie werden persönliche Erfahrungen im Kontakt mit anderen Menschen auf neue Weise sichtbar.</p>
+<div class="hero-note" data-de="Ein Raum. Viele Perspektiven." data-ru="Одно пространство. Много перспектив.">Ein Raum. Viele Perspektiven.</div>
+</div>
+<div class="atrium" role="img" aria-label="Abstrakte Vektorillustration eines offenen Atriums mit verzweigter Struktur">
+<div class="atrium-label">STUDIE 02 / ATRIUM</div>
+<svg viewBox="0 0 760 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dce5d8" stop-opacity=".75"/><stop offset="1" stop-color="#aebbb0" stop-opacity=".08"/></linearGradient>
+ <linearGradient id="light" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f3f1e9" stop-opacity=".35"/><stop offset="1" stop-color="#f3f1e9" stop-opacity="0"/></linearGradient>
+</defs>
+<path d="M75 500V102L380 22 685 102V500" fill="none" stroke="#dce5d8" stroke-opacity=".42" stroke-width="1.2"/>
+<path d="M75 102L380 186 685 102M75 500L380 360 685 500M380 22V500" fill="none" stroke="#dce5d8" stroke-opacity=".3"/>
+<path d="M150 500V137L380 76 610 137V500" fill="url(#glass)" fill-opacity=".12" stroke="#dce5d8" stroke-opacity=".7" stroke-width="1.4"/>
+<path d="M150 137L380 250 610 137M150 500L380 385 610 500" fill="none" stroke="#dce5d8" stroke-opacity=".34"/>
+<path d="M215 500V170L380 125 545 170V500" fill="none" stroke="#dce5d8" stroke-opacity=".55"/>
+<path d="M215 170L380 296 545 170" fill="none" stroke="#dce5d8" stroke-opacity=".3"/>
+<path d="M0 500L380 360 760 500" fill="none" stroke="#dce5d8" stroke-opacity=".28"/>
+<path d="M380 0L380 500" stroke="#dce5d8" stroke-opacity=".18"/>
+<path d="M380 300L380 215M380 255L325 218M380 255L432 214M325 218L294 183M325 218L310 263M432 214L463 178M432 214L450 258M294 183L270 163M294 183L299 150M310 263L281 287M310 263L332 291M463 178L488 153M463 178L455 145M450 258L477 282M450 258L427 291M380 215L354 183M380 215L403 178" fill="none" stroke="#d8a17d" stroke-width="2.1" stroke-linecap="round"/>
+<g fill="#d8a17d">
+<circle cx="380" cy="300" r="4"/><circle cx="380" cy="215" r="3.5"/><circle cx="325" cy="218" r="3"/><circle cx="432" cy="214" r="3"/><circle cx="294" cy="183" r="2.6"/><circle cx="310" cy="263" r="2.6"/><circle cx="463" cy="178" r="2.6"/><circle cx="450" cy="258" r="2.6"/><circle cx="270" cy="163" r="2"/><circle cx="299" cy="150" r="2"/><circle cx="281" cy="287" r="2"/><circle cx="332" cy="291" r="2"/><circle cx="488" cy="153" r="2"/><circle cx="455" cy="145" r="2"/><circle cx="477" cy="282" r="2"/><circle cx="427" cy="291" r="2"/><circle cx="354" cy="183" r="2"/><circle cx="403" cy="178" r="2"/>
+</g>
+<path d="M0 0H760V500H0Z" fill="url(#light)" opacity=".25"/>
+</svg>
+<div class="atrium-caption" data-de="Verbindungen werden sichtbar." data-ru="Связи становятся видимыми.">Verbindungen werden sichtbar.</div>
+</div>
+</section>
+<section class="intro" id="praxis">
+<div>
+<div class="tag" data-de="Psychodynamische Gruppentherapie" data-ru="Психодинамическая групповая терапия">Psychodynamische Gruppentherapie</div>
+<h2 data-de="Unterschiedliche Geschichten. Ein gemeinsamer Raum." data-ru="Разные истории. Общее пространство.">Unterschiedliche Geschichten. Ein gemeinsamer Raum.</h2>
+</div>
+<div class="copy">
+<p data-de="Eine Gruppe bringt Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen zusammen. Im Austausch können persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster bewusster werden." data-ru="Группа объединяет людей с разными историями жизни и опытом. В общении могут становиться более осознанными личные темы, внутренние конфликты и повторяющиеся модели отношений.">Eine Gruppe bringt Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen zusammen. Im Austausch können persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster bewusster werden.</p>
+<p data-de="Die Beziehungen innerhalb der Gruppe eröffnen neue Perspektiven auf sich selbst und andere. So können Zusammenhänge sichtbar werden, die zuvor schwer zu erkennen waren." data-ru="Отношения внутри группы открывают новые перспективы на себя и других. Так могут проявляться взаимосвязи, которые раньше было трудно заметить.">Die Beziehungen innerhalb der Gruppe eröffnen neue Perspektiven auf sich selbst und andere. So können Zusammenhänge sichtbar werden, die zuvor schwer zu erkennen waren.</p>
+<p data-de="Die Gruppe bietet einen Rahmen, in dem neue Erfahrungen und persönliche Entwicklung möglich werden können." data-ru="Группа создаёт условия, в которых могут становиться возможными новый опыт и личностное развитие.">Die Gruppe bietet einen Rahmen, in dem neue Erfahrungen und persönliche Entwicklung möglich werden können.</p>
+</div>
+</section>
+<section class="connection">
+<div class="connection-graphic" role="img" aria-label="Verzweigtes Diagramm als abstrakte Darstellung von Beziehungen">
+<svg viewBox="0 0 600 300" aria-hidden="true">
+<g fill="none" stroke="#38534b" stroke-width="1.3">
+<path d="M300 300V220M300 220L190 160M300 220L410 160M190 160L115 100M190 160L210 80M410 160L390 80M410 160L490 100"/>
+<path d="M115 100L70 62M115 100L145 45M210 80L180 35M210 80L245 35M390 80L360 35M390 80L425 35M490 100L460 45M490 100L535 62" stroke="#b87555"/>
+<path d="M300 220L300 130M300 130L260 100M300 130L340 100" stroke="#b87555"/>
+</g>
+<g fill="#b87555">
+<circle cx="300" cy="220" r="5"/><circle cx="190" cy="160" r="4"/><circle cx="410" cy="160" r="4"/><circle cx="115" cy="100" r="3.5"/><circle cx="210" cy="80" r="3.5"/><circle cx="390" cy="80" r="3.5"/><circle cx="490" cy="100" r="3.5"/><circle cx="300" cy="130" r="4"/>
+</g>
+<g fill="#38534b"><circle cx="70" cy="62" r="3"/><circle cx="145" cy="45" r="3"/><circle cx="180" cy="35" r="3"/><circle cx="245" cy="35" r="3"/><circle cx="360" cy="35" r="3"/><circle cx="425" cy="35" r="3"/><circle cx="460" cy="45" r="3"/><circle cx="535" cy="62" r="3"/><circle cx="260" cy="100" r="3"/><circle cx="340" cy="100" r="3"/></g>
+</svg>
+</div>
+<div class="connection-copy">
+<div class="tag" data-de="Ein anderer Blick" data-ru="Другой взгляд">Ein anderer Blick</div>
+<h2 data-de="Was sich wiederholt, kann verstanden werden." data-ru="То, что повторяется, можно понять.">Was sich wiederholt, kann verstanden werden.</h2>
+<p data-de="Im Kontakt mit anderen können vertraute Muster erkennbar werden. Das gemeinsame Nachdenken eröffnet die Möglichkeit, eigene Reaktionen und Beziehungen aus einer neuen Perspektive wahrzunehmen." data-ru="Во взаимодействии с другими могут становиться заметными привычные модели поведения. Совместное осмысление помогает увидеть собственные реакции и отношения с новой стороны.">Im Kontakt mit anderen können vertraute Muster erkennbar werden. Das gemeinsame Nachdenken eröffnet die Möglichkeit, eigene Reaktionen und Beziehungen aus einer neuen Perspektive wahrzunehmen.</p>
+</div>
+</section>
+<section class="steps" id="gruppe">
+<div class="steps-head">
+<div>
+<div class="tag" style="color:#d8a17d" data-de="Gemeinsamer Prozess" data-ru="Совместный процесс">Gemeinsamer Prozess</div>
+<h2 data-de="Wahrnehmen. Verstehen. Verändern." data-ru="Замечать. Понимать. Менять.">Wahrnehmen. Verstehen. Verändern.</h2>
+</div>
+<p class="steps-intro" data-de="Die Gruppe schafft einen Rahmen, in dem unterschiedliche Erfahrungen miteinander in Beziehung treten." data-ru="Группа создаёт пространство, в котором разный опыт вступает во взаимодействие.">Die Gruppe schafft einen Rahmen, in dem unterschiedliche Erfahrungen miteinander in Beziehung treten.</p>
+</div>
+<div class="step-grid">
+<article class="step"><div class="step-no">01 / WAHRNEHMEN</div><h3 data-de="Erfahrungen teilen" data-ru="Делиться опытом">Erfahrungen teilen</h3><p data-de="Unterschiedliche Perspektiven werden hörbar und können nebeneinander bestehen." data-ru="Разные точки зрения становятся слышимыми и могут сосуществовать.">Unterschiedliche Perspektiven werden hörbar und können nebeneinander bestehen.</p></article>
+<article class="step"><div class="step-no">02 / VERSTEHEN</div><h3 data-de="Muster erkennen" data-ru="Распознавать модели">Muster erkennen</h3><p data-de="Wiederkehrende Situationen und Beziehungsmuster können bewusster werden." data-ru="Повторяющиеся ситуации и модели отношений могут становиться более осознанными.">Wiederkehrende Situationen und Beziehungsmuster können bewusster werden.</p></article>
+<article class="step"><div class="step-no">03 / VERÄNDERN</div><h3 data-de="Neues erproben" data-ru="Пробовать новое">Neues erproben</h3><p data-de="Neue Sichtweisen können andere Möglichkeiten im Umgang miteinander eröffnen." data-ru="Новые взгляды могут открыть другие способы взаимодействия.">Neue Sichtweisen können andere Möglichkeiten im Umgang miteinander eröffnen.</p></article>
+</div>
+</section>
+<section class="contact" id="kontakt">
+<div class="tag" data-de="Kontakt" data-ru="Контакт">Kontakt</div>
+<h2>Ekaterina Drunk</h2>
+<div class="details">Dipl.-Psych. Ekaterina Drunk<br>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie<br><br>Alle Kassen und privat<br>Mainz<br><br><a href="mailto:praxis-drunk@proton.me">praxis-drunk@proton.me</a><br><a href="tel:+4915736236259">0157 362 362 59</a></div>
+<p class="details" data-de="Telefonisch erreichbar montags von 12:00 bis 13:40 Uhr." data-ru="По телефону можно связаться по понедельникам с 12:00 до 13:40.">Telefonisch erreichbar montags von 12:00 bis 13:40 Uhr.</p>
+<a class="mail" href="mailto:praxis-drunk@proton.me" data-de="E-Mail schreiben" data-ru="Написать по электронной почте">E-Mail schreiben</a>
+<p class="notice" data-de="Bitte senden Sie keine Angaben zu Erkrankungen, Diagnosen, Behandlungen oder andere sensible persönliche Informationen per E-Mail." data-ru="Пожалуйста, не отправляйте по электронной почте сведения о заболеваниях, диагнозах, лечении и другую чувствительную личную информацию.">Bitte senden Sie keine Angaben zu Erkrankungen, Diagnosen, Behandlungen oder andere sensible persönliche Informationen per E-Mail.</p>
+<p class="waiting"><strong>Wartezimmer und Türöffnung</strong><br>Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend.</p>
+</section>
+</main>
+<footer><span>Dipl.-Psych. Ekaterina Drunk · Mainz</span><span>M2 / Atrium · Verzweigungen</span></footer>
+<script>
+const languageButton=document.getElementById('lang');
+let currentLanguage='de';
+languageButton.addEventListener('click',()=>{
+ currentLanguage=currentLanguage==='de'?'ru':'de';
+ document.documentElement.lang=currentLanguage;
+ languageButton.textContent=currentLanguage==='de'?'DE / RU':'RU / DE';
+ languageButton.setAttribute('aria-pressed',String(currentLanguage==='ru'));
+ document.querySelectorAll('[data-de][data-ru]').forEach(element=>{
+  element.textContent=element.dataset[currentLanguage];
+ });
+});
+</script>
+</body>
+</html>
