@@ -781,3 +781,13 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Trigger commit: `9e1a8ad36a9b9486edc064889500bf1559adcc5c`; deployed source branch: `design/12-sites-gallery`; latest L1 code commit: `739f5bfc48519d5842b4e912dd52140b473a1874`.
 - URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
 - Deployment success does not confirm actual browser rendering or mobile image appearance. User review remains pending. Do not select replacement palace/hospital/church photos until the user supplies them.
+
+
+## L1 Drapetsona photo source update — 2026-12-26
+
+- User selected `Lipasmata2.jpg` (RoyBatty8888) as the main photograph: chimney, birds and sunset. It is now the first/default image in the Drapetsona sequence.
+- The current six-image sequence is: `Lipasmata2.jpg`, `Lipasmata1.jpg`, `Lipasmata, Drapetsona-2 (March 2022).jpg`, `Lipasmata, Drapetsona (March 2022).jpg`, `ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 1.jpg`, `ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 2.jpg`.
+- Credits and file-page links identify authors RoyBatty8888, Texniths and FANPICGEO; all six Commons files are CC BY-SA 4.0.
+- Source commit on `design/12-sites-gallery`: `5a3241d2224191a650f4fb5a33c6d95614b5f976`.
+- The site still loads these images remotely from Wikimedia Commons `Special:FilePath`; binary files have not been committed locally. Local download was blocked by the current environment's network/DNS restriction.
+- Pending: browser rendering and image-load QA on mobile/desktop; deployment/preview after deciding the appropriate branch/PR path.
