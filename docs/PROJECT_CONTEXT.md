@@ -772,3 +772,12 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Changed only `public/sites/l1/index.html`; commits: `26ff5904e468554fb6b357479470cfcf76d0fdcd`, `200dd653c5a1c5ed0c88240ebb61bfe6026d38c0`, `50c83c9b9fabe5766abe39bd1e670ad5aa22960c`, `739f5bfc48519d5842b4e912dd52140b473a1874`.
 - Static readback confirms original German four-paragraph copy, correct brand title, eight palette options, Drapetsona as default, and mobile sizing. Browser rendering and actual mobile image appearance still require user verification.
 - Next: deploy this update. Do not select or substitute photos for the palace/hospital/church until the user supplies exact files or links.
+
+
+### L1 correction deployment — confirmed
+
+- GitHub Pages run #94 / `51976852008` completed SUCCESS. Checkout, Configure Pages, Upload gallery and Deploy all succeeded.
+- Artifact: `github-pages` / `17922972073` / 97,507 bytes.
+- Trigger commit: `9e1a8ad36a9b9486edc064889500bf1559adcc5c`; deployed source branch: `design/12-sites-gallery`; latest L1 code commit: `739f5bfc48519d5842b4e912dd52140b473a1874`.
+- URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
+- Deployment success does not confirm actual browser rendering or mobile image appearance. User review remains pending. Do not select replacement palace/hospital/church photos until the user supplies them.
