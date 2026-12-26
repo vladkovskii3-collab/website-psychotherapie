@@ -273,3 +273,16 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Not yet verified: real mobile browser tap behavior, WebGL geometry changes, divider visual variants, desktop layout, console errors, and deployment.
 - M1–M3 and the separate application were not modified. M4 remains in progress and is not accepted.
 - Next: trigger GitHub Pages from the existing workflow, verify deployment run and published output, then ask the user to test the five geometry choices and five divider choices on mobile.
+
+
+## PSY-2026-12-26-024 — M4: отдельные 3D-меши и многослойная анимация разделителя
+
+- Date: 2026-12-26 (Europe/Berlin).
+- User retest after PSY-2026-12-26-023: the large 3D selector still changed its button state but did not change the visible object. The lower selector changed visual style, but motion remained limited mainly to the central pulse.
+- The previous geometry fix was insufficient. Replaced single-mesh geometry mutation/disposal with five independently constructed Three.js meshes (sphere, rounded cube, tetrahedron, octahedron/diamond, torus). Selection now toggles mesh visibility explicitly and animates the newly active mesh scale. All share the same palette-aware material.
+- Lower divider now has four independent moving orbiters plus motion per selected style: orbit rotation, wave drift, breathing/rotating rings, rotating geometry and drifting particles. Reduced-motion disables decorative animation. Replaced transition:all in divider controls with explicit properties.
+- Source: public/sites/m4/index.html, branch design/12-sites-gallery. Commit: 9799f96997511c76dadc7ca4f07718be5291007f.
+- Source readback checks passed: all five meshes defined; explicit visibility switching; active mesh scale animation; four orbiter elements; five style-specific animation keyframes; reduced-motion override; no transition:all in divider CSS.
+- Not verified: browser/WebGL runtime, actual touch switching, visual framing, animation smoothness, desktop/mobile rendering. Pages deployment pending.
+- M1–M3 and the separate app were not modified. M4 remains under review and is not accepted.
+- Next: trigger Pages from main, verify run and artifact, then request user-side retest of all five geometry options and divider options.
