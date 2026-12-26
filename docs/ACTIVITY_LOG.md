@@ -556,3 +556,17 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - User approved B2's design and requested only the palette presentation to match earlier sites. B2 is now frozen; no further changes without explicit request. Next concept: B3.
 - Deployment and artifact contents verified. No live browser screenshot, touch test or device-level rendering test was performed by the agent. User has already checked the live B2 layout; this final palette update was verified through the published artifact.
 - Source commit: `1541eb8eb9252c2c968c4b609d6ff53d64ad49a5`; Activity Log commit preceding this confirmation: `dd7c773b74669b908922a9184949789293e2aef0`; Project Context commit preceding this confirmation: `4b662b700dc48a517bdfadb69cd93ec47df29c93`.
+
+
+### Deferred polish backlog before psychologist presentation — 2026-12-26 14:30 Europe/Berlin
+
+User explicitly asked to pause cosmetic fixes on completed concepts, record them as additional changes, and continue with B3.
+
+Deferred items (do not interrupt B3 implementation; address in final cross-site QA before presentation):
+1. M1 Russian localization: the payment phrase `Alle Kassen und privat` is not translated in the Russian view. Review the DE/RU text mapping and choose an accurate Russian equivalent without changing the underlying payment fact.
+2. Cross-site navigation: links between concepts are broken on some sites. Audit all navigation links in M1–M4 and B1–B2, verify targets and relative paths, and repair only after the remaining concepts are built or when needed to prevent blocking navigation during review.
+3. Run a unified final QA for language switching, navigation, responsive layouts and contact/payment facts across all 12 concepts before sharing with the psychologist.
+
+Scope: backlog only. No site code changed for these items. Current active concept is B3 — Spatial Brutalism (Level 3): concrete interior/room compositions, perspective, directional light and shadow, layered architectural depth. Keep it distinct from B2's photography-led Light & Shadow Brutalism and B4's advanced digital/3D motion. No B3 source file exists yet at this checkpoint.
+
+Schedule intent from user: finish concepts today/tomorrow and present the result to the psychologist. Prioritize concept completion over non-blocking cosmetic polish; reserve a focused final QA/fix pass before presentation.
