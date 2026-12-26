@@ -84,9 +84,9 @@ jobs:
             local target_name="$2"
             local encoded
             encoded="$(python3 -c 'import sys, urllib.parse; print(urllib.parse.quote(sys.argv[1], safe=""))' "$source_name")"
-            curl --fail --location --silent --show-error --retry 3 --retry-delay 2 \
+            curl --fail --location --silent --show-error --retry 2 --retry-delay 2 --max-time 45 \
               -A "website-psychotherapie L2 image import" \
-              "https://commons.wikimedia.org/wiki/Special:FilePath/${encoded}" \
+              "https://commons.wikimedia.org/wiki/Special:FilePath/${encoded}?width=2000" \
               -o "$target/$target_name"
             test -s "$target/$target_name"
             file --mime-type "$target/$target_name" | grep -q "image/jpeg"
