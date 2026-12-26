@@ -308,8 +308,17 @@ function setPlace(key){
  document.querySelectorAll(".place-tabs [data-place]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.place===key)));
  setImage("heroImg",p.photos[0]);setImage("storyMain",p.photos[1]);setImage("storySide",p.photos[2]);
  setImage("mosaic1",p.photos[3]);setImage("mosaic2",p.photos[4]);setImage("mosaic3",p.photos[5]);
- // Reuse the already visible hero photograph as the subtle full-section background.
- setImage("heroBgImg",p.photos[0],.38);setImage("quoteImg",p.photos[6]);setImage("detailsImg",p.photos[5]);setImage("contactImg",p.photos[7]);
+ // Four subtle atmospheric placements for Drapetsona; the six-photo gallery above stays unchanged.
+ setImage("heroBgImg",p.photos[0],.38);
+ if(key==="factory"){
+  setImage("detailsImg",p.photos[3],.24);
+  setImage("contactImg",p.photos[4],.24);
+  setImage("quoteImg",p.photos[5],.24);
+ }else{
+  setImage("quoteImg",p.photos[6]||p.photos[5]);
+  setImage("detailsImg",p.photos[5]);
+  setImage("contactImg",p.photos[7]||p.photos[p.photos.length-1]);
+ }
  byId("heroCaption").textContent=language==="de"?p.de:language==="ru"?p.ru:p.name;
  byId("storyTitle").textContent=language==="ru"?p.ru:language==="de"?p.de:p.name;
  byId("storyTitle").setAttribute("data-de",p.de);byId("storyTitle").setAttribute("data-ru",p.ru);
