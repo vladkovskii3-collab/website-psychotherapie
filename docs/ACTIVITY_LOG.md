@@ -373,3 +373,13 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Pages trigger commit on `main`: `072d23e5f99d98da8da567d38754437fe25cc0b1`. Workflow source confirmed as `design/12-sites-gallery`, artifact `./public`. Run #105 / ID `51984211357` queued; deployment not yet verified.
 - Not checked: real browser rendering, image request success, Android device rendering, desktop regression, runtime console, accessibility. User acceptance pending.
 - Next: verify Pages run #105; ask owner to recheck L1 mobile.
+
+## PSY-2026-12-26-L1-011 — Mobile portrait layout deployed
+
+- Date/time: 2026-12-26T18:43:00+01:00 (Europe/Berlin; approximate minute).
+- Status: deployment completed successfully.
+- Evidence: Pages run #105 / ID `51984211357` completed with conclusion `success`; Checkout, Configure Pages, Upload gallery and Deploy all succeeded.
+- Trigger commit on `main`: `072d23e5f99d98da8da567d38754437fe25cc0b1`. Workflow source: `design/12-sites-gallery`; artifact path: `./public`. L1 source commit: `c669f2b9963fc71b3533ffd6dbbd30aa6ddd83ed`.
+- Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
+- Browser/device QA remains unperformed. Deployment success does not prove the mobile rendering fix; owner confirmation is pending.
+- Next: owner rechecks the secondary photo block on Android. If correct, close L1 cosmetic work and move to Lost Places photo selection.
