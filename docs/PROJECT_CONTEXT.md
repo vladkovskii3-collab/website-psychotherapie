@@ -182,3 +182,16 @@ The short version may be used as an accent; it does not replace the extended ori
 ### Historical-note precedence
 
 The Notion working page contains older records with earlier concept names, color-family assumptions, and old “do not start M3/M4” gates. Those are historical snapshots, not current instructions. Use the current owner-provided 12-concept structure and the latest dated project status above. Do not delete the historical records; record any future reconciliation as a new decision.
+
+
+## L1 Lost Places — first implementation status (2026-12-26)
+
+- L1 is implemented in the existing `design/12-sites-gallery` branch; no separate branch was created.
+- Preview path: `/sites/l1/`; catalogue path: `/previews/concepts/` remains the root design gallery. The public L1 URL will be available after the Pages deployment is verified.
+- Four place options: Krowiarki Palace (Poland), a vacant factory in Duluth (USA), Swanbourne Hospital (Perth, Australia), and St Mary's abandoned church interior in Shalalth (Canada). Each location has one hero image, not a multi-angle gallery.
+- Image credits are grouped at the bottom in `Bildnachweise`; no photographer names appear under the hero image.
+- B2's primary intro now uses the psychologist's original opening sentence. The complete original four-paragraph group-therapy text remains intact.
+- All existing pages M1–M4 and B1–B4 now link to all twelve concept slots. L2–L4 currently lead to their catalogue placeholders until those pages exist.
+- Implementation commits: `4e3a98fe3f284e4733b4d44cebe64cda08c6d587`, `d8ce7a4b58e3c133bb49e22e02c59b8c09795177`.
+- Deployment trigger commit on `main`: `3b1274b17cf77dac8885547fca735f57d09e4f3e`; run/public rendering not yet verified.
+- Browser QA and image-load verification remain pending. Do not mark L1 accepted until the owner reviews the real mobile and desktop pages.
