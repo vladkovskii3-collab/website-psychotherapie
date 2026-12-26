@@ -400,3 +400,11 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Source: `public/sites/m4/index.html`; commit: `27afad2eef978cab07b6a328ab2ebb868452d180`.
 - Static source audit: 53 DE/RU pairs; the only equal pairs are `← M3` and `M4`; no remaining visible German text outside localized values was found in the page body. This is a source audit, not a browser test.
 - Deployment pending. M1–M3 and B1 unchanged.
+
+
+### PSY-2026-12-26-033 deployment confirmation
+
+- Pages run #75 / ID `51946300196` completed SUCCESS; Deploy step succeeded. Trigger commit on `main`: `13b9e25b65674057d8639c0bd4b199e3f4ac3f47`.
+- Artifact `17911800139` downloaded and inspected. Published `sites/m4/index.html` contains the added Russian group headings, section labels 02/03/04 and localized credential labels.
+- M4 published at https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/.
+- Source audit and artifact checks passed. Real-browser visual/tap QA remains for the user's phone. M1–M3 and B1 unchanged.
