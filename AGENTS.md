@@ -1,0 +1,91 @@
+# Repository operating rules for AI agents
+
+These rules apply to every agent and every session working in this repository.
+
+## 1. Mandatory context recovery
+
+Before project work:
+1. Read this file.
+2. Read [docs/README.md](docs/README.md), [docs/OPERATING_PROTOCOL.md](docs/OPERATING_PROTOCOL.md), [docs/PROJECT_CONTEXT.md](docs/PROJECT_CONTEXT.md), and the latest entries in [docs/ACTIVITY_LOG.md](docs/ACTIVITY_LOG.md) and [docs/DECISIONS.md](docs/DECISIONS.md).
+3. Read the current project overview and working history in Notion:
+   - [Основная страница проекта](https://app.notion.com/p/43f89dc36bd1816092faf84d0faf5f8f)
+   - [Рабочая страница с историей разработки](https://app.notion.com/p/44189dc36bd1818e9001dc59b28375a8)
+4. Check the actual repository state: default branch, current target branch, latest commit, changed files, relevant source files, open PRs and workflow runs.
+5. Load the relevant enabled Notion Skills. Do not claim a Skill was applied unless its full instruction was read. UI/UX Pro Max is explicitly excluded and must not be used.
+
+A handoff message is a starting point, not a substitute for checking current sources.
+
+## 2. Mandatory activity logging — no undocumented project actions
+
+Every distinct project action must be recorded in BOTH:
+- GitHub: append an entry to `docs/ACTIVITY_LOG.md`.
+- Notion: append the matching entry to the existing working-history page.
+
+This includes research, repository inspection, context recovery, design analysis, decisions, code or content edits, failed attempts, tests, accessibility/SEO checks, commits, PR operations, deployments, browser checks, user feedback and corrections.
+
+For each entry record:
+- unique action ID;
+- exact date and time in ISO 8601 with `Europe/Berlin` offset;
+- action/status (started, completed, blocked, failed, reverted);
+- what was done and why;
+- affected branches, files, pages or URLs;
+- evidence (commit SHA, PR, workflow run, test output, screenshot or user report);
+- checks actually performed and their result;
+- what was not checked;
+- next step / owner.
+
+Do not turn assumptions into results. Record failed and abandoned attempts. Correct an earlier entry with a new dated entry; do not silently rewrite history.
+
+A bounded group of tiny read operations may be recorded as one inspection action, but never combine unrelated changes or omit a meaningful operation. For consequential changes, record the planned action before execution and update its result immediately after completion.
+
+## 3. Two synchronized records
+
+- GitHub is the technical record: source files, branch/commit history, design passports, QA evidence, deployment evidence and technical decisions.
+- Notion is the project-history record: goals, client feedback, reasoning, decisions, approvals, progress and links to GitHub evidence.
+- Keep both records aligned. Every meaningful GitHub change gets a Notion entry; every project decision or user acceptance/rejection gets a GitHub decision/log entry.
+- Never claim documentation is synchronized until both writes have succeeded.
+
+## 4. Branch and deployment safety
+
+The repository's default branch is `main`, but it is NOT the current website-content source. The Pages workflow on `main` checks out `design/m3-art-space` and deploys its `public/` directory.
+
+Therefore:
+- Never assume that a commit to `main` changes the published website.
+- Never assume that a commit to a design branch is published.
+- Do not merge design branches wholesale into `main`.
+- Do not change the Pages workflow, deployment source, branch protection, or production site without an explicit task and a documented plan.
+- Keep each design concept isolated in its own branch.
+- Use a separate documentation branch and reviewable PR for repository-wide documentation changes unless the owner explicitly approves a direct change to `main`.
+- Before any deploy, inspect the exact workflow checkout ref, artifact source, commit SHA and target URL. Afterward verify the actual Actions run and URL.
+- A successful workflow proves deployment completion, not visual quality or user acceptance.
+
+## 5. Design and content requirements
+
+- Work on one concept at a time. M1–M4 and B1–B4 / L1–L4 must be meaningfully different in composition and visual language, not merely recolored.
+- M4 is currently deployed but NOT accepted. Do not begin M5 or another concept until M4 is reviewed and accepted.
+- Prioritize the real mobile result; inspect desktop as a second viewport.
+- Separate static code checks, browser rendering checks, accessibility checks and user acceptance. Never conflate them.
+- Use only facts and copy confirmed by the psychologist. Do not invent qualifications, services, prices, testimonials, therapy outcomes, launch dates or participation conditions.
+- User-supplied photographs and images sent as references are reference-only. Do not copy, crop, edit, upload or use them as site assets without explicit permission.
+- Do not introduce heavy 3D into M4; its direction is editorial composition, large typography, layering, geometry, asymmetry, architectural imagery, light and texture.
+
+## 6. Quality and privacy
+
+- Use semantic HTML, keyboard access, visible focus, meaningful alt text, responsive layouts and reduced-motion support.
+- Treat WCAG 2.2 AA as the baseline audit target; do not claim conformance without sufficient manual and automated evidence.
+- Treat future contact-form messages as sensitive personal data. Do not store inquiries persistently on the site unless separately approved and legally assessed.
+- Never commit secrets, credentials, personal client messages or unnecessary personal data.
+- Before a commit inspect the exact diff and run relevant checks.
+- Report precisely what passed, failed, was skipped or could not be tested.
+
+## 7. Completion report
+
+Every work session ends with:
+- what changed and why;
+- branch and file paths;
+- commit SHA / PR URL where applicable;
+- test and CI results;
+- deployment result (if any);
+- browser/device QA status;
+- Notion synchronization status;
+- unresolved issues and the next concrete action.

@@ -1,0 +1,216 @@
+# Activity log
+
+Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries that reference the original record.
+
+## PSY-2026-12-25-001 — Project context reconstruction and repository audit
+
+- Date/time: 2026-12-25T17:30:00+01:00 (session start; exact completion time not captured)
+- Status: completed
+- Action: Recovered the psychotherapist website project context from the two existing Notion project pages, enabled Skills and the live GitHub repository.
+- Purpose: Restore reliable context before further M4 work and identify the correct documentation/deployment model.
+- Notion sources:
+  - https://app.notion.com/p/43f89dc36bd1816092faf84d0faf5f8f
+  - https://app.notion.com/p/44189dc36bd1818e9001dc59b28375a8
+- GitHub inspection:
+  - Default branch `main`, head `ea6d0d6a0e45340cbd27b8a5251fdd4bbd42fd42`.
+  - Pages workflow on `main` checks out `design/m3-art-space`.
+  - M4 working branch: `design/m4-experimental-minimalism`.
+  - M4 published HTML blob SHA on the deployment source: `d332bf70d945d7cac5176d5920e042a3717c75fb`.
+  - GitHub Actions run #57 / ID `51814191617`: completed / success.
+  - Main branch tree did not contain `AGENTS.md` or `docs/`.
+  - Open PR #5 is M3 to `design/12-sites-gallery`, not M4.
+- Skills read: Frontend Design; Web Design Guidelines (including its bundled `command.md`); SEO & Helpful Content Reviewer; Accessibility Auditor; Git Workflow; Technical Documentation; Diagnosing Bugs; Code Review.
+- Excluded: UI/UX Pro Max, because the owner marked it invalid.
+- Findings: M4 is deployed but the owner has rejected the visual result. It remains unaccepted. The current workflow name says M1–M3 although it now deploys a branch containing M4.
+- Checks: Notion pages and repository metadata/files/workflow were inspected. No source code or production website file was changed during this action.
+- Not checked: Real browser rendering of the published M4 page; no browser/device visual QA was performed in this reconstruction step.
+- Next: establish repository operating documentation on an isolated branch; then perform evidence-based M4 visual diagnosis.
+
+## PSY-2026-12-25-002 — Repository documentation system created
+
+- Date/time: 2026-12-25T17:34:27+01:00
+- Status: completed
+- Action: Created the mandatory repository documentation system on an isolated branch and opened a Draft PR.
+- Purpose: Make project rules, verified context, decisions and action history durable in GitHub without modifying the current Pages deployment source or default branch.
+- Branch: `docs/project-operating-system`, based on `main`.
+- Files created/updated: `AGENTS.md`, `README.md`, `docs/README.md`, `docs/OPERATING_PROTOCOL.md`, `docs/PROJECT_CONTEXT.md`, `docs/DECISIONS.md`, `docs/ACTIVITY_LOG.md`.
+- Commit before this log append: `2cbd098d141ffadce0eb15aace447137929ceb9e`.
+- Draft PR: [#6 — docs: establish project operating protocol and audit trail](https://github.com/vladkovskii3-collab/website-psychotherapie/pull/6).
+- Verification: fetched the created files back from GitHub and checked their contents; PR reports 7 changed files, 474 additions, 0 deletions.
+- Safety: no production HTML, images, Pages workflow, M4 source branch or default branch was modified; no deployment was triggered; PR remains Draft and unmerged.
+- Not checked: full diff review by the owner; browser QA is not applicable to documentation-only changes.
+- Next: synchronize the new mandatory protocol and this activity record to the existing Notion project pages, then continue M4 diagnosis.
+
+## PSY-2026-12-25-003 — Mandatory protocol synchronized to Notion
+
+- Date/time: 2026-12-25T17:35:19.457+01:00
+- Status: completed
+- Action: Updated the existing Notion working-history page with the mandatory action-logging protocol and updated the main Notion project page with current GitHub documentation links, branch/deployment facts and M4 status.
+- Purpose: Make the documentation rule visible in both the project workspace and repository, and replace stale M2 next-step metadata with the current M4 task.
+- Notion pages:
+  - Working history: https://app.notion.com/p/44189dc36bd1818e9001dc59b28375a8
+  - Main project page: https://app.notion.com/p/43f89dc36bd1816092faf84d0faf5f8f
+- GitHub documentation: branch `docs/project-operating-system`; Draft PR #6: https://github.com/vladkovskii3-collab/website-psychotherapie/pull/6.
+- Changes in Notion: inserted the mandatory protocol at the beginning of the working page; inserted current status and documentation links at the beginning of the main page; updated `Следующий шаг` and `Ресурсы и инструменты` properties to the verified M4/deployment state.
+- Verification: both Notion update operations returned successful page-updated responses. No warning was returned.
+- Safety: no Notion database/schema was created; no existing history was deleted; no GitHub main branch, website source or Pages workflow was modified.
+- Not checked: a separate post-write fetch/readback of the Notion pages was not performed because the update tools returned success without warnings.
+- Next: continue M4 visual diagnosis; keep PR #6 Draft until the owner reviews it.
+
+## PSY-2026-12-25-004 — Confirmed psychologist content recovered into GitHub context
+
+- Date/time: 2026-12-25T17:36:18.429+01:00
+- Status: completed
+- Action: Read the current Notion content passport and psychologist questionnaire/group-format clarifications; expanded `docs/PROJECT_CONTEXT.md` with confirmed copy, audience, language, group conditions, contacts and publication constraints.
+- Purpose: Make the factual content needed for M4 and future website implementation available beside the code, while preserving the original German wording and avoiding invented claims.
+- Notion source: working history page, especially “Актуальный контентный паспорт сайта — 25.12.2026”, the original questionnaire, group-format clarification and user decisions dated 25.12.2026.
+- GitHub file: `docs/PROJECT_CONTEXT.md`, branch `docs/project-operating-system`.
+- Commit: `45992165b9231e8af3018a037c8011d617fc5e94`.
+- Captured: separate RU/DE groups; adults 18+; 3–9 participants; preliminary individual meeting(s); launch by enrollment; tentative 2027 dates not publishable as confirmed; psychologist's original German group text; contacts and telephone window; contact form must not persist inquiries on the website; no FAQ; no unsupported credentials, testimonials, outcome promises or insurance guarantees.
+- Checks: the relevant Notion sections were extracted and reviewed; the GitHub update succeeded.
+- Not checked: final publication approval of all copy; address/venue, final dates, legal details and actual contact-form provider remain open.
+- Next: use this context when diagnosing M4, but do not modify any user-supplied reference images without permission.
+
+## PSY-2026-12-25-005 — Cross-store documentation readback verified
+
+- Date/time: 2026-12-25T17:36:41.569+01:00
+- Status: completed
+- Action: Re-fetched the latest GitHub documentation branch, Project Context, Activity Log, Draft PR #6 and Notion working-history page to verify the documentation system and mirrored records.
+- Purpose: Confirm the writes are actually present in both systems and the review branch is current.
+- GitHub verification:
+  - Branch head: `f351cede9bc27efed148369d642b9c94d21db7d1`.
+  - Project Context blob: `ba6194819cbf94dab008fab007a22c0810160398`; confirmed it contains the psychologist's original group text and content constraints.
+  - Activity Log blob before this entry: `200d8e8458cd227b70fb828466b09263966f4851`; confirmed action PSY-2026-12-25-004 is present.
+  - Draft PR #6 remains open, draft, unmerged; 7 files changed, 593 additions. Base is `main`; no production branch was changed.
+- Notion verification: the working-history page contains the mandatory protocol and action records PSY-2026-12-25-003 and PSY-2026-12-25-004. The main project page contains the current status section and updated next-step/resource properties.
+- Checks: GitHub fetch/readback and Notion fetch/readback succeeded.
+- Not checked: owner review/approval of PR #6; real browser QA of M4.
+- Next: begin M4 visual diagnosis only after the actual published page can be inspected at the target mobile viewport; keep M5 blocked until M4 acceptance.
+
+
+## PSY-2026-12-26-001 — Complete B1 Russian interface localization
+
+- Date/time: 2026-12-26T12:39:00+01:00
+- Status: deployment queued; source readback verified
+- Action: Added missing DE/RU localization attributes to B1 static interface labels: variant navigation and palette accessible names, B1 concept label, level label, hero section label, section indices, language-control accessible name, and footer insurance/payment line.
+- Purpose: Ensure the native RU switch translates the whole interface, not only the main content blocks. The practice's German name remains unchanged as its brand name.
+- Design branch: `design/12-sites-gallery`.
+- File: `public/sites/b1/index.html`.
+- Commit: `0a83a846eed51130ed8a4c08890b1eb5e2d3b341`.
+- Deployment trigger: `main` commit `64a6e466e68a8b939ff90346774077dfb6b7ad60`; Pages run #70 (ID `51942342930`) was queued at readback.
+- Checks: fetched source after write; confirmed Russian attributes for B1/Concrete Structure, level, both section labels and footer; confirmed language switch still updates all `[data-de][data-ru]` elements and accessible labels.
+- Not checked: final published page and visual behavior in a real mobile browser; deployment was still queued at log time.
+- Skills: read Frontend Design and Web Design Guidelines references from Notion; applied localization completeness and accessible-label checks. UI/UX Pro Max record is archived; Web Design Guidelines requires bundled reference file not available in this pass, so no full compliance audit is claimed.
+- Next: verify Pages run #70 success, then user checks native RU toggle on mobile.
+
+
+## PSY-2026-12-26-002 — Protect B1 bilingual copy from automatic browser translation
+
+- Date/time: 2026-12-26T12:45:00+01:00
+- Status: deployment queued at readback
+- User QA: mobile screenshot after the previous localization deploy still showed German UI labels while the main content was Russian. The source branch already contained RU values for these labels, so the exact browser/runtime cause was not conclusively identified.
+- Action: Set `translate="no"` on the B1 document and added `<meta name="google" content="notranslate">` so automatic page translation does not rewrite the deliberately bilingual page. Kept the native DE/RU switch as the authoritative language control. Changed the switch's value lookup to explicit `getAttribute("data-"+language)`.
+- File: `public/sites/b1/index.html`, branch `design/12-sites-gallery`.
+- Commit: `fda2c1840331bd345e0022d3471d51ca912021a2`.
+- Deployment trigger: `main` commit `c3fc3a845767d961205edef476f73f57b793e82c`; Pages run #71 (ID `51942972933`) was queued at readback.
+- Not checked: published browser behavior; whether Chrome/Google Translate honors the notranslate metadata in every invocation; visual QA after deployment.
+- Important: Google Translate behavior cannot be guaranteed across every browser/version. The intended approach is to use the site's complete native DE/RU copy and avoid machine translation on this page.
+- Next: verify Pages run #71 success; user reloads the B1 URL with cache-busting query and checks DE/RU switch. If labels still fail, inspect exact live HTML/runtime in the user's browser context.
+
+
+## PSY-2026-12-26-003 — Strengthen B1 protection against machine translation
+
+- Date/time: 2026-12-26 12:47 Europe/Berlin.
+- User report: Google/browser translation should not alter layout architecture or word lengths; the latest mobile screenshot showed Russian labels and body copy while the practice brand name remained German.
+- Diagnosis from screenshot/source: the native RU switch had changed all configured `data-de/data-ru` labels; the German practice name `Räume für innere Bewegung` is intentionally retained as the brand. Automatic translation is a separate browser feature and should not be used on this bilingual page.
+- Change: retained root `translate="no"` and `<meta name="google" content="notranslate">`; additionally set `class="notranslate" translate="no"` on `body` to reinforce the instruction for Google Translate. No CSS layout or typography was changed.
+- File: `public/sites/b1/index.html`, branch `design/12-sites-gallery`.
+- Commit: `03daa925a292984b3e6a07ae1671a1cc39d71f7f`.
+- Deploy trigger: `main` commit `e786f90aee5b01b387095a665df0fd8772fe9cbd`; Pages run #72 / ID `51943203344` was queued at readback.
+- Not verified: final Pages completion and live mobile browser behavior. The previous run #71 completed successfully but preceded this body-level guard.
+- Limitation: page metadata/class can discourage automatic translation, but cannot override a user explicitly invoking browser translation in every browser. Recommend Chrome site setting “Never translate this site” if manual translation is still applied.
+- Next: verify run #72 success, then user reloads B1 with a cache-busting query and uses only the native DE/RU switch.
+
+
+## PSY-2026-12-26-030 — L1, B2 copy and cross-concept navigation started
+
+- Date/time: 2026-12-26T16:58:19+01:00 (Europe/Berlin).
+- Status: started.
+- Action: Implement L1 Lost Places in the existing 12-concept gallery branch; correct B2's primary therapy introduction to use the psychologist's original extended copy; add consistent navigation between all 12 concept slots on every existing site.
+- Purpose: Make the Lost Places family tangible while fixing two usability/content gaps reported by the owner.
+- Scope planned: `design/12-sites-gallery`; `public/sites/l1/index.html`; `public/index.html`; `public/sites/{m1,m2,m3,m4,b1,b2,b3,b4}/index.html`; `docs/ACTIVITY_LOG.md` and existing Notion working history.
+- Constraints: no new branch; keep M1–M4 and B1–B4 visual compositions unchanged except shared navigation; B2 text must be the psychologist's exact German original; four different location categories only (palace, factory, hospital, church), one hero image per location; no author captions beneath photos; place complete image credits at the bottom.
+- Checks before change: confirmed current Pages workflow deploys `public/` from `design/12-sites-gallery` after a `main` push; confirmed B2 already contains the full original four-paragraph text but currently leads with the optional short accent instead of the original opening sentence; confirmed existing site navs are inconsistent and omit several concepts; confirmed catalogue has no L1 page/link.
+- Not checked: implementation, HTML validation, live image availability, Pages deployment, browser rendering, mobile/desktop QA.
+- Next: implement all scoped files in one commit on the existing branch, then source-level validation and controlled Pages deployment.
+
+
+## PSY-2026-12-26-031 — L1 draft, B2 copy and shared navigation implemented
+
+- Date/time: 2026-12-26T17:01:31+01:00 (Europe/Berlin).
+- Status: implementation completed; deployment verification pending.
+- Action: Added the first L1 Lost Places page, activated its catalogue entry, corrected B2's primary therapy introduction, and added a shared twelve-concept navigation row to every existing concept page.
+- Branch: `design/12-sites-gallery`.
+- Commit: `4e3a98fe3f284e4733b4d44cebe64cda08c6d587` (L1, catalogue, eight existing pages); follow-up correction commit: `d8ce7a4b58e3c133bb49e22e02c59b8c09795177` (L1 source-copy markup).
+- Files: `public/sites/l1/index.html`; `public/index.html`; `public/sites/{m1,m2,m3,m4,b1,b2,b3,b4}/index.html`.
+- L1: four independent location options, one hero image per location (Krowiarki Palace / vacant factory in Duluth / Swanbourne Hospital / St Mary's, Shalalth); DE/RU switch; shared eight-theme palette; original psychologist group text; credits consolidated under Bildnachweise.
+- Image sources/licenses: Kika868686 — CC BY-SA 3.0 PL; McCIrishman — CC BY 4.0; Nate Robert — CC BY 2.0; Darren Kirby — CC BY-SA 2.0. No author captions appear under the hero image.
+- B2: replaced the optional short accent in the primary text position with the psychologist's original opening sentence; retained the complete four-paragraph original copy once, without paraphrase.
+- Navigation: each existing site now has all 12 concept links. M1–M4, B1–B4 and L1 open directly; unfinished L2–L4 lead to their anchored catalogue placeholders rather than nonexistent pages.
+- Deployment trigger: comment-only workflow commit on `main`, `3b1274b17cf77dac8885547fca735f57d09e4f3e`. A workflow run was not yet visible at the first readback.
+- Checks: GitHub readback of all 10 changed HTML files; confirmed one shared nav with 12 links and one current-page marker on each existing site; confirmed L1 has four location controls and four original group-text paragraphs; confirmed the four credit records and catalogue anchors; confirmed B2 no longer uses the short accent and retains all four original paragraphs; corrected a malformed paragraph closing fragment in L1 and re-read it.
+- Not checked: browser rendering, image redirect/load success, mobile/desktop layout, runtime console, actual Pages run completion, accessibility audit. Deployment success is not claimed.
+- Next: verify Pages workflow and public L1/B2/site navigation on mobile and desktop; collect owner visual feedback.
+
+
+## PSY-2026-12-26-032 — Verify L1/B2/navigation deployment
+
+- Date/time: 2026-12-26T17:04:50+01:00 (Europe/Berlin).
+- Status: deployment verified; browser QA pending.
+- Action: Verified the deployed Pages workflow and re-audited the source files for L1 Lost Places, B2 copy and cross-concept navigation.
+- Evidence: GitHub Pages run #90 / ID `51972099477`, conclusion `success`; deploy job and all listed steps completed successfully. Artifact `17921760645` (`github-pages`, 95,154 bytes) created by that run. Workflow source confirms checkout of `design/12-sites-gallery` and upload of `./public`.
+- Source checks: catalogue links to L1; L1 has four distinct place controls (palace/factory/hospital/church) and a 12-link concept nav; all eight existing M1–M4/B1–B4 pages each contain one 12-link concept nav; B2 contains the psychologist's exact original four-paragraph group-therapy text, beginning with “Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.”
+- Image source review: Wikimedia Commons file pages checked for Krowiarki Palace (Kika868686, CC BY-SA 3.0 PL), Duluth factory (McCIrishman, CC BY 4.0), Swanbourne Hospital (Nate Robert, CC BY 2.0) and St Mary's, Shalalth (Darren Kirby, CC BY-SA 2.0). Credits and license links are grouped under Bildnachweise; no author captions are placed beneath hero images.
+- Not checked: real browser rendering on mobile/desktop; direct image load behavior from the deployed site; interactive place switching in a browser; runtime console; accessibility audit. A successful Pages run proves deployment, not visual acceptance.
+- Notion: matching verification entry appended to the existing working-history page.
+- Next: owner opens L1 and B2 on the phone, checks each place option and navigates among concepts; report any visual defect for a focused fix.
+
+
+## PSY-2026-12-26-033 — Correct B2 hero identity heading (started)
+
+- Date/time: 2026-12-26T17:05:25+01:00 (Europe/Berlin).
+- Status: started.
+- Action: Correct B2's hero heading to match the practice identity used on the other concepts: “Räume für innere Bewegung”, with the psychologist's name and professional designation beneath it.
+- Purpose: The previous change corrected the therapy-copy block but missed the actual mismatch shown in the user's screenshot: B2 alone used “Psychodynamische Gruppentherapie” as its main hero heading, while the other accepted concepts use the practice name.
+- Scope: `design/12-sites-gallery`; `public/sites/b2/index.html`. No other design page or visual composition is in scope.
+- Checks before change: compared the hero headings of M1–M4, B1–B4 and L1; confirmed B2 alone differs among M1–M4, B1 and L1. Confirmed B2 already contains the full original four-paragraph group-therapy copy in its body.
+- Not checked: implementation, HTML validation, deployment, browser rendering or responsive behavior.
+- Next: update only B2's hero identity block, verify bilingual copy and retained therapy text, then deploy through the existing Pages workflow.
+
+
+## PSY-2026-12-26-033 — Correct B2 hero identity heading (completed)
+
+- Date/time: 2026-12-26T17:06:14+01:00 (Europe/Berlin).
+- Status: implementation completed; deployment queued.
+- Action: Replaced B2's hero heading with the practice identity used across the other concepts: “Räume für innere Bewegung”. Restored the psychologist's name and confirmed professional designation directly beneath the heading.
+- Purpose: Remove the mismatch visible in the owner's screenshot; B2 should identify the practice consistently rather than presenting the therapy offer as the brand heading.
+- Branch/file: `design/12-sites-gallery`, `public/sites/b2/index.html`.
+- Commit: `24b16ed4d21221a0c219bbe69e5b649cd6358df2`.
+- Checks: GitHub readback confirms the updated bilingual hero heading, name and professional designation; the existing four-paragraph German original group-therapy text remains in the content section; all 12 concept-navigation links remain in B2. No photo, palette, layout or other concept page was changed in this correction.
+- Deployment: trigger commit on `main` `cd8bdd31fec8546a7d4112dc9c619bb8ee9f1a0f`; GitHub Pages run #92 / ID `51972653659` was queued at 17:06 Europe/Berlin. Do not claim publication until the run succeeds.
+- Not checked: browser rendering, actual mobile/desktop appearance, runtime console or accessibility audit.
+- Next: verify Pages run #92; then owner checks B2 on phone and confirms the first screen and navigation.
+
+
+## PSY-2026-12-26-033 — Correct B2 hero identity heading (source updated)
+
+- Date/time: 2026-12-26T17:05:25+01:00 (Europe/Berlin).
+- Status: source updated; deployment queued.
+- Action: Changed only the B2 hero identity block to match the practice name used by M1–M4, B1 and L1: “Räume für innere Bewegung”. Added the psychologist's name and confirmed professional designation beneath it, with DE/RU labels.
+- Purpose: Fix the exact mismatch visible in the user's screenshot. The earlier PSY-031 correction changed the therapy copy but did not change B2's hero heading.
+- Branch/file: `design/12-sites-gallery` / `public/sites/b2/index.html`.
+- Commit: `24b16ed4d21221a0c219bbe69e5b649cd6358df2`.
+- Checks: fetched the updated file back; confirmed the practice-name heading and professional identity block; confirmed all four original German group-therapy paragraphs remain present and the optional short quote is absent from B2.
+- Deployment trigger: main workflow comment-only commit `cd8bdd31fec8546a7d4112dc9c619bb8ee9f1a0f`; Pages run #92 / `51972653659` was queued at readback.
+- Not checked: deployment completion, live browser rendering, mobile/desktop layout, image loading or accessibility QA.
+- Next: verify Pages run #92 and then inspect the deployed B2 page; no other design page changed in this correction.
