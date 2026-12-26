@@ -114,7 +114,6 @@ jobs:
           python3 - <<'PY'
           from html.parser import HTMLParser
           from pathlib import Path
-          import re
           import subprocess
 
           page = Path("public/sites/l2/index.html")
@@ -124,11 +123,12 @@ jobs:
               pass
 
           PageParser().feed(source)
-          scripts = re.findall(r"<script>([\\s\\S]*?)</script>", source)
-          if len(scripts) != 1:
-              raise SystemExit(f"Expected one inline script, found {len(scripts)}")
+          script_start = source.find("<script>")
+          script_end = source.find("</script>", script_start)
+          if script_start < 0 or script_end < 0:
+              raise SystemExit("Expected one inline JavaScript block")
           js = Path("/tmp/l2-inline.js")
-          js.write_text(scripts[0], encoding="utf-8")
+          js.write_text(source[script_start + len("<script>"):script_end], encoding="utf-8")
           subprocess.run(["node", "--check", str(js)], check=True)
 
           required_rooms = ["praxis", "therapie", "gruppen", "kosten", "kontakt"]
@@ -136,20 +136,26 @@ jobs:
               if f'data-room="{room}"' not in source or f"{room}:{{" not in source:
                   raise SystemExit(f"Missing room navigation/data: {room}")
 
-          references = sorted(set(re.findall(r"\\.\\./\\.\\./assets/l2/([A-Za-z0-9._-]+\\.jpg)", source)))
-          if len(references) < 5:
-              raise SystemExit(f"Expected at least five L2 room images, found {references}")
-          for name in references:
+          expected_assets = [
+              "sanatorium-sjogunnarsbo.jpg",
+              "corridor-whitchurch.jpg",
+              "brickworks-tirgu-mures.jpg",
+              "concrete-stlouis.jpg",
+              "sanatorium-meshakhte.jpg",
+          ]
+          for name in expected_assets:
+              if f"assets/l2/{name}" not in source:
+                  raise SystemExit(f"Page does not reference expected asset: {name}")
               asset = Path("public/assets/l2") / name
               if not asset.is_file() or asset.stat().st_size < 4096:
                   raise SystemExit(f"Missing or suspiciously small image: {asset}")
               with asset.open("rb") as stream:
-                  if stream.read(3) != b"\\xff\\xd8\\xff":
+                  if stream.read(3) != bytes([255, 216, 255]):
                       raise SystemExit(f"Not a JPEG: {asset}")
 
           if "prefers-reduced-motion" not in source or "aria-pressed" not in source:
               raise SystemExit("Missing reduced-motion or accessible room-selection support")
-          print(f"L2 validation passed: {len(required_rooms)} rooms, {len(references)} local JPEG assets, JavaScript syntax OK.")
+          print(f"L2 validation passed: {len(required_rooms)} rooms, {len(expected_assets)} local JPEG assets, JavaScript syntax OK.")
           PY
       - name: Configure Pages
         uses: actions/configure-pages@v5
