@@ -625,3 +625,11 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Source commit: `545f86e822341e73875debb048ac5054d25e0b48`.
 - Static scan found remaining unpaired text only for navigation codes, neutral metadata, contact details, and numeric metrics (not untranslated German prose). No browser-based test performed yet.
 - Next: deploy, inspect artifact, then user visual QA before B4.
+
+
+#### B3 final localization/card overlap deployment confirmed
+
+- GitHub Pages run #85 / `51958784820` completed SUCCESS; deploy job and Deploy step succeeded.
+- Artifact `17916201725` downloaded and inspected. Published `sites/b3/index.html` contains all newly added Russian section/card labels, the Russian form-selector label, five geometry variants, and the card stacking/reduced-triangle CSS.
+- Updated preview: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b3/.
+- Deployment artifact is verified. Real browser/device visual testing is still pending; ask user to confirm the visible fixes on the live page.
