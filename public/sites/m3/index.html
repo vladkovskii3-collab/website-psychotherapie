@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de" data-theme="opaline" data-art="color-field">
+<html lang="de" data-theme="opaline" data-art="color-field" translate="no" class="notranslate" data-title-de="M3 · Art Space Minimalism | Räume für innere Bewegung" data-title-ru="M3 · Art Space Minimalism | Пространство для внутренних измерений">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -166,8 +166,9 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 .photo-stage>.photo-room-background{display:block;width:100%;height:100%;object-fit:fill;object-position:center}
 .photo-stage>.photo-art-canvas{position:absolute;z-index:2;left:30.7%;top:14.45%;width:38.2%;height:25.1%;display:block;object-fit:cover;object-position:center;border:0;padding:0;box-sizing:border-box;pointer-events:none}
 </style>
+  <meta name="google" content="notranslate">
 </head>
-<body>
+<body class="notranslate" translate="no">
 <header class="shell">
 <a class="brand" href="../../">Praxis Ekaterina Drunk</a>
 <div class="header-right">
@@ -189,7 +190,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 <div class="intro">
 <div>
 <p class="eyebrow" data-de="Psychotherapeutische Praxis · Mainz" data-ru="Психотерапевтическая практика · Майнц">Psychotherapeutische Praxis · Mainz</p>
-<h1>Räume für innere Bewegung</h1>
+<h1 data-de="Räume für innere Bewegung" data-ru="Пространство для внутренних измерений">Räume für innere Bewegung</h1>
 <p class="role" data-de="Dipl.-Psych. Ekaterina Drunk<br>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie" data-ru="Дипломированный психолог Екатерина Друнк<br>Психологический психотерапевт, глубинно-психологически ориентированная психотерапия">Dipl.-Psych. Ekaterina Drunk<br>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie</p>
 </div>
 <p class="intro-note" data-de="Ein Raum für Begegnung, Ruhe und neue Perspektiven." data-ru="Пространство для встречи, спокойствия и новых перспектив.">Ein Raum für Begegnung, Ruhe und neue Perspektiven.</p>
@@ -349,6 +350,7 @@ selectArtwork(new URLSearchParams(location.search).get("art")||"palace",false);
 document.getElementById("lang").addEventListener("click",()=>{
  lang=lang==="de"?"ru":"de";
  document.documentElement.lang=lang;
+ document.title=document.documentElement.dataset["title"+(lang==="de"?"De":"Ru")];
  document.getElementById("lang").textContent=lang==="de"?"DE / RU":"RU / DE";
  document.querySelectorAll("[data-de][data-ru]").forEach(el=>{
   const val=el.dataset[lang];
