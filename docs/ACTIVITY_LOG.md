@@ -606,3 +606,11 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Source commit: `09b3dafefda1076d29ce18ae70baa603af9d3cd9`.
 - Static source checks: five geometry controls and five SVG variants present; title sizing and two-column grid correction present. Live browser rendering and real-device interaction still need visual QA.
 - Next: deploy B3 update, inspect artifact, ask user to verify the title no longer crosses the geometry and all five shapes switch correctly on mobile/desktop.
+
+
+#### B3 refinement — Pages deployment confirmed
+
+- GitHub Pages run #84 / `51957670354` completed SUCCESS. Deploy job and Deploy step succeeded.
+- Artifact `17916180401` (`github-pages`) created successfully.
+- Updated preview: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b3/.
+- Deployment status is confirmed. Browser rendering and actual Android/desktop interaction are not independently verified; user visual review remains necessary.
