@@ -387,3 +387,8 @@ The B1–B4 progression is a complexity progression, not a requirement to add vi
 **B1 first draft:** `public/sites/b1/index.html`; linked from `public/index.html`. Layout uses a 12-column editorial grid, visible 1–2px structural rules, graphite information panel, group facts, separate language blocks and a dark contact panel. Uses only existing psychologist-approved copy/facts from M1 content. No reference photograph, fabricated slogan, 3D or complex animation. M1–M4 source files remain unchanged.
 
 **Status:** first source draft created; not yet browser-reviewed or user-accepted. Static source checks confirm eight palette controls in the same order as M1, Concrete default, DE/RU switch, responsive breakpoint, focus-visible styling, reduced-motion handling, contact links, and absence of 3D/extra controls. Deployment and actual mobile/desktop browser QA are pending.
+
+
+## Unified DE/RU localization — 2026-12-26
+
+For the currently implemented concepts M1, M2, M3, M4 and B1, the native DE/RU switch is the only intended translation mechanism. Automatic Google/browser translation is opted out using page-level translation metadata and notranslate markers; the native JavaScript localization remains active. In RU mode, the practice name is rendered as **«Пространство для внутренних измерений»**, following the psychologist's preferred interpretation. The visible hero/brand title and browser tab title use the localized form. Source commits are recorded in `docs/ACTIVITY_LOG.md` under PSY-2026-12-26-030. Live deployment and mobile/desktop browser QA are still pending; do not claim the changes are live until the Pages workflow is confirmed.
