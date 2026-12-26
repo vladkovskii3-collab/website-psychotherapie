@@ -158,3 +158,5 @@ jobs:
 # Redeploy requested 2026-12-26: remove literal escaped newline from L1 hero markup and use the loaded hero photo as its full-section background.
 
 # Redeploy requested 2026-12-26: correct L1 hero background stacking and opacity so the large translucent factory photo is visibly behind the hero copy and main image.
+
+# Redeploy requested 2026-12-26: correct compounded L1 hero-image opacity and constrain Russian hero headline to its text column.
