@@ -275,3 +275,16 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Planned main change: append only a descriptive YAML comment to `.github/workflows/pages.yml`; no deployment configuration changes.
 - Not checked: deployment run or live URL yet.
 - Next: verify Pages run ID, conclusion, deploy steps, and public page before reporting success.
+
+
+## PSY-2026-12-26-L1-006 — GitHub Pages deployment completed
+
+- Date/time: 2026-12-26T18:07:00+01:00 (Europe/Berlin; approximate minute).
+- Status: completed successfully.
+- Action: Triggered and verified the existing GitHub Pages workflow for the updated L1 source.
+- Trigger commit: `a70835794a432a7b988c9a7b248110df38d888a1` on `main`; the change is a comment-only marker in `.github/workflows/pages.yml`.
+- Source: workflow checked out `design/12-sites-gallery` and uploaded `./public`; L1 source commit `ab6d809e7e3a232ae3ea932a98e13f3308052e8d`.
+- Evidence: GitHub Pages run #95 / ID `51979659315` completed with conclusion `success`; deploy job and Checkout, Configure Pages, Upload gallery, Deploy steps all succeeded. Artifact `github-pages` ID `17924720992`, 98,396 bytes.
+- Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
+- Not checked: browser rendering at the public URL was inaccessible from this environment; real image loading, mobile/desktop layout, runtime console, accessibility and full image licensing/attribution remain unverified. Deployment success is not visual acceptance.
+- Next: owner opens L1 on phone and desktop; check the four subtle image areas, normal gallery, Drapetsona/Beelitz/Jałówka selectors, image loading and DE/RU. Correct any specific defects and complete image-credit/license audit.
