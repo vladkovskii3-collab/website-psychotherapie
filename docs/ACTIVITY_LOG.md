@@ -502,3 +502,10 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Static source checks passed: exact German original copy, removal of assistant-invented copy, distinct story image, three unique selector photos, no duplicate hidden gallery image, image dimensions, new grid differs structurally from B1, DE/RU switch, no-translate metadata, responsive breakpoints, reduced motion, skip link, navigation to M1–M4/B1 and catalog → B2. B1 source SHA unchanged.
 - Not yet performed: browser rendering after this revision, Android touch/photo switching test, external image fetch on device, screen-reader audit. No new GitHub Pages deployment at time of this entry.
 - Next: deploy current design branch, inspect Pages artifact, then user checks B2 on Android. Do not modify M1–M4 or B1.
+
+### B2 redeploy trigger — queued
+
+- Trigger commit on main: 891c9baf0af0e3cec3fed9f4a6b2effd81232d76 (comment-only tree; no design branch merge).
+- GitHub Pages run #79 / 51952083521: queued; deploy job queued. Not yet a successful deployment.
+- Run URL: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51952083521
+- Wait for run completion, inspect artifact, then update deployment status. Do not tell the user the live page is updated until success is confirmed.
