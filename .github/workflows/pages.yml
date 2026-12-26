@@ -152,3 +152,5 @@ jobs:
 # Redeploy requested 2026-12-26: restore original L1 hero and six-tile gallery; add faint images only under identity, group-format details, and contact.
 
 # Fresh Pages run requested 2026-12-26: publish corrected L1 photo placement; use a new run to avoid duplicate artifacts from failed retries.
+
+# Redeploy requested 2026-12-26: publish L1 hero-wide low-opacity background, remove small identity image, and restore group-therapy background.
