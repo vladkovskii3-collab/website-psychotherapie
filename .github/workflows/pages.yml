@@ -20,7 +20,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
+  group: "pages-l2-rooms"
   cancel-in-progress: true
 
 jobs:
@@ -70,41 +70,6 @@ jobs:
             echo "Krowiarki originals already match the repository."
           else
             git commit -m "Add original Krowiarki Commons photo assets"
-            git push origin HEAD:design/12-sites-gallery
-          fi
-      - name: Download and commit L2 Lost Places photo assets
-        shell: bash
-        run: |
-          set -euo pipefail
-          target="public/assets/l2"
-          mkdir -p "$target"
-
-          fetch_commons() {
-            local source_name="$1"
-            local target_name="$2"
-            local encoded
-            encoded="$(python3 -c 'import sys, urllib.parse; print(urllib.parse.quote(sys.argv[1], safe=""))' "$source_name")"
-            curl --fail --location --silent --show-error --retry 2 --retry-delay 2 --max-time 45 \
-              -A "website-psychotherapie L2 image import" \
-              "https://commons.wikimedia.org/wiki/Special:FilePath/${encoded}?width=2000" \
-              -o "$target/$target_name"
-            test -s "$target/$target_name"
-            file --mime-type "$target/$target_name" | grep -q "image/jpeg"
-          }
-
-          fetch_commons "Wnętrze Starej Cegielni Fabianowo, Poznań.jpg" "brickworks-tirgu-mures.jpg"
-          fetch_commons "Georgia, Imereti, Tskaltubo - Санаторий Имерети (Цхалтубо) WMID7140613.jpg" "sanatorium-sjogunnarsbo.jpg"
-          fetch_commons "Georgia, Imereti - Meshakhte Sanatorium Building (Tskaltubo) WMID7140709.jpg" "sanatorium-meshakhte.jpg"
-          fetch_commons "Abandoned industrial hall interior, St. Louis, Missouri.jpg" "concrete-stlouis.jpg"
-          fetch_commons "Whitchurch Hospital Corridor Abandoned West5 Ward.jpg" "corridor-whitchurch.jpg"
-
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "$target"
-          if git diff --cached --quiet; then
-            echo "L2 photo assets already match the repository."
-          else
-            git commit -m "Add licensed L2 Lost Places photo assets"
             git push origin HEAD:design/12-sites-gallery
           fi
       - name: Validate L2 room page, JavaScript and local image assets
