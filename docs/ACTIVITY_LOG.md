@@ -102,3 +102,17 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Not checked: final published page and visual behavior in a real mobile browser; deployment was still queued at log time.
 - Skills: read Frontend Design and Web Design Guidelines references from Notion; applied localization completeness and accessible-label checks. UI/UX Pro Max record is archived; Web Design Guidelines requires bundled reference file not available in this pass, so no full compliance audit is claimed.
 - Next: verify Pages run #70 success, then user checks native RU toggle on mobile.
+
+
+## PSY-2026-12-26-002 — Protect B1 bilingual copy from automatic browser translation
+
+- Date/time: 2026-12-26T12:45:00+01:00
+- Status: deployment queued at readback
+- User QA: mobile screenshot after the previous localization deploy still showed German UI labels while the main content was Russian. The source branch already contained RU values for these labels, so the exact browser/runtime cause was not conclusively identified.
+- Action: Set `translate="no"` on the B1 document and added `<meta name="google" content="notranslate">` so automatic page translation does not rewrite the deliberately bilingual page. Kept the native DE/RU switch as the authoritative language control. Changed the switch's value lookup to explicit `getAttribute("data-"+language)`.
+- File: `public/sites/b1/index.html`, branch `design/12-sites-gallery`.
+- Commit: `fda2c1840331bd345e0022d3471d51ca912021a2`.
+- Deployment trigger: `main` commit `c3fc3a845767d961205edef476f73f57b793e82c`; Pages run #71 (ID `51942972933`) was queued at readback.
+- Not checked: published browser behavior; whether Chrome/Google Translate honors the notranslate metadata in every invocation; visual QA after deployment.
+- Important: Google Translate behavior cannot be guaranteed across every browser/version. The intended approach is to use the site's complete native DE/RU copy and avoid machine translation on this page.
+- Next: verify Pages run #71 success; user reloads the B1 URL with cache-busting query and checks DE/RU switch. If labels still fail, inspect exact live HTML/runtime in the user's browser context.
