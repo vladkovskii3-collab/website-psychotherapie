@@ -27,3 +27,17 @@
 - Planned change: mobile fluid heading scale plus `overflow-wrap:anywhere`/hyphenation; desktop full-bleed image with readable paper overlay panel; preserve mobile stacked image below content and all room behavior.
 - Checks planned: inspect exact CSS diff, validate source/JavaScript and all local image references through existing Actions validator, verify Pages run and artifact. Real browser QA is unavailable in this pass and will remain explicitly unverified.
 - Next: complete source update, trigger the existing Pages workflow without changing its deployment source, inspect CI/deployment, mirror completion to Notion.
+
+
+### PSY-2026-12-27-L2-RESPONSIVE-001 — completion
+
+- Date/time: 2026-12-27T00:04:09+01:00 (Europe/Berlin).
+- Status: source update and Pages deployment completed; owner visual acceptance pending.
+- Changes: mobile H1 now uses a smaller fluid scale, `overflow-wrap:anywhere` and hyphenation so long German compounds cannot push the layout beyond the viewport. Desktop L2 now uses a full-bleed room photograph covering the entire stage, with a readable off-white content panel layered over it. Mobile keeps the text-first, full-width photograph-below-content structure; the desktop overlay is reset for the mobile breakpoint.
+- Scope: `design/12-sites-gallery`, `public/sites/l2/index.html`; deployment trigger only in `main/.github/workflows/pages.yml`. No L1, M1–M4 or B1–B4 site source was changed.
+- Source commit: `fb4f5f492d82b718eb17ee426755f017a02aa24a`; final HTML blob SHA `1b98a59a2b49dff0d3fc1547cfda388f1343a493`. Deployment trigger commit: `58a3bed4de71d82aa31698ee5651beabe4f5d4a2`.
+- CI/deployment: Pages run #126 / ID `52022125844` completed / success. All steps passed, including L2 validation, Pages artifact upload and Deploy. Artifact ID `17940768455`, 70,274,018 bytes, SHA-256 `20c5878902ecec77fc2724a1ea10e161fdf3dda65e4882fdad208345d3426fda`.
+- Static readback: confirmed full-bleed desktop CSS, mobile wrapping and responsive reset, single inline JavaScript block. Existing Actions validator passed: five rooms present, JS syntax OK, five local JPEG files present with JPEG signatures, reduced-motion and ARIA state markers present.
+- Not checked: actual browser rendering after deployment on Android or desktop; final heading line breaks at every viewport; image focal crop on real screens; runtime console/network; manual WCAG audit. Deployment and static checks do not prove visual quality.
+- Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l2/
+- Next: owner refreshes L2 on phone and desktop. Confirm whether mobile headings now fit and whether the full-screen desktop photo has the desired visual weight. Keep the iteration pending acceptance until owner feedback.
