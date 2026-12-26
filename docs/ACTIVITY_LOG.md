@@ -250,3 +250,16 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Checks before change: inspected current L1 source, current branch head and workflow definition; reviewed user-supplied photo groups; checked Commons category search results. User explicitly asked to use the selected photos.
 - Not checked: browser rendering, image requests, mobile/desktop layout, exact file licensing/attribution, deployment.
 - Next: apply the scoped code change, inspect diff/source readback, run static checks; then trigger Pages through the existing main-branch workflow and verify its run before claiming publication.
+
+
+## PSY-2026-12-26-L1-005 — L1 image treatment and church replacement (implementation completed)
+
+- Date/time: 2026-12-26T18:05:00+01:00 (Europe/Berlin; approximate minute).
+- Status: implementation completed; deployment not yet triggered.
+- Action: Updated the L1 photo treatment and location selector.
+- Branch/file: `design/12-sites-gallery`, `public/sites/l1/index.html`.
+- Source commits: `8b22fc7be4d9242b79942349a61a128fddbc8f7d` (four faint photo zones, visible gallery, no contact background, added place tabs); `780239ab6971139925b9381b55cae136e20b500a` (replace Kussen church series with Jałówka); `ab6d809e7e3a232ae3ea932a98e13f3308052e8d` (correct Jałówka Commons category metadata).
+- Church candidate: Ruins of Saint Anthony of Padua church in Jałówka, Poland. Wikimedia Commons category lists 32 files; selected 10 source filenames for the series. A representative image page identifies photographer AnnaBanasiak and CC BY-SA 4.0; all ten individual credits/licenses still need a full audit.
+- Static source checks: confirmed four atmospheric image locations (hero, storyMain, storySide, quoteImg); gallery mosaic remains separately styled and visible; no image is assigned to contact section; new hospital and church tabs exist; Beelitz and Drapetsona series remain configured; no Kussen references remain. GitHub readback confirms current blob SHA `fc05a6d2cb6608f810d560d6d01bb9f9c9241150`.
+- Not checked: browser rendering, live image load success, all individual image credits/licences, mobile/desktop layout, runtime console, accessibility, deployment.
+- Next: trigger the existing Pages workflow through its documented main-branch trigger; verify the exact Actions run and public URL.
