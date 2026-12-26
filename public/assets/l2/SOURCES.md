@@ -1,26 +1,15 @@
-# L2 — The Lost Threshold · Image sources
+# L2 — The Lost Threshold · Generated image assets
 
-The photographs are downloaded by the GitHub Pages workflow and stored locally under this directory. The page uses local copies, not remote image hotlinks.
+The current L2 room selector uses five AI-generated architectural concept images. The files are stored locally in this repository as AVIF assets and are not hotlinked to an external image host.
 
-| Room | Local asset | Wikimedia Commons file | Author | License | Original dimensions |
-|---|---|---|---|---|---|
-| Praxis | `sanatorium-sjogunnarsbo.jpg` | Georgia, Imereti, Tskaltubo - Санаторий Имерети (Цхалтубо) WMID7140613.jpg | Yarkolp | CC BY-SA 3.0 | 1,404 × 2,104 |
-| Therapie | `corridor-whitchurch.jpg` | Whitchurch Hospital Corridor Abandoned West5 Ward.jpg | Vaughan~commonswiki | Public Domain (author release) | See Commons file page |
-| Gruppen | `brickworks-tirgu-mures.jpg` | Wnętrze Starej Cegielni Fabianowo, Poznań.jpg | SagbataMaesho | CC BY-SA 4.0 | 3,960 × 2,970 |
-| Kosten | `concrete-stlouis.jpg` | Abandoned industrial hall interior, St. Louis, Missouri.jpg | Joshua Cooke | CC BY-SA 4.0 | 3,072 × 4,080 |
-| Kontakt | `sanatorium-meshakhte.jpg` | Georgia, Imereti - Meshakhte Sanatorium Building (Tskaltubo) WMID7140709.jpg | Yarkolp | CC BY-SA 3.0 | 2,090 × 1,411 |
+These generated images were created specifically for the L2 design concept using the image-generation workflow. They are conceptual illustrations, not documentary photographs, and they do not prove that the five views belong to one verified real building. They must not be presented as photographs of the psychotherapist's actual premises or interiors.
 
-## Source pages
+| Room | Local file | Image content | Dimensions | Size | SHA-256 |
+|---|---|---|---:|---:|---|
+| Praxis / Entrance | `generated-01-entrance.avif` | Weathered institutional exterior, open main entrance and steps | 512 × 342 | 3,922 bytes | `06cb1f478ca4d49e6d038cb1d2ae06c58c7e076fab06ed3cb94be0ab37e3d7ba` |
+| Therapie / Corridor | `generated-02-corridor.avif` | Long bright abandoned corridor, doors and tall windows | 480 × 640 | 4,198 bytes | `f51a6338bff980ab1de556d64cd34a9a40d6bfcefbcf6e9ce864bb4ce33640f0` |
+| Gruppen / Group room | `generated-03-group.avif` | Abandoned room with six old chairs arranged in a circle | 480 × 525 | 3,355 bytes | `5c360ff41d90e004b41fae80d0c36b89a417804712e865c91913f017aa6ea669` |
+| Kosten / Office | `generated-04-costs.avif` | Empty former administrative room with old desk and cabinet | 512 × 384 | 3,125 bytes | `ecb3641745fcfc65667cdae8f528ea28ba174a611f69c6de73465dcdc4692135` |
+| Kontakt / Exit | `generated-05-exit.avif` | Open weathered green door leading to dense greenery and daylight | 420 × 560 | 4,376 bytes | `dc6b415b70f70640c1c6a5b431173e630ea946dbc2be89721fb03765b7bd7a16` |
 
-- Praxis: https://commons.wikimedia.org/wiki/File:Georgia,_Imereti,_Tskaltubo_-_Санаторий_Имерети_(Цхалтубо)_WMID7140613.jpg
-- Therapie: https://commons.wikimedia.org/wiki/File:Whitchurch_Hospital_Corridor_Abandoned_West5_Ward.jpg
-- Gruppen: https://commons.wikimedia.org/wiki/File:Wnętrze_Starej_Cegielni_Fabianowo,_Poznań.jpg
-- Kosten: https://commons.wikimedia.org/wiki/File:Abandoned_industrial_hall_interior,_St._Louis,_Missouri.jpg
-- Kontakt: https://commons.wikimedia.org/wiki/File:Georgia,_Imereti_-_Meshakhte_Sanatorium_Building_(Tskaltubo)_WMID7140709.jpg
-
-CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
-CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
-
-The earlier low-quality room photographs from Sjögunnarsbo and the 1997 exterior of the Târgu Mureș brickworks are no longer used by the L2 page. Previous files may remain in repository history; do not treat them as current page assets.
-
-No claim is made that any photographed building is open to visitors. Do not add location access instructions.
+No third-party stock-photo license is claimed for these generated illustrations. The prior Commons-sourced photos remain in repository history but are no longer used as the five active room images on the L2 page.
