@@ -485,3 +485,12 @@ No B2 source file was changed in this status update. Next implementation target:
 - Source commits: B2 `313389cf4d95d646f42e5e238ebd3289d79b0f85`; M1 `0529c04f479cd4c7253acaa418a3f6b114741f58`; M2 `d098818d4eb68b53415851b5ef7e954bbde64157`; M3 `dc72ff6327d1f78ae1a7725e7da96a127b6faa00`; M4 `3cbb8fc5e9db6e3e946c9f67ba92e7bda8b96828`; B1 `9e437c73cb741b74cddf418048dae90d67cf7de1`.
 - Static source checks passed for palette count/default, 3 photo sets/controls/targets, DE/RU, translation opt-out, responsive CSS, focus-visible, reduced motion, image alt/dimensions, distinct lower layout and B2 nav links on all five other concepts.
 - Pending: live Pages deployment and artifact verification, browser rendering, Android touch/photo-switch test, external image availability and screen-reader testing. B2 remains unaccepted until user visual review.
+
+
+### PSY-2026-12-26-036 — revised B2 deployment evidence
+
+- GitHub Pages run #77 / `51949736616` completed with conclusion SUCCESS. Deploy job completed successfully.
+- Trigger commit on `main`: `ae1522aa8e20a856b5b233ea0572ff98c213bac4`. Workflow checks out `design/12-sites-gallery`; no design branch merge into main.
+- Artifact `17913021355` downloaded and inspected. `artifact.tar` contains B2 and M1–M4/B1. Confirmed revised B2 Limestone default, three photo sets, photo controls, both paired image targets, native DE/RU, no-translate, and new story/framework lower layout. Confirmed `href="../b2/"` in M1, M2, M3, M4 and B1.
+- Published B2: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/ · Catalog: https://vladkovskii3-collab.github.io/website-psychotherapie/.
+- Artifact/deployment confirmed. Real browser rendering, Android touch behavior, live CDN image availability and screen-reader testing remain unverified. B2 is still pending user review.
