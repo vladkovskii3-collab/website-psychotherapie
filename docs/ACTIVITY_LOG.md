@@ -773,3 +773,17 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Trigger commit on `main`: `637c6479072bdb9736a91134ed2959bb9edbe72e`; deployed source branch: `design/12-sites-gallery`; L1 photo-series source commit: `03430392a3c36462c5da023db4b89ef2a344bd28`.
 - Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
 - Workflow and artifact are confirmed. Actual browser rendering, external Commons image loading, attribution display, and Android/desktop visual QA are not independently verified. User review remains required.
+
+
+## PSY-2026-12-26-L1-IMG-001 — Repair Drapetsona image assets (started)
+
+- Date/time: 2026-12-26T20:00:00+01:00 (approximate; Europe/Berlin)
+- Status: started
+- Action: Diagnose and repair the eight-image Drapetsona series in L1 after the owner reported that some photographs do not display.
+- Purpose: Restore all eight approved photographs without changing L1 layout, copy, palette, other locations, or M1–M3.
+- Scope: branch `design/12-sites-gallery`; `public/assets/drapetsona/`; `public/sites/l1/index.html`; later, controlled Pages trigger via the existing `main` workflow if source checks pass.
+- Evidence: source inspection found malformed/truncated Base64 assets among the Drapetsona image files; the page references these files through `.b64` fetch/decode logic. The repository branch head before changes was `b49375360b790b5c704232c9b0f02ab909218a21`.
+- Planned repair: replace the damaged image payloads with optimized binary WebP files derived from the owner-approved original uploads; preserve the three already valid assets and all eight photo order/roles.
+- Checks performed: inspected the L1 asset mapping, decoded the current Base64 payload headers/lengths, inspected the uploaded original image files and confirmed the selected six-image sequence plus photos 38 and 46.
+- Not checked: browser rendering, actual GitHub Pages delivery, Android/desktop visual QA, and final user acceptance.
+- Next: write and verify repaired assets/source on this branch, append completion evidence, then trigger and inspect the existing Pages workflow.
