@@ -195,3 +195,8 @@ The Notion working page contains older records with earlier concept names, color
 - Implementation commits: `4e3a98fe3f284e4733b4d44cebe64cda08c6d587`, `d8ce7a4b58e3c133bb49e22e02c59b8c09795177`.
 - Deployment trigger commit on `main`: `3b1274b17cf77dac8885547fca735f57d09e4f3e`; run/public rendering not yet verified.
 - Browser QA and image-load verification remain pending. Do not mark L1 accepted until the owner reviews the real mobile and desktop pages.
+
+
+## B2 hero identity correction — 2026-12-26
+
+B2's hero now uses the same practice identity as the other concepts: “Räume für innere Bewegung”, followed by Dipl.-Psych. Ekaterina Drunk and her confirmed professional designation. The full original four-paragraph group-therapy copy remains in the body. Source commit: `24b16ed4d21221a0c219bbe69e5b649cd6358df2` on `design/12-sites-gallery`. Pages run #92 was queued at the time of this note; deployment and browser QA remain separate checks.
