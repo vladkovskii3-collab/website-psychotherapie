@@ -434,3 +434,18 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Checks passed: source readback confirms eight-image series, first photo mapped to hero, all other seven mapped into story/mosaic/lower photo slots, local asset paths and Commons credits. GitHub branch readback confirms all eight original JPEGs are committed. Pages artifact includes all eight local files.
 - Not checked: real browser rendering, image visual identity against all eight user screenshots, Android/desktop layout, browser console, accessibility and user acceptance. Successful deploy is not visual QA.
 - Next: owner checks Krowiarki on phone and desktop, especially the main hero, the gate and interior corridor, the three supporting detail images and the two lower atmospheric images. Fix only concrete mismatches.
+
+
+## PSY-2026-12-26-L1-DRAPETSONA-002 — Исправлен переключатель Drapetsona для набора из шести фото — completed
+
+- Date/time: 2026-12-26T19:10:40+01:00 (Europe/Berlin).
+- Status: source updated; GitHub Pages run #109 succeeded; visual browser QA and owner acceptance pending.
+- User supplied six reference images for Drapetsona Fertilizer Factory. Exact location identity confirmed: former Drapetsona Fertilizer and Chemical Products Factory, also called Drapetsona Fertilizer Factory / Lipasmata Drapetsonas. Official history: https://lipasmatapark.gr/en/history/ ; Wikimedia Commons archive: https://commons.wikimedia.org/wiki/Category:Drapetsona_Fertilizer_Factory ; coordinates 37.94321, 23.61678.
+- Existing L1 source already contained Drapetsona as the first location tab with six Wikimedia Commons image entries. User screenshot showed Jałówka active (third tab), not Drapetsona.
+- Defect found: `setPlace()` unconditionally accessed `photos[6]` and `photos[7]`, while Drapetsona has exactly six photos. The undefined access threw before labels/count/credits finished updating.
+- Fix: guarded the six-photo case; kept the six-image photo gallery slots intact; mapped four subtle atmospheric placements for Drapetsona (hero background + two transition images + group section), as previously requested. Other location image mapping kept with safe fallback. Default selection remains `factory`.
+- Source file: `public/sites/l1/index.html`, branch `design/12-sites-gallery`; source commit `215e57519ed992498f0d5da797af5cf83ddaf92e`.
+- Deploy trigger commit: `d955e6da8d1fd2988e1c57e40a3f1f9f80934ed1`; GitHub Actions run #109 / ID `51987668729` completed `completed / success`. Run URL: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51987668729.
+- Checks passed: source readback confirms factory default, six gallery image slots, special four subtle Drapetsona placements, and safe fallback for shorter series. Deployment workflow's asset download, configure Pages, upload artifact and deploy all succeeded.
+- Not checked: real browser rendering on Android/desktop, exact visual comparison against user-supplied references, console/network errors and user acceptance. Deploy success is not visual QA.
+- Next: user opens L1 after a hard refresh; first tab should be Drapetsona. Inspect hero, two transitions, group section and unchanged six-image gallery.
