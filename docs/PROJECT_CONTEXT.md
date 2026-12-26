@@ -205,3 +205,11 @@ B2's hero now uses the same practice identity as the other concepts: “Räume f
 ## B2 hero correction — deployment verified (2026-12-26)
 
 The B2 hero identity correction is deployed. GitHub Pages run #92 (`51972653659`) completed successfully; all deploy steps passed. The workflow source is `design/12-sites-gallery` / `public/`. B2 now uses “Räume für innere Bewegung” and the psychologist's name and confirmed professional designation; the original four-paragraph group-therapy copy remains. Source commit: `24b16ed4d21221a0c219bbe69e5b649cd6358df2`. Browser QA on mobile/desktop remains pending; deployment is not visual acceptance.
+
+
+## B2 hero identity correction — deployment verified (2026-12-26)
+
+- B2 now uses the practice identity “Räume für innere Bewegung”, with Dipl.-Psych. Ekaterina Drunk and her professional designation in the hero. The full original group-therapy copy remains in the body.
+- Source commit: 24b16ed4d21221a0c219bbe69e5b649cd6358df2 on design/12-sites-gallery.
+- Pages run #92 / 51972653659 completed successfully; artifact 17922040098 was created. This verifies deployment only, not browser rendering or user acceptance.
+- Next: owner reviews B2 and L1 on a real phone; L2–L4 remain catalogue placeholders.
