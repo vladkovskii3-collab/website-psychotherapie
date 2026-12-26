@@ -502,3 +502,12 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Checks performed: ZIP listing, размеры и визуальный просмотр всех восьми исходников; readback HTML и workflow; подтверждён последний Pages run #111 / `51995574180` success и artifact #17930936176.
 - Not checked: новые бинарные ресурсы в GitHub, новая публикация, фактическая загрузка в браузере, Android/desktop layout, console/network и user acceptance.
 - Next: заменить и перечитать восемь файлов, проверить WebP signatures и JS, запустить существующий Pages workflow, затем проверить опубликованный L1.
+
+
+### PSY-2026-12-26-L1-IMG-002 — status update: blocked before commit
+
+- Date/time: 2026-12-26 (Europe/Berlin).
+- Status: blocked; no website commit or deployment was made.
+- Findings: current L1 HTML already defines eight Drapetsona slots and maps them to eight local Base64 files. The attached archive contains the required eight originals. The published site could not be opened by the available browser retrieval, so no live visual or mobile/desktop verification was possible.
+- Write boundary: GitHub's available file update action accepts UTF-8 text only; binary image writes require manually serialized Base64 blobs. Several unreferenced blob objects were created while testing this path, but no tree, commit, branch ref, PR, or deployment was changed. Do not treat those unreferenced objects as uploaded site assets.
+- Remaining work: transfer all eight exact archive images into the existing asset paths, verify each decoded file signature and image dimensions, update no other concepts, trigger Pages deployment, then perform browser/mobile/desktop checks.
