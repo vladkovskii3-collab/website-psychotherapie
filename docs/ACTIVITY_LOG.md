@@ -475,3 +475,17 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Checks: static source readback only; no browser or deployed-site verification yet.
 - Not checked: Actions run, artifact contents, live image loading, mobile/desktop rendering and owner acceptance.
 - Next: append a deployment-trigger comment to the existing Pages workflow on `main`, then verify the resulting run.
+
+
+## PSY-2026-12-26-L1-DRAPETSONA-004 — Восемь фотографий опубликованы в L1
+
+- Date/time: 2026-12-26T20:17:04+01:00 (Europe/Berlin).
+- Status: completed; deployment successful; visual/user acceptance pending.
+- Action: опубликована полная серия Drapetsona из восьми фотографий: шесть ранее выбранных кадров сохранены, два дополнительных выбранных кадра №38 и №46 добавлены в конец галереи.
+- Source branch: `design/12-sites-gallery`. HTML commit: `1c661d3c33e37983fd0034d522349f78185f5588`. Final asset commits: `d6c382b248e673cac5c40f291628d784c1b765cc`, `b49375360b790b5c704232c9b0f02ab909218a21`.
+- Deployment trigger: `main` commit `62bf5f2be197cc54b828c2009d6e543b3b3ab480`; Pages run #111 / ID `51995574180`: completed / success. Run URL: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51995574180.
+- Artifact: `github-pages`, ID `17930936176`. Downloaded and inspected the artifact; it contains `sites/l1/index.html`, `assets/drapetsona/07-photo38-silo.webp.b64` (9,232 chars) and `08-photo46-interior.webp.b64` (9,100 chars).
+- Checks passed: both Base64 assets decoded to valid WebP images; visual inspection confirms the silo-by-water frame and the black-and-white industrial hall; artifact source contains eight Drapetsona photo entries and two extra mosaic figures; extracted JavaScript passed `node --check`.
+- Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
+- Not checked: actual browser rendering on Android/desktop, live network loading in the browser, image crop/composition on the page, accessibility QA and owner acceptance. Pages success and artifact inspection do not establish visual acceptance.
+- Next: owner opens the published L1 on phone and desktop, checks all eight Drapetsona images and the location/language switches, then reports any concrete mismatch.
