@@ -391,3 +391,12 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Pages artifact `17911585890` downloaded and inspected. Nested `artifact.tar` contains B1 and M4; B1 includes both RU heading CSS rules, and M4 includes the new Russian labels, translated paragraphs and `applyLanguage()` handler.
 - Published B1: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1/ · M4: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/.
 - Deployment and artifact contents confirmed. Real-browser post-deploy rendering/touch QA is still pending; user must recheck the mobile result.
+
+
+### PSY-2026-12-26-033 — M4 final RU text pass
+
+- User confirmed that the Russian view must contain no German-language UI/copy; all remaining German text should be localized.
+- Added RU values and bilingual switching to the two language-group headings, section indices 02/03/04, psychologist credential labels in hero/contact/footer. Existing personal name, email, model identifiers (M3/M4), language abbreviations and practice branding are retained as names/identifiers, not untranslated copy.
+- Source: `public/sites/m4/index.html`; commit: `27afad2eef978cab07b6a328ab2ebb868452d180`.
+- Static source audit: 53 DE/RU pairs; the only equal pairs are `← M3` and `M4`; no remaining visible German text outside localized values was found in the page body. This is a source audit, not a browser test.
+- Deployment pending. M1–M3 and B1 unchanged.
