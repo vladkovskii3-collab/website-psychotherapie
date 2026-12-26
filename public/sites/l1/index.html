@@ -257,9 +257,16 @@ const LOCAL_ASSETS={
  "Pałac w krowiarkach - schody 1.jpg":"05-tower-stairs.jpg",
  "Pałac w krowiarkach - sala brunatna.jpg":"06-sala-brunatna.jpg",
  "Pałac w krowiarkach - ruiny ujeżdżalni.jpg":"07-riding-hall-ruins.jpg",
- "Pałac w krowiarkach - drzwi fornotwe.jpg":"08-front-door.jpg"
+ "Pałac w krowiarkach - drzwi fornotwe.jpg":"08-front-door.jpg",
+ "drapetsona-main.webp":"../drapetsona/01-main.webp.b64",
+ "drapetsona-bridge.webp":"../drapetsona/02-bridge.webp.b64",
+ "drapetsona-roof.webp":"../drapetsona/03-roof.webp.b64",
+ "drapetsona-interior.webp":"../drapetsona/04-interior.webp.b64",
+ "drapetsona-exterior-dusk.webp":"../drapetsona/05-exterior-dusk.webp.b64",
+ "drapetsona-bw-interior.webp":"../drapetsona/06-bw-interior.webp.b64"
 };
 const F=(name)=>LOCAL_ASSETS[name]?"../../assets/krowiarki/"+LOCAL_ASSETS[name]:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(name)+"?width=1800";
+const C=(name)=>name.startsWith("drapetsona-")?"https://commons.wikimedia.org/wiki/Category:Drapetsona_Fertilizer_Factory":"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(name.replaceAll(" ","_"));
 const C=(name)=>"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(name.replaceAll(" ","_"));
 const places={
  palace:{name:"Krowiarki Palace · Poland",de:"Schloss Krowiarki · Polen",ru:"Дворец Кровярки · Польша",category:"Palace in Krowiarki",photos:[
@@ -273,12 +280,12 @@ const places={
  ["Pałac w krowiarkach - drzwi fornotwe.jpg","Front door · ToAr · CC BY-SA 3.0"]
  ]},
  factory:{name:"Drapetsona Fertilizer Factory · Greece",de:"Drapetsona · Griechenland",ru:"Завод Драпецона · Греция",category:"Drapetsona Fertilizer Factory",photos:[
- ["Lipasmata2.jpg","Hauptmotiv mit Schornstein und Vogelschwarm · RoyBatty8888 · CC BY-SA 4.0"],
- ["Lipasmata1.jpg","Vertikale Außenansicht · RoyBatty8888 · CC BY-SA 4.0"],
- ["Lipasmata, Drapetsona-2 (March 2022).jpg","Panorama des ehemaligen Werksgeländes · Texniths · CC BY-SA 4.0"],
- ["Lipasmata, Drapetsona (March 2022).jpg","Vertikaler Blick auf das ehemalige Werksgelände · Texniths · CC BY-SA 4.0"],
- ["ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 1.jpg","Industrieanlage und Architektur · FANPICGEO · CC BY-SA 4.0"],
- ["ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 2.jpg","Weitere Außenansicht des Fabrikkomplexes · FANPICGEO · CC BY-SA 4.0"]
+ ["drapetsona-main.webp","Außenansicht des Fabrikkomplexes mit Schornstein · Wikimedia Commons · CC BY-SA 4.0"],
+ ["drapetsona-bridge.webp","Industriebrücke und Eingang · FANPICGEO · CC BY-SA 4.0"],
+ ["drapetsona-roof.webp","Stahlträger und Dachkonstruktion der Industriehalle · FANPICGEO · CC BY-SA 4.0"],
+ ["drapetsona-interior.webp","Innenraum mit industriellen Gräben · FANPICGEO · CC BY-SA 4.0"],
+ ["drapetsona-exterior-dusk.webp","Außenansicht des Werks bei Dämmerung · FANPICGEO · CC BY-SA 4.0"],
+ ["drapetsona-bw-interior.webp","Monochromer Innenraum der Fabrikhalle · Oculusrif · CC BY-SA 4.0"]
  ]},
  hospital:{name:"Beelitz-Heilstätten · Germany",de:"Beelitz-Heilstätten · Deutschland",ru:"Больница Белица · Германия",category:"Chirurgie (Beelitz-Heilstätten)",photos:[
  ["20220808 Chirurgie Beelitz-Heilstätten 01.jpg","Chirurgie / Raum 01"],
@@ -302,7 +309,12 @@ const places={
 };
 let active="factory",language="de";
 const byId=id=>document.getElementById(id);
-function setImage(id,photo,visibleOpacity=1){const el=byId(id);el.style.opacity="0";const src=F(photo[0]);const probe=new Image();probe.onload=()=>{el.src=src;el.alt=captionText(photo[1],language);el.style.opacity=String(visibleOpacity)};probe.onerror=()=>{el.alt=(language==="ru"?"Не удалось загрузить изображение: ":"Bild konnte nicht geladen werden: ")+photo[0];el.style.opacity=String(visibleOpacity)};probe.src=src}
+function setImage(id,photo,visibleOpacity=1){
+ const el=byId(id);el.style.opacity="0";const src=F(photo[0]);
+ const apply=(url)=>{const probe=new Image();probe.onload=()=>{el.src=url;el.alt=captionText(photo[1],language);el.style.opacity=String(visibleOpacity)};probe.onerror=()=>{el.alt=(language==="ru"?"Не удалось загрузить изображение: ":"Bild konnte nicht geladen werden: ")+photo[0];el.style.opacity=String(visibleOpacity)};probe.src=url};
+ if(src.endsWith(".b64")){fetch(src,{cache:"force-cache"}).then(r=>{if(!r.ok)throw new Error("asset fetch failed");return r.text()}).then(data=>apply("data:image/webp;base64,"+data.trim())).catch(()=>{el.alt=(language==="ru"?"Не удалось загрузить изображение: ":"Bild konnte nicht geladen werden: ")+photo[0];el.style.opacity=String(visibleOpacity)})}
+ else apply(src);
+}
 function setPlace(key){
  const p=places[key];if(!p)return;active=key;document.documentElement.dataset.place=key;
  document.querySelectorAll(".place-tabs [data-place]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.place===key)));
@@ -329,7 +341,7 @@ function setPlace(key){
  byId("placeCount").textContent=p.photos.length.toString().padStart(2,"0")+(language==="ru"?" КАДРОВ":" BILDER");
  byId("storyCredit").textContent=(language==="ru"?p.ru:p.de)+" · "+(language==="ru"?"фотоархив":"Fotoarchiv")+" · Wikimedia Commons";
  byId("sideCaption").textContent=captionText(p.photos[2][1],language);
- byId("creditsList").innerHTML=p.photos.map(ph=>'<div><a href="'+C(ph[0])+'" target="_blank" rel="noopener">'+ph[0]+'</a> · '+captionText(ph[1],language)+'</div>').join("");
+ byId("creditsList").innerHTML=p.photos.map(ph=>'<div><a href="'+C(ph[0])+'" target="_blank" rel="noopener">'+(ph[0].startsWith("drapetsona-")?"Wikimedia Commons":ph[0])+'</a> · '+captionText(ph[1],language)+'</div>').join("");
 }
 function captionText(value,lang){if(lang!=="ru")return value;const map={"Industrieanlage / Vertikale Ansicht":"Промышленный комплекс / вертикальный ракурс","Industrieanlage / Panorama":"Промышленный комплекс / панорама","Werksgelände":"Территория завода","Werksstruktur":"Заводские конструкции","Innenraum / Büro":"Интерьер / офис","Maschinenraum":"Машинное отделение","Chirurgie / Raum 01":"Хирургический корпус / помещение 01","Chirurgie / Raum 02":"Хирургический корпус / помещение 02","Chirurgie / Raum 03":"Хирургический корпус / помещение 03","Chirurgie / Raum 04":"Хирургический корпус / помещение 04","Chirurgie / Raum 05":"Хирургический корпус / помещение 05","Chirurgie / Raum 06":"Хирургический корпус / помещение 06","Chirurgie / Raum 07":"Хирургический корпус / помещение 07","Kirchenruine / Eingangsfragment":"Руины церкви / фрагмент входа","Kirchenruine / Mauerwerk":"Руины церкви / кладка","Kirchenruine / Innenraum":"Руины церкви / интерьер","Kirchenruine / Architekturdetail 04":"Руины церкви / архитектурная деталь 04","Kirchenruine / Architekturdetail 05":"Руины церкви / архитектурная деталь 05","Kirchenruine / Perspektive 01":"Руины церкви / ракурс 01","Kirchenruine / Perspektive 02":"Руины церкви / ракурс 02","Kirchenruine / Perspektive 03":"Руины церкви / ракурс 03","Kirchenruine / Perspektive 04":"Руины церкви / ракурс 04","Kirchenruine / Perspektive 05":"Руины церкви / ракурс 05","Schlossanlage / Außenansicht":"Дворцовый комплекс / вид снаружи","Fassade / Giebel":"Фасад / фронтон","Eingangshalle":"Вестибюль","Treppenhaus":"Лестница","Korridor":"Коридор","Deckengemälde":"Роспись потолка","Palace facade · Ctt at Polish Wikipedia · CC BY-SA 3.0":"Фасад дворца · Ctt at Polish Wikipedia · CC BY-SA 3.0","Park entrance · LuzynaS · CC BY-SA 4.0":"Вход в парк · LuzynaS · CC BY-SA 4.0","Interior corridor · Kika868686 · CC BY-SA 3.0 PL":"Внутренний коридор · Kika868686 · CC BY-SA 3.0 PL","Staircase · ToAr · CC BY-SA 3.0":"Лестница · ToAr · CC BY-SA 3.0","Stairs to the tower · ToAr · CC BY-SA 3.0":"Лестница на башню · ToAr · CC BY-SA 3.0","Sala Brunatna · ToAr · CC BY-SA 3.0":"Коричневый зал · ToAr · CC BY-SA 3.0","Riding hall ruins · ToAr · CC BY-SA 3.0":"Руины манежа · ToAr · CC BY-SA 3.0","Front door · ToAr · CC BY-SA 3.0":"Парадная дверь · ToAr · CC BY-SA 3.0"};map["Jałówka / Hauptansicht · Mateusz Koc · CC BY-SA 4.0"]="Ялувка / главный вид · Mateusz Koc · CC BY-SA 4.0";map["Jałówka / Innenraum · AnnaBanasiak · CC BY-SA 4.0"]="Ялувка / интерьер · AnnaBanasiak · CC BY-SA 4.0";map["Jałówka / Ruinenperspektive · Grażyna Adamczyk · CC BY 4.0"]="Ялувка / перспектива руин · Grażyna Adamczyk · CC BY 4.0";map["Jałówka / Architekturdetail · Danuta Ruminowicz · CC BY-SA 3.0 PL"]="Ялувка / архитектурная деталь · Danuta Ruminowicz · CC BY-SA 3.0 PL";map["Jałówka / Fenster und Mauerwerk · Danuta Ruminowicz · CC BY-SA 3.0 PL"]="Ялувка / окно и кладка · Danuta Ruminowicz · CC BY-SA 3.0 PL";map["Jałówka / Spitzbogen · Danuta Ruminowicz · CC BY-SA 3.0 PL"]="Ялувка / стрельчатая арка · Danuta Ruminowicz · CC BY-SA 3.0 PL";map["Jałówka / Innenraum · Danuta Ruminowicz · CC BY-SA 3.0 PL"]="Ялувка / интерьер · Danuta Ruminowicz · CC BY-SA 3.0 PL";map["Jałówka / Vertikale Perspektive · Danuta Ruminowicz · CC BY-SA 3.0 PL"]="Ялувка / вертикальная перспектива · Danuta Ruminowicz · CC BY-SA 3.0 PL";return map[value]||value}
 function setLanguage(next){
@@ -348,7 +360,7 @@ function setLanguage(next){
  byId("placeCount").textContent=places[active].photos.length.toString().padStart(2,"0")+(next==="ru"?" КАДРОВ":" BILDER");
  byId("sideCaption").textContent=captionText(places[active].photos[2][1],next);
  document.querySelectorAll(".mosaic-item figcaption").forEach((el)=>{const de=el.getAttribute("data-de"),ru=el.getAttribute("data-ru");if(de&&ru)el.textContent=next==="ru"?ru:de});
- byId("creditsList").innerHTML=places[active].photos.map(ph=>'<div><a href="'+C(ph[0])+'" target="_blank" rel="noopener">'+ph[0]+'</a> · '+captionText(ph[1],next)+'</div>').join("");
+ byId("creditsList").innerHTML=places[active].photos.map(ph=>'<div><a href="'+C(ph[0])+'" target="_blank" rel="noopener">'+(ph[0].startsWith("drapetsona-")?"Wikimedia Commons":ph[0])+'</a> · '+captionText(ph[1],next)+'</div>').join("");
  document.querySelectorAll(".palette button").forEach(el=>el.setAttribute("aria-label",el.getAttribute("data-aria-"+next)));
  document.title=next==="ru"?"L1 — Пространство для внутренних измерений · Заброшенные места":"L1 — Räume für innere Bewegung · Lost Places";
 }
