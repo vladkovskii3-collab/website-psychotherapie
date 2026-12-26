@@ -126,7 +126,7 @@ main{width:100%;overflow:hidden}
 .credits-list a{color:var(--accent);text-underline-offset:3px}
 .footer{padding:16px clamp(24px,8vw,130px) 32px;display:flex;justify-content:space-between;gap:20px;background:var(--paper);color:var(--muted);font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase}
 @media(max-width:850px){
- .topbar{grid-template-columns:1fr auto}.topnote{display:none}.palette{display:none}
+ .topbar{grid-template-columns:1fr auto}.topnote{display:none}.palette{display:flex;gap:5px;max-width:150px;overflow-x:auto;padding:5px 3px}.palette button{width:14px;height:14px}
  .rail{display:none}.hero{grid-template-columns:1fr;padding:44px 22px 34px;min-height:0;height:auto;gap:28px}
  .hero h1{font-size:clamp(54px,15vw,100px);margin:20px 0}
  .hero-visual{height:clamp(330px,105vw,480px);min-height:0;max-height:480px;margin:0 8px 0 14px}
@@ -280,7 +280,7 @@ const byId=id=>document.getElementById(id);
 function setImage(id,photo){const el=byId(id);el.style.opacity="0";const src=F(photo[0]);const probe=new Image();probe.onload=()=>{el.src=src;el.alt=photo[1];el.style.opacity="1"};probe.onerror=()=>{el.alt="Image could not be loaded: "+photo[0];el.style.opacity="1"};probe.src=src}
 function setPlace(key){
  const p=places[key];if(!p)return;active=key;document.documentElement.dataset.place=key;
- document.querySelectorAll("[data-place]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.place===key)));
+ document.querySelectorAll(".place-tabs [data-place]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.place===key)));
  setImage("heroImg",p.photos[0]);setImage("storyMain",p.photos[1]);setImage("storySide",p.photos[2]);
  setImage("mosaic1",p.photos[3]);setImage("mosaic2",p.photos[4]);setImage("mosaic3",p.photos[5]);
  setImage("quoteImg",p.photos[3]);setImage("contactImg",p.photos[1]);
@@ -296,15 +296,11 @@ function setLanguage(next){
  const p=places[active];byId("heroCaption").textContent=next==="de"?p.de:next==="ru"?p.ru:p.name;
  byId("lang").textContent=next==="de"?"DE / RU":"RU / DE";
 }
-document.querySelectorAll("[data-place]").forEach(b=>b.addEventListener("click",()=>setPlace(b.dataset.place)));
+document.querySelectorAll(".place-tabs [data-place]").forEach(b=>b.addEventListener("click",()=>setPlace(b.dataset.place)));
 byId("lang").addEventListener("click",()=>setLanguage(language==="de"?"ru":"de"));
-document.querySelectorAll("[data-theme]").forEach(b=>b.addEventListener("click",()=>{
+document.querySelectorAll(".palette [data-theme]").forEach(b=>b.addEventListener("click",()=>{
  const theme=b.dataset.theme;document.documentElement.dataset.theme=theme;
- const root=document.documentElement;
- 
- 
- 
- document.querySelectorAll("[data-theme]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
+ document.querySelectorAll(".palette [data-theme]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
 }));
 setPlace("factory");
 </script>
