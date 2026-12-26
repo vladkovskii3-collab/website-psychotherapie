@@ -213,3 +213,12 @@ The B2 hero identity correction is deployed. GitHub Pages run #92 (`51972653659`
 - Source commit: 24b16ed4d21221a0c219bbe69e5b649cd6358df2 on design/12-sites-gallery.
 - Pages run #92 / 51972653659 completed successfully; artifact 17922040098 was created. This verifies deployment only, not browser rendering or user acceptance.
 - Next: owner reviews B2 and L1 on a real phone; L2–L4 remain catalogue placeholders.
+
+
+## L1 — Krowiarki Palace eight-image photo series — 2026-12-26
+
+- User selected eight specific Wikimedia Commons photos for Krowiarki Palace, Poland. The first image (Ctt at Polish Wikipedia) is the hero; the other seven are distributed through L1's story, mosaic and lower photo slots.
+- Original Commons JPEGs are saved locally in public/assets/krowiarki/ on design/12-sites-gallery. They were downloaded by the Pages workflow, validated as JPEGs and committed in asset commit 424da11a6ab53dfde4d1424da66d6cced2645cc5; source mapping commit 42fa1d9bc9386bf45f1de810df20193f429079ae.
+- L1 loads these eight images from local paths; credits link to the original Commons file pages and include authors/licenses.
+- Pages run #108 / ID 51987006151 completed successfully; artifact 17927695150 contains all eight local assets. Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
+- Remaining gate: actual Android/desktop browser QA and owner visual acceptance. Deployment and asset inclusion are verified; rendered appearance is not yet accepted.
