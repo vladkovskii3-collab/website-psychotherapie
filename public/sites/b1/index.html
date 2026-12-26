@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de" data-theme="concrete">
+<html lang="de" data-theme="concrete" translate="no" class="notranslate" data-title-de="B1 · Concrete Structure | Räume für innere Bewegung" data-title-ru="B1 · Concrete Structure | Пространство для внутренних измерений">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -108,10 +108,11 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:20px 0 30px;f
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body{transition:none}}
 </style>
+  <meta name="google" content="notranslate">
 </head>
-<body>
+<body class="notranslate" translate="no">
 <header class="shell topbar">
- <a class="wordmark" href="../../">Räume für innere Bewegung</a>
+ <a class="wordmark" href="../../" data-de="Räume für innere Bewegung" data-ru="Пространство для внутренних измерений">Räume für innere Bewegung</a>
  <div class="controls">
   <nav class="variant-switch" aria-label="Designvarianten" data-de-label="Designvarianten" data-ru-label="Варианты дизайна">
    <a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/">M3</a><a href="../m4/">M4</a><a href="./" aria-current="page">B1</a>
@@ -133,7 +134,7 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:20px 0 30px;f
  <section class="hero" aria-labelledby="title">
   <div class="hero-copy">
    <p class="eyebrow" data-de="Psychotherapeutische Praxis · Mainz" data-ru="Психотерапевтическая практика · Майнц">Psychotherapeutische Praxis · Mainz</p>
-   <h1 id="title">Räume für <span>innere Bewegung</span></h1>
+   <h1 id="title" data-de="Räume für innere Bewegung" data-ru="Пространство для внутренних измерений">Räume für <span>innere Bewegung</span></h1>
   </div>
   <aside class="hero-side">
    <p class="micro" data-de="B1 / Concrete Structure" data-ru="B1 / Бетонная структура">B1 / Concrete Structure</p>
@@ -202,6 +203,7 @@ let language="de";
 document.getElementById("language").addEventListener("click",()=>{
  language=language==="de"?"ru":"de";
  root.lang=language;
+ document.title=root.dataset["title"+(language==="de"?"De":"Ru")];
  document.getElementById("language").textContent=language==="de"?"DE / RU":"RU / DE";
  document.getElementById("language").setAttribute("aria-label",language==="de"?"Sprache wechseln":"Переключить язык");
  document.querySelectorAll("[data-de-label][data-ru-label]").forEach(element=>element.setAttribute("aria-label",element.dataset[language+"Label"]));
