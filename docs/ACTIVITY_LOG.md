@@ -708,3 +708,16 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Commit: `46e0981438d0255081361192cb0b7d1142d682c1`.
 - Static source checks: 9 debris and 6 stage fragments are present; hide rules removed; filter removal and palette tokens preserved. Device performance after restoring details is not yet verified.
 - Next: deploy and have user confirm the detail density/performance, then proceed to L1 as the next concept.
+
+
+## PSY-2026-12-26-L1-003 — Restore approved copy, palette and mobile layout
+
+- User feedback: overall L1 Lost Places concept is approved; the acid yellow/orange/white combination was not. The third light grey/sage swatch is preferred as the default. User wants the shared eight-theme palette used across the other concepts.
+- User approved the Drapetsona factory imagery but rejected the palace, hospital and church photo choices. Those locations are removed from the active photo selector for now; the factory series remains the only visible/active series. User will choose the remaining photos.
+- Replaced the invented hero slogan with the approved title “Räume für innere Bewegung” and subtitle “Psychotherapeutische Praxis in Mainz.” Confirmed and retained the complete four-paragraph original German group-therapy text from the psychologist's supplied copy. Removed invented editorial slogans from the photo chapter, group section labels and contact section.
+- Changed display type from Playfair Display to Cormorant Garamond; retained DM Sans body and DM Mono labels.
+- Replaced the 3-color palette with eight theme variants (opaline, sage, night-teal, wine, blue, clay, concrete, steel), defaulting to light sage-grey; palette controls remain visible on mobile.
+- Improved mobile hero and story image sizing; palette selector event handling is scoped to palette controls.
+- Files changed: only `public/sites/l1/index.html` on `design/12-sites-gallery`. Latest commit: `739f5bfc48519d5842b4e912dd52140b473a1874`.
+- Static readback confirms the approved text and UI state. No browser/device screenshot test was available; mobile image appearance remains to be verified by the user.
+- Next: trigger Pages deployment. Do not add unapproved photos; wait for user's selected images.
