@@ -420,3 +420,8 @@ The user reviewed the published pages on Android and reported two remaining issu
 - M4: several small labels and accessibility names were still German; one individual-session paragraph had the German source repeated as its RU value. Added RU translations for navigation/palette/geometry/divider labels, hero caption, section indices, missing group-intro sentence, contact metadata and waiting-room note; translated the individual-session paragraph; language switching now updates both visible text and translated aria-labels. Commit: `6ca381279d39638d285be9a211066449d1e01d25`.
 
 Only B1 and M4 source files changed; M1–M3 were not modified. Static source readback confirms the new rules, translations and language handler. Deployment and post-fix browser verification are pending. The issue remains open until the user checks the updated live pages on mobile.
+
+
+### B1/M4 localization repair — deployment confirmation — 2026-12-26
+
+GitHub Pages run #74 (`51945665292`) completed SUCCESS; Deploy step succeeded. Trigger commit on `main`: `d8ac37436bb65d0134d6ca9ff5f9c1632e3dc3b0`. Artifact `17911585890` was downloaded and inspected: nested `artifact.tar` contains updated `sites/b1/index.html` and `sites/m4/index.html`; B1 RU typography rules and M4 new Russian labels/translations/language handler are present. Published pages: [B1](https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1/) · [M4](https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/). Deployment/artifact verified; actual Android browser rendering and tap behavior remain to be checked by the user. M1–M3 were not modified.
