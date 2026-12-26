@@ -730,3 +730,13 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Trigger commit: `9e1a8ad36a9b9486edc064889500bf1559adcc5c`; deployed source branch: `design/12-sites-gallery`; latest L1 code commit: `739f5bfc48519d5842b4e912dd52140b473a1874`.
 - URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
 - Deployment success does not confirm actual browser rendering or mobile image appearance. User review remains pending. Do not select replacement palace/hospital/church photos until the user supplies them.
+
+
+## PSY-2026-12-26-L1-JALOWKA-001 — Add user-selected Jałówka photo series
+
+- User supplied eight Wikimedia Commons gallery screenshots for the ruins of Saint Anthony's church in Jałówka, Poland, and explicitly selected the first image (Mateusz Koc) as the hero. The other seven are to be distributed through the L1 photo essay.
+- Updated only `public/sites/l1/index.html` on `design/12-sites-gallery`. Jałówka now has an eight-image sequence; the first image is the main/hero image when the Jałówka location is selected. The remaining seven are assigned across the story image, mosaic and lower atmospheric photo sections. Other location series are unchanged.
+- Sources use Wikimedia Commons `Special:FilePath` URLs and each image's Commons file page is linked in the photo credits. Visible credits include the author and license details shown in the supplied Commons screenshots. Russian captions/credits were added.
+- L1 source commits: `c9adec0b2c3e0a5fee1e13f232f8822aa2bec8ed` (photo sequence) and `03430392a3c36462c5da023db4b89ef2a344bd28` (RU credits).
+- Static source readback confirms eight Jałówka photos, first-photo hero mapping, distribution of the remaining seven, and no edits outside L1. External image loading, author/license metadata for every individual Commons file, and actual mobile/desktop browser rendering remain to be verified; this is not visual acceptance.
+- Next: run the existing controlled GitHub Pages deployment workflow, then verify deployment and have the user review the Jałówka hero and all seven supporting images.
