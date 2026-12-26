@@ -357,3 +357,16 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 
 - Follow-up source readback found the practice name still hardcoded in the footer of M3, M4 and B1. Added DE/RU data attributes so these footer instances also switch to «Пространство для внутренних измерений» in Russian mode.
 - Additional commits: M3 `ab00954bacc293c59a5c38fd793cc1678c4f0e5a`; M4 `b7e80d088b7290ddeff3e936e737660d2634299f`; B1 `aae5801067b3b45cc8fc19b278a04b21cef82ed1`.
+
+
+## PSY-2026-12-26-031 — Unified DE/RU localization published
+
+- Date: 2026-12-26 (Europe/Berlin).
+- User requested publishing the native DE/RU localization and moving on.
+- Triggered the existing GitHub Pages workflow with a controlled comment-only commit to `main`: `c89eb21c207eb84cc79fd68c3987d45197bc590b`. The workflow checks out the latest `design/12-sites-gallery` source; no design branch was merged into main.
+- GitHub Actions run #73 / ID `51944610699`: completed SUCCESS. Deploy job and Deploy step succeeded.
+- Pages artifact ID `17910483985` downloaded and inspected. Its nested tar contains M1, M2, M3, M4 and B1 HTML; all five contain `translate="no"`, Google notranslate metadata and the Russian practice-name phrase «Пространство для внутренних измерений».
+- Published gallery: https://vladkovskii3-collab.github.io/website-psychotherapie/.
+- Individual concepts: /sites/m1/ · /sites/m2/ · /sites/m3/ · /sites/m4/ · /sites/b1/.
+- Verified: workflow deployment and artifact contents. Not verified: live browser rendering, Android Chrome's actual translation UI behavior, tap-through language toggles and visual fit of long RU text. The Pages site could not be opened by the available browser reader in this session.
+- Localization task for the five existing pages is published. Next project step remains B1 visual review/finalization before advancing to B2; M1–M4 remain untouched beyond the approved localization changes.
