@@ -1,6 +1,6 @@
 # Drapetsona image source records
 
-Seven exact photographs selected from the user's Wikimedia Commons viewer references. The separate hero photograph is intentionally unchanged.
+Seven exact gallery photographs selected from the user's Wikimedia Commons viewer references, plus three separate background photographs retained unchanged from the existing L1 composition. The hero photograph is intentionally unchanged.
 
 All downloaded files are original JPEGs from Wikimedia Commons; no screenshots or low-resolution transfer copies are used.
 
@@ -66,3 +66,30 @@ All downloaded files are original JPEGs from Wikimedia Commons; no screenshots o
 - SHA-256: 3d4d7e27c3c47778ac7117f8fbab1c15ebc80cfe0569c2390ea2f95d16b92f42
 - License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - Source: https://commons.wikimedia.org/wiki/File:ΛΙΠΑΣΜΑΤΑ_ΔΡΑΠΕΤΣΩΝΑΣ_7.jpg
+
+## drapetsona-bg-details.jpg
+- Commons file: Lipasmata, Drapetsona (March 2022).jpg
+- Author: <a href="//commons.wikimedia.org/wiki/User:Texniths" title="User:Texniths">Texniths</a>
+- Dimensions: 1960 × 4032
+- Size: 1662143 bytes
+- SHA-256: 8a8386a48d71429e849ce0ea2bc5ec060e2c0cd84be3a786ad73f432b7256387
+- License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Source: https://commons.wikimedia.org/wiki/File:Lipasmata,_Drapetsona_(March_2022).jpg
+
+## drapetsona-bg-contact.jpg
+- Commons file: ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 1.jpg
+- Author: <a href="//commons.wikimedia.org/w/index.php?title=User:FANPICGEO&amp;action=edit&amp;redlink=1" class="new" title="User:FANPICGEO (page does not exist)">FANPICGEO</a>
+- Dimensions: 3968 × 2834
+- Size: 2539708 bytes
+- SHA-256: 0d9134ada5ff3c8ca9fb28921101cf7a20ef57b0eb3b3b1aa26f59ccabe8133e
+- License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Source: https://commons.wikimedia.org/wiki/File:ΛΙΠΑΣΜΑΤΑ_ΔΡΑΠΕΤΣΩΝΑΣ_1.jpg
+
+## drapetsona-bg-quote.jpg
+- Commons file: ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 2.jpg
+- Author: <a href="//commons.wikimedia.org/w/index.php?title=User:FANPICGEO&amp;action=edit&amp;redlink=1" class="new" title="User:FANPICGEO (page does not exist)">FANPICGEO</a>
+- Dimensions: 3968 × 2645
+- Size: 2379400 bytes
+- SHA-256: 73a5cc69ab2673fe8994c9271b4a3b8d410984374a201fc9b3ea6d5d77479864
+- License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Source: https://commons.wikimedia.org/wiki/File:ΛΙΠΑΣΜΑΤΑ_ΔΡΑΠΕΤΣΩΝΑΣ_2.jpg
