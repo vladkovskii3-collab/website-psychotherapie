@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="de" class="notranslate" translate="no" data-theme="limestone" data-title-de="B2 · Light & Shadow Brutalism | Räume für innere Bewegung" data-title-ru="B2 · Light & Shadow Brutalism | Пространство для внутренних измерений">
+<html lang="de" class="notranslate" translate="no" data-theme="limestone" data-title-de="B2 · Licht und Raum | Räume für innere Bewegung" data-title-ru="B2 · Light & Shadow Brutalism | Пространство для внутренних измерений">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="google" content="notranslate"><meta name="theme-color" content="#e9e3d8">
 <meta name="description" content="Dipl.-Psych. Ekaterina Drunk · Psychologische Psychotherapeutin in Mainz.">
-<title>B2 · Light & Shadow Brutalism | Räume für innere Bewegung</title>
+<title>B2 · Licht und Raum | Räume für innere Bewegung</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -85,6 +85,76 @@ footer{display:flex;justify-content:space-between;gap:18px;padding:18px 0 30px;f
 @media(max-width:850px){.shell{width:calc(100% - 40px)}.hero{grid-template-columns:1fr;gap:20px}.hero-copy{min-height:0}.hero h1{margin:24px 0 18px}.hero-desc{max-width:480px}.hero-meta{margin-top:24px}.hero-media,.hero-media img{min-height:420px}.photo-story{grid-template-columns:1fr}.story-image,.story-image img{min-height:340px}.story-copy{min-height:260px}.gallery-grid{grid-template-columns:1fr}.gallery-aside{gap:26px}.section{grid-template-columns:1fr;gap:18px}.section-label{padding:0}.contact{grid-template-columns:1fr;gap:20px}}
 @media(max-width:600px){.shell{width:calc(100% - 28px)}.topbar{align-items:flex-start;padding:15px 0;display:block}.wordmark{display:block;margin-bottom:14px}.controls{justify-content:space-between;gap:9px}.variant-switch a{padding:7px 7px;font-size:9px}.palette{gap:4px}.swatch{width:16px;height:16px}.hero{padding:34px 0 22px;gap:18px}.hero h1{font-size:clamp(52px,15vw,82px);margin:25px 0 20px}.hero-desc{font-size:18px}.hero-media,.hero-media img{min-height:390px}.hero-media img{object-position:55% center}.hero-stamp{right:10px;top:10px;font-size:8px}.hero-caption{left:12px;bottom:12px;font-size:8px}.photo-index{right:12px;bottom:10px;font-size:22px}.photo-story{margin-bottom:76px}.story-image,.story-image img{min-height:280px}.story-copy{min-height:250px;padding:23px}.story-copy h2{font-size:42px;margin:30px 0 18px}.gallery{margin-bottom:76px}.gallery-head{align-items:start;flex-direction:column;gap:10px}.gallery-head h2{font-size:42px}.gallery-choice img{height:120px}.gallery-choice span{font-size:8px;padding:7px 5px}.intro-grid{grid-template-columns:1fr;gap:20px}.section{padding:22px 0 58px}.section-content h2{font-size:clamp(39px,12vw,60px);margin-bottom:24px}.group-layout{grid-template-columns:1fr}.group-statement{min-height:170px}.group-details{grid-template-columns:1fr}.group-details article+article{border-left:0;border-top:1px solid var(--ink)}.contact{padding:23px;gap:20px}.contact-content h2{font-size:44px;margin-bottom:23px}footer{flex-direction:column;gap:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body{transition:none}.hero-media img,.gallery-main img{transition:none}}
+ 
+/* B2 composition: image-led editorial layout, deliberately unlike B1's numbered side-rail grid. */
+.hero-desc{font:500 clamp(18px,2vw,24px)/1.35 var(--display);max-width:430px}
+.photo-story{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(150px,.55fr);gap:14px;margin:0 0 clamp(70px,10vw,130px);align-items:stretch}
+.story-image{min-width:0;overflow:hidden;min-height:clamp(360px,55vw,760px);background:var(--surface)}
+.story-image img{display:block;width:100%;height:100%;min-height:inherit;object-fit:cover;object-position:center 48%}
+.story-index{background:var(--deep);color:var(--deep-ink);padding:22px;display:flex;flex-direction:column;justify-content:space-between;min-height:260px;font:10px var(--mono);letter-spacing:.13em;text-transform:uppercase}
+.story-index span:first-child{font-size:clamp(42px,6vw,80px);letter-spacing:-.08em}
+.gallery{margin-bottom:clamp(76px,11vw,150px)}
+.gallery-grid{display:block}
+.gallery-aside{display:grid;grid-template-columns:1fr auto;align-items:center;gap:18px}
+.gallery-buttons{grid-column:1/-1}
+.gallery-arrows{justify-self:end}
+.therapy-section{padding:clamp(50px,8vw,110px) 0 clamp(70px,10vw,140px);border-top:1px solid var(--line);display:grid;grid-template-columns:1fr minmax(0,2.2fr);column-gap:clamp(22px,5vw,80px);row-gap:24px}
+.therapy-kicker{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--line);font:10px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.therapy-heading{grid-column:1/-1;max-width:950px}
+.therapy-heading h2{font:600 clamp(44px,8vw,112px)/.88 var(--display);letter-spacing:-.085em;text-transform:uppercase;margin:0;max-width:1050px;text-wrap:balance}
+.therapy-quote{grid-column:1/-1;background:var(--deep);color:var(--deep-ink);padding:clamp(24px,5vw,64px);margin:12px 0 16px;position:relative;box-shadow:0 20px 44px rgba(46,40,30,.12),0 5px 12px rgba(46,40,30,.08)}
+.therapy-quote:before{content:"“";position:absolute;top:8px;left:clamp(14px,2.5vw,32px);font:clamp(60px,9vw,120px)/1 Georgia,serif;color:var(--accent);opacity:.85}
+.therapy-quote p{font:500 clamp(24px,4vw,48px)/1.17 var(--display);letter-spacing:-.045em;max-width:1100px;margin:32px 0 0;text-wrap:pretty}
+.therapy-copy{grid-column:2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,42px) clamp(22px,4vw,56px);max-width:1000px}
+.therapy-copy p{font-size:clamp(14px,1.2vw,17px);line-height:1.75;color:var(--muted);margin:0}
+.therapy-copy p:first-child{font:500 clamp(20px,2.4vw,28px)/1.25 var(--display);color:var(--ink)}
+.frame-section{padding:clamp(42px,7vw,90px) 0 clamp(70px,10vw,130px);border-top:1px solid var(--line)}
+.frame-top{display:flex;align-items:flex-start;gap:clamp(18px,4vw,60px);margin-bottom:34px}
+.frame-number{font:11px var(--mono);letter-spacing:.14em;color:var(--muted);padding-top:8px}
+.frame-top h2{font:600 clamp(38px,6.6vw,86px)/.9 var(--display);letter-spacing:-.08em;text-transform:uppercase;margin:0;text-wrap:balance}
+.frame-metrics{display:grid;grid-template-columns:1fr 1.35fr 1fr;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin-bottom:22px}
+.metric{padding:clamp(18px,3vw,38px);min-height:clamp(125px,17vw,210px);display:flex;flex-direction:column;justify-content:space-between;border-right:1px solid var(--line)}
+.metric:last-child{border-right:0}
+.metric strong{font:600 clamp(48px,8vw,104px)/.82 var(--display);letter-spacing:-.09em;font-variant-numeric:tabular-nums}
+.metric span{font:10px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.metric-accent{background:var(--accent);color:#fff;border-color:rgba(255,255,255,.35)}
+.metric-accent span{color:#fff}
+.language-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.language-card{min-height:210px;padding:clamp(20px,3vw,38px);display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line)}
+.language-card-ru{background:var(--surface);transform:translateY(22px)}
+.language-card-de{background:transparent}
+.card-index{font:10px var(--mono);letter-spacing:.14em;color:var(--muted)}
+.language-card h3{font:600 clamp(22px,3vw,34px)/1.05 var(--display);text-transform:uppercase;letter-spacing:-.04em;margin:30px 0 12px}
+.language-card p{font-size:13px;line-height:1.6;color:var(--muted);max-width:430px;margin:0}
+.frame-note{max-width:700px;margin:48px 0 0 50%;font-size:12px;line-height:1.7;color:var(--muted)}
+@media(max-width:760px){
+ .photo-story{grid-template-columns:minmax(0,1fr) 88px;gap:8px;margin-bottom:72px}
+ .story-image{min-height:440px}
+ .story-index{padding:12px 9px;min-height:180px;font-size:8px;letter-spacing:.08em;overflow-wrap:anywhere}
+ .story-index span:first-child{font-size:44px}
+ .gallery-aside{grid-template-columns:1fr;gap:14px}
+ .gallery-arrows{justify-self:start}
+ .therapy-section{grid-template-columns:1fr;row-gap:20px;padding:54px 0 72px}
+ .therapy-kicker{grid-column:1}
+ .therapy-heading{grid-column:1}
+ .therapy-heading h2{font-size:clamp(42px,11vw,66px)}
+ .therapy-quote{grid-column:1;margin:0 0 8px;padding:28px 22px}
+ .therapy-quote p{font-size:clamp(24px,6vw,34px);margin-top:30px}
+ .therapy-copy{grid-column:1;grid-template-columns:1fr;gap:17px}
+ .therapy-copy p:first-child{font-size:22px}
+ .frame-top{gap:16px;margin-bottom:24px}
+ .frame-top h2{font-size:clamp(36px,10vw,58px)}
+ .frame-metrics{grid-template-columns:1fr 1fr}
+ .metric{min-height:120px;padding:15px 12px}
+ .metric:nth-child(2){border-right:0}
+ .metric:last-child{grid-column:1/-1;border-top:1px solid var(--line);min-height:88px}
+ .metric strong{font-size:clamp(46px,12vw,68px)}
+ .language-pair{grid-template-columns:1fr;gap:10px}
+ .language-card{min-height:175px}
+ .language-card-ru{transform:none}
+ .frame-note{margin:24px 0 0;max-width:unset}
+}
+
 </style>
 </head>
 <body class="notranslate" translate="no">
@@ -113,7 +183,7 @@ footer{display:flex;justify-content:space-between;gap:18px;padding:18px 0 30px;f
 <div class="hero-copy">
 <div><p class="eyebrow" data-de="B2 / Licht und Schatten" data-ru="B2 / Свет и тень">B2 / Licht und Schatten</p>
 <h1 id="title"><span data-de="Licht formt" data-ru="Свет формирует">Licht formt</span><span data-de="den Raum." data-ru="пространство.">den Raum.</span></h1>
-<p class="hero-desc" data-de="Material Brutalism — eine Studie über rohe Oberflächen, warme Helligkeit und tiefe Schatten." data-ru="Material Brutalism — исследование фактурных поверхностей, тёплого света и глубоких теней.">Material Brutalism — eine Studie über rohe Oberflächen, warme Helligkeit und tiefe Schatten.</p></div>
+<p class="hero-desc" data-de="Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können." data-ru="Группа — это больше, чем место для общения. Это пространство отношений, в котором во взаимодействии с другими могут проявляться внутренние конфликты и привычные модели отношений, чтобы их можно было по-новому осмыслить.">Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können.</p></div>
 <div class="hero-meta"><span data-de="Psychotherapeutische Praxis" data-ru="Психотерапевтическая практика">Psychotherapeutische Praxis</span><span>Mainz · 02</span></div>
 </div>
 <div class="hero-media">
@@ -122,15 +192,15 @@ footer{display:flex;justify-content:space-between;gap:18px;padding:18px 0 30px;f
 <span class="hero-caption" id="heroCaption" data-de="01 — Licht im Beton" data-ru="01 — Свет в бетоне">01 — Licht im Beton</span><span class="photo-index" id="photoIndex">01 / 03</span>
 </div>
 </section>
-<section class="photo-story" aria-label="Architektur und Material" data-de-label="Architektur und Material" data-ru-label="Архитектура и материал">
-<div class="story-image"><img src="https://images.unsplash.com/photo-1795257847838-1b932468a781?auto=format&fit=crop&fm=jpg&q=82&w=1800" alt="Geometrische Betonbalkone in einem von warmem Licht erhellten Atrium" width="1800" height="1200" loading="lazy"></div>
-<div class="story-copy"><span class="micro" data-de="02 / Material und Licht" data-ru="02 / Материал и свет">02 / Material und Licht</span><div><h2 data-de="Schwere Formen. Leichtes Licht." data-ru="Тяжёлые формы. Лёгкий свет.">Schwere Formen. Leichtes Licht.</h2><p data-de="Beton wirkt nicht nur kühl und schwer. Im wechselnden Tageslicht entstehen warme Flächen, weiche Übergänge und überraschende Tiefe." data-ru="Бетон не обязательно выглядит холодным и тяжёлым. В меняющемся дневном свете появляются тёплые поверхности, мягкие переходы и неожиданная глубина.">Beton wirkt nicht nur kühl und schwer. Im wechselnden Tageslicht entstehen warme Flächen, weiche Übergänge und überraschende Tiefe.</p></div></div>
+<section class="photo-story" aria-label="Architekturaufnahme" data-de-label="Architekturaufnahme" data-ru-label="Архитектурная фотография">
+<div class="story-image"><img src="https://images.unsplash.com/photo-1795257854646-866a15a7d5eb?auto=format&fit=crop&fm=jpg&q=82&w=1800" alt="Betonpfeiler rahmen einen Innenhof mit warmem Licht im Walden 7 in Barcelona" width="1800" height="1200" loading="lazy"></div>
+<div class="story-index"><span>02</span><span data-de="Raum · Licht · Struktur" data-ru="Пространство · Свет · Структура">Raum · Licht · Struktur</span><span data-de="Walden 7 · Barcelona" data-ru="Walden 7 · Барселона">Walden 7 · Barcelona</span></div>
 </section>
 <section class="gallery" aria-labelledby="galleryTitle">
 <div class="gallery-head"><h2 id="galleryTitle" data-de="Drei Perspektiven" data-ru="Три перспективы">Drei Perspektiven</h2><p data-de="Wählen Sie ein Bild" data-ru="Выберите изображение">Wählen Sie ein Bild</p></div>
 <div class="gallery-grid">
 <div class="gallery-main"><img id="galleryImage" src="https://images.unsplash.com/photo-1773549760309-9ed383225d68?auto=format&fit=crop&fm=jpg&q=82&w=1800" alt="Architektonischer Korridor mit warmem Sonnenlicht und tiefen Schatten" width="1800" height="1200" loading="lazy"><span class="gallery-caption" id="galleryCaption">01 / Licht im Beton</span></div>
-<div class="gallery-aside"><p data-de="Die Architektur bleibt. Nur der Blick verändert sich." data-ru="Архитектура остаётся. Меняется только точка зрения.">Die Architektur bleibt. Nur der Blick verändert sich.</p>
+<div class="gallery-aside">
 <div class="gallery-buttons" role="group" aria-label="Fotografie wählen" data-de-label="Fotografie wählen" data-ru-label="Выбрать фотографию">
 <button class="gallery-choice" type="button" data-image-index="0" aria-pressed="true"><img src="https://images.unsplash.com/photo-1773549760309-9ed383225d68?auto=format&fit=crop&fm=jpg&q=65&w=420" alt="" aria-hidden="true"><span data-de="01 / Passage" data-ru="01 / Проход">01 / Passage</span></button>
 <button class="gallery-choice" type="button" data-image-index="1" aria-pressed="false"><img src="https://images.unsplash.com/photo-1795257847838-1b932468a781?auto=format&fit=crop&fm=jpg&q=65&w=420" alt="" aria-hidden="true"><span data-de="02 / Atrium" data-ru="02 / Атриум">02 / Atrium</span></button>
@@ -140,22 +210,31 @@ footer{display:flex;justify-content:space-between;gap:18px;padding:18px 0 30px;f
 </div>
 </div>
 </section>
-<section class="section" id="gruppenpsychotherapie">
-<p class="section-label" data-de="03 / Konzept" data-ru="03 / Концепция">03 / Konzept</p>
-<div class="section-content"><h2 data-de="Psychodynamische Gruppentherapie" data-ru="Психодинамическая групповая терапия">Psychodynamische Gruppentherapie</h2>
-<div class="intro-grid"><p class="lead" data-de="Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können." data-ru="Группа — это больше, чем место для общения. Это пространство отношений, в котором во взаимодействии с другими могут проявляться внутренние конфликты и привычные модели отношений, чтобы их можно было по-новому осмыслить.">Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können.</p>
-<div class="body-copy"><p data-de="Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie." data-ru="Одно из основных направлений моей практики — психодинамическая групповая терапия.">Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.</p>
+<section class="therapy-section" id="gruppenpsychotherapie" aria-labelledby="therapyTitle">
+<div class="therapy-kicker"><span>01</span><span data-de="Gruppenpsychotherapie" data-ru="Групповая психотерапия">Gruppenpsychotherapie</span></div>
+<div class="therapy-heading"><h2 id="therapyTitle" data-de="Psychodynamische Gruppentherapie" data-ru="Психодинамическая групповая терапия">Psychodynamische Gruppentherapie</h2></div>
+<div class="therapy-quote">
+<p data-de="Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können." data-ru="Группа — это больше, чем место для общения. Это пространство отношений, в котором во взаимодействии с другими могут проявляться внутренние конфликты и привычные модели отношений, чтобы их можно было по-новому осмыслить.">Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können.</p>
+</div>
+<div class="therapy-copy">
+<p data-de="Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie." data-ru="Одно из основных направлений моей практики — психодинамическая групповая терапия.">Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.</p>
 <p data-de="In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar." data-ru="В группе встречаются люди с разными жизненными историями и опытом. В совместном переживании и общении становятся заметны личные темы, внутренние конфликты и повторяющиеся модели отношений.">In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar.</p>
 <p data-de="Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken." data-ru="Отношения внутри группы дают возможность по-новому воспринимать себя и других, а также замечать связи в собственных переживаниях, которые раньше оставались непонятными.">Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken.</p>
-<p data-de="So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden." data-ru="Так возникает пространство, в котором становятся возможны личное развитие, новый опыт и внутренние изменения.">So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden.</p></div></div></div>
+<p data-de="So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden." data-ru="Так возникает пространство, в котором становятся возможны личное развитие, новый опыт и внутренние изменения.">So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden.</p>
+</div>
 </section>
-<section class="section" id="teilnahme">
-<p class="section-label" data-de="04 / Rahmen" data-ru="04 / Формат">04 / Rahmen</p>
-<div class="section-content"><h2 data-de="Ein gemeinsamer Raum." data-ru="Общее пространство.">Ein gemeinsamer Raum.</h2>
-<div class="group-layout"><div class="group-statement"><strong>3–9</strong><span data-de="Teilnehmende pro Gruppe" data-ru="Участников в группе">Teilnehmende pro Gruppe</span></div>
-<div class="group-details"><article><h3 data-de="Russischsprachige Gruppe" data-ru="Русскоязычная группа">Russischsprachige Gruppe</h3><p data-de="Für russischsprachige Erwachsene in Deutschland, darunter Menschen aus der Ukraine und Russland." data-ru="Для русскоязычных взрослых в Германии, в том числе выходцев из Украины и России.">Für russischsprachige Erwachsene in Deutschland, darunter Menschen aus der Ukraine und Russland.</p></article>
-<article><h3 data-de="Deutschsprachige Gruppe" data-ru="Немецкоязычная группа">Deutschsprachige Gruppe</h3><p data-de="Eine eigenständige Gruppe für deutschsprachige Interessierte." data-ru="Отдельная группа для немецкоязычных участников.">Eine eigenständige Gruppe für deutschsprachige Interessierte.</p></article></div></div>
-<p class="note" data-de="Für Erwachsene ab 18 Jahren. Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest." data-ru="Для взрослых от 18 лет. Перед участием проводится индивидуальная предварительная встреча. Группы начинают работу после набора необходимого числа участников. Конкретные даты начала пока не определены.">Für Erwachsene ab 18 Jahren. Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest.</p></div>
+<section class="frame-section" id="teilnahme" aria-labelledby="frameTitle">
+<div class="frame-top"><span class="frame-number">02</span><h2 id="frameTitle" data-de="Der Rahmen der Gruppen" data-ru="Формат групп">Der Rahmen der Gruppen</h2></div>
+<div class="frame-metrics">
+<div class="metric"><strong>18+</strong><span data-de="Für Erwachsene" data-ru="Для взрослых">Für Erwachsene</span></div>
+<div class="metric metric-accent"><strong>3–9</strong><span data-de="Teilnehmende pro Gruppe" data-ru="Участников в группе">Teilnehmende pro Gruppe</span></div>
+<div class="metric"><strong>2</strong><span data-de="Getrennte Sprachgruppen" data-ru="Отдельные языковые группы">Getrennte Sprachgruppen</span></div>
+</div>
+<div class="language-pair">
+<article class="language-card language-card-ru"><span class="card-index">A / RU</span><h3 data-de="Russischsprachige Gruppe" data-ru="Русскоязычная группа">Russischsprachige Gruppe</h3><p data-de="Für russischsprachige Erwachsene in Deutschland, darunter Menschen aus der Ukraine und Russland." data-ru="Для русскоязычных взрослых в Германии, в том числе выходцев из Украины и России.">Für russischsprachige Erwachsene in Deutschland, darunter Menschen aus der Ukraine und Russland.</p></article>
+<article class="language-card language-card-de"><span class="card-index">B / DE</span><h3 data-de="Deutschsprachige Gruppe" data-ru="Немецкоязычная группа">Deutschsprachige Gruppe</h3><p data-de="Eine eigenständige Gruppe für deutschsprachige Interessierte." data-ru="Отдельная группа для немецкоязычных участников.">Eine eigenständige Gruppe für deutschsprachige Interessierte.</p></article>
+</div>
+<p class="frame-note" data-de="Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest." data-ru="Перед участием проводится индивидуальная предварительная встреча. Группы начинают работу после набора необходимого числа участников. Конкретные даты начала пока не определены.">Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest.</p>
 </section>
 <section class="contact" id="kontakt"><p class="contact-label" data-de="05 / Kontakt" data-ru="05 / Контакты">05 / Kontakt</p><div class="contact-content"><h2 data-de="Kontakt zur Praxis" data-ru="Связаться с практикой">Kontakt zur Praxis</h2><div class="contact-links"><a href="tel:+4915736236259">0157 362 362 59</a><a href="mailto:praxis-drunk@proton.me">praxis-drunk@proton.me</a></div><p class="contact-meta" data-de="Telefonisch erreichbar montags · 12:00–13:40 Uhr" data-ru="Телефонные обращения по понедельникам · 12:00–13:40">Telefonisch erreichbar montags · 12:00–13:40 Uhr</p></div></section>
 <p class="credit">Photos: <a href="https://unsplash.com/photos/modern-architectural-passage-with-sunlight-and-shadows-XnAubvnRnYU" target="_blank" rel="noopener">Anastashia Nadya Angkasa</a> · <a href="https://unsplash.com/photos/concrete-balconies-in-warm-light-atrium-snniwLe7tAM" target="_blank" rel="noopener">Kto.to. Radek</a> · <a href="https://unsplash.com/photos/light-streams-through-a-vertical-gap-in-dark-concrete-xsnmVH7HkcQ" target="_blank" rel="noopener">Sylwia Bartyzel</a> / Unsplash License</p>
