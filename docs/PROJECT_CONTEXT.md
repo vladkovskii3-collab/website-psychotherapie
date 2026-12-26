@@ -444,3 +444,20 @@ The user reviewed the latest published versions and explicitly confirmed: “В�
 **Next active concept: B2 — Material Brutalism (Level 2).** Use the previously approved B1–B4 family direction: material/architectural brutalism, not recolored Minimalism. B2 should develop concrete/metal/graphite/steel surfaces, tactile material contrast, light/shadow and carefully chosen architectural imagery. Keep B2 clearly distinct from B1's simple rectangular grid. Do not add 3D/spatial complexity reserved for B3/B4. Retain the eight shared palettes in established order and native DE/RU switch. Keep the implementation focused; no broad visual-editor/platform feature expansion. Reference images supplied by the user are not production assets without permission. Use only confirmed psychologist content and facts.
 
 No B2 source file was changed in this status update. Next implementation target: public/sites/b2/index.html, gallery navigation entry, then source and browser QA followed by user review.
+
+
+## B2 — Material Brutalism — first implementation — 2026-12-26
+
+**Status:** first draft implemented; awaiting user visual review. B1–B4 remain a material/architectural brutalism family. B2 adds photographic architectural scale and material contrast, but does not use 3D or the spatial/animation complexity reserved for B3/B4.
+
+- Source: `public/sites/b2/index.html` on `design/12-sites-gallery`.
+- Gallery: `public/index.html` now links B2 as “Material Brutalism · Level 2”.
+- Composition: full-width concrete architecture hero with strong perspective, a secondary architectural image, dark material/text panel, editorial content sections, clear group facts, separate language-group panels and a dark contact panel.
+- Visual language: exposed concrete, graphite/steel, directional daylight and deep shadow; bold Space Grotesk headings with mono technical labels. No decorative 3D or complex animation.
+- Controls: eight shared palettes in the established order; Concrete default; native DE/RU language switch; B2 navigation entry. Russian practice name: «Пространство для внутренних измерений».
+- Content: existing approved group-therapy copy and confirmed facts reused without adding services, qualifications, dates or guarantees.
+- Images: Unsplash photos credited on-page and marked free under Unsplash License on their source pages. Images load from Unsplash CDN; no local assets added. User-provided screenshot was not reused as a production asset.
+- Accessibility/responsive: skip link, semantic headings/sections, descriptive alt text, image dimensions, lazy loading below fold, focus-visible states, hover feedback, reduced-motion handling and mobile layouts.
+- Static checks: eight palette controls/default, DE/RU attributes/handler, title localization, no-translate metadata, responsive CSS, focus/reduced-motion, alt/dimensions, contact links and catalog entry confirmed. Primary theme foreground/background pairs measured above 4.5:1; muted text tokens use the foreground color.
+- Source commits: `08a59cbcec1e208c7a21cbb7f5e722dd11e0f0c7`, `674d7ebae20498500daa2a121f66b6de783bb6e0`, `8d8028fa0e3f561554bc6af6687b3a86b8d9b758`, `361a27ad34302414dca6305ec9fb3972653282ba`.
+- Not yet verified: browser rendering, Android Chrome, real touch behavior, external image loading, screen-reader behavior and GitHub Pages deployment. Do not treat B2 as accepted until user review.
