@@ -161,3 +161,16 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Checks: GitHub readback of all 10 changed HTML files; confirmed one shared nav with 12 links and one current-page marker on each existing site; confirmed L1 has four location controls and four original group-text paragraphs; confirmed the four credit records and catalogue anchors; confirmed B2 no longer uses the short accent and retains all four original paragraphs; corrected a malformed paragraph closing fragment in L1 and re-read it.
 - Not checked: browser rendering, image redirect/load success, mobile/desktop layout, runtime console, actual Pages run completion, accessibility audit. Deployment success is not claimed.
 - Next: verify Pages workflow and public L1/B2/site navigation on mobile and desktop; collect owner visual feedback.
+
+
+## PSY-2026-12-26-032 — Verify L1/B2/navigation deployment
+
+- Date/time: 2026-12-26T17:04:50+01:00 (Europe/Berlin).
+- Status: deployment verified; browser QA pending.
+- Action: Verified the deployed Pages workflow and re-audited the source files for L1 Lost Places, B2 copy and cross-concept navigation.
+- Evidence: GitHub Pages run #90 / ID `51972099477`, conclusion `success`; deploy job and all listed steps completed successfully. Artifact `17921760645` (`github-pages`, 95,154 bytes) created by that run. Workflow source confirms checkout of `design/12-sites-gallery` and upload of `./public`.
+- Source checks: catalogue links to L1; L1 has four distinct place controls (palace/factory/hospital/church) and a 12-link concept nav; all eight existing M1–M4/B1–B4 pages each contain one 12-link concept nav; B2 contains the psychologist's exact original four-paragraph group-therapy text, beginning with “Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.”
+- Image source review: Wikimedia Commons file pages checked for Krowiarki Palace (Kika868686, CC BY-SA 3.0 PL), Duluth factory (McCIrishman, CC BY 4.0), Swanbourne Hospital (Nate Robert, CC BY 2.0) and St Mary's, Shalalth (Darren Kirby, CC BY-SA 2.0). Credits and license links are grouped under Bildnachweise; no author captions are placed beneath hero images.
+- Not checked: real browser rendering on mobile/desktop; direct image load behavior from the deployed site; interactive place switching in a browser; runtime console; accessibility audit. A successful Pages run proves deployment, not visual acceptance.
+- Notion: matching verification entry appended to the existing working-history page.
+- Next: owner opens L1 and B2 on the phone, checks each place option and navigates among concepts; report any visual defect for a focused fix.
