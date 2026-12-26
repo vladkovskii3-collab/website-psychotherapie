@@ -165,3 +165,18 @@ The closing record must include:
 - acceptance state;
 - Notion synchronization;
 - next action and blockers.
+
+
+## 12. Image and reference recovery gate
+
+Image tasks have an additional mandatory preflight; this is not optional and does not replace the general change workflow.
+
+- Recover the exact selection and numbering from the current conversation, Notion working history and GitHub Activity Log. Do not ask the owner to repeat information already present in those sources.
+- Before any code edit, create an asset manifest with exact selection number, role/order, original source, author, license/permission, dimensions, destination path and verification state.
+- Never replace an exact selected photograph with a similar image. Never treat a screenshot as an approved site asset without explicit permission.
+- Prefer original source files and local, self-hosted assets when permitted. Record any transformation from original to optimized derivative and retain source attribution.
+- Validate each file's actual bytes/signature, decodability and dimensions after transfer. Validate all gallery mappings and order in source.
+- Inspect the final Pages artifact for the expected assets and verify the actual workflow run. Then perform browser image-load/network and visual checks on mobile and desktop where available.
+- Report separate evidence for source, binary asset, artifact, browser rendering and user acceptance. A successful upload or deployment is not proof that the photographs display correctly.
+- If an approach fails, stop repeating it. Record the failure, identify the technical boundary, and switch to a verified supported path.
+- Never claim completion or send “working” status messages before evidence exists. If the owner explicitly asks for silence until completion, do not send progress narration.
