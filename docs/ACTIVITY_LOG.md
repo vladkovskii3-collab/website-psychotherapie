@@ -479,3 +479,11 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Static checks: eight palette controls; three distinct photo IDs; native DE/RU switch; translated title/captions/alt text; no-translate metadata; B2 links across all six pages and catalog; responsive breakpoints; focus-visible; reduced motion; phone/email links. No B1 image IDs reused. Palette contrast checks passed.
 - Not performed: actual browser/Android test after this revision, CDN image load test on device, touch test, screen-reader test, and new GitHub Pages deployment. Current live B2 still shows the previous deployed version until the next deployment completes.
 - Next: deploy this revision, inspect the Pages artifact, then ask the user to re-check B2 on Android. M1–M4 and B1 source files were not changed.
+
+### B2 redesign deployment — GitHub Pages run #78
+
+- Run: 51950637656; status completed; conclusion SUCCESS. Deploy job succeeded.
+- Trigger commit on main: 3db1da4aca75702f2b615f71fe8e4d35d55f51e8. Workflow checks out design/12-sites-gallery; no merge into main.
+- Artifact ID: 17912927774. Downloaded and inspected nested artifact.tar. Verified ./sites/b2/index.html (29,585 bytes) contains Light & Shadow hero, Limestone default palette, all three photo IDs, image selector, Russian practice name and links back to M1–M4/B1.
+- Published B2: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/
+- Deployment and artifact contents confirmed. Browser rendering and real Android/touch interaction after this revision remain untested.
