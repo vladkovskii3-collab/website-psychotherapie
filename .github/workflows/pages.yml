@@ -154,3 +154,5 @@ jobs:
 # Fresh Pages run requested 2026-12-26: publish corrected L1 photo placement; use a new run to avoid duplicate artifacts from failed retries.
 
 # Redeploy requested 2026-12-26: publish L1 hero-wide low-opacity background, remove small identity image, and restore group-therapy background.
+
+# Redeploy requested 2026-12-26: remove literal escaped newline from L1 hero markup and use the loaded hero photo as its full-section background.
