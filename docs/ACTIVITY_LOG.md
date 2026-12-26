@@ -489,3 +489,16 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
 - Not checked: actual browser rendering on Android/desktop, live network loading in the browser, image crop/composition on the page, accessibility QA and owner acceptance. Pages success and artifact inspection do not establish visual acceptance.
 - Next: owner opens the published L1 on phone and desktop, checks all eight Drapetsona images and the location/language switches, then reports any concrete mismatch.
+
+
+## PSY-2026-12-26-L1-IMG-002 — Восстановление восьми оригинальных фото Drapetsona — started
+
+- Date/time: 2026-12-26T20:53:38+01:00 (Europe/Berlin).
+- Status: started.
+- Action: восстановить восемь фотографий Drapetsona из нового архива пользователя, не меняя дизайн L1.
+- Scope: branch `design/12-sites-gallery`; `public/assets/drapetsona/`; текущий HTML `public/sites/l1/index.html`; deployment trigger через существующий workflow на `main`. Остальные концепции вне области изменений.
+- Evidence: архив `drapetsona-transfer.zip` содержит ровно 8 JPG: шесть `01-original.jpg`–`06-original.jpg`, фото №38 и №46. Текущая ветка сайта: `0483b587fe70ecdb5725aea134b75ffcb15624c0` (последний коммит до исправления: `docs: record L1 image repair blocker`). HTML уже содержит восемь слотов и восемь соответствий локальным `.b64`-файлам. Предыдущая проверка выявила повреждение пяти из восьми Base64-ресурсов.
+- Plan: заменить содержимое ровно восьми существующих Drapetsona asset-файлов изображениями из архива, сохранив текущие имена, порядок, HTML, дизайн и все другие локации.
+- Checks performed: ZIP listing, размеры и визуальный просмотр всех восьми исходников; readback HTML и workflow; подтверждён последний Pages run #111 / `51995574180` success и artifact #17930936176.
+- Not checked: новые бинарные ресурсы в GitHub, новая публикация, фактическая загрузка в браузере, Android/desktop layout, console/network и user acceptance.
+- Next: заменить и перечитать восемь файлов, проверить WebP signatures и JS, запустить существующий Pages workflow, затем проверить опубликованный L1.
