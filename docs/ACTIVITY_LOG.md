@@ -740,3 +740,12 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - L1 source commits: `c9adec0b2c3e0a5fee1e13f232f8822aa2bec8ed` (photo sequence) and `03430392a3c36462c5da023db4b89ef2a344bd28` (RU credits).
 - Static source readback confirms eight Jałówka photos, first-photo hero mapping, distribution of the remaining seven, and no edits outside L1. External image loading, author/license metadata for every individual Commons file, and actual mobile/desktop browser rendering remain to be verified; this is not visual acceptance.
 - Next: run the existing controlled GitHub Pages deployment workflow, then verify deployment and have the user review the Jałówka hero and all seven supporting images.
+
+
+### PSY-2026-12-26-L1-JALOWKA-001 — GitHub Pages deployment confirmed
+
+- Pages run #107 / ID `51986292156` completed `completed / success`; Checkout, Configure Pages, Upload gallery and Deploy all succeeded.
+- Artifact: `github-pages` / ID `17926977877` / 100,507 bytes.
+- Trigger commit on `main`: `637c6479072bdb9736a91134ed2959bb9edbe72e`; deployed source branch: `design/12-sites-gallery`; L1 photo-series source commit: `03430392a3c36462c5da023db4b89ef2a344bd28`.
+- Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
+- Workflow and artifact are confirmed. Actual browser rendering, external Commons image loading, attribution display, and Android/desktop visual QA are not independently verified. User review remains required.
