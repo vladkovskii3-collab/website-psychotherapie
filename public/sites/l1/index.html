@@ -42,13 +42,13 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 main{width:100%;overflow:hidden}
 .rail{position:fixed;z-index:12;left:18px;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;display:flex;gap:18px;align-items:center;color:var(--muted);font:9px var(--mono);letter-spacing:.16em;text-transform:uppercase;pointer-events:none}
 .rail:before{content:"";height:54px;width:1px;background:var(--rust)}
-.hero{min-height:calc(100svh - 104px);position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(280px,.92fr);padding:clamp(28px,5vw,76px) clamp(24px,8vw,130px) 48px;gap:clamp(22px,5vw,80px);align-items:center}
-.hero-copy{position:relative;z-index:3;max-width:740px}
+.hero{min-height:calc(100svh - 104px);position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(280px,.92fr);padding:clamp(28px,5vw,76px) clamp(24px,8vw,130px) 48px;gap:clamp(22px,5vw,80px);align-items:center}
+.hero-bg{position:absolute;z-index:-1;inset:0;opacity:.13;pointer-events:none;overflow:hidden}.hero-bg img{object-fit:cover;filter:saturate(.72)}.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--paper) 48%,transparent),color-mix(in srgb,var(--paper) 76%,transparent)),linear-gradient(0deg,color-mix(in srgb,var(--paper) 58%,transparent),color-mix(in srgb,var(--paper) 58%,transparent))}.hero-copy{position:relative;z-index:3;max-width:740px}
 .kicker,.micro{font:10px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--acid)}
 .hero h1{font:600 clamp(60px,9.5vw,148px)/.82 var(--serif);letter-spacing:-.045em;margin:28px 0 26px;max-width:820px}
 .hero h1 em{color:var(--accent);font-weight:600}
-.identity{position:relative;isolation:isolate;overflow:hidden;max-width:490px;border-left:2px solid var(--accent);padding:3px 0 3px 16px;color:var(--muted);font-size:13px;line-height:1.75;background:transparent}
-.identity-bg{position:absolute;z-index:-1;inset:0;width:100%;height:100%;object-fit:cover;opacity:.10;pointer-events:none}
+.identity{position:relative;max-width:490px;border-left:2px solid var(--accent);padding:3px 0 3px 16px;color:var(--muted);font-size:13px;line-height:1.75;background:transparent}
+
 .identity-content{position:relative;z-index:1}
 .identity strong{display:block;color:var(--ink);font-weight:600}
 .hero-actions{display:flex;align-items:center;gap:22px;margin-top:30px;flex-wrap:wrap}
@@ -173,11 +173,11 @@ main{width:100%;overflow:hidden}
 </nav>
 <div class="rail"><span>Räume für innere Bewegung</span><span>Psychotherapie · Mainz</span></div>
 <main id="main">
-<section class="hero">
+<section class="hero">\n<div class="hero-bg"><img id="heroBgImg" alt="" aria-hidden="true"></div>
 <div class="hero-copy">
 <p class="kicker" data-de="Psychotherapeutische Praxis in Mainz." data-ru="Психотерапевтическая практика в Майнце.">Psychotherapeutische Praxis in Mainz.</p>
 <h1 data-de="Räume für<br><em>innere Bewegung</em>" data-ru="Пространство для<br><em>внутренних измерений</em>">Räume für<br><em>innere Bewegung</em></h1>
-<div class="identity"><img class="identity-bg" id="identityImg" alt="" aria-hidden="true"><div class="identity-content"><strong>Dipl.-Psych. Ekaterina Drunk</strong>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie<br>Mainz · Erwachsene · Deutsch / Russisch</div></div>
+<div class="identity"><div class="identity-content"><strong>Dipl.-Psych. Ekaterina Drunk</strong>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie<br>Mainz · Erwachsene · Deutsch / Russisch</div></div>
 <div class="hero-actions"><a class="primary-link" href="#kontakt" data-de="Kontakt aufnehmen" data-ru="Связаться">Kontakt aufnehmen</a></div>
 </div>
 <div class="hero-visual">
@@ -298,7 +298,7 @@ function setPlace(key){
  setImage("heroImg",p.photos[0]);setImage("storyMain",p.photos[1]);setImage("storySide",p.photos[2]);
  setImage("mosaic1",p.photos[3]);setImage("mosaic2",p.photos[4]);setImage("mosaic3",p.photos[5]);
  // Only the requested supporting areas get low-opacity images: hero identity, group format, and contact.
- setImage("identityImg",p.photos[3],.10);setImage("detailsImg",p.photos[4]);setImage("contactImg",p.photos[p.photos.length-1]);
+ setImage("heroBgImg",p.photos[3],.13);setImage("quoteImg",p.photos[4]);setImage("detailsImg",p.photos[4]);setImage("contactImg",p.photos[p.photos.length-1]);
  byId("heroCaption").textContent=language==="de"?p.de:language==="ru"?p.ru:p.name;
  byId("placeCount").textContent=p.photos.length.toString().padStart(2,"0")+" FRAMES";
  byId("storyCredit").textContent=p.name+" · Wikimedia Commons";
