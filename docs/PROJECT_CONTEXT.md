@@ -354,3 +354,8 @@ User-reported mobile issue: tapping geometry choices sometimes left the central 
 ## M4 geometry + motion revision — 2026-12-26
 
 The previous user retest showed the main 3D object still remained a sphere despite pressed-state changes, and the lower divider's variants were mostly static. Replaced single-mesh geometry mutation with five independently created Three.js meshes and explicit visibility switching; the selected mesh now receives the scale transition. Expanded the lower divider to four independently animated orbiters plus style-specific motion for orbits, waves, rings, geometry and particles. Reduced-motion disables decorative animation; divider transitions use explicit properties. Source commit: 9799f96997511c76dadc7ca4f07718be5291007f. Source readback checks passed; real browser/WebGL and mobile/desktop QA remain pending. M1–M3 and the separate app were not changed. M4 remains in progress, not accepted.
+
+
+## M4 revision deployment — 2026-12-26
+
+GitHub Pages run #66 (`51936226977`) succeeded. Downloaded Pages artifact `17907437062` and inspected its nested tar: published `sites/m4/index.html` contains the separate geometry meshes, explicit visibility switching, four orbiter elements and five style-specific motion keyframe groups. Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/. Deployment/artifact contents confirmed; actual browser touch/WebGL and visual QA remain pending. M4 is not accepted.
