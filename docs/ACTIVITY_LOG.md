@@ -14,3 +14,16 @@
 - Checks passed: GitHub Actions pre-deploy validator found all five room IDs; inline JavaScript passed `node --check`; all five expected local JPEG files existed, exceeded the minimum size threshold and had JPEG signatures; source contained `prefers-reduced-motion` and `aria-pressed`; Pages Deploy step and run completed successfully. Notion matching entry was appended and read back successfully.
 - Not checked: independent browser rendering on an actual Android phone or desktop; real-device crop/spacing; runtime console/network behavior; full manual accessibility QA; owner acceptance. A successful CI/deployment is not browser QA or design acceptance.
 - Next: owner opens the new preview on a phone, tests all five room buttons and the door-shutter transition, and reports any visual/content issues. Keep L2 unaccepted until explicit owner approval.
+
+
+## PSY-2026-12-27-L2-RESPONSIVE-001 — исправление mobile overflow и full-bleed desktop — started
+
+- Date/time: 2026-12-27T00:02:58+01:00 (Europe/Berlin).
+- Status: started.
+- Action: устранить горизонтальное переполнение длинных немецких заголовков на телефоне и переработать desktop-композицию L2 так, чтобы фотография занимала всю площадь сцены, а текст оставался читаемым поверх неё.
+- Purpose: выполнить два конкретных замечания владельца по предоставленным скриншотам Android.
+- Scope: source branch `design/12-sites-gallery`; `public/sites/l2/index.html`; после проверки — controlled Pages redeployment via existing workflow. L1, M1–M4, B1–B4 и содержание психолога вне области изменений.
+- Evidence before change: source blob `2504f4e7637ade907b96c3ed46aa05bcc02d9bbd`; owner screenshots `12003.jpg`, `12004.jpg`, `12002.jpg` show clipped long H1 words on 707×1536 screenshots and desktop image confined to a narrow right column.
+- Planned change: mobile fluid heading scale plus `overflow-wrap:anywhere`/hyphenation; desktop full-bleed image with readable paper overlay panel; preserve mobile stacked image below content and all room behavior.
+- Checks planned: inspect exact CSS diff, validate source/JavaScript and all local image references through existing Actions validator, verify Pages run and artifact. Real browser QA is unavailable in this pass and will remain explicitly unverified.
+- Next: complete source update, trigger the existing Pages workflow without changing its deployment source, inspect CI/deployment, mirror completion to Notion.
