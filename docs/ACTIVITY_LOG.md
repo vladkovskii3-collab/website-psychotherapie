@@ -116,3 +116,17 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Not checked: published browser behavior; whether Chrome/Google Translate honors the notranslate metadata in every invocation; visual QA after deployment.
 - Important: Google Translate behavior cannot be guaranteed across every browser/version. The intended approach is to use the site's complete native DE/RU copy and avoid machine translation on this page.
 - Next: verify Pages run #71 success; user reloads the B1 URL with cache-busting query and checks DE/RU switch. If labels still fail, inspect exact live HTML/runtime in the user's browser context.
+
+
+## PSY-2026-12-26-003 — Strengthen B1 protection against machine translation
+
+- Date/time: 2026-12-26 12:47 Europe/Berlin.
+- User report: Google/browser translation should not alter layout architecture or word lengths; the latest mobile screenshot showed Russian labels and body copy while the practice brand name remained German.
+- Diagnosis from screenshot/source: the native RU switch had changed all configured `data-de/data-ru` labels; the German practice name `Räume für innere Bewegung` is intentionally retained as the brand. Automatic translation is a separate browser feature and should not be used on this bilingual page.
+- Change: retained root `translate="no"` and `<meta name="google" content="notranslate">`; additionally set `class="notranslate" translate="no"` on `body` to reinforce the instruction for Google Translate. No CSS layout or typography was changed.
+- File: `public/sites/b1/index.html`, branch `design/12-sites-gallery`.
+- Commit: `03daa925a292984b3e6a07ae1671a1cc39d71f7f`.
+- Deploy trigger: `main` commit `e786f90aee5b01b387095a665df0fd8772fe9cbd`; Pages run #72 / ID `51943203344` was queued at readback.
+- Not verified: final Pages completion and live mobile browser behavior. The previous run #71 completed successfully but preceded this body-level guard.
+- Limitation: page metadata/class can discourage automatic translation, but cannot override a user explicitly invoking browser translation in every browser. Recommend Chrome site setting “Never translate this site” if manual translation is still applied.
+- Next: verify run #72 success, then user reloads B1 with a cache-busting query and uses only the native DE/RU switch.
