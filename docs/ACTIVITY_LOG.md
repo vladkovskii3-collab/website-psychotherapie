@@ -346,3 +346,15 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Pages run #97 / ID `51980878278`: queued then in progress. Checkout, Configure Pages, and Upload gallery completed successfully; Deploy step was still in progress at last check.
 - Do not claim publication success until the run concludes successfully.
 - Next: verify run conclusion and deploy step; then record completion and send owner the URL for recheck.
+
+
+## PSY-2026-12-26-L1-009 — Corrected L1 published successfully
+
+- Date/time: 2026-12-26T18:16:00+01:00 (Europe/Berlin; approximate minute).
+- Status: deployment completed successfully.
+- Clean trigger commit: `8f5753afcd231f50c8413eaae03b80d7d8dd00df` on `main`; comment-only marker. The failed run #97 was not retried again after duplicate artifacts were detected; a fresh run was created instead.
+- Source checked out by workflow: `design/12-sites-gallery`, L1 source commit `a399b4ec389251bd55c799cc2b756f46ae4d0b33`; uploaded `./public`.
+- Evidence: GitHub Pages run #98 / ID `51981052752` completed `success`; Checkout, Configure Pages, Upload gallery and Deploy all succeeded.
+- Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
+- Not checked: browser rendering, image request success, mobile/desktop layout, runtime console, accessibility, and full photo attribution/license review. Successful deployment is not visual acceptance.
+- Next: owner rechecks mobile screenshots: hero photo normal; faint image under identity text; original six-tile gallery and normal story photos; no image behind psychotherapy copy; faint images in group-format and contact sections. Then correct any concrete remaining defect.
