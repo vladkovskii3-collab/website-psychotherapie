@@ -288,3 +288,16 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
 - Not checked: browser rendering at the public URL was inaccessible from this environment; real image loading, mobile/desktop layout, runtime console, accessibility and full image licensing/attribution remain unverified. Deployment success is not visual acceptance.
 - Next: owner opens L1 on phone and desktop; check the four subtle image areas, normal gallery, Drapetsona/Beelitz/Jałówka selectors, image loading and DE/RU. Correct any specific defects and complete image-credit/license audit.
+
+
+## PSY-2026-12-26-L1-007 — Include the seventh Beelitz frame (completed)
+
+- Date/time: 2026-12-26T18:05:00+01:00 (Europe/Berlin; approximate minute).
+- Status: implementation completed; deployment pending.
+- Action: Added the seventh Beelitz-Heilstätten image to the ordinary photo mosaic. The mosaic's fourth tile is conditional and appears only for series with a seventh frame; the subtle treatment remains limited to the four agreed narrative image zones.
+- Reason: The owner supplied seven Beelitz photos; the previous L1 implementation displayed only six.
+- Branch/file: `design/12-sites-gallery`, `public/sites/l1/index.html`.
+- Commit: `d449715a685d88a4cb48d8f0af410527382e5193`.
+- Checks: GitHub readback confirms Beelitz frames 01–07, conditional fourth mosaic tile, all four faint zones, ordinary gallery styling, no contact image assignment and Jałówka church series. Current blob SHA: `aa622c0426d627b59a817ab503945ef937c06a30`.
+- Not checked: browser rendering, live image load, mobile/desktop layout, runtime console, accessibility and full attribution/license review.
+- Next: trigger a fresh Pages run and verify it.
