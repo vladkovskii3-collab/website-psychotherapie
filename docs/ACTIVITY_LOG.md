@@ -442,3 +442,17 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Artifact `17912107505` downloaded and inspected. Nested `artifact.tar` contains `sites/b2/index.html`; verified eight palette controls, Russian practice name, hero image reference, no-translate metadata, skip link, and B2 link in the gallery index.
 - Published B2: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/ · Gallery: https://vladkovskii3-collab.github.io/website-psychotherapie/.
 - Deployment and artifact contents confirmed. Actual browser rendering, Android Chrome/touch behavior, image CDN loading and screen-reader testing are not confirmed. B2 remains a first draft pending user review.
+
+
+## PSY-2026-12-26-036 — B2 visual revision + cross-concept navigation
+
+- Date: 2026-12-26 (Europe/Berlin). User reviewed B2 on Android and requested a more distinct layout from B1, a coordinated photo composition with selectable image sets, warmer/lighter concrete, stronger light/shadow, and direct B2 navigation from the other concepts.
+- Reframed B2 as **Light & Shadow Brutalism**: warm limestone default palette instead of cold concrete grey; directional sunlight, strong shadow shapes and editorial architecture-led hierarchy.
+- Rebuilt `public/sites/b2/index.html`: one large hero image, a coordinated two-image architectural diptych, three selectable photo sequences (hero + two supporting views), asymmetric editorial story section, open metric row, two separate language-group cards, and revised contact composition. This replaces B1-like repeated split-section/table layout.
+- Preserved eight palettes, native DE/RU switch, no-translate, approved practice/group content, contact details, responsive mobile layout, skip link, focus states, reduced-motion handling, descriptive alt text, image dimensions and lazy loading for below-fold images.
+- Photo source pages: Unsplash pages by Anastashia Nadya Angkasa, Claudio Poggio, Margo Evardson and Sylwia Bartyzel; source pages state free use under Unsplash License. All creator/source links are credited on B2. Photos remain external Unsplash CDN assets.
+- Added direct B2 navigation from M1, M2, M3, M4 and B1. No other design or content changes were intended in those pages.
+- B2 implementation commit: `313389cf4d95d646f42e5e238ebd3289d79b0f85`. Navigation commits: M1 `0529c04f479cd4c7253acaa418a3f6b114741f58`; M2 `d098818d4eb68b53415851b5ef7e954bbde64157`; M3 `dc72ff6327d1f78ae1a7725e7da96a127b6faa00`; M4 `3cbb8fc5e9db6e3e946c9f67ba92e7bda8b96828`; B1 `9e437c73cb741b74cddf418048dae90d67cf7de1`.
+- Static checks passed: 8 palettes; Limestone default; 3 photo sequences and 3 controls; all three image targets; DE/RU handler and text; no-translate metadata; responsive/mobile breakpoint; focus-visible; reduced motion; image alt/dimensions; new B2 layout distinct from B1; B2 links present in M1–M4 and B1.
+- Not performed yet: live browser visual QA after this revision, mobile touch/photo switching, actual CDN image availability in the user's browser, screen-reader test, and Pages deployment. Do not mark B2 accepted yet.
+- Next: deploy current `design/12-sites-gallery` through the controlled Pages workflow, inspect the artifact, then ask the user to review the revised B2 and confirm whether the warmer Limestone direction works.
