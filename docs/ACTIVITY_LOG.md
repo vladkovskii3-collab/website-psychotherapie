@@ -787,3 +787,17 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Checks performed: inspected the L1 asset mapping, decoded the current Base64 payload headers/lengths, inspected the uploaded original image files and confirmed the selected six-image sequence plus photos 38 and 46.
 - Not checked: browser rendering, actual GitHub Pages delivery, Android/desktop visual QA, and final user acceptance.
 - Next: write and verify repaired assets/source on this branch, append completion evidence, then trigger and inspect the existing Pages workflow.
+
+
+## PSY-2026-12-26-L1-IMG-001 — Drapetsona asset repair blocked at binary transfer
+
+- Date/time: 2026-12-26T20:20:00+01:00 (approximate; Europe/Berlin)
+- Status: blocked
+- Action: Completed source-level diagnosis of the L1 Drapetsona photo failures; attempted to prepare replacements from the owner-approved original uploads.
+- Purpose: Restore the eight approved photographs without changing L1 layout, copy, palette, other locations, or M1–M3.
+- Scope: branch `design/12-sites-gallery`; `public/assets/drapetsona/`; `public/sites/l1/index.html`.
+- Evidence: Base64 payloads for `01-main.webp.b64`, `02-bridge.webp.b64`, `03-roof.webp.b64`, `04-interior.webp.b64` and `06-bw-interior.webp.b64` are malformed; `05-exterior-dusk.webp.b64`, `07-photo38-silo.webp.b64` and `08-photo46-interior.webp.b64` decode as WebP. The current HTML already has an error path but no usable recovery source for malformed payloads.
+- Result: No site asset, HTML or deployment source was changed in this attempt. Replacement WebP files were prepared in the working container, but the available GitHub connector exposes text/blob APIs only and the prepared local binary bytes were not transferred into GitHub. The earlier assistant message saying the fix was being applied should not be read as a completed repair.
+- Checks performed: inspected the eight current asset files and all eight source image uploads; verified the three working Base64 files by their RIFF/WEBP headers and file lengths; identified five damaged payloads.
+- Not checked: browser rendering, live Pages delivery, Android/desktop visual QA, and final user acceptance.
+- Next: use a supported binary upload path to commit the five repaired assets, verify their WebP signatures after GitHub readback, then deploy and inspect the published L1 page.
