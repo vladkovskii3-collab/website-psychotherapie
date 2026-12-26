@@ -411,3 +411,12 @@ For the currently implemented concepts M1, M2, M3, M4 and B1, the native DE/RU s
 - Individual concepts: /sites/m1/ · /sites/m2/ · /sites/m3/ · /sites/m4/ · /sites/b1/.
 - Verified: workflow deployment and artifact contents. Not verified: live browser rendering, Android Chrome's actual translation UI behavior, tap-through language toggles and visual fit of long RU text. The Pages site could not be opened by the available browser reader in this session.
 - Localization task for the five existing pages is published. Next project step remains B1 visual review/finalization before advancing to B2; M1–M4 remain untouched beyond the approved localization changes.
+
+
+## B1 and M4 mobile localization repair — 2026-12-26
+
+The user reviewed the published pages on Android and reported two remaining issues:
+- B1: the long Russian hero title overflows/clips on the right, including the final character on a line. Added a Russian-only heading scale with narrower tracking and a dedicated mobile size rule. German typography is unchanged. Commit: `37a109519c81f1a38a7946de50d5dc75a6b3e45d`.
+- M4: several small labels and accessibility names were still German; one individual-session paragraph had the German source repeated as its RU value. Added RU translations for navigation/palette/geometry/divider labels, hero caption, section indices, missing group-intro sentence, contact metadata and waiting-room note; translated the individual-session paragraph; language switching now updates both visible text and translated aria-labels. Commit: `6ca381279d39638d285be9a211066449d1e01d25`.
+
+Only B1 and M4 source files changed; M1–M3 were not modified. Static source readback confirms the new rules, translations and language handler. Deployment and post-fix browser verification are pending. The issue remains open until the user checks the updated live pages on mobile.
