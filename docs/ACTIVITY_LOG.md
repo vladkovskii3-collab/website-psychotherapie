@@ -263,3 +263,15 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Static source checks: confirmed four atmospheric image locations (hero, storyMain, storySide, quoteImg); gallery mosaic remains separately styled and visible; no image is assigned to contact section; new hospital and church tabs exist; Beelitz and Drapetsona series remain configured; no Kussen references remain. GitHub readback confirms current blob SHA `fc05a6d2cb6608f810d560d6d01bb9f9c9241150`.
 - Not checked: browser rendering, live image load success, all individual image credits/licences, mobile/desktop layout, runtime console, accessibility, deployment.
 - Next: trigger the existing Pages workflow through its documented main-branch trigger; verify the exact Actions run and public URL.
+
+
+## PSY-2026-12-26-L1-006 — Trigger GitHub Pages deployment for updated L1 (started)
+
+- Date/time: 2026-12-26T18:06:00+01:00 (Europe/Berlin; approximate minute).
+- Status: started.
+- Action: Trigger the existing GitHub Pages workflow with a comment-only commit on `main`; the workflow must continue checking out `design/12-sites-gallery` and uploading `public/`.
+- Purpose: Publish the updated L1 source without changing the workflow logic or merging design branches.
+- Expected source commit: `ab6d809e7e3a232ae3ea932a98e13f3308052e8d` on `design/12-sites-gallery`.
+- Planned main change: append only a descriptive YAML comment to `.github/workflows/pages.yml`; no deployment configuration changes.
+- Not checked: deployment run or live URL yet.
+- Next: verify Pages run ID, conclusion, deploy steps, and public page before reporting success.
