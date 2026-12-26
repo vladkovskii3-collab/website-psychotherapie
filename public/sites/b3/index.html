@@ -25,16 +25,16 @@ a{color:inherit}.shell{width:min(1320px,calc(100% - 64px));margin-inline:auto}
 .wordmark{text-decoration:none;font:600 14px var(--display);letter-spacing:-.03em}.controls{display:flex;align-items:center;gap:22px}
 .variant-switch{display:flex;gap:5px;flex-wrap:wrap}.variant-switch a{font:500 10px var(--mono);text-decoration:none;padding:7px 8px;border:1px solid transparent;color:var(--muted)}.variant-switch a[aria-current=page]{border-color:var(--ink);color:var(--ink)}
 .palette{display:flex;gap:6px;align-items:center}.swatch{width:20px;height:20px;padding:0;border:1px solid var(--line);border-radius:0;cursor:pointer;transform:rotate(45deg);overflow:hidden}.swatch[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:3px}.lang{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:9px 12px;font:500 10px var(--mono);cursor:pointer}
-.hero{position:relative;min-height:690px;display:grid;grid-template-columns:minmax(320px,.82fr) minmax(0,1.18fr);align-items:stretch;padding:62px 0 76px;isolation:isolate}
+.hero{position:relative;min-height:690px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(28px,4vw,64px);padding:62px 0 76px;isolation:isolate}.hero-copy{min-width:0}.hero-copy>div:first-child{max-width:100%}.stage-column{min-width:0;display:flex;flex-direction:column;gap:14px}.shape-controls{display:flex;align-items:center;flex-wrap:wrap;gap:7px;padding:2px 4px}.shape-controls-label{font:10px var(--mono);letter-spacing:.1em;color:var(--muted);margin-right:auto}.shape-controls button{border:1px solid var(--line);background:transparent;color:var(--ink);padding:7px 10px;font:10px var(--mono);cursor:pointer;transition:background .2s,color .2s,border-color .2s}.shape-controls button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}.shape-variant{display:none}.shape-variant.is-active{display:block}
 .hero-copy{display:flex;flex-direction:column;justify-content:space-between;position:relative;z-index:3;padding:34px 0 22px}
 .eyebrow,.section-index,.micro{font:500 11px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
-h1{font:600 clamp(54px,7vw,106px)/.88 var(--display);letter-spacing:-.085em;margin:40px 0 26px;max-width:760px}h1 span{display:block}h1 span+span{color:var(--accent);margin-left:clamp(0px,3vw,54px)}
+h1{font:600 clamp(38px,4.6vw,72px)/.9 var(--display);letter-spacing:-.085em;margin:40px 0 26px;max-width:100%;overflow-wrap:normal}h1 span{display:block}h1 span+span{color:var(--accent);margin-left:clamp(0px,3vw,54px)}
 .hero-intro{max-width:380px;color:var(--muted);font-size:15px}
 .hero-meta{display:flex;justify-content:space-between;gap:16px;max-width:430px;border-top:1px solid var(--line);padding-top:14px;font:10px var(--mono);text-transform:uppercase;letter-spacing:.08em}
-.spatial-stage{position:relative;min-height:550px;align-self:stretch;background:var(--deep);overflow:hidden;clip-path:polygon(13% 0,100% 0,100% 88%,83% 100%,0 100%,0 18%);isolation:isolate}
+.spatial-stage{position:relative;min-width:0;min-height:550px;align-self:stretch;background:var(--deep);overflow:hidden;clip-path:polygon(13% 0,100% 0,100% 88%,83% 100%,0 100%,0 18%);isolation:isolate}
 .stage-grid{position:absolute;inset:0;background:linear-gradient(135deg,transparent 49.8%,rgba(255,255,255,.11) 50%,transparent 50.2%),linear-gradient(45deg,transparent 49.8%,rgba(255,255,255,.08) 50%,transparent 50.2%);background-size:120px 120px;opacity:.5}
 .stage-number{position:absolute;top:24px;right:28px;color:var(--deep-ink);font:11px var(--mono);letter-spacing:.12em}
-.architecture{position:absolute;inset:5% 2% 2%;width:96%;height:94%;overflow:visible}
+.architecture{position:absolute;inset:5% 2% 2%;width:96%;height:94%;overflow:visible}.architecture .shape-variant{transition:opacity .28s ease}.architecture .shape-variant.is-active{animation:shape-in .35s ease both}@keyframes shape-in{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
 .architecture .wall{fill:var(--surface)}.architecture .shadow{fill:var(--accent)}.architecture .dark{fill:#151a18}.architecture .edge{fill:none;stroke:rgba(255,255,255,.62);stroke-width:1.4}.architecture .beam{fill:var(--deep-ink);opacity:.85}
 .stage-caption{position:absolute;left:8%;bottom:7%;color:var(--deep-ink);font:10px var(--mono);letter-spacing:.13em;text-transform:uppercase}
 .floating-triangle{position:absolute;width:0;height:0;border-left:38px solid transparent;border-right:38px solid transparent;border-bottom:66px solid var(--accent);right:13%;top:16%;filter:drop-shadow(12px 14px 0 rgba(0,0,0,.24));animation:drift 8s ease-in-out infinite}
@@ -66,8 +66,8 @@ h1{font:600 clamp(54px,7vw,106px)/.88 var(--display);letter-spacing:-.085em;marg
 .contact-label{font:11px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}
 .contact h2{max-width:620px}.contact-links{display:flex;flex-wrap:wrap;gap:18px 34px;margin:30px 0 16px}.contact-links a{font:500 clamp(18px,2.4vw,27px) var(--display);text-decoration-thickness:1px;text-underline-offset:6px}.contact-meta{color:var(--deep-ink);opacity:.75;font-size:13px}
 footer{display:flex;justify-content:space-between;gap:20px;padding:22px 0 30px;font:10px var(--mono);letter-spacing:.04em;color:var(--muted)}
-@media(max-width:900px){.shell{width:min(100% - 40px,720px)}.topbar{align-items:flex-start;padding:20px 0;flex-direction:column}.controls{width:100%;justify-content:space-between;gap:10px;flex-wrap:wrap}.hero{grid-template-columns:1fr;padding:44px 0 50px;min-height:0;gap:28px}.hero-copy{gap:45px;padding:10px 0}.spatial-stage{min-height:480px}.intro-band{grid-template-columns:1fr;gap:18px;padding:78px 0}.therapy-head{grid-template-columns:1fr;gap:10px}.contact-inner{width:min(100% - 40px,720px);grid-template-columns:1fr;gap:12px}.geometry-strip{grid-template-columns:1fr}.geometry-card,.geometry-card:nth-child(2),.geometry-card:nth-child(3){clip-path:none;min-height:230px}.geometry-card .shape{width:90px;height:90px}.geometry-card:nth-child(2) .shape{width:110px;height:96px}}
-@media(max-width:600px){body{font-size:15px}.shell{width:calc(100% - 32px)}.wordmark{font-size:13px}.variant-switch{gap:2px}.variant-switch a{padding:6px 6px;font-size:9px}.palette{gap:5px}.swatch{width:16px;height:16px}.lang{padding:8px 9px}.hero{padding-top:28px;gap:18px}.eyebrow{font-size:9px}h1{font-size:clamp(48px,13vw,68px);margin:26px 0 18px;letter-spacing:-.075em}.hero-intro{font-size:14px;max-width:330px}.hero-meta{font-size:8px}.spatial-stage{min-height:350px;clip-path:polygon(10% 0,100% 0,100% 90%,83% 100%,0 100%,0 14%)}.stage-number{top:14px;right:14px;font-size:9px}.stage-caption{font-size:8px}.floating-triangle{right:12%;top:15%;border-left-width:24px;border-right-width:24px;border-bottom-width:42px}.diagonal-band{height:70px;margin-top:-22px}.intro-band{padding:64px 0 74px}.intro-band h2,.therapy h2,.contact h2{font-size:clamp(38px,10vw,52px)}.intro-band p{font-size:15px}.geometry-card{padding:26px;min-height:210px}.therapy{padding:72px 0 80px}.therapy-head{margin-bottom:34px}.therapy-head p{font-size:15px}.metrics{margin:34px 0 28px}.metric{padding:18px 8px 18px 0}.metric+.metric{padding-left:12px}.metric strong{font-size:38px}.metric span{font-size:10px;line-height:1.35}.language-pair{grid-template-columns:1fr;gap:12px}.language-card{min-height:180px;padding:26px 24px}.language-card h3{font-size:22px;margin-top:20px}.frame-note{margin-left:0;padding-left:16px;font-size:13px}.contact{padding:85px 0 70px;clip-path:polygon(0 5%,100% 0,100% 100%,0 100%)}.contact-inner{width:calc(100% - 32px)}.contact-links{flex-direction:column;gap:12px}.contact-links a{font-size:21px}footer{width:calc(100% - 32px);margin:auto;flex-direction:column;gap:8px;font-size:9px}}
+@media(max-width:900px){.shell{width:min(100% - 40px,720px)}.topbar{align-items:flex-start;padding:20px 0;flex-direction:column}.controls{width:100%;justify-content:space-between;gap:10px;flex-wrap:wrap}.hero{grid-template-columns:minmax(0,1fr);padding:44px 0 50px;min-height:0;gap:28px}.hero-copy{order:0}.stage-column{order:1}.shape-controls{gap:6px}.shape-controls-label{width:100%;margin-bottom:3px}.hero-copy{gap:45px;padding:10px 0}.spatial-stage{min-height:480px}.intro-band{grid-template-columns:1fr;gap:18px;padding:78px 0}.therapy-head{grid-template-columns:1fr;gap:10px}.contact-inner{width:min(100% - 40px,720px);grid-template-columns:1fr;gap:12px}.geometry-strip{grid-template-columns:1fr}.geometry-card,.geometry-card:nth-child(2),.geometry-card:nth-child(3){clip-path:none;min-height:230px}.geometry-card .shape{width:90px;height:90px}.geometry-card:nth-child(2) .shape{width:110px;height:96px}}
+@media(max-width:600px){body{font-size:15px}.shell{width:calc(100% - 32px)}.wordmark{font-size:13px}.variant-switch{gap:2px}.variant-switch a{padding:6px 6px;font-size:9px}.palette{gap:5px}.swatch{width:16px;height:16px}.lang{padding:8px 9px}.hero{padding-top:28px;gap:18px}.eyebrow{font-size:9px}h1{font-size:clamp(38px,9vw,58px);margin:26px 0 18px;letter-spacing:-.075em;max-width:100%}.hero-intro{font-size:14px;max-width:330px}.hero-meta{font-size:8px}.spatial-stage{min-height:350px;clip-path:polygon(10% 0,100% 0,100% 90%,83% 100%,0 100%,0 14%)}.stage-number{top:14px;right:14px;font-size:9px}.stage-caption{font-size:8px}.shape-controls button{padding:7px 8px;font-size:9px}.floating-triangle{right:12%;top:15%;border-left-width:24px;border-right-width:24px;border-bottom-width:42px}.diagonal-band{height:70px;margin-top:-22px}.intro-band{padding:64px 0 74px}.intro-band h2,.therapy h2,.contact h2{font-size:clamp(38px,10vw,52px)}.intro-band p{font-size:15px}.geometry-card{padding:26px;min-height:210px}.therapy{padding:72px 0 80px}.therapy-head{margin-bottom:34px}.therapy-head p{font-size:15px}.metrics{margin:34px 0 28px}.metric{padding:18px 8px 18px 0}.metric+.metric{padding-left:12px}.metric strong{font-size:38px}.metric span{font-size:10px;line-height:1.35}.language-pair{grid-template-columns:1fr;gap:12px}.language-card{min-height:180px;padding:26px 24px}.language-card h3{font-size:22px;margin-top:20px}.frame-note{margin-left:0;padding-left:16px;font-size:13px}.contact{padding:85px 0 70px;clip-path:polygon(0 5%,100% 0,100% 100%,0 100%)}.contact-inner{width:calc(100% - 32px)}.contact-links{flex-direction:column;gap:12px}.contact-links a{font-size:21px}footer{width:calc(100% - 32px);margin:auto;flex-direction:column;gap:8px;font-size:9px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
 </head>
@@ -99,26 +99,66 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:22px 0 30px;f
 <p class="hero-intro" data-de="Ein Raum für Begegnung, Austausch und neue Perspektiven." data-ru="Пространство для встречи, диалога и новых перспектив.">Ein Raum für Begegnung, Austausch und neue Perspektiven.</p></div>
 <div class="hero-meta"><span data-de="Psychotherapeutische Praxis" data-ru="Психотерапевтическая практика">Psychotherapeutische Praxis</span><span>Mainz · 03</span></div>
 </div>
+<div class="stage-column">
 <div class="spatial-stage" aria-label="Abstrakte räumliche Architektur aus geometrischen Betonflächen" data-de-label="Abstrakte räumliche Architektur aus geometrischen Betonflächen" data-ru-label="Абстрактная пространственная архитектура из геометрических бетонных плоскостей">
 <div class="stage-grid"></div><span class="stage-number">STUDIE / 03</span><div class="floating-triangle" aria-hidden="true"></div>
-<svg class="architecture" viewBox="0 0 760 590" role="img" aria-labelledby="archTitle archDesc">
+<svg class="architecture" id="architecture" viewBox="0 0 760 590" role="img" aria-labelledby="archTitle archDesc">
 <title id="archTitle">Raum aus Licht und Beton</title><desc id="archDesc">Geometrische Architektur mit diagonalen Flächen, Dreiecken und perspektivischen Linien.</desc>
 <defs><linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf3" stop-opacity=".95"/><stop offset="1" stop-color="#fffdf3" stop-opacity=".12"/></linearGradient><linearGradient id="shade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a8754d" stop-opacity=".9"/><stop offset="1" stop-color="#a8754d" stop-opacity=".12"/></linearGradient></defs>
+<g class="shape-variant is-active" data-shape-visual="cube">
 <polygon class="wall" points="115,82 515,24 684,140 282,208"/>
 <polygon fill="url(#light)" points="115,82 282,208 282,500 115,366"/>
 <polygon class="wall" points="282,208 684,140 684,438 282,500"/>
 <polygon class="dark" points="515,24 684,140 684,438 515,323"/>
 <polygon fill="url(#shade)" points="115,366 282,500 684,438 512,350"/>
 <polygon class="shadow" points="282,208 512,350 684,140"/>
-<polygon class="beam" points="165,100 208,94 208,397 165,360" />
+<polygon class="beam" points="165,100 208,94 208,397 165,360"/>
 <polygon fill="#c6b7a3" points="208,94 515,48 515,323 208,397"/>
 <polygon class="dark" points="208,397 512,350 512,390 208,445"/>
 <polygon fill="#f3eee4" opacity=".8" points="115,82 208,94 282,208"/>
 <path class="edge" d="M115 82L515 24L684 140L684 438L282 500L115 366Z M282 208L684 140 M282 208V500 M208 94L208 397 M115 366L512 350L684 438"/>
 <path class="edge" d="M165 100L515 48L515 323 M208 397L512 350"/>
 <path d="M115 82L282 208L512 350" fill="none" stroke="url(#light)" stroke-width="18" opacity=".55"/>
+</g>
+<g class="shape-variant" data-shape-visual="tetrahedron">
+<polygon class="wall" points="380,55 95,470 665,470"/>
+<polygon class="shadow" points="380,55 380,470 665,470"/>
+<polygon fill="url(#light)" points="380,55 95,470 380,385"/>
+<path class="edge" d="M380 55L95 470L665 470Z M380 55V470 M95 470L380 385L665 470"/>
+<path class="edge" d="M380 55L380 470"/>
+</g>
+<g class="shape-variant" data-shape-visual="diamond">
+<polygon class="wall" points="380,45 650,285 380,535 110,285"/>
+<polygon class="shadow" points="380,45 650,285 380,285"/>
+<polygon fill="url(#light)" points="380,45 380,285 110,285"/>
+<polygon fill="url(#shade)" points="110,285 380,285 380,535"/>
+<path class="edge" d="M380 45L650 285L380 535L110 285Z M380 45V535 M110 285H650"/>
+<path class="edge" d="M110 285L380 45L650 285"/>
+</g>
+<g class="shape-variant" data-shape-visual="sphere">
+<circle cx="380" cy="290" r="220" fill="url(#light)" stroke="rgba(255,255,255,.7)" stroke-width="2"/>
+<ellipse cx="380" cy="290" rx="220" ry="78" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="2"/>
+<ellipse cx="380" cy="290" rx="100" ry="220" fill="none" stroke="rgba(255,255,255,.65)" stroke-width="2"/>
+<path d="M160 290Q380 70 600 290Q380 510 160 290Z" fill="none" stroke="var(--accent)" stroke-width="5"/>
+<path d="M380 70V510" stroke="rgba(255,255,255,.45)" stroke-width="1.5"/>
+</g>
+<g class="shape-variant" data-shape-visual="torus">
+<ellipse cx="380" cy="310" rx="255" ry="115" fill="none" stroke="var(--accent)" stroke-width="78" opacity=".82"/>
+<ellipse cx="380" cy="310" rx="255" ry="115" fill="none" stroke="rgba(255,255,255,.8)" stroke-width="2"/>
+<ellipse cx="380" cy="310" rx="165" ry="64" fill="none" stroke="rgba(255,255,255,.8)" stroke-width="2"/>
+<path d="M125 310Q380 480 635 310M180 260Q380 390 580 260" fill="none" stroke="rgba(255,255,255,.62)" stroke-width="2"/>
+</g>
 </svg>
 <span class="stage-caption" data-de="Beton · Licht · Perspektive" data-ru="Бетон · Свет · Перспектива">Beton · Licht · Perspektive</span>
+</div>
+<div class="shape-controls" role="group" aria-label="Geometrie wählen" data-de-label="Geometrie wählen" data-ru-label="Выбрать геометрию">
+<span class="shape-controls-label" data-de="FORM / 01—05" data-ru="ФОРМА / 01—05">FORM / 01—05</span>
+<button type="button" data-shape="cube" aria-pressed="true" data-de="Würfel" data-ru="Куб">Würfel</button>
+<button type="button" data-shape="tetrahedron" aria-pressed="false" data-de="Tetraeder" data-ru="Тетраэдр">Tetraeder</button>
+<button type="button" data-shape="diamond" aria-pressed="false" data-de="Diamant" data-ru="Ромб">Diamant</button>
+<button type="button" data-shape="sphere" aria-pressed="false" data-de="Kugel" data-ru="Сфера">Kugel</button>
+<button type="button" data-shape="torus" aria-pressed="false" data-de="Torus" data-ru="Тор">Torus</button>
+</div>
 </div>
 </section>
 <div class="diagonal-band" aria-hidden="true"></div>
@@ -155,6 +195,12 @@ const root=document.documentElement;
 const swatches=[...document.querySelectorAll("[data-theme-choice]")];
 function setTheme(theme,save=true){const active=swatches.find(x=>x.dataset.themeChoice===theme);if(!active)return;root.dataset.theme=theme;swatches.forEach(x=>x.setAttribute("aria-pressed",String(x===active)));document.querySelector('meta[name="theme-color"]').content=getComputedStyle(root).getPropertyValue("--paper").trim();if(save){try{localStorage.setItem("b3-theme",theme)}catch(e){}}}
 swatches.forEach(x=>x.addEventListener("click",()=>setTheme(x.dataset.themeChoice)));
+const shapeButtons=[...document.querySelectorAll("[data-shape]")];
+const shapeVisuals=[...document.querySelectorAll("[data-shape-visual]")];
+function setShape(shape){shapeButtons.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.shape===shape)));shapeVisuals.forEach(group=>group.classList.toggle("is-active",group.dataset.shapeVisual===shape));try{localStorage.setItem("b3-shape",shape)}catch(e){}}
+shapeButtons.forEach(button=>button.addEventListener("click",()=>setShape(button.dataset.shape)));
+try{const savedShape=localStorage.getItem("b3-shape");if(savedShape&&shapeVisuals.some(group=>group.dataset.shapeVisual===savedShape))setShape(savedShape)}catch(e){}
+
 try{const saved=localStorage.getItem("b3-theme");if(saved)setTheme(saved,false)}catch(e){}
 let language="de";
 function applyLanguage(){root.lang=language;document.title=root.dataset["title"+(language==="de"?"De":"Ru")];document.getElementById("language").textContent=language==="de"?"DE / RU":"RU / DE";document.getElementById("language").setAttribute("aria-label",language==="de"?"Sprache wechseln":"Переключить язык");document.querySelectorAll("[data-de-label][data-ru-label]").forEach(x=>x.setAttribute("aria-label",x.dataset[language+"Label"]));document.querySelectorAll("[data-de][data-ru]").forEach(x=>x.textContent=x.dataset[language]);}
