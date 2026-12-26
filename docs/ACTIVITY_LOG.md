@@ -259,3 +259,17 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/
 - Browser rendering could not be independently opened from the inspection environment. Therefore deployment is confirmed, but actual WebGL/addon execution and mobile/desktop visual QA remain unverified.
 - Next: user reloads M4 and checks manual switching through all five shapes on phone; then verify desktop if available. Fix only reported shape framing/visual defects. M4 remains in progress, not accepted.
+
+
+## PSY-2026-12-26-023 — M4: исправление раннего выбора 3D-форм и варианты нижней анимации
+
+- Date: 2026-12-26 (Europe/Berlin).
+- User-side feedback from mobile screenshots: geometry buttons showed focus/pressed outlines but the central object remained a sphere; user also requested selectable variants for the lower animated divider.
+- Diagnosis: geometry click listeners were registered only after asynchronous Three.js and RoundedBoxGeometry imports completed. A tap made before those CDN imports resolved was lost; there was no early selection state to replay after scene initialization. This is a confirmed race condition from source inspection, consistent with the reported behavior; browser reproduction is still pending.
+- Fix in public/sites/m4/index.html: register geometry button listeners synchronously before the dynamic imports; keep the selected geometry in selectedGeometry; apply the latest selection once the Three.js mesh exists. This preserves manual-only switching and all five shapes.
+- Added five manual variants for the lower divider: orbit, wave, rings, geometry and particle. Added accessible native buttons, aria-pressed states, localized DE/RU labels, responsive sizing and reduced-motion-compatible static rendering.
+- Branch: design/12-sites-gallery. Source commit: d933db90b0d1b4fb5838e988a0740fadd3a2fa6c. File: public/sites/m4/index.html.
+- Source readback checks: early selection state precedes dynamic import; geometry listeners are registered once before import; selected geometry is replayed after mesh initialization; all five divider styles and controls are present. These are source checks, not browser interaction tests.
+- Not yet verified: real mobile browser tap behavior, WebGL geometry changes, divider visual variants, desktop layout, console errors, and deployment.
+- M1–M3 and the separate application were not modified. M4 remains in progress and is not accepted.
+- Next: trigger GitHub Pages from the existing workflow, verify deployment run and published output, then ask the user to test the five geometry choices and five divider choices on mobile.
