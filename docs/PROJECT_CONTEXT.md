@@ -430,3 +430,8 @@ GitHub Pages run #74 (`51945665292`) completed SUCCESS; Deploy step succeeded. T
 ### M4 final RU text pass — 2026-12-26
 
 User confirmed that no German-language copy/UI should remain in M4's Russian view. Added RU translations for both language-group headings, section indices 02/03/04, and psychologist credential labels in hero/contact/footer. Personal name, email, brand and identifiers M3/M4 remain unchanged as proper names/identifiers. Source commit: `27afad2eef978cab07b6a328ab2ebb868452d180`. Static source audit: 53 DE/RU pairs; equal pairs only `← M3` and `M4`; no visible unlocalized German body text found. Browser QA and deployment pending at time of audit. M1–M3 and B1 unchanged.
+
+
+### M4 final RU text pass — deployment confirmed — 2026-12-26
+
+Pages run #75 (`51946300196`) completed SUCCESS; Deploy step succeeded. Trigger commit on `main`: `13b9e25b65674057d8639c0bd4b199e3f4ac3f47`. Artifact `17911800139` downloaded and inspected; the published M4 HTML contains all newly added RU strings for group headings, section labels 02/03/04 and credential labels. [M4 live](https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/). Source audit and artifact checks passed; real Android browser rendering remains to be checked by the user. M1–M3 and B1 unchanged.
