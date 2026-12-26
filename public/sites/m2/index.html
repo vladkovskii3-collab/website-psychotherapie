@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de" data-theme="opaline">
+<html lang="de" data-theme="opaline" translate="no" class="notranslate" data-title-de="M2 · Image Minimalism | Räume für innere Bewegung" data-title-ru="M2 · Image Minimalism | Пространство для внутренних измерений">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -119,8 +119,9 @@ footer span:last-child{text-align:right}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
 </style>
+  <meta name="google" content="notranslate">
 </head>
-<body>
+<body class="notranslate" translate="no">
 <svg aria-hidden="true" width="0" height="0" style="position:absolute">
  <defs>
   <clipPath id="doubleWaveClip" clipPathUnits="objectBoundingBox"><path d="M0,.12 C.22,-.02 .62,.02 1,.12 V.88 C.72,1.02 .3,.98 0,.88 Z"/></clipPath>
@@ -148,7 +149,7 @@ footer span:last-child{text-align:right}
  <div class="intro">
   <div>
    <p class="eyebrow" data-de="Psychotherapeutische Praxis · Mainz" data-ru="Психотерапевтическая практика · Майнц">Psychotherapeutische Praxis · Mainz</p>
-   <h1 id="title">Räume für innere Bewegung</h1>
+   <h1 id="title" data-de="Räume für innere Bewegung" data-ru="Пространство для внутренних измерений">Räume für innere Bewegung</h1>
    <p class="role" data-de="Dipl.-Psych. Ekaterina Drunk<br>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie" data-ru="Дипломированный психолог Екатерина Друнк<br>Психологический психотерапевт, глубинно-психологически ориентированная психотерапия">Dipl.-Psych. Ekaterina Drunk<br>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie</p>
   </div>
  </div>
@@ -292,6 +293,7 @@ if(["straight","wave","side-cut","offset"].includes(initialShape)){shape.value=i
 let languageButton=document.getElementById("language");
 languageButton.addEventListener("click",()=>{
  language=language==="de"?"ru":"de";root.lang=language;
+ document.title=root.dataset["title"+(language==="de"?"De":"Ru")];
  languageButton.textContent=language==="de"?"DE / RU":"RU / DE";
  document.querySelectorAll("[data-de][data-ru]").forEach(element=>{
   const value=element.dataset[language];
