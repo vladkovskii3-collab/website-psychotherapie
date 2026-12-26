@@ -11,15 +11,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#f2f3ef;--surface:#fbfcf8;--paper2:var(--surface);--ink:#29352d;--muted:#59685c;--line:#cbd4ca;--accent:#b7c8b0;--acid:var(--accent);--rust:var(--accent);--deep:#e5e9df;--deep-ink:#29352d;--sans:"DM Sans",Arial,sans-serif;--serif:"Cormorant Garamond",Georgia,serif;--mono:"DM Mono",monospace;color-scheme:light}
-html[data-theme="opaline"]{--paper:#f6edef;--surface:#fffaf9;--ink:#352d30;--muted:#6d6260;--line:#cdbdc1;--accent:#a77d89;--deep:#352d30;--deep-ink:#fffaf9;color-scheme:light}
+:root{--paper:#f2f3ef;--surface:#fbfcf8;--paper2:var(--surface);--ink:#29352d;--muted:#59685c;--line:#cbd4ca;--accent:#b7c8b0;--accent-text:#52684f;--acid:var(--accent);--rust:var(--accent);--deep:#e5e9df;--deep-ink:#29352d;--sans:"DM Sans",Arial,sans-serif;--serif:"Cormorant Garamond",Georgia,serif;--mono:"DM Mono",monospace;color-scheme:light}
+html[data-theme="opaline"]{--accent-text:#855b69;--paper:#f6edef;--surface:#fffaf9;--ink:#352d30;--muted:#6d6260;--line:#cdbdc1;--accent:#a77d89;--deep:#352d30;--deep-ink:#fffaf9;color-scheme:light}
 html[data-theme="sage"]{--paper:#f2f3ef;--surface:#fbfcf8;--ink:#29352d;--muted:#59685c;--line:#cbd4ca;--accent:#b7c8b0;--deep:#e5e9df;--deep-ink:#29352d;color-scheme:light}
-html[data-theme="night-teal"]{--paper:#183b3a;--surface:#204644;--ink:#f0eee6;--muted:#d0d7cf;--line:#496b67;--accent:#c5d5c8;--deep:#102c2b;--deep-ink:#f0eee6;color-scheme:dark}
-html[data-theme="wine"]{--paper:#4c3038;--surface:#5a3a43;--ink:#f4eadf;--muted:#e0cfc2;--line:#785c60;--accent:#d8b99c;--deep:#342027;--deep-ink:#f4eadf;color-scheme:dark}
-html[data-theme="blue"]{--paper:#ece4be;--surface:#f7f2dc;--ink:#263d4c;--muted:#536875;--line:#d4cba9;--accent:#35607b;--deep:#263d4c;--deep-ink:#f7f2dc;color-scheme:light}
-html[data-theme="clay"]{--paper:#dce9e3;--surface:#eef4ef;--ink:#3b302b;--muted:#655b52;--line:#c4d2cb;--accent:#a35f49;--deep:#3b302b;--deep-ink:#eef4ef;color-scheme:light}
-html[data-theme="concrete"]{--paper:#8b9291;--surface:#9ba09f;--ink:#202526;--muted:#252b2c;--line:#aeb3b1;--accent:#d6d8d5;--deep:#202526;--deep-ink:#f0f1ed;color-scheme:dark}
-html[data-theme="steel"]{--paper:#59666c;--surface:#718087;--ink:#f0f1ed;--muted:#e6e9e7;--line:#879398;--accent:#c0c9c8;--deep:#303b40;--deep-ink:#f0f1ed;color-scheme:dark}
+html[data-theme="night-teal"]{--accent-text:#d4e4d8;--paper:#183b3a;--surface:#204644;--ink:#f0eee6;--muted:#d0d7cf;--line:#496b67;--accent:#c5d5c8;--deep:#102c2b;--deep-ink:#f0eee6;color-scheme:dark}
+html[data-theme="wine"]{--accent-text:#e7c9ae;--paper:#4c3038;--surface:#5a3a43;--ink:#f4eadf;--muted:#e0cfc2;--line:#785c60;--accent:#d8b99c;--deep:#342027;--deep-ink:#f4eadf;color-scheme:dark}
+html[data-theme="blue"]{--accent-text:#294f68;--paper:#ece4be;--surface:#f7f2dc;--ink:#263d4c;--muted:#536875;--line:#d4cba9;--accent:#35607b;--deep:#263d4c;--deep-ink:#f7f2dc;color-scheme:light}
+html[data-theme="clay"]{--accent-text:#854733;--paper:#dce9e3;--surface:#eef4ef;--ink:#3b302b;--muted:#655b52;--line:#c4d2cb;--accent:#a35f49;--deep:#3b302b;--deep-ink:#eef4ef;color-scheme:light}
+html[data-theme="concrete"]{--accent-text:#f0f1ed;--paper:#8b9291;--surface:#9ba09f;--ink:#202526;--muted:#252b2c;--line:#aeb3b1;--accent:#d6d8d5;--deep:#202526;--deep-ink:#f0f1ed;color-scheme:dark}
+html[data-theme="steel"]{--accent-text:#e1e8e7;--paper:#59666c;--surface:#718087;--ink:#f0f1ed;--muted:#e6e9e7;--line:#879398;--accent:#c0c9c8;--deep:#303b40;--deep-ink:#f0f1ed;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;background:var(--paper);transition:background-color .25s,color .25s}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);overflow-x:hidden;transition:background-color .25s,color .25s}
@@ -44,9 +44,9 @@ main{width:100%;overflow:hidden}
 .rail:before{content:"";height:54px;width:1px;background:var(--rust)}
 .hero{min-height:calc(100svh - 104px);position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(280px,.92fr);padding:clamp(28px,5vw,76px) clamp(24px,8vw,130px) 48px;gap:clamp(22px,5vw,80px);align-items:center}
 .hero-bg{position:absolute;z-index:0;inset:0;opacity:1;pointer-events:none;overflow:hidden}.hero-bg img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.72)}.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--paper) 8%,transparent),color-mix(in srgb,var(--paper) 12%,transparent)),linear-gradient(0deg,color-mix(in srgb,var(--paper) 12%,transparent),color-mix(in srgb,var(--paper) 12%,transparent))}.hero-copy,.hero-visual{position:relative;z-index:2}.hero-copy{max-width:740px;min-width:0}html[lang="ru"] .hero-copy{max-width:min(100%,620px)}html[lang="ru"] .hero h1{font-size:clamp(54px,7.2vw,112px);max-width:100%;overflow-wrap:normal}
-.kicker,.micro{font:10px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--acid)}
+.kicker,.micro{font:10px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--accent-text)}
 .hero h1{font:600 clamp(60px,9.5vw,148px)/.82 var(--serif);letter-spacing:-.045em;margin:28px 0 26px;max-width:820px}
-.hero h1 em{color:var(--accent);font-weight:600}
+.hero h1 em{color:var(--accent-text);font-weight:600}
 .identity{position:relative;max-width:490px;border-left:2px solid var(--accent);padding:3px 0 3px 16px;color:var(--muted);font-size:13px;line-height:1.75;background:transparent}
 
 .identity-content{position:relative;z-index:1}
@@ -68,7 +68,7 @@ main{width:100%;overflow:hidden}
 .place-tab[aria-pressed=true]{background:var(--accent);color:var(--ink);border-color:var(--accent)}
 .chapter{padding:clamp(62px,9vw,132px) clamp(24px,8vw,130px);position:relative}
 .chapter-head{display:grid;grid-template-columns:1fr 2fr;gap:30px;align-items:start;margin-bottom:32px}
-.chapter-number{font:10px var(--mono);letter-spacing:.15em;color:var(--accent)}
+.chapter-number{font:10px var(--mono);letter-spacing:.15em;color:var(--accent-text)}
 .chapter h2{font:500 clamp(38px,6vw,82px)/.98 var(--serif);letter-spacing:-.04em;margin:0;max-width:900px}
 .chapter-intro{font-size:14px;line-height:1.8;color:var(--muted);max-width:570px;margin:18px 0 0}
 .story-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;align-items:stretch}
@@ -76,14 +76,14 @@ main{width:100%;overflow:hidden}
 .story-large img{filter:saturate(.7);transition:opacity .35s}
 .story-large:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.68))}
 .story-large .overlay-copy{position:absolute;z-index:2;left:clamp(18px,3vw,42px);bottom:clamp(18px,3vw,42px);max-width:540px}
-.overlay-copy .micro{color:var(--accent)}
+.overlay-copy .micro{color:var(--accent-text)}
 .overlay-copy h3{font:500 clamp(30px,4.2vw,58px)/.98 var(--serif);margin:12px 0 0}
 .story-side{display:grid;grid-template-rows:1fr auto;gap:18px}
 .story-small{position:relative;min-height:220px;overflow:hidden;background:#292a25}
 .story-small img{filter:saturate(.62)}
 .story-small figcaption,.story-large figcaption{position:absolute;z-index:2;left:14px;bottom:12px;font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:white;text-shadow:0 1px 5px #000}
 .side-note{border-top:1px solid var(--line);padding:18px 0;color:var(--muted);font-size:12px;line-height:1.8}
-.side-note strong{display:block;color:var(--accent);font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.side-note strong{display:block;color:var(--accent-text);font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
 .image-mosaic{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(100px,8vw);gap:12px;margin-top:18px}
 .mosaic-item{position:relative;overflow:hidden;background:#292a25;margin:0}
 .mosaic-item img{filter:saturate(.62);transition:transform .7s,opacity .3s}
@@ -99,7 +99,7 @@ main{width:100%;overflow:hidden}
 .quote-image{position:absolute;inset:0 42% 0 0;opacity:.14}
 .quote-image:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--surface) 8%,transparent),var(--surface))}
 .quote-content{position:relative;z-index:2;grid-column:2}
-.quote-content .micro{color:var(--accent)}
+.quote-content .micro{color:var(--accent-text)}
 .quote-content h2{font:500 clamp(38px,5vw,68px)/1 var(--serif);margin:16px 0 24px;letter-spacing:-.035em}
 .quote-content p{font-size:14px;line-height:1.9;max-width:640px;margin:0 0 14px}
 .quote-content p:first-of-type{font-weight:600}
@@ -108,7 +108,7 @@ main{width:100%;overflow:hidden}
 .details-bg img{object-fit:cover}
 .details>div:not(.details-bg){position:relative;z-index:1}
 .details h2{font:500 clamp(40px,6vw,78px)/.96 var(--serif);margin:12px 0;letter-spacing:-.04em}
-.details .micro{color:var(--accent)}
+.details .micro{color:var(--accent-text)}
 .details-main{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
 .detail-card{background:var(--deep);padding:24px;min-height:150px}
 .detail-card strong{display:block;font:500 clamp(34px,4vw,54px) var(--serif);margin-bottom:10px}
@@ -121,14 +121,14 @@ main{width:100%;overflow:hidden}
 .contact-copy h2{font:500 clamp(48px,8vw,108px)/.9 var(--serif);letter-spacing:-.05em;margin:20px 0}
 .contact-copy p{max-width:440px;color:var(--muted);font-size:13px;line-height:1.8}
 .contact-card{background:var(--surface);color:var(--ink);border:1px solid var(--line);padding:clamp(24px,4vw,48px);max-width:500px;justify-self:end;width:100%}
-.contact-card .micro{color:var(--accent)}
+.contact-card .micro{color:var(--accent-text)}
 .contact-card h3{font:500 32px var(--serif);margin:12px 0 24px}
 .contact-link{display:block;text-decoration:none;border-top:1px solid var(--line);padding:14px 0;font:500 13px var(--mono);overflow-wrap:anywhere}
 .contact-meta{font-size:11px;line-height:1.7;margin-top:14px}
 .credits{padding:24px clamp(24px,8vw,130px) 44px;background:var(--paper);border-top:1px solid var(--line);color:var(--muted)}
 .credits summary{cursor:pointer;font:10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
 .credits-list{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 24px;padding-top:20px;font-size:10px;line-height:1.6}
-.credits-list a{color:var(--accent);text-underline-offset:3px}
+.credits-list a{color:var(--accent-text);text-underline-offset:3px}
 .footer{padding:16px clamp(24px,8vw,130px) 32px;display:flex;justify-content:space-between;gap:20px;background:var(--paper);color:var(--muted);font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase}
 @media(max-width:850px){
  .topbar{grid-template-columns:1fr auto}.topnote{display:none}.palette{display:flex;gap:5px;max-width:150px;overflow-x:auto;padding:5px 3px}.palette button{width:14px;height:14px}
@@ -154,25 +154,25 @@ main{width:100%;overflow:hidden}
 <a class="skip" href="#main" data-de="Zum Inhalt springen" data-ru="Перейти к содержанию">Zum Inhalt springen</a>
 <header class="topbar">
 <a class="brand" href="../../">Räume für innere Bewegung</a>
-<div class="topnote">L1 / Lost Places · Visual archive</div>
+<div class="topnote" data-de="L1 / Lost Places · Visuelles Archiv" data-ru="L1 / Заброшенные места · визуальный архив">L1 / Lost Places · Visuelles Archiv</div>
 <div class="topright">
-<div class="palette" aria-label="Farbvarianten">
-<button style="background:#f6edef" data-theme="opaline" aria-label="Opaline palette" aria-pressed="false"></button>
-<button style="background:#b7c8b0" data-theme="sage" aria-label="Sage palette" aria-pressed="true"></button>
-<button style="background:#183b3a" data-theme="night-teal" aria-label="Night teal palette" aria-pressed="false"></button>
-<button style="background:#4c3038" data-theme="wine" aria-label="Wine palette" aria-pressed="false"></button>
-<button style="background:#35607b" data-theme="blue" aria-label="Blue palette" aria-pressed="false"></button>
-<button style="background:#a35f49" data-theme="clay" aria-label="Clay palette" aria-pressed="false"></button>
-<button style="background:#8b9291" data-theme="concrete" aria-label="Concrete palette" aria-pressed="false"></button>
-<button style="background:#59666c" data-theme="steel" aria-label="Steel palette" aria-pressed="false"></button>
+<div class="palette" aria-label="Farbовые варианты" data-label-de="Farbvarianten" data-label-ru="Цветовые варианты">
+<button style="background:#f6edef" data-theme="opaline" aria-label="Опаловая палитра" data-aria-de="Opal-Palette" data-aria-ru="Опаловая палитра" aria-pressed="false"></button>
+<button style="background:#b7c8b0" data-theme="sage" aria-label="Шалфейная палитра" data-aria-de="Salbei-Palette" data-aria-ru="Шалфейная палитра" aria-pressed="true"></button>
+<button style="background:#183b3a" data-theme="night-teal" aria-label="Тёмно-бирюзовая палитра" data-aria-de="Dunkelpetrol-Palette" data-aria-ru="Тёмно-бирюзовая палитра" aria-pressed="false"></button>
+<button style="background:#4c3038" data-theme="wine" aria-label="Винная палитра" data-aria-de="Weinrot-Palette" data-aria-ru="Винная палитра" aria-pressed="false"></button>
+<button style="background:#35607b" data-theme="blue" aria-label="Синяя палитра" data-aria-de="Blaue Palette" data-aria-ru="Синяя палитра" aria-pressed="false"></button>
+<button style="background:#a35f49" data-theme="clay" aria-label="Глиняная палитра" data-aria-de="Ton-Palette" data-aria-ru="Глиняная палитра" aria-pressed="false"></button>
+<button style="background:#8b9291" data-theme="concrete" aria-label="Бетонная палитра" data-aria-de="Beton-Palette" data-aria-ru="Бетонная палитра" aria-pressed="false"></button>
+<button style="background:#59666c" data-theme="steel" aria-label="Стальная палитра" data-aria-de="Stahl-Palette" data-aria-ru="Стальная палитра" aria-pressed="false"></button>
 </div>
-<button class="lang" id="lang" type="button" aria-label="Switch language">DE / RU</button>
+<button class="lang" id="lang" type="button" aria-label="Сменить язык" data-aria-de="Sprache wechseln" data-aria-ru="Сменить язык">DE / RU</button>
 </div>
 </header>
-<nav class="concept-nav" aria-label="12 Designkonzepte">
+<nav class="concept-nav" aria-label="12 дизайн-концепций" data-label-de="12 Designkonzepte" data-label-ru="12 дизайн-концепций">
 <a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/">M3</a><a href="../m4/">M4</a><a href="../b1/">B1</a><a href="../b2/">B2</a><a href="../b3/">B3</a><a href="../b4/">B4</a><a href="./" aria-current="page">L1</a><a href="../../#concept-l2" data-pending="true">L2</a><a href="../../#concept-l3" data-pending="true">L3</a><a href="../../#concept-l4" data-pending="true">L4</a>
 </nav>
-<div class="rail"><span>Räume für innere Bewegung</span><span>Psychotherapie · Mainz</span></div>
+<div class="rail"><span>Räume für innere Bewegung</span><span data-de="Psychotherapie · Mainz" data-ru="Психотерапия · Майнц">Psychotherapie · Mainz</span></div>
 <main id="main">
 <section class="hero">
 <div class="hero-bg"><img id="heroBgImg" alt="" aria-hidden="true"></div>
@@ -183,13 +183,13 @@ main{width:100%;overflow:hidden}
 <div class="hero-actions"><a class="primary-link" href="#kontakt" data-de="Kontakt aufnehmen" data-ru="Связаться">Kontakt aufnehmen</a></div>
 </div>
 <div class="hero-visual">
-<div class="hero-photo"><img id="heroImg" alt="Drapetsona Fertilizer Factory, Greece" fetchpriority="high"><div class="hero-caption"><span id="heroCaption">Krowiarki Palace · Poland</span><span>01 / 06</span></div></div>
-<span class="hero-stamp">L1 — FIELD NOTES</span>
+<div class="hero-photo"><img id="heroImg" alt="Drapetsona Fertilizer Factory, Greece" fetchpriority="high"><div class="hero-caption"><span id="heroCaption">Krowiarki Palace · Poland</span><span data-de="01 / 06" data-ru="01 / 06">01 / 06</span></div></div>
+<span class="hero-stamp" data-de="L1 — FELDNOTIZEN" data-ru="L1 — ПОЛЕВЫЕ ЗАМЕТКИ">L1 — FELDNOTIZEN</span>
 </div>
 </section>
 <section class="place-switch">
 <span class="micro" data-de="Aktuelle Fotoserie" data-ru="Текущая фотосерия">Aktuelle Fotoserie</span>
-<div class="place-tabs" role="group" aria-label="Photo series">
+<div class="place-tabs" role="group" aria-label="Фотосерии" data-label-de="Fotoreihen" data-label-ru="Фотосерии">
 
 <button class="place-tab" data-place="factory" aria-pressed="true" data-de="Drapetsona · Griechenland" data-ru="Драпецона · Греция">Drapetsona · Griechenland</button>
 <button class="place-tab" data-place="hospital" aria-pressed="false" data-de="Beelitz-Heilstätten · Deutschland" data-ru="Больница Белица · Германия">Beelitz-Heilstätten</button>
@@ -200,20 +200,20 @@ main{width:100%;overflow:hidden}
 </section>
 <section class="chapter" id="ort">
 <div class="chapter-head">
-<div class="chapter-number">01 — DRAPETSONA / <span id="placeCount">06 FRAMES</span></div>
+<div class="chapter-number">01 — DRAPETSONA / <span id="placeCount">06 КАДРОВ</span></div>
 <div><h2 data-de="Drapetsona Fertilizer Factory" data-ru="Завод удобрений Драпецона">Drapetsona Fertilizer Factory</h2><p class="chapter-intro" data-de="Griechenland" data-ru="Греция">Griechenland</p></div>
 </div>
 <div class="story-grid">
 <figure class="story-large"><img id="storyMain" alt="Architekturaufnahme des ausgewählten Ortes" loading="lazy"><div class="overlay-copy"><span class="micro" data-de="Fotografie / 02" data-ru="Перспектива / 02">Fotografie / 02</span><h3 id="storyTitle" data-de="Drapetsona" data-ru="Драпецона">Drapetsona</h3></div><figcaption id="storyCredit">Photo archive · Wikimedia Commons</figcaption></figure>
 <div class="story-side">
-<figure class="story-small"><img id="storySide" alt="Detail des ausgewählten Ortes" loading="lazy"><figcaption id="sideCaption">Detail / 03</figcaption></figure>
-<div class="side-note"><strong>Drapetsona · Greece</strong><span data-de="Fotografie / 03" data-ru="Фотография / 03">Fotografie / 03</span></div>
+<figure class="story-small"><img id="storySide" alt="Detail des ausgewählten Ortes" loading="lazy"><figcaption id="sideCaption" data-de="Detail / 03" data-ru="Деталь / 03">Detail / 03</figcaption></figure>
+<div class="side-note"><strong data-de="Drapetsona · Griechenland" data-ru="Драпецона · Греция">Drapetsona · Griechenland</strong><span data-de="Fotografie / 03" data-ru="Фотография / 03">Fotografie / 03</span></div>
 </div>
 </div>
-<div class="image-mosaic" aria-label="Weitere Fotografien des ausgewählten Ortes">
-<figure class="mosaic-item"><img id="mosaic1" alt="Fotografie 4 des ausgewählten Ortes" loading="lazy"><figcaption>04 / Fragment</figcaption></figure>
-<figure class="mosaic-item"><img id="mosaic2" alt="Fotografie 5 des ausgewählten Ortes" loading="lazy"><figcaption>05 / Structure</figcaption></figure>
-<figure class="mosaic-item"><img id="mosaic3" alt="Fotografie 6 des ausgewählten Ortes" loading="lazy"><figcaption>06 / Trace</figcaption></figure>
+<div class="image-mosaic" aria-label="Дополнительные фотографии выбранного места" data-label-de="Weitere Fotografien des ausgewählten Ortes" data-label-ru="Дополнительные фотографии выбранного места">
+<figure class="mosaic-item"><img id="mosaic1" alt="Fotografie 4 des ausgewählten Ortes" loading="lazy"><figcaption data-de="04 / Fragment" data-ru="04 / Фрагмент">04 / Fragment</figcaption></figure>
+<figure class="mosaic-item"><img id="mosaic2" alt="Fotografie 5 des ausgewählten Ortes" loading="lazy"><figcaption data-de="05 / Struktur" data-ru="05 / Конструкция">05 / Struktur</figcaption></figure>
+<figure class="mosaic-item"><img id="mosaic3" alt="Fotografie 6 des ausgewählten Ortes" loading="lazy"><figcaption data-de="06 / Spur" data-ru="06 / След">06 / Spur</figcaption></figure>
 
 </div>
 </section>
@@ -302,16 +302,26 @@ function setPlace(key){
  // Reuse the already visible hero photograph as the subtle full-section background.
  setImage("heroBgImg",p.photos[0],.38);setImage("quoteImg",p.photos[4]);setImage("detailsImg",p.photos[4]);setImage("contactImg",p.photos[p.photos.length-1]);
  byId("heroCaption").textContent=language==="de"?p.de:language==="ru"?p.ru:p.name;
- byId("placeCount").textContent=p.photos.length.toString().padStart(2,"0")+" FRAMES";
+ byId("placeCount").textContent=p.photos.length.toString().padStart(2,"0")+(language==="ru"?" КАДРОВ":" BILDER");
  byId("storyCredit").textContent=p.name+" · Wikimedia Commons";
- byId("sideCaption").textContent=p.photos[2][1];
- byId("creditsList").innerHTML=p.photos.map(ph=>'<div><a href="'+C(ph[0])+'" target="_blank" rel="noopener">'+ph[0]+'</a> · '+ph[1]+'</div>').join("");
+ byId("sideCaption").textContent=captionText(p.photos[2][1],language);
+ byId("creditsList").innerHTML=p.photos.map(ph=>'<div><a href="'+C(ph[0])+'" target="_blank" rel="noopener">'+ph[0]+'</a> · '+captionText(ph[1],language)+'</div>').join("");
 }
+function captionText(value,lang){if(lang!=="ru")return value;const map={"Industrieanlage / Vertikale Ansicht":"Промышленный комплекс / вертикальный ракурс","Industrieanlage / Panorama":"Промышленный комплекс / панорама","Werksgelände":"Территория завода","Werksstruktur":"Заводские конструкции","Innenraum / Büro":"Интерьер / офис","Maschinenraum":"Машинное отделение","Chirurgie / Raum 01":"Хирургический корпус / помещение 01","Chirurgie / Raum 02":"Хирургический корпус / помещение 02","Chirurgie / Raum 03":"Хирургический корпус / помещение 03","Chirurgie / Raum 04":"Хирургический корпус / помещение 04","Chirurgie / Raum 05":"Хирургический корпус / помещение 05","Chirurgie / Raum 06":"Хирургический корпус / помещение 06","Chirurgie / Raum 07":"Хирургический корпус / помещение 07","Kirchenruine / Eingangsfragment":"Руины церкви / фрагмент входа","Kirchenruine / Mauerwerk":"Руины церкви / кладка","Kirchenruine / Innenraum":"Руины церкви / интерьер","Kirchenruine / Architekturdetail 04":"Руины церкви / архитектурная деталь 04","Kirchenruine / Architekturdetail 05":"Руины церкви / архитектурная деталь 05","Kirchenruine / Perspektive 01":"Руины церкви / ракурс 01","Kirchenruine / Perspektive 02":"Руины церкви / ракурс 02","Kirchenruine / Perspektive 03":"Руины церкви / ракурс 03","Kirchenruine / Perspektive 04":"Руины церкви / ракурс 04","Kirchenruine / Perspektive 05":"Руины церкви / ракурс 05","Schlossanlage / Außenansicht":"Дворцовый комплекс / вид снаружи","Fassade / Giebel":"Фасад / фронтон","Eingangshalle":"Вестибюль","Treppenhaus":"Лестница","Korridor":"Коридор","Deckengemälde":"Роспись потолка"};return map[value]||value}
 function setLanguage(next){
  language=next;document.documentElement.lang=next;
  document.querySelectorAll("[data-de][data-ru]").forEach(el=>{const val=el.getAttribute("data-"+next);if(val!==null)el.innerHTML=val});
+ document.querySelectorAll("[data-label-de][data-label-ru]").forEach(el=>el.setAttribute("aria-label",el.getAttribute("data-label-"+next)));
+ document.querySelectorAll("[data-aria-de][data-aria-ru]").forEach(el=>el.setAttribute("aria-label",el.getAttribute("data-aria-"+next)));
+ document.querySelectorAll(".palette button").forEach(el=>el.setAttribute("aria-label",el.getAttribute("data-aria-"+next)));
  const p=places[active];byId("heroCaption").textContent=next==="de"?p.de:next==="ru"?p.ru:p.name;
  byId("lang").textContent=next==="de"?"DE / RU":"RU / DE";
+ byId("placeCount").textContent=places[active].photos.length.toString().padStart(2,"0")+(next==="ru"?" КАДРОВ":" BILDER");
+ byId("sideCaption").textContent=captionText(places[active].photos[2][1],next);
+ document.querySelectorAll(".mosaic-item figcaption").forEach((el)=>{const de=el.getAttribute("data-de"),ru=el.getAttribute("data-ru");if(de&&ru)el.textContent=next==="ru"?ru:de});
+ byId("creditsList").innerHTML=places[active].photos.map(ph=>'<div><a href="'+C(ph[0])+'" target="_blank" rel="noopener">'+ph[0]+'</a> · '+captionText(ph[1],next)+'</div>').join("");
+ document.querySelectorAll(".palette button").forEach(el=>el.setAttribute("aria-label",el.getAttribute("data-aria-"+next)));
+ document.title=next==="ru"?"L1 — Пространство для внутренних измерений · Заброшенные места":"L1 — Räume für innere Bewegung · Lost Places";
 }
 document.querySelectorAll(".place-tabs [data-place]").forEach(b=>b.addEventListener("click",()=>setPlace(b.dataset.place)));
 byId("lang").addEventListener("click",()=>setLanguage(language==="de"?"ru":"de"));
