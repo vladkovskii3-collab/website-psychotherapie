@@ -179,7 +179,7 @@ main{width:100%;overflow:hidden}
 <div class="hero-copy">
 <p class="kicker" data-de="Psychotherapeutische Praxis in Mainz." data-ru="Психотерапевтическая практика в Майнце.">Psychotherapeutische Praxis in Mainz.</p>
 <h1 data-de="Räume für<br><em>innere Bewegung</em>" data-ru="Пространство для<br><em>внутренних измерений</em>">Räume für<br><em>innere Bewegung</em></h1>
-<div class="identity"><div class="identity-content"><strong>Dipl.-Psych. Ekaterina Drunk</strong>Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie<br>Mainz · Erwachsene · Deutsch / Russisch</div></div>
+<div class="identity"><div class="identity-content"><strong>Dipl.-Psych. Ekaterina Drunk</strong><span data-de="Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie" data-ru="Психологический психотерапевт. Специализация — глубинно-психологически ориентированная психотерапия.">Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie</span><br><span data-de="Mainz · Erwachsene · Deutsch / Russisch" data-ru="Майнц · Взрослые · немецкий / русский">Mainz · Erwachsene · Deutsch / Russisch</span></div></div>
 <div class="hero-actions"><a class="primary-link" href="#kontakt" data-de="Kontakt aufnehmen" data-ru="Связаться">Kontakt aufnehmen</a></div>
 </div>
 <div class="hero-visual">
@@ -293,7 +293,7 @@ const places={
 };
 let active="factory",language="de";
 const byId=id=>document.getElementById(id);
-function setImage(id,photo,visibleOpacity=1){const el=byId(id);el.style.opacity="0";const src=F(photo[0]);const probe=new Image();probe.onload=()=>{el.src=src;el.alt=photo[1];el.style.opacity=String(visibleOpacity)};probe.onerror=()=>{el.alt="Image could not be loaded: "+photo[0];el.style.opacity=String(visibleOpacity)};probe.src=src}
+function setImage(id,photo,visibleOpacity=1){const el=byId(id);el.style.opacity="0";const src=F(photo[0]);const probe=new Image();probe.onload=()=>{el.src=src;el.alt=captionText(photo[1],language);el.style.opacity=String(visibleOpacity)};probe.onerror=()=>{el.alt=(language==="ru"?"Не удалось загрузить изображение: ":"Bild konnte nicht geladen werden: ")+photo[0];el.style.opacity=String(visibleOpacity)};probe.src=src}
 function setPlace(key){
  const p=places[key];if(!p)return;active=key;document.documentElement.dataset.place=key;
  document.querySelectorAll(".place-tabs [data-place]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.place===key)));
@@ -302,8 +302,14 @@ function setPlace(key){
  // Reuse the already visible hero photograph as the subtle full-section background.
  setImage("heroBgImg",p.photos[0],.38);setImage("quoteImg",p.photos[4]);setImage("detailsImg",p.photos[4]);setImage("contactImg",p.photos[p.photos.length-1]);
  byId("heroCaption").textContent=language==="de"?p.de:language==="ru"?p.ru:p.name;
+ byId("storyTitle").textContent=language==="ru"?p.ru:language==="de"?p.de:p.name;
+ byId("storyTitle").setAttribute("data-de",p.de);byId("storyTitle").setAttribute("data-ru",p.ru);
+ byId("storyTitle").textContent=language==="ru"?p.ru:p.de;
+ byId("ort").querySelector(".chapter-head h2").textContent=language==="ru"?p.ru:p.de;
+ byId("ort").querySelector(".chapter-intro").textContent=(language==="ru"?p.ru:p.de).split(" · ").slice(1).join(" · ");
+ byId("ort").querySelector(".side-note strong").textContent=language==="ru"?p.ru:p.de;
  byId("placeCount").textContent=p.photos.length.toString().padStart(2,"0")+(language==="ru"?" КАДРОВ":" BILDER");
- byId("storyCredit").textContent=p.name+" · Wikimedia Commons";
+ byId("storyCredit").textContent=(language==="ru"?p.ru:p.de)+" · "+(language==="ru"?"фотоархив":"Fotoarchiv")+" · Wikimedia Commons";
  byId("sideCaption").textContent=captionText(p.photos[2][1],language);
  byId("creditsList").innerHTML=p.photos.map(ph=>'<div><a href="'+C(ph[0])+'" target="_blank" rel="noopener">'+ph[0]+'</a> · '+captionText(ph[1],language)+'</div>').join("");
 }
@@ -315,6 +321,11 @@ function setLanguage(next){
  document.querySelectorAll("[data-aria-de][data-aria-ru]").forEach(el=>el.setAttribute("aria-label",el.getAttribute("data-aria-"+next)));
  document.querySelectorAll(".palette button").forEach(el=>el.setAttribute("aria-label",el.getAttribute("data-aria-"+next)));
  const p=places[active];byId("heroCaption").textContent=next==="de"?p.de:next==="ru"?p.ru:p.name;
+ byId("storyTitle").textContent=next==="ru"?p.ru:p.de;
+ byId("ort").querySelector(".chapter-head h2").textContent=next==="ru"?p.ru:p.de;
+ byId("ort").querySelector(".chapter-intro").textContent=(next==="ru"?p.ru:p.de).split(" · ").slice(1).join(" · ");
+ byId("ort").querySelector(".side-note strong").textContent=next==="ru"?p.ru:p.de;
+ byId("storyCredit").textContent=(next==="ru"?p.ru:p.de)+" · "+(next==="ru"?"фотоархив":"Fotoarchiv")+" · Wikimedia Commons";
  byId("lang").textContent=next==="de"?"DE / RU":"RU / DE";
  byId("placeCount").textContent=places[active].photos.length.toString().padStart(2,"0")+(next==="ru"?" КАДРОВ":" BILDER");
  byId("sideCaption").textContent=captionText(places[active].photos[2][1],next);
