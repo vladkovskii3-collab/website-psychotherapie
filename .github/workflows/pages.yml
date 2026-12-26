@@ -46,6 +46,8 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
+# Redeploy requested 2026-12-26: publish L1 Lost Places, shared navigation for all twelve concepts, and corrected B2 original copy.
+
 # Redeploy requested 2026-12-25: publish five selectable abandoned architecture concepts in M3.
 
 # Redeploy requested 2026-12-25: restore M3 room scene; retain only wall-art selection.
