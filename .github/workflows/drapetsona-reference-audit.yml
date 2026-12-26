@@ -41,8 +41,10 @@ jobs:
           titles="|".join("File:"+a for a,b in files)
           params={"action":"query","titles":titles,"prop":"imageinfo","iiprop":"url|size|extmetadata","format":"json"}
           response=s.get(api,params=params,timeout=60); response.raise_for_status()
-          pages=response.json()["query"]["pages"].values()
-          by_title={p["title"].removeprefix("File:"):p["imageinfo"][0] for p in pages}
+          pages=list(response.json()["query"]["pages"].values())
+          page_by_title={p["title"].removeprefix("File:"):p for p in pages}
+          by_title={title:page_by_title[title]["imageinfo"][0] for title,name in files}
+          page_ids={title:page_by_title[title]["pageid"] for title,name in files}
           out=Path("public/assets/drapetsona"); out.mkdir(parents=True,exist_ok=True)
           records=[]
           for title,name in files:
@@ -68,7 +70,8 @@ jobs:
                 "author":meta.get("Artist",{}).get("value",""),
                 "license":meta.get("LicenseShortName",{}).get("value",""),
                 "license_url":meta.get("LicenseUrl",{}).get("value",""),
-                "source":"https://commons.wikimedia.org/wiki/"+("File:"+title).replace(" ","_")
+                "pageid":page_ids[title],
+              "source":"https://commons.wikimedia.org/?curid="+str(page_ids[title])
               })
               print(name,ii["width"],"x",ii["height"],len(raw.content),"bytes")
               time.sleep(5)
