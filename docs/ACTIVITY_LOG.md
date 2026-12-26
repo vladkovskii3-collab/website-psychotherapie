@@ -323,3 +323,15 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
 - Not checked: browser rendering, image load success, mobile/desktop layout, runtime console, accessibility, and complete photo-license/attribution review. Deployment success is not visual acceptance.
 - Next: owner checks L1 on phone and desktop, including the seventh Beelitz image in the normal mosaic; then report exact defects.
+
+
+## PSY-2026-12-26-L1-009 — Correct the photo placement per mobile review (started)
+
+- Date/time: 2026-12-26T18:12:00+01:00 (Europe/Berlin; approximate minute).
+- Status: implementation completed; deployment pending.
+- Owner feedback from mobile screenshots: the previous implementation incorrectly faded the main hero photograph and the two large gallery/story photographs, changed the gallery composition, failed to assign the contact background, and placed an image behind the psychotherapy copy. Owner clarified: restore the hero image to normal visibility; add a barely visible photo behind the hero identity text next to its vertical border; add barely visible images to the group-format information block and contact section; leave the psychotherapy text section untouched; restore the gallery to its original six-tile composition and full image treatment.
+- Updated only `public/sites/l1/index.html` on `design/12-sites-gallery`.
+- Commits: `9b11e6d08c239e1758a78bac76553a48016d78f4` (restore hero/story images and add identity/details/contact image slots); `c7c2d6054850789dce72dd2e0045a991ada3f352` (refine subtle overlays and use seventh Beelitz frame in contact); `3454bf0582f8627fcc6f2b64c1090061d818f85f` (restore original psychotherapy-section style); `a399b4ec389251bd55c799cc2b756f46ae4d0b33` (keep hero identity photo at 10% opacity despite image loader inline styles).
+- Static readback checks: hero photo uses original full-strength filter/overlay; story-main and story-side use original full-strength filters/overlay; mosaic is back to original six-tile CSS and no seventh tile; identity background 10%; group-format background 11%; contact image assigned with existing 16% container opacity; no image assigned to psychotherapy text; group therapy and contact text preserved; seven Beelitz source images remain configured. Current blob SHA: `e6e616beb4b691d8042eb89eab73f6c95cf30043`.
+- Not checked: browser rendering, image request success, mobile/desktop layout, runtime console, accessibility, and full attribution/license review.
+- Next: trigger Pages from `main` without changing workflow behavior, verify run success, then ask owner to re-check the same mobile areas.
