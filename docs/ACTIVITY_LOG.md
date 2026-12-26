@@ -419,3 +419,17 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Approved B1–B4 family direction remains: architectural/material brutalism, not a recolored minimalism theme. B2 should add stronger material expression (concrete, metal, graphite/steel, surface/light contrast) and carefully selected architectural imagery while staying distinct from B1's simple grid. Do not add 3D/spatial complexity reserved for B3/B4. Reuse the established eight palette options in the same order and DE/RU behavior; Concrete is a suitable default for the material concept.
 - Constraints: only one concept at a time; preserve psychologist's confirmed content; do not use user-supplied reference images as production assets without permission; no invented qualifications/services/dates/guarantees. Keep scope lean and avoid broad editor/platform features.
 - No B2 source file has been changed in this status update. Next implementation target: public/sites/b2/index.html, then gallery navigation, source/browser QA and user review.
+
+
+## PSY-2026-12-26-035 — B2 Material Brutalism first implementation
+
+- Date: 2026-12-26 (Europe/Berlin).
+- User approved proceeding with B2 based on the second supplied architectural reference: monumental concrete interior, strong perspective, geometric stair forms, natural light and deep shadow. User reference image remains a direction reference, not a production asset.
+- Created `public/sites/b2/index.html` on `design/12-sites-gallery`. Visual direction: photographic architectural hero, secondary geometric concrete image, dark material information panel, editorial sections and high-contrast type; intentionally no 3D or advanced spatial animation (reserved for B3/B4).
+- Reused the eight shared palettes in the established order with Concrete default, added B2 to the concept navigation inside the B2 page, and added a live B2 link to `public/index.html`.
+- Native DE/RU switch, Russian practice name «Пространство для внутренних измерений», no-translate metadata, localized copy, responsive layout, skip link, focus-visible states, reduced-motion handling, descriptive image alt text, image dimensions and lazy loading for the below-fold image are included.
+- Architectural images are sourced from Unsplash pages marked free under the Unsplash License; creator/source links are displayed on the page. These are external CDN images, not local repository assets.
+- Source commits: B2 create `08a59cbcec1e208c7a21cbb7f5e722dd11e0f0c7`; gallery link `674d7ebae20498500daa2a121f66b6de783bb6e0`; bilingual hero refinement `8d8028fa0e3f561554bc6af6687b3a86b8d9b758`; contrast/interaction refinement `361a27ad34302414dca6305ec9fb3972653282ba`.
+- Static source checks: B2 file exists; eight palette controls and Concrete default confirmed; DE/RU switch and page title localization present; Google/browser translation opt-out present; responsive breakpoint, focus-visible, reduced-motion, skip link, alt text, image dimensions, contact links and gallery link confirmed. Theme foreground/background pairs were checked for contrast; all eight primary pairs exceed 4.5:1. Muted text tokens were aligned to theme foreground colors.
+- Not performed: actual browser rendering, mobile/desktop interaction test, external image availability/performance verification, screen-reader test, and live Pages deployment. Do not mark B2 accepted yet.
+- Next: deploy the current gallery branch through the controlled Pages workflow, inspect the published artifact, then request user visual review. M1–M4 and B1 were not modified.
