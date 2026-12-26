@@ -31,6 +31,9 @@ jobs:
             ("ΜΗΧΑΝΙΣΜΟΙ ΕΡΓΟΣΤΑΣΙΟΥ ΔΡΑΠΕΤΣΩΝΑΣ.jpg", "drapetsona-wheel-other-view.jpg"),
             ("Συγκρότημα Εργοστασίου Λιπασμάτων και Χημικών Προϊόντων («Λιπάσματα Δραπετσώνας»).jpg", "drapetsona-monochrome-hall.jpg"),
             ("ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 7.jpg", "drapetsona-silo.jpg"),
+            ("Lipasmata, Drapetsona (March 2022).jpg", "drapetsona-bg-details.jpg"),
+            ("ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 1.jpg", "drapetsona-bg-contact.jpg"),
+            ("ΛΙΠΑΣΜΑΤΑ ΔΡΑΠΕΤΣΩΝΑΣ 2.jpg", "drapetsona-bg-quote.jpg"),
           ]
           s=requests.Session()
           s.headers["User-Agent"]="DrapetsonaL1AssetImport/1.0 (website project)"
@@ -69,7 +72,7 @@ jobs:
               })
               print(name,ii["width"],"x",ii["height"],len(raw.content),"bytes")
               time.sleep(5)
-          doc=["# Drapetsona image source records","","Seven exact photographs selected from the user's Wikimedia Commons viewer references. The separate hero photograph is intentionally unchanged.","","All downloaded files are original JPEGs from Wikimedia Commons; no screenshots or low-resolution transfer copies are used.",""]
+          doc=["# Drapetsona image source records","","Seven exact gallery photographs selected from the user's Wikimedia Commons viewer references, plus three separate background photographs retained unchanged from the existing L1 composition. The hero photograph is intentionally unchanged.","","All downloaded files are original JPEGs from Wikimedia Commons; no screenshots or low-resolution transfer copies are used.",""]
           for r in records:
               doc += [f"## {r['file']}",f"- Commons file: {r['commons_file']}",f"- Author: {r['author']}",f"- Dimensions: {r['width']} × {r['height']}",f"- Size: {r['bytes']} bytes",f"- SHA-256: {r['sha256']}",f"- License: {r['license']} ({r['license_url']})",f"- Source: {r['source']}",""]
           Path("public/assets/drapetsona/SOURCES.md").write_text("\n".join(doc),encoding="utf-8")
