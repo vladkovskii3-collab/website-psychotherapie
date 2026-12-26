@@ -222,3 +222,13 @@ The B2 hero identity correction is deployed. GitHub Pages run #92 (`51972653659`
 - L1 loads these eight images from local paths; credits link to the original Commons file pages and include authors/licenses.
 - Pages run #108 / ID 51987006151 completed successfully; artifact 17927695150 contains all eight local assets. Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
 - Remaining gate: actual Android/desktop browser QA and owner visual acceptance. Deployment and asset inclusion are verified; rendered appearance is not yet accepted.
+
+
+## L1 — Drapetsona Fertilizer Factory correction — 2026-12-26
+
+- Correct location: former Drapetsona Fertilizer and Chemical Products Factory (Drapetsona Fertilizer Factory / Lipasmata Drapetsonas), Greece. Official history: https://lipasmatapark.gr/en/history/ ; Commons category: https://commons.wikimedia.org/wiki/Category:Drapetsona_Fertilizer_Factory ; coordinates 37.94321, 23.61678.
+- L1 already has six Wikimedia Commons photo entries for Drapetsona as the first location tab. The user screenshot had Jałówka selected (third tab), which obscured the factory series.
+- Fixed `setPlace()` crash: six-photo factory array was followed by unconditional reads of photos[6] and photos[7]. The factory now updates title, count and credits without out-of-range access.
+- Kept the six-photo gallery unchanged. For Drapetsona only, four subtle image placements are mapped to hero background, two transition sections and the group-therapy section. Other location series retain their existing mapping with safe fallback.
+- Source commit: 215e57519ed992498f0d5da797af5cf83ddaf92e on design/12-sites-gallery. Pages run #109 / 51987668729 succeeded. Public L1 URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
+- Browser visual QA and user acceptance remain pending; successful deployment alone does not confirm the rendered result.
