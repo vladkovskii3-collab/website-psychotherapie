@@ -494,3 +494,18 @@ No B2 source file was changed in this status update. Next implementation target:
 - Artifact `17913021355` downloaded and inspected. `artifact.tar` contains B2 and M1–M4/B1. Confirmed revised B2 Limestone default, three photo sets, photo controls, both paired image targets, native DE/RU, no-translate, and new story/framework lower layout. Confirmed `href="../b2/"` in M1, M2, M3, M4 and B1.
 - Published B2: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/ · Catalog: https://vladkovskii3-collab.github.io/website-psychotherapie/.
 - Artifact/deployment confirmed. Real browser rendering, Android touch behavior, live CDN image availability and screen-reader testing remain unverified. B2 is still pending user review.
+
+## B2 — Light & Shadow Brutalism — revised after Android review — 2026-12-26
+
+**Status:** redesigned source committed; awaiting deployment and second visual review.
+
+- User feedback: the previous B2 lower half was too close to B1; the all-grey concrete tone felt too cold; requested more daylight/shadow, a main image with a related secondary image, selectable photos, a changed grid and working navigation between concepts.
+- New direction: **Light & Shadow Brutalism**. The material remains exposed concrete, but light is the main compositional element. Default palette is warm Limestone (#e9e3d8), not cold grey. Other seven palettes remain available.
+- Main hero image: Anastashia Nadya Angkasa, “Modern architectural passage with sunlight and shadows” (Unsplash). Secondary wide image: Kto.to. Radek, “Concrete balconies in warm light atrium” (Unsplash). Third selectable image: Sylwia Bartyzel, “Light streams through a vertical gap in dark concrete” (Unsplash). All three Unsplash source pages mark the photos free to use under Unsplash License; creator/source links are credited in the page.
+- Image selector: three thumbnail buttons switch the main hero photo, caption, index and alt text. No external viewer is opened. The second architectural photo remains as a complementary fixed composition below the hero.
+- New grid: asymmetric hero; large photo + dark editorial text panel; three-image selector; split editorial content; single oversized group-size statement beside two language-group cards; separate contact panel. This removes the prior B1-like repeated facts grid and the duplicated lower layout.
+- Navigation: catalog → B2; M1/M2/M3/M4/B1 → B2; B2 → M1/M2/M3/M4/B1. All six pages and catalog were inspected; links already existed, so no unrelated page files were modified.
+- Source commits: B2 redesign 022f96214a42b3802d750f74b52db85dbff59308; selector/grid refinement 8dc9e6f49fc1d6bf1706f5177b1f306f4b9e98b8.
+- Static checks: 8 palettes; 3 distinct photo IDs; DE/RU labels and image alt text; no-translate; navigation; responsive layout; focus-visible; reduced motion; contacts. Contrast ratio of primary text/background pairs is at least 6.16:1 across palettes.
+- Not yet verified: browser rendering on Android/desktop, real touch interaction, external CDN photo availability, screen reader and fresh Pages deployment. Live site has not yet been updated with this revision.
+- Next: deploy the current branch, inspect the artifact, then request user review on mobile. M1–M4 and B1 source files were not modified.
