@@ -286,3 +286,12 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Not verified: browser/WebGL runtime, actual touch switching, visual framing, animation smoothness, desktop/mobile rendering. Pages deployment pending.
 - M1–M3 and the separate app were not modified. M4 remains under review and is not accepted.
 - Next: trigger Pages from main, verify run and artifact, then request user-side retest of all five geometry options and divider options.
+
+
+## PSY-2026-12-26-025 — M4 revision published and artifact verified
+
+- Date: 2026-12-26 (Europe/Berlin).
+- GitHub Pages run #66 / ID 51936226977 completed successfully; deploy job and all steps succeeded.
+- Pages artifact ID 17907437062 was downloaded and inspected. Nested artifact.tar contains ./sites/m4/index.html with the new five-mesh visibility switching, four orbiter elements and five style-specific motion keyframe groups.
+- Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/.
+- Deployment and artifact contents are confirmed. Actual browser touch/WebGL interaction and visual QA remain user-side checks; do not mark M4 accepted yet.
