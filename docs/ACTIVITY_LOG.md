@@ -174,3 +174,15 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Not checked: real browser rendering on mobile/desktop; direct image load behavior from the deployed site; interactive place switching in a browser; runtime console; accessibility audit. A successful Pages run proves deployment, not visual acceptance.
 - Notion: matching verification entry appended to the existing working-history page.
 - Next: owner opens L1 and B2 on the phone, checks each place option and navigates among concepts; report any visual defect for a focused fix.
+
+
+## PSY-2026-12-26-033 — Correct B2 hero identity heading (started)
+
+- Date/time: 2026-12-26T17:05:25+01:00 (Europe/Berlin).
+- Status: started.
+- Action: Correct B2's hero heading to match the practice identity used on the other concepts: “Räume für innere Bewegung”, with the psychologist's name and professional designation beneath it.
+- Purpose: The previous change corrected the therapy-copy block but missed the actual mismatch shown in the user's screenshot: B2 alone used “Psychodynamische Gruppentherapie” as its main hero heading, while the other accepted concepts use the practice name.
+- Scope: `design/12-sites-gallery`; `public/sites/b2/index.html`. No other design page or visual composition is in scope.
+- Checks before change: compared the hero headings of M1–M4, B1–B4 and L1; confirmed B2 alone differs among M1–M4, B1 and L1. Confirmed B2 already contains the full original four-paragraph group-therapy copy in its body.
+- Not checked: implementation, HTML validation, deployment, browser rendering or responsive behavior.
+- Next: update only B2's hero identity block, verify bilingual copy and retained therapy text, then deploy through the existing Pages workflow.
