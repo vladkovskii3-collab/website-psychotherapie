@@ -173,7 +173,8 @@ main{width:100%;overflow:hidden}
 </nav>
 <div class="rail"><span>Räume für innere Bewegung</span><span>Psychotherapie · Mainz</span></div>
 <main id="main">
-<section class="hero">\n<div class="hero-bg"><img id="heroBgImg" alt="" aria-hidden="true"></div>
+<section class="hero">
+<div class="hero-bg"><img id="heroBgImg" alt="" aria-hidden="true"></div>
 <div class="hero-copy">
 <p class="kicker" data-de="Psychotherapeutische Praxis in Mainz." data-ru="Психотерапевтическая практика в Майнце.">Psychotherapeutische Praxis in Mainz.</p>
 <h1 data-de="Räume für<br><em>innere Bewegung</em>" data-ru="Пространство для<br><em>внутренних измерений</em>">Räume für<br><em>innere Bewegung</em></h1>
@@ -297,8 +298,8 @@ function setPlace(key){
  document.querySelectorAll(".place-tabs [data-place]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.place===key)));
  setImage("heroImg",p.photos[0]);setImage("storyMain",p.photos[1]);setImage("storySide",p.photos[2]);
  setImage("mosaic1",p.photos[3]);setImage("mosaic2",p.photos[4]);setImage("mosaic3",p.photos[5]);
- // Only the requested supporting areas get low-opacity images: hero identity, group format, and contact.
- setImage("heroBgImg",p.photos[3],.13);setImage("quoteImg",p.photos[4]);setImage("detailsImg",p.photos[4]);setImage("contactImg",p.photos[p.photos.length-1]);
+ // Reuse the already visible hero photograph as the subtle full-section background.
+ setImage("heroBgImg",p.photos[0],.13);setImage("quoteImg",p.photos[4]);setImage("detailsImg",p.photos[4]);setImage("contactImg",p.photos[p.photos.length-1]);
  byId("heroCaption").textContent=language==="de"?p.de:language==="ru"?p.ru:p.name;
  byId("placeCount").textContent=p.photos.length.toString().padStart(2,"0")+" FRAMES";
  byId("storyCredit").textContent=p.name+" · Wikimedia Commons";
