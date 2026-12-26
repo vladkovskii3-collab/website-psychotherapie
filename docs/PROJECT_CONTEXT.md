@@ -232,3 +232,14 @@ The B2 hero identity correction is deployed. GitHub Pages run #92 (`51972653659`
 - Kept the six-photo gallery unchanged. For Drapetsona only, four subtle image placements are mapped to hero background, two transition sections and the group-therapy section. Other location series retain their existing mapping with safe fallback.
 - Source commit: 215e57519ed992498f0d5da797af5cf83ddaf92e on design/12-sites-gallery. Pages run #109 / 51987668729 succeeded. Public L1 URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
 - Browser visual QA and user acceptance remain pending; successful deployment alone does not confirm the rendered result.
+
+
+## L1 — Drapetsona: eight-photo gallery deployed (2026-12-26)
+
+- The Drapetsona Fertilizer Factory tab now contains eight photos: the six previously selected images plus the two later selections, photo 38 (silos by the water) and photo 46 (black-and-white industrial hall).
+- The two added WebP assets are stored locally in `public/assets/drapetsona/` and appear as gallery items 07 and 08. Existing six images were preserved.
+- Source branch: `design/12-sites-gallery`; HTML commit: `1c661d3c33e37983fd0034d522349f78185f5588`; final asset commits: `d6c382b248e673cac5c40f291628d784c1b765cc` and `b49375360b790b5c704232c9b0f02ab909218a21`.
+- Pages run #111 / `51995574180` completed successfully. Artifact `17930936176` contains the L1 HTML and both new local assets; decoded WebP validation and JavaScript syntax check passed.
+- Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
+- Browser QA and owner acceptance remain pending. Deployment success is not proof of correct mobile/desktop rendering.
+- Next: owner checks all eight Drapetsona photos, gallery order/crops, location switching and DE/RU on phone and desktop.
