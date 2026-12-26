@@ -560,3 +560,11 @@ Not yet checked: live browser rendering, real Android touch/photo switching, CDN
 - GitHub Pages run #79 / 51952083521: queued; deploy job queued. Not yet a successful deployment.
 - Run URL: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/51952083521
 - Wait for run completion, inspect artifact, then update deployment status. Do not tell the user the live page is updated until success is confirmed.
+
+### B2 corrected version published — GitHub Pages run #79
+
+- Run #79 / 51952083521 completed with conclusion SUCCESS; deploy job and Deploy step succeeded.
+- Trigger commit on main: 891c9baf0af0e3cec3fed9f4a6b2effd81232d76. Workflow checks out design/12-sites-gallery; no design-branch merge into main.
+- Artifact ID: 17913203369. Downloaded and inspected nested artifact.tar. Published ./sites/b2/index.html contains the restored short and extended German psychologist copy, removed invented copy, the distinct secondary photo ID photo-1795257854646-866a15a7d5eb, new editorial therapy/group layout and all three photo selector IDs.
+- Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b2/
+- Artifact content verified. Real browser rendering, Android touch/photo switching and CDN image availability on the user's device remain untested.
