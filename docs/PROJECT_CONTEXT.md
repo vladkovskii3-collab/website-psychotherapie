@@ -645,3 +645,15 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Published gallery URL: https://vladkovskii3-collab.github.io/website-psychotherapie/.
 - Source commit: `12a87f5fbda9a548d92d26de8a433eb1ee43a29f`; gallery link commit: `2bef0ead8bbc0d8bb830664ffb884b4d1e29afd2`; deploy trigger commit: `ddf9b311927330965461abffc85890200705be2e`.
 - Deployment success is confirmed by Actions status and job steps. Live browser visual rendering and real-device interaction have not been independently tested. User review is required before B3 can be accepted/frozen.
+
+
+### B3 — hero contrast and selectable geometry — 2026-12-26 15:10 Europe/Berlin
+
+- User confirmed the overall B3 direction and reported a real responsive/color issue: the main title overlaps the dark spatial object and loses contrast in several palettes. User requested selectable central forms, similar to M4.
+- Updated only `public/sites/b3/index.html` on `design/12-sites-gallery`.
+- Hero now uses two equal, min-width-safe columns with a smaller fluid title scale and no intentional title/object overlap. At tablet/mobile breakpoints it becomes a single-column stack. This resolves the screenshot's title collision structurally rather than trying to compensate with palette-specific text colors.
+- Added five selectable SVG geometry variants in the central stage: cube (default), tetrahedron, diamond/rhombus, sphere, and torus. Selection updates the active SVG group and button state; choice persists in localStorage under `b3-shape`. Existing eight palettes and native DE/RU remain intact.
+- Added reduced-motion-compatible short transition; existing prefers-reduced-motion rule disables animation. No changes to B1/B2/M1–M4.
+- Source commit: `09b3dafefda1076d29ce18ae70baa603af9d3cd9`.
+- Static source checks: five geometry controls and five SVG variants present; title sizing and two-column grid correction present. Live browser rendering and real-device interaction still need visual QA.
+- Next: deploy B3 update, inspect artifact, ask user to verify the title no longer crosses the geometry and all five shapes switch correctly on mobile/desktop.
