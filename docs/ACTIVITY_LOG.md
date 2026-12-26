@@ -312,3 +312,29 @@ All timestamps use Europe/Berlin. Append-only. Every meaningful project action m
 - Pages artifact ID 17908340091 was downloaded and inspected. Its nested `sites/m4/index.html` contains the exact eight palette choice IDs in the same order as M1: opaline, sage, night-teal, wine, blue, clay, concrete, steel. All eight corresponding CSS theme definitions are present.
 - Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/.
 - Deployment and artifact contents confirmed. User visual review of all themes remains pending.
+
+
+## PSY-2026-12-26-028 — User accepted M4 direction and approved B1–B4 Brutalism concept
+
+- Date/time: 2026-12-26T12:08:24+01:00 (Europe/Berlin).
+- Status: completed (decision recorded).
+- User feedback: all M4 geometry, divider and palette switching works; user agreed to finish M4 and move to B1.
+- Decision: define B1–B4 as material/architectural Brutalism (concrete, metal, mass, visible structure, light/shadow), not merely a dark or recolored Minimalism family.
+- Levels: B1 Concrete Structure (simple grid and blocks, no 3D/complex motion); B2 Material Brutalism (stronger material expression and imagery); B3 Spatial Brutalism (concrete rooms, perspective, light/shadow); B4 Digital Brutalism (advanced spatial/3D and motion).
+- Controls: retain the shared eight palette choices and DE/RU; B1 defaults to Concrete. Additional concept-specific switches are deferred for later design, not added to B1.
+- M4 is considered closed for current scope by user agreement; no further changes planned unless a concrete defect is reported.
+- Next: build and review a simple B1 first version, then user reviews actual mobile and desktop rendering. M1–M4 remain untouched.
+
+## PSY-2026-12-26-029 — B1 Concrete Structure first source draft
+
+- Date/time: 2026-12-26T12:08:24+01:00 (Europe/Berlin; exact implementation seconds not captured).
+- Status: completed; deployment/browser review pending.
+- Branch: `design/12-sites-gallery`.
+- Files: created `public/sites/b1/index.html`; updated `public/index.html` to link B1 and label it `Concrete Structure · Level 1`.
+- Commits: B1 source `18cb0be824c6c4928f3ce291d7a86732339c0b26`; catalog `4f181703363306c198a81c8fc3c0a03c63d66d06`.
+- Design: 12-column grid; visible structural borders; graphite panel; simple typographic hierarchy; boxed group facts and language panels; dark contact block. Default Concrete palette, with the same eight palette choices/order as M1–M4. DE/RU remains. No 3D, extra settings, complex motion or reference photos.
+- Content: reused existing approved German/Russian copy and confirmed facts from M1; removed an initially drafted unapproved slogan before finalizing.
+- Static source checks: eight palette buttons and ordering match M1; Concrete is default; DE/RU toggle exists; responsive breakpoint, visible keyboard focus and reduced-motion handling exist; phone/email links and approved group facts exist; no Three.js or geometry selector. The initial check script's CSS-selector-count check was refined: Concrete is defined by the root tokens, while the other seven themes are explicit selectors.
+- Not checked: browser rendering, actual touch behavior, visual quality at mobile/desktop widths, deployment, full WCAG audit.
+- M1–M4 and the separate app were not modified.
+- Next: publish B1 preview only after the deployment step is authorized/confirmed; then user reviews mobile first and desktop second.
