@@ -301,3 +301,13 @@ Append-only chronology. Timezone: Europe/Berlin. Corrections must be new entries
 - Checks: GitHub readback confirms Beelitz frames 01–07, conditional fourth mosaic tile, all four faint zones, ordinary gallery styling, no contact image assignment and Jałówka church series. Current blob SHA: `aa622c0426d627b59a817ab503945ef937c06a30`.
 - Not checked: browser rendering, live image load, mobile/desktop layout, runtime console, accessibility and full attribution/license review.
 - Next: trigger a fresh Pages run and verify it.
+
+
+## PSY-2026-12-26-L1-008 — Redeploy L1 with seventh Beelitz frame (started)
+
+- Date/time: 2026-12-26T18:05:30+01:00 (Europe/Berlin; approximate minute).
+- Status: started.
+- Action: Trigger a new Pages run through a comment-only commit on `main`; leave workflow behavior and source ref unchanged.
+- Source commit: `d449715a685d88a4cb48d8f0af410527382e5193` on `design/12-sites-gallery`.
+- Not checked: run result or public image rendering.
+- Next: verify Pages run and all deploy steps.
