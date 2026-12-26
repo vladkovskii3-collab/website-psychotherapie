@@ -570,3 +570,17 @@ Deferred items (do not interrupt B3 implementation; address in final cross-site 
 Scope: backlog only. No site code changed for these items. Current active concept is B3 — Spatial Brutalism (Level 3): concrete interior/room compositions, perspective, directional light and shadow, layered architectural depth. Keep it distinct from B2's photography-led Light & Shadow Brutalism and B4's advanced digital/3D motion. No B3 source file exists yet at this checkpoint.
 
 Schedule intent from user: finish concepts today/tomorrow and present the result to the psychologist. Prioritize concept completion over non-blocking cosmetic polish; reserve a focused final QA/fix pass before presentation.
+
+
+### B3 — Spatial Brutalism — first implementation — 2026-12-26 14:45 Europe/Berlin
+
+- User asked to make B3 clearly distinct from B2 and specifically encouraged exploring geometry beyond the square/rectangular language used across earlier sites: diagonal transitions, triangles and unusual forms.
+- Created `public/sites/b3/index.html` on `design/12-sites-gallery`.
+- Visual direction: **Spatial Brutalism — Planes in Perspective**. The hero is an original inline SVG architectural volume rather than another architectural photograph. It uses intersecting planes, a diagonal cut-out stage, a floating triangular accent, perspective edges and directional light/shadow. Section transitions and supporting geometry use slanted clipping, triangular shapes and rotated planes instead of repeating rectangular cards.
+- The concept deliberately differentiates B3 from B2: B2 is photography-led Light & Shadow Brutalism; B3 is a constructed spatial composition with no hero photography. B4 retains advanced 3D/motion scope.
+- Preserved confirmed German group-therapy copy, Russian editorial equivalents, contact details, 18+ audience, group size 3–9, separate RU/DE groups and pre-meeting/start-condition note. No new service, qualification or date added.
+- Preserved the eight shared palette choices in the same order, native DE/RU toggle, language-specific document title, navigation links to M1–M4 and B1–B3, responsive mobile composition, and prefers-reduced-motion fallback.
+- Source commit: `12a87f5fbda9a548d92d26de8a433eb1ee43a29f`.
+- Gallery link commit: `2bef0ead8bbc0d8bb830664ffb884b4d1e29afd2`.
+- Static authoring checks at creation: 8 palette controls; 30 DE text mappings; 9 polygon/clip-path declarations; one inline SVG architecture; no external hero image. Browser rendering, Android touch behavior, screen-reader/keyboard testing and Pages deployment are not yet verified.
+- B3 is a first draft for user visual review, not frozen or approved. Next: inspect the live draft on phone and desktop, then refine only against concrete feedback. Do not modify B1/B2 or M1–M4.
