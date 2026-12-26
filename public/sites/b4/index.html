@@ -138,11 +138,9 @@ html[data-theme="charcoal"]{--metal-light:#d7d9d1;--metal-mid:#9da9a3;--metal-da
 .stage-fragments i:nth-child(1){background:linear-gradient(135deg,var(--metal-light),var(--metal-mid))}
 .stage-fragments i:nth-child(2){background:linear-gradient(135deg,var(--metal-warm),var(--metal-dark))}
 .stage-fragments i:nth-child(3){background:linear-gradient(90deg,var(--metal-cool),var(--metal-light))}
-.stage-fragments i:nth-child(n+4){display:none}
-.debris{filter:none;opacity:.34}
+.debris{filter:none;opacity:.54}
 .d1{background:linear-gradient(135deg,var(--metal-light),var(--metal-mid))}
 .d2{background:linear-gradient(140deg,var(--metal-warm),var(--metal-dark))}
-.d3,.d5,.d7,.d8{display:none}
 .d4{border-color:var(--metal-warm)}
 .d6{background:linear-gradient(135deg,var(--metal-warm),var(--metal-dark))}
 .d9{background:linear-gradient(135deg,var(--metal-cool),var(--metal-dark))}
@@ -155,7 +153,6 @@ html.motion-enabled .stage-fragments i{animation-duration:24s}
 html:not(.motion-enabled) .debris,html:not(.motion-enabled) .stage-fragments i{animation-play-state:paused}
 @media(max-width:620px){
  .assembly{will-change:auto}
- .stage-fragments i:nth-child(n+3){display:none}
 }
 @media(prefers-reduced-motion:reduce){
  .debris,.stage-fragments i,.stage.is-moving .assembly,.stage.is-moving .ring{animation:none!important}
