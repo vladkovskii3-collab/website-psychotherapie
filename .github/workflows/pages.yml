@@ -109,3 +109,5 @@ jobs:
 # Redeploy requested 2026-12-26: publish M4 geometry early-selection fix and selectable lower-divider animations.
 
 # Redeploy requested 2026-12-26: publish M4 explicit 3D mesh visibility switching and multi-element divider motion.
+
+# Redeploy requested 2026-12-26: align M4 palette with the shared eight-theme palette used by M1-M3.
