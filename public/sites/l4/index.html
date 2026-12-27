@@ -71,7 +71,7 @@ footer{padding:20px clamp(18px,4vw,58px);display:flex;justify-content:space-betw
 <div class="hero-copy">
 <div class="eyebrow mono" data-de="L4 / STRATA · ARCHITEKTURSTUDIE" data-ru="L4 / STRATA · АРХИТЕКТУРНОЕ ИССЛЕДОВАНИЕ">L4 / STRATA · ARCHITEKTURSTUDIE</div>
 <h1 data-de="Räume für<br><em>innere Bewegung</em>" data-ru="Пространство для<br><em>внутреннего движения</em>">Räume für<br><em>innere Bewegung</em></h1>
-<p class="hero-intro" data-de="Psychotherapeutische Praxis in Mainz. Ein Ort, an dem innere Zusammenhänge sichtbar werden dürfen." data-ru="Психотерапевтическая практика в Майнце. Пространство, в котором внутренние взаимосвязи могут становиться заметнее.">Psychotherapeutische Praxis in Mainz. Ein Ort, an dem innere Zusammenhänge sichtbar werden dürfen.</p>
+<p class="hero-intro" data-de="Psychotherapeutische Praxis in Mainz. Erwachsene · Deutsch / Russisch." data-ru="Психотерапевтическая практика в Майнце. Пространство, в котором внутренние взаимосвязи могут становиться заметнее.">Psychotherapeutische Praxis in Mainz. Ein Ort, an dem innere Zusammenhänge sichtbar werden dürfen.</p>
 <div class="identity"><strong>Dipl.-Psych. Ekaterina Drunk</strong><span data-de="Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie" data-ru="Психологический психотерапевт, специалист по глубинно-психологически ориентированной психотерапии">Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie</span></div>
 </div>
 <div class="survey" aria-label="Interaktive Architekturstudie">
@@ -226,6 +226,13 @@ footer{padding:20px clamp(18px,4vw,58px);display:flex;justify-content:space-betw
  const range=$("#reveal"),value=$("#revealValue");
  function setReveal(){root.style.setProperty("--reveal",range.value+"%");value.textContent=range.value+"%"}
  range.addEventListener("input",setReveal);setReveal();
+ // Apply the initial layer state to every view before interaction.
+ layerButtons.forEach(b=>{
+  const key=b.dataset.layer,enabled=b.getAttribute("aria-pressed")==="true";
+  $(".view [class$='-layer']").forEach(g=>{
+   if(g.classList.contains(key+"-layer"))g.classList.toggle("layer-off",!enabled);
+  });
+ });
  setLang("de");
 })();
 </script>
