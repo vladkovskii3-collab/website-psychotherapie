@@ -56,6 +56,11 @@ button{font:inherit}
 .concepts a:hover{border-color:var(--accent);color:var(--ink)}
 .concepts .all-link{margin-left:auto;text-transform:uppercase;letter-spacing:.12em}
 .hero{position:relative;margin:0;min-height:0;background:#25241f;isolation:isolate;overflow:hidden}
+.photo-switch{display:flex;align-items:center;gap:8px;padding:12px clamp(18px,4vw,60px);background:var(--surface);border-bottom:1px solid var(--line)}
+.photo-switch-label{margin-right:8px;color:var(--muted);font:8px var(--mono);letter-spacing:.16em;text-transform:uppercase}
+.photo-switch button{border:1px solid var(--line);background:transparent;color:var(--ink);padding:8px 12px;font:9px var(--mono);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+.photo-switch button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.photo-switch button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .hero-image{display:block;width:100%;height:min(88svh,1040px);min-height:570px;object-fit:cover;object-position:center 52%;filter:none;transform:none}
 .hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(13,16,14,.18) 0%,transparent 30%,transparent 48%,rgba(13,16,14,.68) 100%)}
 .hero-topline{position:absolute;z-index:2;left:clamp(20px,4vw,60px);right:clamp(20px,4vw,60px);top:clamp(18px,3vw,42px);display:flex;justify-content:space-between;gap:20px;color:#fff;font:9px var(--mono);letter-spacing:.16em;text-transform:uppercase;text-shadow:0 1px 12px rgba(0,0,0,.4)}
@@ -100,6 +105,9 @@ button{font:inherit}
  .concept-wrap{padding:0 13px}
  .concepts{gap:4px;padding:7px 0}
  .concepts a{padding:6px 8px;font-size:8px}
+ .photo-switch{gap:6px;padding:10px 14px;flex-wrap:wrap}
+ .photo-switch-label{width:100%;margin:0 0 2px;font-size:7px}
+ .photo-switch button{padding:8px 10px;font-size:8px}
  .hero-image{height:74svh;min-height:500px;max-height:820px;object-position:50% 50%}
  .hero-title{left:20px;bottom:48px;max-width:calc(100% - 40px)}
  .hero-title h1{font-size:clamp(34px,9vw,58px);line-height:.94;max-width:100%;overflow-wrap:anywhere;hyphens:auto}
@@ -172,6 +180,11 @@ button{font:inherit}
 </div>
 
 <main id="main">
+ <div class="photo-switch" role="group" aria-label="Fotomotive" data-i18n-aria="photoSwitchLabel">
+  <span class="photo-switch-label" data-i18n="photoSwitchLabel">FOTOMOTIVE</span>
+  <button type="button" data-photo="corridor" aria-pressed="true" data-i18n="photoCorridor">01 / KORRIDOR</button>
+  <button type="button" data-photo="amber-room" aria-pressed="false" data-i18n="photoAmberRoom">02 / RAUM</button>
+ </div>
  <figure class="hero">
   <img class="hero-image" id="heroImage"
    src="../../assets/l3/lipotmez-opni-corridor.jpg"
@@ -184,8 +197,9 @@ button{font:inherit}
    <p class="identity">Dipl.-Psych. Ekaterina Drunk</p>
   </div>
   <figcaption class="photo-credit"><span data-i18n="photoNote">Architekturmotiv · keine Aufnahme der Praxisräume</span><br>
-   <a href="https://commons.wikimedia.org/wiki/File:Budapest,_Lip%C3%B3tmez%C5%91,_OPNI,_21.jpg" target="_blank" rel="noopener">Random photos 1989 · Wikimedia Commons</a> ·
-   <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>
+   <span id="corridorCredit"><a href="https://commons.wikimedia.org/wiki/File:Budapest,_Lip%C3%B3tmez%C5%91,_OPNI,_21.jpg" target="_blank" rel="noopener">Random photos 1989 · Wikimedia Commons</a> ·
+   <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></span>
+   <span id="amberRoomCredit" hidden data-i18n="amberRoomCredit">Zusätzliches Architekturmotiv · bereitgestelltes Foto</span>
   </figcaption>
  </figure>
 
@@ -233,6 +247,8 @@ const copy = {
   heroEyebrow:"Räume für innere Bewegung · Mainz",
   heroTitle:"Psychodynamische Gruppentherapie",imageAlt:"Verlassener Krankenhauskorridor im ehemaligen Lipótmező-Komplex in Budapest",
   photoNote:"Architekturmotiv · keine Aufnahme der Praxisräume",
+  photoSwitchLabel:"FOTOMOTIVE",photoCorridor:"01 / KORRIDOR",photoAmberRoom:"02 / RAUM",
+  amberRoomCredit:"Zusätzliches Architekturmotiv · bereitgestelltes Foto",
   introIndex:"01 / DER ANSATZ",personLabel:"PSYCHOTHERAPEUTIN",profession:"Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie",
   therapyTitle:"Ein Raum für Begegnung.",
   groupStatement:"Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können.",
@@ -250,6 +266,8 @@ const copy = {
   heroEyebrow:"Räume für innere Bewegung · Майнц",
   heroTitle:"Психодинамическая групповая терапия",imageAlt:"Коридор заброшенной больницы Липотмезё в Будапеште",
   photoNote:"Архитектурный образ · не фотография помещений практики",
+  photoSwitchLabel:"ФОТОМОТИВЫ",photoCorridor:"01 / КОРИДОР",photoAmberRoom:"02 / КОМНАТА",
+  amberRoomCredit:"Дополнительный архитектурный кадр · фото предоставлено для концепта",
   introIndex:"01 / ПОДХОД",personLabel:"ПСИХОЛОГ-ПСИХОТЕРАПЕВТ",profession:"Психологический психотерапевт · глубинно-психологически ориентированная психотерапия",
   therapyTitle:"Пространство для встречи.",
   groupStatement:"Группа — это больше, чем место для общения. Это пространство отношений, в котором внутренние конфликты и привычные модели отношений проявляются в совместном опыте и могут быть поняты по-новому.",
@@ -282,6 +300,21 @@ function setLanguage(next){
  document.getElementById("conceptNav").setAttribute("aria-label",language==="de"?"Designkonzepte":"Дизайн-концепции");
 }
 document.getElementById("langToggle").addEventListener("click",()=>setLanguage(language==="de"?"ru":"de"));
+const photoOptions={
+ corridor:{src:"../../assets/l3/lipotmez-opni-corridor.jpg",alt:{de:copy.de.imageAlt,ru:copy.ru.imageAlt}},
+ "amber-room":{src:"../../assets/l3/amber-room.webp",alt:{de:"Verlassener Raum mit warmen ockerfarbenen Wänden und einer Folge offener Türrahmen",ru:"Заброшенное помещение с тёплыми охристыми стенами и перспективой дверных проёмов"}}
+};
+function setPhoto(key){
+ const option=photoOptions[key];
+ if(!option)return;
+ const image=document.getElementById("heroImage");
+ image.src=option.src;
+ image.alt=option.alt[language];
+ document.querySelectorAll(".photo-switch [data-photo]").forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.photo===key)));
+ document.getElementById("corridorCredit").hidden=key!=="corridor";
+ document.getElementById("amberRoomCredit").hidden=key!=="amber-room";
+}
+document.querySelectorAll(".photo-switch [data-photo]").forEach(button=>button.addEventListener("click",()=>setPhoto(button.dataset.photo)));
 const allowedThemes=new Set(["opaline","sage","night-teal","wine","blue","clay","concrete","steel","pure-white","pure-black","graphite","forest"]);
 document.querySelectorAll(".palette [data-theme]").forEach(button=>{
  button.addEventListener("click",()=>{
