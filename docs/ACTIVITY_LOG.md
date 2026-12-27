@@ -107,3 +107,18 @@
 - Process note: the required pre-change `started` activity entry was not written before the source edits; this completion entry records the deviation rather than backdating a fabricated entry.
 - Acceptance: owner's explicit “L2 можно закрывать” is recorded as L2 design acceptance. Further L2 work is limited to concrete defects or explicit owner requests.
 - Next: owner checks M3's Pure Black, Graphite and Forest swatches and uses the new catalogue/direct L2 navigation on mobile. L3 is the next Lost Places concept, subject to recovering its approved brief first.
+
+
+## PSY-2026-12-27-L3-001 — L3 concept discovery and implementation — started
+
+- Date/time: 2026-12-27T03:01:19+01:00 (Europe/Berlin).
+- Status: started.
+- Action: recovered the active project context and mandatory operating protocol; loaded the Lost Places Art Director, Frontend Design and Grid Architect procedures; inspected the current L1/L2 source and the actual Pages workflow; researched reusable Wikimedia Commons corridor imagery and verified the selected source's attribution/share-alike terms.
+- Purpose: create L3 as a genuinely distinct Lost Places concept, without redesigning or changing the accepted L2 or other sites. Owner requested a single dominant architectural photograph and minimal therapist/group information, with a special preference for corridor imagery.
+- Scope planned: design/12-sites-gallery; new public/sites/l3/index.html, update only the L3 catalog entry in public/index.html, add an L3 design passport and image-source manifest. Do not edit M1–M4, B1–B4, L1 or the accepted L2.
+- Working direction: L3 / THE PASSAGE — one large, uninterrupted abandoned-hospital corridor image; no room switcher, no gallery, no left rail; restrained caption and a compact group-therapy information section beneath. Mobile-first crop and layout; shared 12-theme palette; DE/RU toggle; direct concept navigation.
+- Image research: Wikimedia Commons file “Budapest, Lipótmező, OPNI, 21.jpg”, 4096 × 3072, author Random photos 1989, CC BY-SA 4.0. Page: https://commons.wikimedia.org/wiki/File:Budapest,_Lipótmező,_OPNI,_21.jpg. Direct original: https://upload.wikimedia.org/wikipedia/commons/9/97/Budapest%2C_Lip%C3%B3tmez%C5%91%2C_OPNI%2C_21.jpg.
+- Owner-supplied image 11983.jpg is treated as a visual reference only; not copied into production assets. Existing owner-provided L2 corridor asset is not being reused for L3, to keep concepts visually distinct.
+- Checks planned: HTML structure parse, JavaScript syntax, exactly one image element, all 12 theme keys and swatches, bilingual text coverage, links, local catalog route. Browser/Pages deployment and device QA will be reported separately.
+- Not checked yet: rendered mobile/desktop browser behavior, actual network load of the external Commons original, production deployment.
+- Next: implement the new L3 page and catalog entry, run static checks, then complete the log and synchronize the outcome to the existing Notion project history.
