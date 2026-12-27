@@ -1,17 +1,10 @@
 export async function onRequest(context) {
   const { request, env } = context;
-  const hostname = new URL(request.url).hostname.toLowerCase();
-
-  // Cloudflare Pages preview hostnames are protected by the Pages Access policy.
-  // Apply the shared password gate to the production pages.dev hostname itself.
-  if (hostname !== "website-psychotherapie.pages.dev") {
-    return context.next();
-  }
-
   const username = env.SITE_USER;
   const password = env.SITE_PASSWORD;
 
-  // Fail closed: never serve production files until both secrets are configured.
+  // Fail closed on every hostname, including deployment-specific URLs.
+  // Preview deployments also require SITE_PASSWORD; without it they return 503.
   if (!username || !password) {
     return new Response("Private site is not configured yet.", {
       status: 503,
