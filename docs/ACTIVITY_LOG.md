@@ -52,3 +52,41 @@
 - Source commit: `a573411be46f156acc0baab0e7cfe809c29ac253`; content SHA: `7441403b7934b943304627e77f6ff35c7461e72a`.
 - Deployment and post-deploy visual QA: pending.
 - Next: publish through existing GitHub Pages workflow; owner to check desktop panel position. Photo-to-room mapping is a separate later task.
+
+
+
+## PSY-2026-12-27-L2-IMAGES-005 — пять сгенерированных фотографий загружены и опубликованы
+
+Дата: 27.12.2026 (Europe/Berlin). Статус: **загружено, собрано, проверено и опубликовано**.
+
+Владелец утвердил визуальный маршрут L2 из пяти сцен:
+1. Praxis — вход в здание.
+2. Therapie — длинный коридор.
+3. Gruppen — отдельная заброшенная комната со стульями в круге.
+4. Kosten — пустой кабинет со старым письменным столом.
+5. Kontakt — открытая старая дверь, ведущая к зелени и дневному свету.
+
+**Решение по передаче файлов:** вместо неработавшей отправки бинарных файлов через Contents API изображения были переданы как Git blobs через Git Data API и добавлены в дерево ветки напрямую. Это устранило ограничение текстового upload-коннектора. Никаких внешних image hotlinks не используется.
+
+**Загруженные локальные файлы и контрольные суммы:**
+- public/assets/l2/generated-01-entrance.avif — 512×342, 3,922 bytes, SHA-256 06cb1f478ca4d49e6d038cb1d2ae06c58c7e076fab06ed3cb94be0ab37e3d7ba.
+- public/assets/l2/generated-02-corridor.avif — 480×640, 4,198 bytes, SHA-256 f51a6338bff980ab1de556d64cd34a9a40d6bfcefbcf6e9ce864bb4ce33640f0.
+- public/assets/l2/generated-03-group.avif — 480×525, 3,355 bytes, SHA-256 5c360ff41d90e004b41fae80d0c36b89a417804712e865c91913f017aa6ea669.
+- public/assets/l2/generated-04-costs.avif — 512×384, 3,125 bytes, SHA-256 ecb3641745fcfc65667cdae8f528ea28ba174a611f69c6de73465dcdc4692135.
+- public/assets/l2/generated-05-exit.avif — 420×560, 4,376 bytes, SHA-256 dc6b415b70f70640c1c6a5b431173e630ea946dbc2be89721fb03765b7bd7a16.
+
+**Связка переключателей:** praxis → generated-01-entrance; therapie → generated-02-corridor; gruppen → generated-03-group; kosten → generated-04-costs; kontakt → generated-05-exit.
+
+Страница public/sites/l2/index.html обновлена; старые фото-референсы убраны из активных комнат и из видимого блока фото-кредитов. В public/assets/l2/SOURCES.md записано происхождение изображений. Они прямо обозначены как AI-generated concept illustrations, не как документальные фотографии и не как снимки реального здания/помещений практики; лицензия третьей стороны им не приписывается.
+
+**GitHub:** ветка design/12-sites-gallery; HTML commit 7b7254421858e76182f9af6524cef465683e9f4c; source-note commit fc5ed84555c35325b5ea1834bbbfab9d870115eb; рабочий Pages workflow commit 509a9e7db4b2f07fe90d0a76a8e5e22725a4859f. Финальный HTML blob SHA 146643fdd292234e0cd9f5a8cd7db8433548a384.
+
+**Публикация:** GitHub Actions Pages run #130 / ID 52028485503, completed / success. Все шаги зелёные: L2 validation, Configure Pages, Upload gallery и Deploy. Artifact ID 17943855549, size 70,297,625 bytes, SHA-256 8bff7cfbf33294f12a86028934b4f56157935d76ba2ae82bef880b22348dab31.
+
+**Проверки артефакта:** ZIP Pages artifact скачан и распакован; вложенный tar содержит все пять файлов. SHA-256 каждого AVIF в артефакте совпал с локальным оригиналом. В собранном HTML подтверждены все пять mappings; inline JavaScript прошёл node --check. Actions validator отдельно проверил AVIF signatures, размеры, наличие файлов, точный room mapping, reduced-motion и aria-pressed.
+
+**Ограничение:** независимый визуальный просмотр сайта в реальном браузере на устройстве пользователя после публикации не выполнялся. Проверка артефакта доказывает, что точные файлы и ссылки попали в Pages build и Deploy completed; она не заменяет финальную визуальную приёмку и проверку кадрирования на телефоне/desktop.
+
+Публичный адрес: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l2/
+
+Следующий шаг: владелец обновляет L2 и смотрит последовательность пяти сцен. При необходимости меняем только кадрирование/размер файлов или конкретные изображения, не трогая композицию и тексты без отдельного запроса.
