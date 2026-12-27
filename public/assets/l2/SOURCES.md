@@ -1,15 +1,15 @@
-# L2 — The Lost Threshold · Generated image assets
+# L2 — The Lost Threshold · image assets
 
-The current L2 room selector uses five AI-generated architectural concept images. The files are stored locally in this repository as AVIF assets and are not hotlinked to an external image host.
+The five active room images were supplied by the project owner in GitHub Issue #8, comment 8107899634. They are linked directly from GitHub's user-attachment storage; they are not copied into the repository yet.
 
-These generated images were created specifically for the L2 design concept using the image-generation workflow. They are conceptual illustrations, not documentary photographs, and they do not prove that the five views belong to one verified real building. They must not be presented as photographs of the psychotherapist's actual premises or interiors.
+| Room | Scene | Original dimensions | Attachment |
+|---|---|---:|---|
+| Praxis / Entrance | Weathered institutional exterior, open main entrance and steps | 2536 × 1668 | [Original](https://github.com/user-attachments/assets/5011c744-84b0-4593-854e-ed7e80ec5f2c) |
+| Therapie / Corridor | Long bright abandoned corridor, doors and tall windows | 2536 × 3344 | [Original](https://github.com/user-attachments/assets/d3e64e1c-f55f-4d79-9895-6c43d065cee2) |
+| Gruppen / Group room | Room with six chairs arranged in a circle | 2536 × 2704 | [Original](https://github.com/user-attachments/assets/ea0860c4-4971-414b-85a4-05bb2e627fd5) |
+| Kosten / Office | Former administrative room with desk and cabinet | 2536 × 1874 | [Original](https://github.com/user-attachments/assets/7ede2a50-e2c3-4355-ab3f-2db12ab9e557) |
+| Kontakt / Exit | Open weathered door leading to greenery | 2536 × 3312 | [Original](https://github.com/user-attachments/assets/8e404654-ac8f-4a89-8069-a11fbc3c4272) |
 
-| Room | Local file | Image content | Dimensions | Size | SHA-256 |
-|---|---|---|---:|---:|---|
-| Praxis / Entrance | `generated-01-entrance.avif` | Weathered institutional exterior, open main entrance and steps | 512 × 342 | 3,922 bytes | `06cb1f478ca4d49e6d038cb1d2ae06c58c7e076fab06ed3cb94be0ab37e3d7ba` |
-| Therapie / Corridor | `generated-02-corridor.avif` | Long bright abandoned corridor, doors and tall windows | 480 × 640 | 4,198 bytes | `f51a6338bff980ab1de556d64cd34a9a40d6bfcefbcf6e9ce864bb4ce33640f0` |
-| Gruppen / Group room | `generated-03-group.avif` | Abandoned room with six old chairs arranged in a circle | 480 × 525 | 3,355 bytes | `5c360ff41d90e004b41fae80d0c36b89a417804712e865c91913f017aa6ea669` |
-| Kosten / Office | `generated-04-costs.avif` | Empty former administrative room with old desk and cabinet | 512 × 384 | 3,125 bytes | `ecb3641745fcfc65667cdae8f528ea28ba174a611f69c6de73465dcdc4692135` |
-| Kontakt / Exit | `generated-05-exit.avif` | Open weathered green door leading to dense greenery and daylight | 420 × 560 | 4,376 bytes | `dc6b415b70f70640c1c6a5b431173e630ea946dbc2be89721fb03765b7bd7a16` |
+These images are used as visual material for the L2 design concept. They are not verified photographs of the psychologist's actual premises and must not be presented as such.
 
-No third-party stock-photo license is claimed for these generated illustrations. The prior Commons-sourced photos remain in repository history but are no longer used as the five active room images on the L2 page.
+The previous generated AVIF concept images remain in the repository but are no longer referenced by the L2 page.
