@@ -945,3 +945,10 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Change: removed the "01 —" prefix from the hero footer and "01 /" from the concept section label. The labels remain as "Gruppenpsychotherapie" / "Групповая психотерапия" and "Konzept" / "Концепция".
 - Scope: B1-B only, in both `design/12-sites-gallery` and `design/b1-visual-directions`. Other concepts and page content unchanged.
 - Pages deployment: run #165 / ID `52167853572`, currently queued at time of this log entry.
+
+## PSY-2026-12-27-B1-CARD-LABEL-005 — REMOVE CONCEPT LABEL FROM PROFILE CARD
+
+- User requested removal of the redundant "B1 / Concrete Structure" text from the B1-B profile card.
+- Removed the visible label and its DE/RU data attributes entirely; psychologist name and qualification remain.
+- Scope: B1-B only, in Pages source branch `design/12-sites-gallery` and development branch `design/b1-visual-directions`.
+- Pages deployment run #166 / ID `52168005611` was queued at the time of this log entry.
