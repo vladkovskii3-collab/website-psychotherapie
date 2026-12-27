@@ -1055,3 +1055,10 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Below the L1 hero, A5 now uses the B1 information architecture and grid: concept copy, group framework, language groups and contact panel.
 - Kept the A1–A5 navigation. No L1 or B1 source pages changed.
 - Static source checks: L1 hero markup retained byte-for-byte; B1 copy-grid/facts/contact sections present; L1 gallery switch/mosaic removed. Browser/mobile visual QA pending.
+
+## PSY-2026-12-27-A5-MOBILE-GRID-018
+
+- Matched A5 mobile information layout to A4's responsive rules.
+- At <=760px: information sections collapse to one column; section labels move above content; the concept copy columns stack; language-group cards stack vertically; contact panel becomes one column.
+- The three metric cards (18+, 3–9, 2) remain in one row, matching A4's mobile layout.
+- Desktop layout and L1 hero are unchanged. Static CSS checks passed; physical-device/browser visual QA pending.
