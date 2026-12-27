@@ -997,3 +997,13 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Applied the exact approved B1-C layout CSS to B1-A and B1-B. Their individual hero photographs/treatments remain unchanged. B1-C remains the reference.
 - Synced A/B into `design/b1-visual-directions`. Other concepts and the original B1 page unchanged.
 - Static checks confirm shared layout marker on A/B and preserved original image URLs. GitHub Pages run #173 / ID `52170925951` queued; visual review after deploy still recommended.
+
+## PSY-2026-12-27-B1-DE-PHOTO-EXPANSION-012 — ADD TWO MORE B1 PHOTO VARIANTS
+
+- User requested two additional copies of B1-A to continue comparing photographs while retaining the approved B1 layout (left-aligned slogan over image; profile panel below).
+- Added `public/sites/b1-d/index.html`: duplicate of B1-A with the same Palermo photograph and natural-color treatment, same approved layout.
+- Added `public/sites/b1-e/index.html`: same B1-A layout with the L1 default Drapetsona hero photograph (`Lipasmata2.jpg`, Wikimedia Commons) replacing the Palermo image. Added visible author/source and CC BY-SA 4.0 attribution.
+- Updated `public/sites/b1-review/index.html` to show five choices A–E. Existing A/B/C were not modified by this task.
+- Both new files and comparison index synced to `design/b1-visual-directions`; Pages source is `design/12-sites-gallery`.
+- Static checks: both new pages contain shared approved profile layout; E contains the exact L1 image URL and attribution; comparison index has five cards. Browser rendering and Android/desktop visual QA remain pending.
+- GitHub Pages run #174 / ID `52171539135` queued at time of record.
