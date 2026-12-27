@@ -80,7 +80,6 @@ jobs:
           from html.parser import HTMLParser
           from pathlib import Path
           import subprocess
-          import re
 
           page = Path("public/sites/l2/index.html")
           source = page.read_text(encoding="utf-8")
@@ -117,8 +116,9 @@ jobs:
               "kontakt": "generated-05-exit.avif",
           }
           for room, name in expected_room_mapping.items():
-              room_block = re.search(rf"{room}:\\{{([\\s\\S]*?)\\n\\s*content:\\{{", source)
-              if not room_block or name not in room_block.group(1):
+              room_start = source.find(f"{room}:{{")
+              content_start = source.find("content:{", room_start)
+              if room_start < 0 or content_start < 0 or name not in source[room_start:content_start]:
                   raise SystemExit(f"Incorrect photo mapping for room {room}: expected {name}")
           for name in expected_assets:
               if f"assets/l2/{name}" not in source:
