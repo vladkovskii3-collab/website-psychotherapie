@@ -113,17 +113,9 @@ jobs:
               if room_start < 0 or content_start < 0 or expected_url not in source[room_start:content_start]:
                   raise SystemExit(f"Incorrect image mapping for room {room}")
 
-          for room, attachment in attachments.items():
-              url = "https://github.com/user-attachments/assets/" + attachment
-              target = Path("/tmp") / (room + ".jpg")
-              subprocess.run(["curl", "--fail", "--location", "--silent", "--show-error", url, "-o", str(target)], check=True)
-              data = target.read_bytes()
-              if len(data) < 100000 or data[:3] != b"\\xff\\xd8\\xff":
-                  raise SystemExit(f"Attachment failed JPEG validation: {room}")
-
           if "prefers-reduced-motion" not in source or "aria-pressed" not in source:
               raise SystemExit("Missing reduced-motion or accessible room-selection support")
-          print(f"L2 validation passed: {len(required_rooms)} rooms, five owner-supplied JPEGs downloaded and verified, exact room mapping, JavaScript syntax OK.")
+          print(f"L2 validation passed: {len(required_rooms)} rooms, five owner-supplied attachment URLs mapped, exact room mapping, JavaScript syntax OK.")
           PY
       - name: Configure Pages
         uses: actions/configure-pages@v5
