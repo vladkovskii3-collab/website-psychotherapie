@@ -938,3 +938,10 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Scope: only the three isolated B1 visual-direction previews. Other concepts and the original B1 page are unchanged because they do not use this same photo-overlay card composition.
 - Development branch: `design/b1-visual-directions`; published source branch: `design/12-sites-gallery`.
 - Browser/mobile visual QA remains required; static source readback alone does not confirm the rendered result on Android.
+
+## PSY-2026-12-27-B1-NUMBERING-CLEANUP-004 — REMOVE DUPLICATE 01 PREFIXES
+
+- User feedback: the B1-B hero footer and the first concept section both displayed "01", creating redundant numbering.
+- Change: removed the "01 —" prefix from the hero footer and "01 /" from the concept section label. The labels remain as "Gruppenpsychotherapie" / "Групповая психотерапия" and "Konzept" / "Концепция".
+- Scope: B1-B only, in both `design/12-sites-gallery` and `design/b1-visual-directions`. Other concepts and page content unchanged.
+- Pages deployment: run #165 / ID `52167853572`, currently queued at time of this log entry.
