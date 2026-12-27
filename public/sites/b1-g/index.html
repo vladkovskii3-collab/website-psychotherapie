@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="de" data-theme="concrete" translate="no" class="notranslate" data-title-de="B1-B · Light Inscription | Räume für innere Bewegung" data-title-ru="B1 · Concrete Structure | Пространство для внутренних измерений">
+<html lang="de" data-theme="concrete" translate="no" class="notranslate" data-title-de="B1-C · L3 Passage | Räume für innere Bewegung" data-title-ru="B1 · Concrete Structure | Пространство для внутренних измерений">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#8b9291">
 <meta name="description" content="Dipl.-Psych. Ekaterina Drunk · Psychologische Psychotherapeutin in Mainz.">
-<title>A6 — Immersive Architecture | Räume für innere Bewegung</title>
+<title>A6 — Editorial Rooms | Räume für innere Bewegung</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -148,19 +148,28 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 @media(max-width:600px){.all-concepts-cta{width:calc(100% - 28px);margin-bottom:8px}.all-concepts-cta a{min-height:32px;padding:7px 10px}}
 
 .hero{position:relative;isolation:isolate;overflow:hidden}.hero-copy,.hero-side,.hero-bottom{position:relative;z-index:2}
-.hero:before{content:"";position:absolute;inset:0;z-index:0;background:url("../../assets/l3/lipotmez-opni-corridor.jpg") center 44%/cover no-repeat;opacity:.38;filter:grayscale(.55) sepia(.12) brightness(.78) contrast(.9)}
-body{background:#4b3038!important;color:#f3e8e1!important}
-html[data-theme] body{background:#4b3038!important;color:#f3e8e1!important}
-.section{position:relative;isolation:isolate;border-color:rgba(242,226,218,.55)}
-.section:after{content:"";position:absolute;z-index:-1;inset:0;background:url("../../assets/l4/05-daylight.jpg") center/cover no-repeat;opacity:.12;mix-blend-mode:screen;pointer-events:none}
-.section-body{border-color:rgba(242,226,218,.45)}
-.section-index,.copy,.fact span,.language-group p,.note{color:#e2d2cc!important}
-.facts,.fact,.language-groups,.language-group{border-color:rgba(242,226,218,.55)!important}
-.hero:after{background:linear-gradient(90deg,rgba(49,27,34,.5),rgba(49,27,34,.1) 75%),linear-gradient(0deg,rgba(49,27,34,.72),transparent 60%)}
-.hero-side{background:rgba(50,29,36,.78);border-color:rgba(255,240,230,.65);backdrop-filter:blur(9px)}
-.contact-panel{background:#2f1e25!important}
-@media(max-width:760px){.section:after{opacity:.09}.hero:after{background:linear-gradient(0deg,rgba(49,27,34,.7),rgba(49,27,34,.12))}}
-.hero:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(45,52,52,.22),rgba(45,52,52,.06) 70%),linear-gradient(0deg,rgba(45,52,52,.14),transparent 65%)}
+.hero:before{content:"";position:absolute;inset:0;z-index:0;background:url("../../assets/l3/lipotmez-opni-corridor.jpg") center 44%/cover no-repeat;opacity:.23;filter:grayscale(.5) brightness(1.45) sepia(.12)}
+body{background:#f2f0e9!important;color:#242321!important}
+html[data-theme] body{background:#f2f0e9!important;color:#242321!important}
+.hero{overflow:visible}
+.hero:after{background:linear-gradient(90deg,rgba(246,245,239,.9),rgba(246,245,239,.35) 62%,rgba(246,245,239,.1))}
+.hero-copy{width:58%!important;min-height:clamp(480px,58vw,680px);padding:70px 0 64px 3%!important}
+.hero-copy h1{font-family:Georgia,serif!important;font-weight:400!important;letter-spacing:-.055em!important;text-transform:none!important;color:#282522!important;text-shadow:none!important;font-size:clamp(54px,7vw,100px)!important;line-height:.9!important}
+.hero-copy h1 span{font-style:italic;color:#777b68!important}
+.hero-copy .eyebrow{color:#3c3934!important;text-shadow:none!important}
+.hero-side{position:absolute;right:4%;top:12%;width:min(32%,330px);min-height:360px!important;padding:0!important;display:flex!important;justify-content:flex-end!important;background:linear-gradient(0deg,rgba(20,18,16,.55),transparent 55%),url("../../assets/l4/05-daylight.jpg") center/cover no-repeat!important;border:1px solid rgba(45,42,37,.5)!important;color:#fff!important;box-shadow:0 18px 48px rgba(34,30,25,.15)}
+.hero-side>div{padding:18px;background:rgba(255,255,255,.78);color:#282522}
+.hero-side .name,.hero-side .role{color:#282522!important}
+.hero-bottom{color:#282522!important;text-shadow:none!important;border-color:rgba(50,45,38,.45)}
+.section{position:relative;isolation:isolate;border-color:rgba(50,45,38,.35)}
+.section:after{content:"";position:absolute;z-index:-1;inset:0;background:url("../../assets/l4/01-overgrowth.jpg") center/cover no-repeat;opacity:.09;pointer-events:none}
+.section-index,.copy,.fact span,.language-group p,.note{color:#514e47!important}
+.section-body{border-color:rgba(50,45,38,.35)}
+.facts,.fact,.language-groups,.language-group{border-color:rgba(50,45,38,.5)!important}
+.contact-panel{background:#e5e2d8!important;color:#282522!important;border:1px solid rgba(50,45,38,.4)}
+.contact-panel :is(h1,h2,h3,h4,p,span,strong,small,a){color:#282522!important}
+@media(max-width:760px){.hero-copy{width:100%!important;padding:38px 0 30px 0!important;min-height:clamp(360px,108vw,460px)}.hero-copy h1{font-size:clamp(48px,12vw,76px)!important}.hero-side{position:relative;right:auto;top:auto;width:100%;min-height:220px!important;margin-top:-12px!important}.hero:after{background:linear-gradient(90deg,rgba(246,245,239,.86),rgba(246,245,239,.38))}.section:after{opacity:.07}}
+.hero:after{content:"";position:absolute;inset:0;z-index:1;background:transparent}
 .hero-copy h1,.hero-copy .eyebrow,.hero-bottom{color:#fff;text-shadow:0 1px 9px rgba(20,25,25,.45)}
 .hero-copy h1 span{color:#fff}
 .hero-side{background:rgba(35,43,43,.78);border-color:rgba(255,255,255,.72);backdrop-filter:blur(5px)}
@@ -176,7 +185,9 @@ html[data-theme] body{background:#4b3038!important;color:#f3e8e1!important}
  .hero-side .name{margin:22px 0 7px}
  .hero-bottom{margin-top:0;padding-top:12px}
 }
-/* Shared B1 profile layout: photo first, profile card as a wide panel below.
+ .photo-credit{position:absolute;right:0;bottom:3px;z-index:3;margin:0;font:500 8px/1.3 var(--sans);letter-spacing:.04em;color:#fff;text-align:right;text-shadow:0 1px 5px rgba(0,0,0,.7)}.photo-credit a{color:inherit}
+
+/* B1-C desktop layout study: photo first, profile card as a wide panel below.
    The same below-photo arrangement is retained on mobile. */
 .hero{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0 0 28px}
 .hero:before,.hero:after{inset:0 0 auto;height:clamp(480px,58vw,680px)}
@@ -209,13 +220,37 @@ html[data-theme] body{background:#4b3038!important;color:#f3e8e1!important}
 .hero-copy .eyebrow{align-self:flex-start}
 @media(max-width:760px){.hero-copy{padding-left:0!important}}
 
-
 /* New A-series navigation below the original concept directory */
 .a-series-directory{width:min(1200px,calc(100% - 40px));margin:-12px auto 22px;display:flex;align-items:center;gap:5px;overflow-x:auto;overscroll-behavior-x:contain;white-space:nowrap;padding:5px 0 10px;border-bottom:1px solid var(--line);scrollbar-width:thin;-webkit-overflow-scrolling:touch}
 .a-series-directory a{flex:0 0 auto;min-width:31px;padding:6px 10px;border:1px solid var(--line);color:var(--muted);background:transparent;text-align:center;text-decoration:none;font:inherit;font-size:10px;letter-spacing:.08em;transition:background-color .18s,color .18s,border-color .18s}
 .a-series-directory a[aria-current=page],.a-series-directory a:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .a-series-directory a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:600px){.a-series-directory{width:calc(100% - 28px);gap:4px;margin:-8px auto 15px;padding:4px 0 8px}.a-series-directory a{min-width:29px;padding:5px 9px;font-size:9px}}
+
+/* A3 — light editorial treatment, photographic window and embedded section imagery */
+body,html[data-theme] body{background:#f2f0e9!important;color:#242321!important}
+.hero-copy{width:58%!important;max-width:58%!important;padding-left:3%!important;padding-right:0!important}
+.hero-copy h1{font-family:Georgia,serif!important;font-weight:400!important;letter-spacing:-.055em!important;text-transform:none!important;color:#282522!important;text-shadow:none!important;font-size:clamp(54px,7vw,100px)!important;line-height:.9!important}
+.hero-copy h1 span{font-style:italic!important;color:#777b68!important}
+.hero-copy .eyebrow{color:#3c3934!important;text-shadow:none!important}
+.hero-side{position:absolute!important;right:4%!important;top:12%!important;width:min(32%,330px)!important;min-height:360px!important;padding:0!important;display:flex!important;justify-content:flex-end!important;background:linear-gradient(0deg,rgba(20,18,16,.55),transparent 55%),url("../../assets/l4/05-daylight.jpg") center/cover no-repeat!important;border:1px solid rgba(45,42,37,.5)!important;color:#fff!important;box-shadow:0 18px 48px rgba(34,30,25,.15)}
+.hero-side>div{padding:18px;background:rgba(255,255,255,.82);color:#282522}
+.hero-side .name,.hero-side .role{color:#282522!important}
+.hero-bottom{color:#282522!important;text-shadow:none!important;border-color:rgba(50,45,38,.45)!important}
+.section{position:relative;isolation:isolate;border-color:rgba(50,45,38,.35)!important}
+.section:after{content:"";position:absolute;z-index:-1;inset:0;background:url("../../assets/l4/01-overgrowth.jpg") center/cover no-repeat;opacity:.09;pointer-events:none}
+.section-index,.copy,.fact span,.language-group p,.note{color:#514e47!important}
+.section-body{border-color:rgba(50,45,38,.35)!important}
+.facts,.fact,.language-groups,.language-group{border-color:rgba(50,45,38,.5)!important}
+.contact-panel{background:#e5e2d8!important;color:#282522!important;border:1px solid rgba(50,45,38,.4)}
+.contact-panel :is(h1,h2,h3,h4,p,span,strong,small,a){color:#282522!important}
+@media(max-width:760px){
+ .hero-copy{width:100%!important;max-width:100%!important;padding:38px 0 30px!important;min-height:clamp(360px,108vw,460px)!important}
+ .hero-copy h1{font-size:clamp(48px,12vw,76px)!important}
+ .hero-side{position:relative!important;right:auto!important;top:auto!important;width:100%!important;min-height:220px!important;margin-top:-12px!important}
+ .hero:after{background:linear-gradient(90deg,rgba(246,245,239,.86),rgba(246,245,239,.38))!important}
+ .section:after{opacity:.07}
+}
 
 /* Palette compatibility: all surfaces and text follow the existing theme selector. */
 html[data-theme] body{background:var(--paper)!important;color:var(--ink)!important}
@@ -232,27 +267,27 @@ body{background:var(--paper)!important;color:var(--ink)!important}
 .contact-panel{background:var(--surface)!important;color:var(--ink)!important;border-color:var(--line)!important}
 .contact-panel :is(h1,h2,h3,h4,p,span,strong,small,a){color:var(--ink)!important}
 
-/* A6 — immersive full-bleed cover and architectural image column. */
-.hero{padding:0 0 26px!important}
-.hero:before{height:clamp(520px,68vw,760px)!important;opacity:1!important;filter:grayscale(.12) contrast(1.05)!important}
-.hero:after{height:clamp(520px,68vw,760px)!important;background:linear-gradient(90deg,color-mix(in srgb,var(--deep) 72%,transparent),color-mix(in srgb,var(--deep) 24%,transparent) 75%),linear-gradient(0deg,color-mix(in srgb,var(--deep) 58%,transparent),transparent 62%)!important}
-.hero-copy{min-height:clamp(520px,68vw,760px)!important;width:100%!important;max-width:100%!important;padding:64px 5.5% 52px!important}
-.hero-copy h1{font-family:var(--display)!important;font-size:clamp(52px,9.5vw,116px)!important;line-height:.88!important;letter-spacing:-.075em!important;text-transform:uppercase!important;max-width:920px!important;color:var(--deep-ink)!important}
-.hero-copy h1 span{font-style:normal!important;color:var(--deep-ink)!important}
-.hero-copy .eyebrow{color:var(--deep-ink)!important}
-.hero-side{background:var(--deep)!important;color:var(--deep-ink)!important;border:1px solid var(--line)!important;padding:24px 5.5%!important;grid-template-columns:1fr 1.5fr!important}
-.hero-side .name,.hero-side .role{color:var(--deep-ink)!important}
-.section{background:color-mix(in srgb,var(--surface) 84%,transparent)!important}
-#gruppenpsychotherapie .section-body{display:grid!important;grid-template-columns:minmax(125px,.42fr) minmax(0,1.58fr)!important;column-gap:26px!important;align-items:start}
-#gruppenpsychotherapie .section-body:before{content:"";grid-column:1;grid-row:1 / span 2;min-height:310px;background:url("../../assets/l4/03-stairwell.jpg") center/cover no-repeat;border:1px solid var(--line)}
+/* A7 — warm editorial architecture: framed hero photo and photo-led concept section. */
+.hero{padding-bottom:30px!important}
+.hero:before{height:clamp(500px,62vw,720px)!important;opacity:.7!important;filter:grayscale(.18) brightness(1.08)!important}
+.hero:after{height:clamp(500px,62vw,720px)!important;background:linear-gradient(90deg,color-mix(in srgb,var(--paper) 92%,transparent),color-mix(in srgb,var(--paper) 58%,transparent) 60%,color-mix(in srgb,var(--paper) 8%,transparent))!important}
+.hero-copy{width:62%!important;max-width:62%!important;min-height:clamp(500px,62vw,720px)!important;padding:54px 0 50px 4%!important;justify-content:center!important}
+.hero-copy h1{font-family:Georgia,"Times New Roman",serif!important;font-weight:400!important;font-size:clamp(56px,8vw,108px)!important;line-height:.86!important;letter-spacing:-.065em!important;text-transform:none!important;color:var(--ink)!important;text-shadow:none!important}
+.hero-copy h1 span{display:block;font-style:italic!important;color:var(--accent)!important}
+.hero-copy .eyebrow{color:var(--muted)!important;text-shadow:none!important}
+.hero-side{position:absolute!important;right:4%!important;top:11%!important;width:min(31%,350px)!important;min-height:390px!important;padding:0!important;display:flex!important;align-items:flex-end!important;justify-content:stretch!important;background:linear-gradient(0deg,color-mix(in srgb,var(--deep) 72%,transparent),transparent 55%),url("../../assets/l4/05-daylight.jpg") center/cover no-repeat!important;border:1px solid var(--line)!important;box-shadow:0 20px 55px color-mix(in srgb,var(--deep) 20%,transparent)!important}
+.hero-side>div{width:100%;padding:18px!important;background:color-mix(in srgb,var(--surface) 90%,transparent)!important;color:var(--ink)!important}
+.hero-side .name,.hero-side .role{color:var(--ink)!important}
+.hero-bottom{color:var(--ink)!important;border-color:var(--line)!important}
+#gruppenpsychotherapie .section-body{display:grid!important;grid-template-columns:minmax(125px,.42fr) minmax(0,1.58fr)!important;column-gap:28px!important;align-items:start}
+#gruppenpsychotherapie .section-body:before{content:"";grid-column:1;grid-row:1 / span 2;min-height:320px;background:url("../../assets/l4/03-stairwell.jpg") center/cover no-repeat;border:1px solid var(--line)}
 #gruppenpsychotherapie .section-body h2,#gruppenpsychotherapie .copy-grid{grid-column:2}
 #gruppenpsychotherapie .copy-grid{display:block!important}
-#gruppenpsychotherapie .copy-grid .lead{max-width:36ch;margin-bottom:20px}
-#gruppenpsychotherapie .copy{columns:2;column-gap:26px}
-#gruppenpsychotherapie .copy p{break-inside:avoid}
-#teilnahme .section-body{background:color-mix(in srgb,var(--surface) 90%,transparent)}
-.facts{background:color-mix(in srgb,var(--paper) 65%,transparent)}
-@media(max-width:760px){.hero:before,.hero:after{height:clamp(430px,122vw,560px)!important}.hero-copy{min-height:clamp(430px,122vw,560px)!important;padding:42px 18px 34px!important}.hero-copy h1{font-size:clamp(46px,12vw,76px)!important}.hero-side{grid-template-columns:1fr!important;padding:20px 18px!important}#gruppenpsychotherapie .section-body{display:block!important}#gruppenpsychotherapie .section-body:before{display:block;min-height:210px;margin:0 0 22px}#gruppenpsychotherapie .copy{columns:1}}
+#gruppenpsychotherapie .copy-grid .lead{max-width:38ch;margin-bottom:22px}
+#teilnahme .section-body{background:color-mix(in srgb,var(--surface) 78%,transparent)}
+.facts,.language-groups{background:color-mix(in srgb,var(--paper) 70%,transparent)}
+.contact-panel{background:var(--surface)!important}
+@media(max-width:760px){.hero:before,.hero:after{height:clamp(420px,118vw,520px)!important}.hero-copy{width:100%!important;max-width:100%!important;min-height:clamp(420px,118vw,520px)!important;padding:42px 18px 30px!important}.hero-copy h1{font-size:clamp(52px,12.8vw,82px)!important}.hero-side{position:relative!important;right:auto!important;top:auto!important;width:calc(100% - 36px)!important;min-height:260px!important;margin:-8px 18px 0!important}#gruppenpsychotherapie .section-body{display:block!important}#gruppenpsychotherapie .section-body:before{display:block;min-height:230px;margin:0 0 22px}}
 </style>
   <meta name="google" content="notranslate">
 </head>
@@ -261,7 +296,7 @@ body{background:var(--paper)!important;color:var(--ink)!important}
  <a class="wordmark" href="../../" data-de="Räume für innere Bewegung" data-ru="Пространство для внутренних измерений">Räume für innere Bewegung</a>
  <div class="controls">
   <nav class="variant-switch" aria-label="Designvarianten" data-de-label="Designvarianten" data-ru-label="Варианты дизайна">
-   <a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/">M3</a><a href="../m4/">M4</a><a href="../b1/" aria-label="B1 Original">B1</a><a href="../b2/" class="to-b2" aria-label="B2 · Light & Shadow Brutalism">B2 ↗</a>
+   <a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/">M3</a><a href="../m4/">M4</a><a href="../b1/" aria-label="B1 Original">B1</a><a href="../b2/" class="to-b2" aria-label="B2 · Light & Shadow Brutalism">B2 ↗</a><a href="../b1-g/" aria-current="page">A6</a><a href="../b1-h/">A7</a><a href="../b1-i/">A8</a>
   </nav>
   <div class="palette" role="group" aria-label="Farbthema wählen" data-de-label="Farbthema wählen" data-ru-label="Цветовая палитра">
    <button class="swatch" type="button" data-theme-choice="opaline" aria-label="Opaline" aria-pressed="false" style="background:linear-gradient(135deg,#be9ea8 50%,#f5f1ed 50%)"></button>
@@ -283,14 +318,14 @@ body{background:var(--paper)!important;color:var(--ink)!important}
 <div class="all-concepts-cta"><a href="../../" data-de="Alle Konzepte" data-ru="Все концепты">Alle Konzepte</a></div>
 
 <nav class="concept-directory" aria-label="Alle 12 Designkonzepte / Все 12 концепций">
-<a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/">M3</a><a href="../m4/">M4</a><a href="../b1/" aria-current="page">B1</a><a href="../b2/">B2</a><a href="../b3/">B3</a><a href="../b4/">B4</a><a href="../l1/">L1</a><a href="../l2/" aria-label="L2 · Lost Threshold">L2</a><a href="../l3/" aria-label="L3 · The Passage">L3</a><a href="../../#concept-l4" data-pending="true" aria-label="L4 · In Arbeit / В разработке">L4</a>
+<a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/">M3</a><a href="../m4/">M4</a><a href="../b1/">B1</a><a href="../b2/">B2</a><a href="../b3/">B3</a><a href="../b4/">B4</a><a href="../l1/">L1</a><a href="../l2/" aria-label="L2 · Lost Threshold">L2</a><a href="../l3/" aria-label="L3 · The Passage">L3</a><a href="../../#concept-l4" data-pending="true" aria-label="L4 · In Arbeit / В разработке">L4</a>
 </nav>
 <nav class="a-series-directory" aria-label="Neue A-Serie / New A-series" data-de-label="Neue A-Serie" data-ru-label="Новая серия A">
-<a href="../b1-a/" >A1</a><a href="../b1-b/" >A2</a><a href="../b1-c/" >A3</a><a href="../b1-d/" >A4</a><a href="../b1-e/" >A5</a><a href="../b1-g/" aria-current="page">A6</a><a href="../b1-h/" >A7</a>
+<a href="../b1-a/" >A1</a><a href="../b1-b/" >A2</a><a href="../b1-c/" >A3</a><a href="../b1-d/" >A4</a><a href="../b1-e/" >A5</a><a href="../b1-g/" >A6</a><a href="../b1-h/" aria-current="page">A7</a>
 </nav>
 
 <main class="shell">
- <section class="hero b1-b" aria-labelledby="title"><div class="hero-image-note" aria-hidden="true"></div>
+ <section class="hero b1-c" aria-labelledby="title"><div class="hero-image-note" aria-hidden="true"></div>
   <div class="hero-copy">
    <p class="eyebrow" data-de="Psychotherapeutische Praxis · Mainz" data-ru="Психотерапевтическая практика · Майнц">Psychotherapeutische Praxis · Mainz</p>
    <h1 id="title" data-de="Räume für innere Bewegung" data-ru="Пространство для внутренних измерений">Räume für <span>innere Bewegung</span></h1>
@@ -299,6 +334,7 @@ body{background:var(--paper)!important;color:var(--ink)!important}
    <div><p class="name">Dipl.-Psych. Ekaterina Drunk</p><p class="role" data-de="Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie" data-ru="Психолог-психотерапевт, специалист по глубинно-психологически ориентированной психотерапии">Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie</p></div>
   </aside>
   <div class="hero-bottom"><span data-de="Gruppenpsychotherapie" data-ru="Групповая психотерапия">Gruppenpsychotherapie</span><span>Mainz · DE / RU</span></div>
+  <p class="photo-credit">Foto: <a href="https://commons.wikimedia.org/wiki/File:Budapest,_Lip%C3%B3tmez%C5%91,_OPNI,_21.jpg" target="_blank" rel="noopener">Random photos 1989 · Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
  </section>
  <section class="section" id="gruppenpsychotherapie">
   <p class="section-index" data-de="Konzept" data-ru="Концепция">Konzept</p>
@@ -350,10 +386,10 @@ function setTheme(theme,save=true){
  root.dataset.theme=theme;
  swatches.forEach(button=>button.setAttribute("aria-pressed",String(button===active)));
  document.querySelector('meta[name="theme-color"]').content=getComputedStyle(root).getPropertyValue("--paper").trim();
- if(save){try{localStorage.setItem("b1-theme",theme)}catch(e){}}
+ if(save){try{localStorage.setItem("a6-theme",theme)}catch(e){}}
 }
 swatches.forEach(button=>button.addEventListener("click",()=>setTheme(button.dataset.themeChoice)));
-try{const saved=localStorage.getItem("b1-theme");if(saved)setTheme(saved,false)}catch(e){}
+try{const saved=localStorage.getItem("a6-theme");if(saved)setTheme(saved,false)}catch(e){}
 let language="de";
  root.lang=language;
  document.querySelectorAll("[data-de-label][data-ru-label]").forEach(element=>element.setAttribute("aria-label",element.dataset.deLabel));
