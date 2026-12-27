@@ -1015,3 +1015,12 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Kept B1-D's text-first sections and facts/language-group grid; no L1 place selector, chapter photo gallery, mosaic or other photo-gallery markup remains.
 - Other variants A/B/C/E and the original L1 file were not changed.
 - Static source checks: hero is first section; expected L1 hero elements exist; B1 content grid, facts and language groups exist; L1 gallery markup absent; mobile hero breakpoint present. Real browser render, image network loading and Android/desktop visual QA remain pending.
+
+## PSY-2026-12-27-B1-D-CLEAN-HERO-F-ALTERNATIVE-014
+
+- User feedback on B1-D: mobile view looked like two competing hero photographs / gallery image below the title.
+- B1-D corrected: removed the separate `.hero-visual` photo card and stamp completely; removed the leftover B1 background-image pseudo-element that was layering a second, unrelated photo over L1's hero background. Kept one full-bleed L1 Drapetsona image, L1 title/profile/CTA, and B1 content grid below.
+- Added B1-F as a distinct alternative: same single-photo L1 hero, with the profile and CTA moved into a separate horizontal band immediately below the image; B1 content grid follows. No gallery or second hero image.
+- Updated comparison index with D and F descriptions.
+- Only B1-D, new B1-F and comparison index changed. L1 and A/B/C/E remain untouched.
+- Static source checks: D/F hero has no second image element or gallery visual; D retains B1 grid; F has separate profile band and B1 grid; comparison index links both. Browser/network/mobile visual QA pending.
