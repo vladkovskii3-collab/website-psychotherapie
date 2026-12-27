@@ -154,6 +154,17 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 .hero-copy h1 span{color:#fff}
 .hero-side{background:rgba(35,43,43,.78);border-color:rgba(255,255,255,.72);backdrop-filter:blur(5px)}
 
+
+/* Mobile: keep the photographic hero clear and move the profile card below it.
+   Desktop composition remains unchanged. */
+@media(max-width:760px){
+ .hero{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0 0 28px}
+ .hero:before,.hero:after{inset:0 0 auto;height:clamp(360px,108vw,460px)}
+ .hero-copy{display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(360px,108vw,460px);padding:38px 0 22px}
+ .hero-side{width:100%;min-height:0;margin:0;padding:18px;background:var(--deep);backdrop-filter:none}
+ .hero-side .name{margin:22px 0 7px}
+ .hero-bottom{margin-top:0;padding-top:12px}
+}
 </style>
   <meta name="google" content="notranslate">
 </head>
