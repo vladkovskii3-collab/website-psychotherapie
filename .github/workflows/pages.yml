@@ -213,7 +213,7 @@ jobs:
           if "praxis-drunk@proton.me" not in source or "0157 362 362 59" not in source:
               raise SystemExit("L3 contact information is incomplete")
           for key in set(parser.i18n):
-              count = len(re.findall(r"(?<![\\w])" + re.escape(key) + r"\\s*:", source[source.index("const copy = {"):]))
+              count = len(re.findall(r"\\b" + re.escape(key) + r"\\s*:", source[source.index("const copy = {"):]))
               if count < 2:
                   raise SystemExit(f"L3 DE/RU translation missing for {key}")
           start = source.find("<script>")
