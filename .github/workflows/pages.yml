@@ -155,6 +155,35 @@ jobs:
             git commit -m "Add original Wikimedia corridor image for L3"
             git push origin HEAD:design/12-sites-gallery
           fi
+      - name: Download and validate the supplied Pexels L3 room original
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="public/assets/l3/amber-room.jpg"
+          mkdir -p "public/assets/l3"
+          curl --fail --location --silent --show-error --retry 3 --retry-delay 2 \
+            -A "website-psychotherapie L3 Pexels image import" \
+            "https://images.pexels.com/photos/15616010/pexels-photo-15616010.jpeg?auto=compress&cs=tinysrgb&w=2000" \
+            -o "$target"
+          test -s "$target"
+          file --mime-type "$target" | grep -q "image/jpeg"
+          python3 - <<'PY'
+          from pathlib import Path
+          image = Path("public/assets/l3/amber-room.jpg")
+          data = image.read_bytes()
+          if data[:3] != bytes.fromhex("ffd8ff") or len(data) < 50000:
+              raise SystemExit("Pexels L3 image is not a valid high-resolution JPEG")
+          print(f"Pexels L3 image downloaded: {len(data)} bytes")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$target"
+          if git diff --cached --quiet; then
+            echo "Pexels L3 original already matches the repository."
+          else
+            git commit -m "Add supplied Pexels room image for L3"
+            git push origin HEAD:design/12-sites-gallery
+          fi
       - name: Validate L3 single-image concept, palette, copy and assets
         shell: bash
         run: |
@@ -166,7 +195,7 @@ jobs:
 
           source = Path("public/sites/l3/index.html").read_text(encoding="utf-8")
           image_path = Path("public/assets/l3/lipotmez-opni-corridor.jpg")
-          amber_room_path = Path("public/assets/l3/amber-room.webp")
+          amber_room_path = Path("public/assets/l3/amber-room.jpg")
 
           class L3Parser(HTMLParser):
               def __init__(self):
@@ -199,12 +228,14 @@ jobs:
           if data[:3] != bytes.fromhex("ffd8ff"):
               raise SystemExit("L3 local hero asset is not a JPEG")
           if not amber_room_path.is_file():
-              raise SystemExit("L3 user-provided second photo is missing")
+              raise SystemExit("L3 Pexels second photo is missing")
           amber_data = amber_room_path.read_bytes()
-          if amber_data[:4] != b"RIFF" or amber_data[8:12] != b"WEBP":
-              raise SystemExit("L3 user-provided second photo is not a valid WebP")
-          if 'data-photo="corridor"' not in source or 'data-photo="amber-room"' not in source or 'amber-room.webp' not in source:
+          if amber_data[:3] != bytes.fromhex("ffd8ff") or len(amber_data) < 50000:
+              raise SystemExit("L3 Pexels second photo is not a valid high-resolution JPEG")
+          if 'data-photo="corridor"' not in source or 'data-photo="amber-room"' not in source or 'amber-room.jpg' not in source:
               raise SystemExit("L3 photo switcher or second-photo mapping is missing")
+          if "15616010" not in source or "Pexels" not in source:
+              raise SystemExit("L3 Pexels source or attribution is missing")
           if 'function setPhoto(key)' not in source or 'amberRoomCredit' not in source:
               raise SystemExit("L3 photo-switching behavior or credit toggle is missing")
           if parser.themes != expected_themes:
@@ -235,7 +266,7 @@ jobs:
           script = Path("/tmp/l3-inline.js")
           script.write_text(source[start + len("<script>"):end], encoding="utf-8")
           subprocess.run(["node", "--check", str(script)], check=True)
-          print(f"L3 validation passed: two switchable local photos ({len(data)} + {len(amber_data)} bytes), 12 palettes, bilingual labels, concept navigation, reduced-motion and JS syntax.")
+          print(f"L3 validation passed: two switchable local JPEG photos ({len(data)} + {len(amber_data)} bytes), 12 palettes, bilingual labels, concept navigation, reduced-motion and JS syntax.")
           PY
       - name: Configure Pages
         uses: actions/configure-pages@v5
