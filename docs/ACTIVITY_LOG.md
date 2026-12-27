@@ -847,3 +847,14 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Final artifact was smoke-tested again in local Chromium at 360×800, 390×844, 768×1024 and 1440×1000: all six assets loaded; frame selection, exposure, silver mode, magnifier, contact sheet and frame selection, full viewer/Escape, and DE/RU passed; no JavaScript errors or horizontal overflow. The language control, arrows, pill switches, and tool buttons measured at least 44px in their relevant viewport styles.
 - Desktop and mobile screenshots from the extracted artifact visually inspected in the local browser. This is simulated local browser QA, not physical-device user acceptance. Next step is the user's own Android review and visual approval.
 - No files from M1–M4, B1–B4 or L1–L3 were modified. No Cloudflare or TinyFish actions were performed.
+
+
+### PSY-2026-12-27-L4-REVISION-001 — started — 2026-12-27T08:04:43+01:00
+
+- **Action:** Apply owner feedback to L4 AFTERIMAGE: make frame 03's vertical photograph legible without cropping; preserve and improve the loupe's touch-slider interaction; add the 12-colour palette system from L3 while retaining the existing Darkroom palette; replace the public AFTERIMAGE headline with the practice name “Räume für innere Bewegung”; add the psychologist's exact waiting-room/doorbell notice at the end in German and Russian.
+- **Purpose:** Align the live L4 concept with the owner's Android review and the psychologist's supplied content without changing the concept's photographic-darkroom direction.
+- **Scope:** branch `design/12-sites-gallery`; target `public/sites/l4/index.html`; no other concept files. Pages workflow remains the controlled deployment workflow on `main`, sourcing `design/12-sites-gallery`.
+- **Evidence:** owner screenshots/video uploaded in this conversation; current L4 source SHA `20b8359fc65961ee7937c620a657088d108e62d3`; frame 03 asset verified from current Pages artifact as 2400×3600 JPEG.
+- **Checks planned:** inspect diff; Node.js syntax check; validator update if needed; responsive browser QA at 360/390/768/1440 CSS px; verify all palette states, frame 03 main/contact/rail presentation, magnifier slider/touch interaction, DE/RU copy and waiting-room note; run Pages workflow and inspect final artifact.
+- **Not checked yet:** actual physical Android device after new deployment; user's final acceptance.
+- **Next:** implement the smallest coherent changes on the L4 file, then run tests and deploy through the existing workflow.
