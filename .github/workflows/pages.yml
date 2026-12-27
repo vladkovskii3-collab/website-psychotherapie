@@ -397,6 +397,18 @@ jobs:
               raise SystemExit("L4 should load local photographs, not hotlink Pexels at runtime")
           if "prefers-reduced-motion" not in source or ":focus-visible" not in source:
               raise SystemExit("Missing reduced-motion or visible focus support")
+          touch_rules = [
+              ".pill-switch{min-width:76px;min-height:44px;",
+              ".tool-button{width:100%;min-height:44px;",
+              ".arrow-btn{width:44px;height:44px;",
+              "min-height:44px"
+          ]
+          for rule in touch_rules:
+              if rule not in source:
+                  raise SystemExit(f"Missing mobile touch-target rule: {rule}")
+          for invented_place in ["Bratislava", "Leipzig", "Kyiv"]:
+              if invented_place in source:
+                  raise SystemExit(f"Unverified location label remains in L4: {invented_place}")
           if "data-de=" not in source or "data-ru=" not in source:
               raise SystemExit("L4 bilingual interface is missing")
           if "praxis-drunk@proton.me" not in source or "0157 362 362 59" not in source:
