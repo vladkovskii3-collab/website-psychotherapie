@@ -803,3 +803,12 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Scope isolation: no changes to M1–M4, B1–B4, L1–L3.
 - Source commits: L4 page `334fdf15af8611604f11e7041d559eb3ba4bb52e`; copy/initial-layer correction `b9419c3a4be2a4af863179698b699729b05bc77c`; catalog `552855c3d7bd8c8f0b5ba132625fea3c0b49229a`; passport `ae19dfebe9e623c77260efbe7f6cde17f3f6b199`.
 - Static code review and deployment are pending. Need validate HTML/JS, controls, accessibility, responsive behavior, reduced motion, then publish using existing Pages workflow. User review on Android and desktop remains mandatory; do not call L4 accepted based on source commit or deployment alone.
+
+
+### L4 STRATA — Pages deployment confirmed — 2026-12-27
+
+- GitHub Actions run #149 / ID `52067947922` completed `success`; all 11 steps succeeded, including the dedicated L4 validation step and Deploy.
+- Artifact `github-pages` ID `17958802917` downloaded and inspected. Archive contains `./sites/l4/index.html` (34,065 bytes) and root `./index.html`; catalog contains the active `./sites/l4/` link.
+- Artifact inspection confirms all 3 view modes, all 12 theme tokens, DE/RU content, and L4 catalog entry. Dedicated workflow validation also confirms 3 views, 3 layers, 12 palettes, reduced-motion/focus hooks, catalog link and Node.js inline-script syntax.
+- Published URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l4/ . Catalog: https://vladkovskii3-collab.github.io/website-psychotherapie/ . Workflow: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52067947922 .
+- Actual live browser URL could not be independently fetched from this environment (DNS/network restriction). Local Chromium screenshot attempt timed out. Do not claim real browser/device visual QA or user acceptance. User should review on Android and desktop and test every control.
