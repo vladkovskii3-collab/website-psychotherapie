@@ -243,3 +243,14 @@ The B2 hero identity correction is deployed. GitHub Pages run #92 (`51972653659`
 - Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l1/.
 - Browser QA and owner acceptance remain pending. Deployment success is not proof of correct mobile/desktop rendering.
 - Next: owner checks all eight Drapetsona photos, gallery order/crops, location switching and DE/RU on phone and desktop.
+
+
+## 2026-12-27 update — L2 accepted; navigation and M3 palette
+
+- Owner explicitly confirmed: **L2 can be closed**. L2 is accepted as a completed concept; future work is limited to concrete defects or explicit new requests.
+- The live concept set currently contains M1–M4, B1–B4 and L1–L2. L3/L4 remain placeholders and must not be presented as implemented.
+- All ten existing concept pages now include a visible “Alle Konzepte / Все концепты” link to the catalogue. Direct L2 links replace the former placeholder anchors on M1–M4, B1–B4 and L1. L2 now has a full concept-navigation strip.
+- M3's palette bug was a JavaScript allow-list omission: the four new swatches and CSS token definitions existed, but `themeColors` only recognized the original eight palette keys. The allow-list now includes Pure White, Pure Black, Graphite and Forest.
+- Source branch: `design/12-sites-gallery`; Pages deployment trigger: `main`; Pages run #139 / ID `52037779996` completed successfully.
+- Source/CI checks passed as recorded in `docs/ACTIVITY_LOG.md`. Real-browser Android/desktop QA and actual M3 swatch interaction remain unverified.
+- Next Lost Places concept: recover the approved L3 brief from Notion before implementation.
