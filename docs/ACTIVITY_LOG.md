@@ -910,3 +910,19 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Scope closed: the 12-concept visual showcase/editor phase. This does not claim that a separate production website has been built or launched; any future production implementation depends on Katya selecting a concept and confirming content.
 - Remaining handoff item: owner has already drafted a letter to Katya and will provide it for formatting/organization. No further design/code changes planned.
 - No other site concepts, assets, branches, repository visibility, or infrastructure changed in this closure step.
+
+
+## PSY-2026-12-27-B1-VISUAL-DIRECTIONS-001 — THREE B1-BASED OPTIONS CREATED
+
+- Date/time: 2026-12-27 (Europe/Berlin; exact minute not captured).
+- Status: implementation created on isolated review branch; public deployment and browser QA not performed.
+- User decision: preserve B1's approved information grid and rectangular Rahmen structures; create three copies and explore visual treatments based on the psychologist's feedback for L1, M3 and L3.
+- Branch: `design/b1-visual-directions`, created from `design/12-sites-gallery`. The original B1 page and gallery branch were not modified.
+- Files added: `public/sites/b1-a/index.html`, `public/sites/b1-b/index.html`, `public/sites/b1-c/index.html`, and comparison index `public/sites/b1-review/index.html`.
+- Directions: B1-A Old Gallery (faded/desaturated gallery image behind B1 composition); B1-B Light Inscription (bright image and white display typography); B1-C Faded Passage (right-side image fading into the B1 background).
+- Shared baseline: copied from `public/sites/b1/index.html`; original B1 grid, information sections, facts, language-group blocks, contact block and DE/RU content retained. Variant labels and B1-original navigation adjusted for the sibling paths.
+- Image reference: existing M3 artwork URL `https://festivation.com/images/authentic-palermo-neighborhoods.webp` reused as a prototype visual reference. Production usage rights and image availability have not been verified; replace with a cleared/local asset before production if required.
+- Commits: B1-A `73b4856ea4135d5a07675bb7ac9933a8ca9e458a`; B1-B `4f532e1d4ba70e13bb14c19291feb194bb39d9af`; B1-C `b3110f3ed1fedc030ee701e46fa75cc1a39e9d45`; comparison index `f03adab57e0a7bd227a301fa893a6de63ffaacfd`.
+- Readback: fetched all four added files from the branch. All three variant pages contain the B1 grid/facts structure and gallery image reference; the comparison page contains links to A/B/C and back to original B1.
+- Not checked: browser rendering, responsive visual QA, actual remote image load, keyboard/accessibility behavior, or live Pages deployment. The branch is isolated and is not yet a public preview URL.
+- Next: run source/relative-link checks, then arrange a preview deployment only after confirming the Pages workflow can safely publish this review branch without changing the existing live source. Owner compares the three options and selects/combines elements before production implementation.
