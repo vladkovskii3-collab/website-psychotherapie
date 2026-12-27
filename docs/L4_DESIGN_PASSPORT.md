@@ -1,7 +1,7 @@
 # L4 — AFTERIMAGE / Interactive Darkroom
 
 **ID:** PSY-2026-12-27-L4-002  
-**Status:** New direction implemented in source; photograph asset import, automated validation, deployment and real-device QA pending  
+**Status:** Published after owner feedback revision; GitHub Actions and artifact checks passed; owner Android visual acceptance pending  
 **Date:** 2026-12-27 (Europe/Berlin)
 
 ## Concept statement
@@ -91,3 +91,22 @@ A local Playwright/Chromium smoke test was run against the Pages artifact with l
 - Workflow run #152 intentionally failed before artifact upload/deploy because the strengthened validator found old city names in three image alt texts. Those alt texts were corrected; run #153 is the current publication attempt and must be checked before claiming the latest source is deployed.
 
 This is a local simulated browser QA, not a real Android device test or external live-site test. User visual approval remains pending.
+
+
+## Owner feedback revision — 2026-12-27
+
+The owner reviewed the published concept and approved the overall direction. Applied the requested refinements:
+
+1. **Frame 03 / portrait image:** the original 2400×3600 photograph now activates a dedicated portrait-format print stage when selected. The main print, film-rail thumbnail and contact-sheet tile preserve the full image with `object-fit:contain` and top alignment rather than cropping it into the landscape treatment used by other frames.
+2. **Magnifier:** retained the original horizontal focus slider and added a second vertical-position slider. Both controls update the loupe and image focal point; direct pointer movement synchronizes both sliders. The loupe center is clamped so it remains within the image at extreme positions. Both sliders are keyboard accessible and have 44px track height.
+3. **Colour palette:** added the 12 palette variants from L3 plus the original Darkroom palette (13 total). The palette changes the page surfaces, text and accent tokens while keeping the photographic paper legible. Swatches have 44×44px hit areas; on mobile the palette becomes a horizontally scrollable second header row.
+4. **Public identity:** replaced the public `AFTERIMAGE` hero heading with the practice name **Räume für innere Bewegung**. Updated the document title, intro and footer so the concept name remains a catalogue/internal label, not the therapist's public brand.
+5. **Waiting-room notice:** added the supplied copy as the final content block before the footer, with German original and Russian translation:
+   - DE: “Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend.”
+   - RU: “Зала ожидания в моей практике нет. Пожалуйста, позвоните в дверной звонок к назначенному времени. Я сразу открою.”
+
+**Final source commit:** `4a7b14e12771cdb8969ca3fd75d57af466a56791` on `design/12-sites-gallery`. Only `public/sites/l4/index.html` changed in the site source for this revision; M1–M4, B1–B4, L1–L3 remain untouched. The Pages workflow validator was updated on `main` to enforce the portrait treatment, two-axis loupe, exact copy, practice heading, 13 palette entries and 44px palette targets.
+
+**Publication:** GitHub Actions run #157 / ID `52073494433` completed `success`; checkout commit was confirmed as `4a7b14e12771cdb8969ca3fd75d57af466a56791`. Artifact `github-pages` ID `17960849301` (77,388,579 bytes). Public page: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l4/ . Workflow: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52073494433 .
+
+**Final artifact checks:** Node.js syntax check passed; 13 palette buttons detected; both loupe sliders and two-axis positioning function present; portrait stage/contact-sheet/film-thumb treatments present; practice heading and both waiting-room texts present; no public `AFTERIMAGE` heading/footer; all six local JPEG assets are valid. A local Playwright navigation attempt was blocked by the execution environment's local-URL restrictions, so no fresh browser-interaction or physical Android QA is claimed for this revision. The GitHub Actions structural/content validator and deployment passed. Owner's Android visual acceptance remains pending.
