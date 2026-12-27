@@ -46,7 +46,7 @@ button{font:inherit}
 .palette{display:flex;align-items:center;gap:6px;max-width:62vw;overflow-x:auto;scrollbar-width:none;padding:7px 4px}
 .palette::-webkit-scrollbar{display:none}
 .palette button{width:12px;height:12px;flex:0 0 12px;padding:0;border:1px solid color-mix(in srgb,var(--header-ink) 58%,transparent);border-radius:50%;cursor:pointer}
-.palette button[aria-pressed=true]{outline:1px solid var(--header-ink);outline-offset:3px}
+.palette button[aria-pressed=true]{outline:1px solid var(--header-ink);outline-offset:3px}.palette button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .palette button:focus-visible,.lang:focus-visible,.all-link:focus-visible,.concepts a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .lang{border:1px solid color-mix(in srgb,var(--header-ink) 42%,transparent);background:transparent;color:var(--header-ink);padding:8px 10px;font:9px var(--mono);letter-spacing:.12em;white-space:nowrap;cursor:pointer}
 .concept-wrap{padding:0 clamp(16px,3vw,48px);background:var(--bg);border-bottom:1px solid var(--line)}
@@ -163,7 +163,7 @@ button{font:inherit}
 </header>
 
 <div class="concept-wrap">
- <nav class="concepts" aria-label="Designkonzepte">
+ <nav class="concepts" id="conceptNav" aria-label="Designkonzepte">
   <a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/">M3</a><a href="../m4/">M4</a>
   <a href="../b1/">B1</a><a href="../b2/">B2</a><a href="../b3/">B3</a><a href="../b4/">B4</a>
   <a href="../l1/">L1</a><a href="../l2/">L2</a><a href="./" aria-current="page">L3</a><a href="../../#concept-l4">L4</a>
@@ -264,6 +264,7 @@ const copy = {
  }
 };
 let language="de";
+const themeLabels={opaline:{de:"Opal-Palette",ru:"Опаловая палитра"},sage:{de:"Salbei-Palette",ru:"Шалфейная палитра"},"night-teal":{de:"Dunkelpetrol-Palette",ru:"Тёмно-бирюзовая палитра"},wine:{de:"Weinrot-Palette",ru:"Винная палитра"},blue:{de:"Blaue Palette",ru:"Синяя палитра"},clay:{de:"Ton-Palette",ru:"Глиняная палитра"},concrete:{de:"Beton-Palette",ru:"Бетонная палитра"},steel:{de:"Stahl-Palette",ru:"Стальная палитра"},"pure-white":{de:"Pure White",ru:"Чистый белый"},"pure-black":{de:"Pure Black",ru:"Чистый чёрный"},graphite:{de:"Graphit-Palette",ru:"Графитовая палитра"},forest:{de:"Wald-Palette",ru:"Лесная палитра"}};
 function setLanguage(next){
  language=next;
  document.documentElement.lang=language;
@@ -277,6 +278,8 @@ function setLanguage(next){
  document.getElementById("heroImage").alt=copy[language].imageAlt;
  document.title=language==="de"?"L3 — The Passage · Räume für innere Bewegung":"L3 — The Passage · Räume für innere Bewegung";
  document.querySelector(".palette").setAttribute("aria-label",copy[language].palette);
+ document.querySelectorAll(".palette [data-theme]").forEach(item=>item.setAttribute("aria-label",themeLabels[item.dataset.theme][language]));
+ document.getElementById("conceptNav").setAttribute("aria-label",language==="de"?"Designkonzepte":"Дизайн-концепции");
 }
 document.getElementById("langToggle").addEventListener("click",()=>setLanguage(language==="de"?"ru":"de"));
 const allowedThemes=new Set(["opaline","sage","night-teal","wine","blue","clay","concrete","steel","pure-white","pure-black","graphite","forest"]);
