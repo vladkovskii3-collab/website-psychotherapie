@@ -96,11 +96,6 @@ html.is-silver .main-photo{filter:grayscale(1) brightness(calc(.52 + var(--expos
 .frame-cross:before{width:17px;height:1px;top:8px;left:0}
 .frame-cross:after{height:17px;width:1px;left:8px;top:0}
 .frame-cross.a{top:16px;left:16px}.frame-cross.b{top:16px;right:16px}.frame-cross.c{bottom:16px;left:16px}.frame-cross.d{bottom:16px;right:16px}
-.image-stage.detail-active{cursor:crosshair}
-.loupe{display:none;position:absolute;z-index:4;width:clamp(118px,17vw,190px);aspect-ratio:1;border-radius:50%;border:5px solid var(--paper);box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 80%,transparent),0 12px 34px rgba(0,0,0,.55);overflow:hidden;pointer-events:none;transform:translate(-50%,-50%);background:var(--night-3);left:50%;top:50%}
-.detail-active .loupe{display:block}
-.loupe img{width:100%;height:100%;object-fit:cover;transform:scale(2.1);display:block;filter:brightness(calc(.52 + var(--exposure)*.48)) contrast(calc(.74 + var(--exposure)*.32)) saturate(calc(.18 + var(--exposure)*.82))}
-html.is-silver .loupe img{filter:grayscale(1) brightness(calc(.52 + var(--exposure)*.48)) contrast(calc(.74 + var(--exposure)*.32))}
 .print-caption{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;padding:13px 2px 12px;color:var(--ink)}
 .print-caption strong{display:block;font:600 11px var(--sans);letter-spacing:.04em;text-transform:uppercase}
 .print-caption small{display:block;margin-top:4px;font:8px var(--mono);color:var(--muted-dark);letter-spacing:.06em;text-transform:uppercase}
@@ -128,10 +123,6 @@ input[type=range]{width:100%;accent-color:var(--safelight);height:44px;cursor:po
 .tool-button{width:100%;min-height:44px;padding:10px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid var(--line);background:transparent;color:var(--chalk);font:9px var(--mono);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:background .2s,border-color .2s}
 .tool-button:hover{background:color-mix(in srgb,var(--safelight) 12%,transparent);border-color:var(--safelight)}
 .tool-button .symbol{color:var(--safelight);font-size:15px}
-.detail-control{display:none;gap:12px}
-.detail-control.visible{display:grid}
-.detail-control .range-control{min-width:0}
-.detail-control input[type=range]{touch-action:pan-y}
 .controls-note{color:var(--muted);font:8px/1.55 var(--mono);margin-top:auto}
 .film-rail{position:relative;background:var(--night-2);border:1px solid var(--line);padding:28px 10px 20px;display:flex;flex-direction:column;align-items:center;gap:9px;min-width:0}
 .film-rail:before,.film-rail:after{content:"";position:absolute;left:0;right:0;height:10px;background:repeating-linear-gradient(90deg,transparent 0 8px,var(--night) 8px 18px,transparent 18px 26px);opacity:.9}
@@ -331,7 +322,6 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
       <span class="frame-edge" aria-hidden="true"></span>
       <span class="frame-cross a" aria-hidden="true"></span><span class="frame-cross b" aria-hidden="true"></span>
       <span class="frame-cross c" aria-hidden="true"></span><span class="frame-cross d" aria-hidden="true"></span>
-      <div class="loupe" id="loupe" aria-hidden="true"><img id="loupePhoto" src="../../assets/l4/01-overgrowth.jpg" alt=""></div>
       <div class="photo-arrows">
        <button class="arrow-btn" id="prevFrame" type="button" aria-label="Vorheriges Foto">‹</button>
        <button class="arrow-btn" id="nextFrame" type="button" aria-label="Nächstes Foto">›</button>
@@ -361,23 +351,9 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
     <div class="switch-copy"><strong data-de="Silberabzug" data-ru="Серебряный отпечаток">Silberabzug</strong><small data-de="FARBE / MONOCHROM" data-ru="ЦВЕТ / МОНОХРОМ">FARBE / MONOCHROM</small></div>
     <button class="pill-switch" id="silverToggle" type="button" aria-pressed="false">COLOR</button>
    </div>
-   <div class="switch-row">
-    <div class="switch-copy"><strong data-de="Lupe" data-ru="Лупа">Lupe</strong><small data-de="DETAILS UNTERSUCHEN" data-ru="РАССМОТРЕТЬ ДЕТАЛИ">DETAILS UNTERSUCHEN</small></div>
-    <button class="pill-switch" id="lensToggle" type="button" aria-pressed="false" data-label-de="AUS" data-label-ru="ВЫКЛ">AUS</button>
-   </div>
-   <div class="detail-control" id="detailControl">
-    <div class="range-control">
-     <label class="control-label" for="lensPosition"><span data-de="HORIZONTALE POSITION" data-ru="ПО ГОРИЗОНТАЛИ">HORIZONTALE POSITION</span><span id="lensValue">50%</span></label>
-     <input type="range" id="lensPosition" min="5" max="95" value="50" aria-label="Horizontale Position der Lupe / Положение лупы по горизонтали">
-    </div>
-    <div class="range-control">
-     <label class="control-label" for="lensVerticalPosition"><span data-de="VERTIKALE POSITION" data-ru="ПО ВЕРТИКАЛИ">VERTIKALE POSITION</span><span id="lensVerticalValue">50%</span></label>
-     <input type="range" id="lensVerticalPosition" min="5" max="95" value="50" aria-label="Vertikale Position der Lupe / Положение лупы по вертикали">
-    </div>
-   </div>
    <button class="tool-button" id="contactOpen" type="button"><span data-de="Kontaktbogen öffnen" data-ru="Открыть контактный лист">Kontaktbogen öffnen</span><b class="symbol">↗</b></button>
    <button class="tool-button" id="fullOpen" type="button"><span data-de="Vollformat ansehen" data-ru="Открыть полный размер">Vollformat ansehen</span><b class="symbol">⤢</b></button>
-   <p class="controls-note" data-de="Wähle einen Bildrahmen. Verändere die Entwicklung. Untersuche die Oberfläche mit der Lupe." data-ru="Выбери кадр. Измени проявление. Изучи поверхность с помощью лупы.">Wähle einen Bildrahmen. Verändere die Entwicklung. Untersuche die Oberfläche mit der Lupe.</p>
+   <p class="controls-note" data-de="Wähle einen Bildrahmen. Verändere die Entwicklung und wechsle zwischen Farbe und Monochrom." data-ru="Выбери кадр, настрой проявление и переключай цветной или монохромный режим.">Wähle einen Bildrahmen. Verändere die Entwicklung und wechsle zwischen Farbe und Monochrom.</p>
   </aside>
 
   <div class="film-rail" id="filmRail" aria-label="Filmstreifen mit sechs Fotos">
@@ -469,11 +445,10 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
   {src:"../../assets/l4/05-daylight.jpg",title:"05 / DAYLIGHT",de:"Licht · leere Fenster",ru:"Свет · пустые окна",author:"Max Kladitin",url:"https://www.pexels.com/photo/abandoned-building-in-sunlight-25312094/",altDe:"Sonnenlicht fällt durch Fenster in einen verlassenen Raum",altRu:"Солнечный свет падает через окна в заброшенную комнату"},
   {src:"../../assets/l4/06-silver.jpg",title:"06 / SILVER",de:"Treppe · Schwarzweiß",ru:"Лестница · чёрно-белое фото",author:"İrem Dur",url:"https://www.pexels.com/photo/abandoned-building-interior-with-stairs-34686275/",altDe:"Schwarzweißaufnahme einer verfallenen Treppe in einem verlassenen Gebäude",altRu:"Чёрно-белая фотография разрушающейся лестницы в заброшенном здании"}
  ];
- let active=0,lang="de",silver=false,lensOn=false;
- const mainPhoto=$("#mainPhoto"),loupePhoto=$("#loupePhoto"),stage=$("#imageStage"),paper=$("#printPaper");
+ let active=0,lang="de",silver=false;
+ const mainPhoto=$("#mainPhoto"),stage=$("#imageStage"),paper=$("#printPaper");
  const railButtons=$$("[data-frame]");
  const exposure=$("#exposure");
- const lensHorizontal=$("#lensPosition"),lensVertical=$("#lensVerticalPosition");
  function setLanguage(next){
   lang=next;root.lang=lang;
   $$("[data-de][data-ru]").forEach(el=>{el.innerHTML=lang==="de"?el.dataset.de:el.dataset.ru});
@@ -496,7 +471,7 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
   paper.classList.add("is-changing");
   mainPhoto.classList.add("is-loading");
   mainPhoto.src=f.src;mainPhoto.alt=lang==="de"?f.altDe:f.altRu;
-  loupePhoto.src=f.src;$("#fullImage").src=f.src;$("#fullImage").alt=mainPhoto.alt;
+  $("#fullImage").src=f.src;$("#fullImage").alt=mainPhoto.alt;
   $("#photoTitle").textContent=f.title;
   $("#photoSub").textContent=lang==="de"?f.de:f.ru;
   $("#photoAuthor").textContent=f.author;
@@ -508,7 +483,6 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
   const sheetButtons=$$("[data-sheet-frame]");
   sheetButtons.forEach((b,i)=>b.setAttribute("aria-pressed",String(i===active)));
   setTimeout(()=>{mainPhoto.classList.remove("is-loading");paper.classList.remove("is-changing")},160);
-  if(lensOn) updateLoupePosition(Number(lensHorizontal.value),Number(lensVertical.value));
  }
  function renderContactSheet(){
   const grid=$("#contactSheetGrid");
@@ -527,40 +501,12 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
   $("#silverToggle").setAttribute("aria-pressed",String(silver));
   $("#silverToggle").textContent=silver?"SILVER":"COLOR";
  }
- function setLens(value){
-  lensOn=value;stage.classList.toggle("detail-active",lensOn);
-  $("#lensToggle").setAttribute("aria-pressed",String(lensOn));
-  $("#lensToggle").textContent=lensOn?(lang==="de"?"AN":"ВКЛ"):(lang==="de"?"AUS":"ВЫКЛ");
-  $("#detailControl").classList.toggle("visible",lensOn);
-  $("#detailHint").textContent=lensOn?(lang==="de"?"LUPE AKTIV · POSITION MIT DEM REGLER ODER DIREKT IM BILD ÄNDERN":"ЛУПА ВКЛЮЧЕНА · ПЕРЕМЕЩАЙ ЕЁ ПОЛЗУНКОМ ИЛИ ПО ИЗОБРАЖЕНИЮ"):(lang==="de"?"FOTOARCHIV · SECHS FREIE AUFNAHMEN · MIT QUELLENANGABEN":"ФОТОАРХИВ · ШЕСТЬ СНИМКОВ · С УКАЗАНИЕМ ИСТОЧНИКОВ");
-  if(lensOn) updateLoupePosition(Number(lensHorizontal.value),Number(lensVertical.value));
- }
- function updateLoupePosition(xValue,yValue){
-  const x=Math.max(5,Math.min(95,Number(xValue)||50));
-  const y=Math.max(5,Math.min(95,Number(yValue)||50));
-  $("#lensValue").textContent=x+"%";$("#lensVerticalValue").textContent=y+"%";
-  lensHorizontal.value=String(x);lensVertical.value=String(y);
-  $("#loupe").style.left=(18+((x-5)/90)*64)+"%";
-  $("#loupe").style.top=(18+((y-5)/90)*64)+"%";
-  loupePhoto.style.objectPosition=x+"% "+y+"%";
- }
  function stepFrame(delta){renderFrame(active+delta)}
  railButtons.forEach(b=>b.addEventListener("click",()=>renderFrame(Number(b.dataset.frame))));
  $("#prevFrame").addEventListener("click",()=>stepFrame(-1));
  $("#nextFrame").addEventListener("click",()=>stepFrame(1));
  exposure.addEventListener("input",()=>setDevelop(exposure.value));
  $("#silverToggle").addEventListener("click",()=>setSilver(!silver));
- $("#lensToggle").addEventListener("click",()=>setLens(!lensOn));
- lensHorizontal.addEventListener("input",()=>updateLoupePosition(lensHorizontal.value,lensVertical.value));
- lensVertical.addEventListener("input",()=>updateLoupePosition(lensHorizontal.value,lensVertical.value));
- stage.addEventListener("pointermove",e=>{
-  if(!lensOn)return;
-  const rect=stage.getBoundingClientRect();
-  const px=Math.max(.18,Math.min(.82,(e.clientX-rect.left)/rect.width));
-  const py=Math.max(.18,Math.min(.82,(e.clientY-rect.top)/rect.height));
-  const sx=Math.round(5+((px-.18)/.64)*90),sy=Math.round(5+((py-.18)/.64)*90);
-  updateLoupePosition(sx,sy);
- });
  $("#contactOpen").addEventListener("click",()=>{$("#contactSheetDialog").showModal()});
  $$("[data-close-sheet]").forEach(b=>b.addEventListener("click",()=>$("#contactSheetDialog").close()));
  $("#contactSheetDialog").addEventListener("click",e=>{if(e.target===$("#contactSheetDialog"))$("#contactSheetDialog").close()});
