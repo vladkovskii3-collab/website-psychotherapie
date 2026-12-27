@@ -164,3 +164,14 @@
 - Live URLs intended by the Pages project base path: A-series overview `/sites/a-series/`; A6 `/sites/b1-g/`; A7 `/sites/b1-h/`; A8 `/sites/b1-i/`.
 - Live browser fetch was attempted through the available web viewer but the GitHub Pages host was inaccessible there. Therefore no live rendered page, Android/desktop layout or interactive behavior is claimed as verified.
 - Next: owner opens the overview and A6–A8 on phone; browser/device visual QA remains pending.
+
+
+## PSY-2026-12-28-A8-IMAGE-001 — увеличить архитектурное изображение
+
+- Date: 2026-12-28 (Europe/Berlin).
+- Scope: only `public/sites/b1-i/index.html` on `design/12-sites-gallery`; A1–A7 untouched.
+- Target: existing A8 side-image (vaulted brick arches, Pexels photo 60611).
+- Change: desktop image height increased from 245px to 340px; image column widened from 2 to 3 grid columns, content column adjusted from 8 to 7; opacity set to 0.90. On mobile the image is now visible (was hidden), displayed at up to 270px wide and 300px high, opacity 0.90.
+- Commit: `752757587beae4c588641fb493164cabc25f2421`.
+- Deployment trigger: `507d7ec30cc0fccf0d76f49e860c5c5fb264dc9d`; GitHub Pages run #198 / ID `52188074607` queued at last check: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52188074607.
+- Static source check confirms the intended desktop/mobile rules. Live visual/browser QA pending.
