@@ -245,12 +245,15 @@ The B2 hero identity correction is deployed. GitHub Pages run #92 (`51972653659`
 - Next: owner checks all eight Drapetsona photos, gallery order/crops, location switching and DE/RU on phone and desktop.
 
 
-## 2026-12-27 update — L2 accepted; navigation and M3 palette
+## 2026-12-27 update — L2 accepted; L3 The Passage deployed; cross-concept navigation
 
-- Owner explicitly confirmed: **L2 can be closed**. L2 is accepted as a completed concept; future work is limited to concrete defects or explicit new requests.
-- The live concept set currently contains M1–M4, B1–B4 and L1–L2. L3/L4 remain placeholders and must not be presented as implemented.
-- All ten existing concept pages now include a visible “Alle Konzepte / Все концепты” link to the catalogue. Direct L2 links replace the former placeholder anchors on M1–M4, B1–B4 and L1. L2 now has a full concept-navigation strip.
-- M3's palette bug was a JavaScript allow-list omission: the four new swatches and CSS token definitions existed, but `themeColors` only recognized the original eight palette keys. The allow-list now includes Pure White, Pure Black, Graphite and Forest.
-- Source branch: `design/12-sites-gallery`; Pages deployment trigger: `main`; Pages run #139 / ID `52037779996` completed successfully.
-- Source/CI checks passed as recorded in `docs/ACTIVITY_LOG.md`. Real-browser Android/desktop QA and actual M3 swatch interaction remain unverified.
-- Next Lost Places concept: recover the approved L3 brief from Notion before implementation.
+- Owner explicitly confirmed: **L2 can be closed**. L2 remains accepted as a completed concept; do not redesign it without a concrete defect or a new explicit request.
+- L3 — **The Passage** is implemented and deployed. It is intentionally distinct from L1's multi-location Field Archive and L2's five-room switcher: one full-width architectural photograph, no room selector, no photo gallery, and a concise information sequence beneath the hero.
+- L3 uses the locally stored original `public/assets/l3/lipotmez-opni-corridor.jpg` (4096 × 3072, 2,310,955 bytes), credited to Random photos 1989 under CC BY-SA 4.0. The image is explicitly identified as an architectural visual, not a photograph of the psychologist's actual practice rooms. Source and license are recorded in `public/sites/l3/SOURCES.md`.
+- L3 supports DE/RU, the shared twelve-theme palette, contact details, group information and direct navigation among concepts. The concept catalogue now links directly to L3.
+- Direct L3 links replaced the former placeholders on M1–M4, B1–B4, L1 and L2. Only the navigation link was changed on these ten existing pages; their design and page copy were not redesigned.
+- The earlier unrequested L2 individual-therapy copy expansion was reverted. L2 content is restored to the previously reviewed state.
+- Deployment: Pages run #144 / ID `52042646633` completed successfully; artifact ID `17949301311` (72,471,754 bytes). The workflow passed L2 validation, L3 original-image download/JPEG validation, L3 single-image/palette/bilingual/navigation/contact/JS validation, artifact upload and Deploy.
+- Source branch: `design/12-sites-gallery`; deployment trigger branch: `main`. L3's final HTML blob SHA: `a173331a6f08f373347a509f84222f0560ba2c82`. L3 catalog entry commit: `062e02808eb6ca03aed35406f188f27ba0e0a01c`. The workflow downloaded and committed the local image in asset commit `5cbe492beed70090e5c797620f65404af549c9bc`.
+- **Not verified:** direct browser render, mobile/desktop crop, real-device interaction, runtime console/network, and owner visual acceptance. Pages success confirms publication and validated assets/source, not final visual approval.
+- Next: owner reviews L3 on phone and desktop. L4 remains the next unimplemented Lost Places concept.
