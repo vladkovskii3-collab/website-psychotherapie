@@ -41,3 +41,12 @@ Append new decisions; do not silently rewrite earlier decisions. If a decision i
 - Decision: images supplied as visual references are not site assets unless the owner explicitly authorizes reuse.
 - Rationale: avoid accidental use of reference material as production imagery.
 - Consequence: design may be informed by the references, but the files must not be embedded, modified or copied into the website without permission.
+
+
+## DEC-006 — L2 Lost Places concept accepted and closed
+
+- Date: 2026-12-27
+- Status: active
+- Decision: the owner explicitly approved closing L2. Treat L2 as a completed/accepted concept; do not continue redesigning it without a concrete defect or a new explicit request.
+- Rationale: the owner confirmed that the L2 result is ready to close while requesting only cross-concept navigation and M3 palette fixes.
+- Consequence: L2 remains directly reachable from all other existing concepts; L2 itself links to the full concept set and catalogue. L3 is the next Lost Places concept, after recovering its approved brief.
