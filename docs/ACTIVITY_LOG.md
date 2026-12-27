@@ -929,3 +929,12 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Readback: fetched all four published-source HTML files from `design/12-sites-gallery`; each contains a closing HTML document. Three variant pages contain the B1 back-link and the gallery image reference; review index links to A/B/C and original B1.
 - Not checked: live HTTP response, browser rendering, image host availability, mobile/desktop layout, keyboard/focus behavior and physical Android review. Web preview and container network could not access GitHub Pages in this session. A successful Pages deployment confirms publication of the artifact, not visual acceptance.
 - Next: owner opens the review index on Android and compares A/B/C; collect a selection before changing the visual direction or creating a production site.
+
+## PSY-2026-12-27-B1-MOBILE-HERO-003 — PROFILE CARD BELOW PHOTO
+
+- Date: 2026-12-27.
+- User feedback: B1-B is preferred, especially on desktop. On phones, the profile/qualification card covers too much of the photograph and should move below it.
+- Change: added a mobile-only layout override to B1-A, B1-B and B1-C. The photographic hero remains a distinct upper section; the profile card becomes a full-width opaque block beneath it. Desktop rules are unchanged.
+- Scope: only the three isolated B1 visual-direction previews. Other concepts and the original B1 page are unchanged because they do not use this same photo-overlay card composition.
+- Development branch: `design/b1-visual-directions`; published source branch: `design/12-sites-gallery`.
+- Browser/mobile visual QA remains required; static source readback alone does not confirm the rendered result on Android.
