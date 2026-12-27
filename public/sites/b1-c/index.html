@@ -193,6 +193,12 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 .hero-copy{align-items:flex-start;text-align:left;padding-left:28px}
 .hero-copy .eyebrow,.hero-copy h1{width:100%;text-align:left}
 @media(max-width:760px){.hero-copy{padding-left:0}}
+
+/* Explicitly anchor the slogan block to the left edge of the hero image. */
+.hero-copy{width:100%;box-sizing:border-box;align-items:flex-start!important;text-align:left!important;padding-left:28px!important;padding-right:0!important;margin-left:0!important;margin-right:auto!important}
+.hero-copy .eyebrow,.hero-copy h1{display:block;width:100%;max-width:none;margin-left:0!important;margin-right:auto!important;text-align:left!important}
+.hero-copy .eyebrow{align-self:flex-start}
+@media(max-width:760px){.hero-copy{padding-left:0!important}}
 </style>
   <meta name="google" content="notranslate">
 </head>
