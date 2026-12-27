@@ -77,3 +77,17 @@ Do not invent missing location/date/history for any photograph. The six frames a
 - [ ] No horizontal overflow at 360px, 390px, tablet, laptop and wide desktop.
 - [ ] GitHub Pages artifact includes the new image assets and active L4 catalog link.
 - [ ] Real Android and desktop visual QA is still required after deployment; automated success is not user acceptance.
+
+
+## Local browser QA — 2026-12-27
+
+A local Playwright/Chromium smoke test was run against the Pages artifact with locally intercepted JPEG assets and external font requests blocked (the latter uses the declared system fallbacks). Viewports tested: 360×800, 390×844, 768×1024, 1440×1000 CSS px.
+
+- No JavaScript page errors.
+- No horizontal overflow at any tested viewport.
+- All 15 rendered image instances (main print, film rail, contact sheet) loaded successfully from local 2400px-wide assets.
+- Frame selection changed the main frame; exposure updated to 20%; SILVER set its pressed state; magnifier activated; contact sheet opened and selecting a plate changed the active frame; full viewer opened and Escape closed it; DE/RU changed the practice heading.
+- Header language control and primary interaction targets were checked at 44×44 px minimum. Film thumbnails remain large enough to tap. Mobile rail becomes horizontal.
+- Workflow run #152 intentionally failed before artifact upload/deploy because the strengthened validator found old city names in three image alt texts. Those alt texts were corrected; run #153 is the current publication attempt and must be checked before claiming the latest source is deployed.
+
+This is a local simulated browser QA, not a real Android device test or external live-site test. User visual approval remains pending.
