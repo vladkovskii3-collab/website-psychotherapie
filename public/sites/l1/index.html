@@ -149,6 +149,24 @@ main{width:100%;overflow:hidden}
 }
 @media(max-width:420px){.topbar{padding:14px 16px}.brand{font-size:9px}.topright{gap:7px}.lang{padding:7px 8px}.concept-nav{padding:9px 16px}.details-main{grid-template-columns:1fr 1fr}.detail-card{padding:16px 13px;min-height:132px}.detail-card span{font-size:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Extended shared palette: background / surface / accent are independent semantic levels. */
+html[data-theme="pure-white"]{--paper:#FFFFFF;--paper2:#FFFFFF;--surface:#FFFFFF;--ink:#000000;--muted:#292929;--line:#D8D8D8;--accent:#000000;--accent-text:#000000;--deep:#FFFFFF;--deep-ink:#000000;--accent-2:#000000;--model:#FFFFFF;--metal:#000000;--model-shadow:#FFFFFF;--shadow:rgba(0,0,0,.18);--charcoal:#FFFFFF;--charcoal2:#FFFFFF;--nav-muted:#000000;--nav-line:#D8D8D8;--nav-active:#FFFFFF;color-scheme:light;}
+html[data-theme="pure-black"]{--paper:#000000;--paper2:#000000;--surface:#000000;--ink:#FFFFFF;--muted:#E0E0E0;--line:#444444;--accent:#FFFFFF;--accent-text:#FFFFFF;--deep:#000000;--deep-ink:#FFFFFF;--accent-2:#FFFFFF;--model:#000000;--metal:#FFFFFF;--model-shadow:#000000;--shadow:rgba(0,0,0,.18);--charcoal:#000000;--charcoal2:#000000;--nav-muted:#FFFFFF;--nav-line:#444444;--nav-active:#000000;color-scheme:dark;}
+html[data-theme="graphite"]{--paper:#25292D;--paper2:#343A3F;--surface:#343A3F;--ink:#F2F4F3;--muted:#C2C9C9;--line:#596267;--accent:#B8C8CC;--accent-text:#F2F4F3;--deep:#171B1E;--deep-ink:#F2F4F3;--accent-2:#B8C8CC;--model:#343A3F;--metal:#B8C8CC;--model-shadow:#171B1E;--shadow:rgba(0,0,0,.18);--charcoal:#171B1E;--charcoal2:#343A3F;--nav-muted:#F2F4F3;--nav-line:#596267;--nav-active:#343A3F;color-scheme:dark;}
+html[data-theme="forest"]{--paper:#142D27;--paper2:#244238;--surface:#244238;--ink:#F2F0E7;--muted:#C7D2C5;--line:#48665A;--accent:#A9C6A3;--accent-text:#F2F0E7;--deep:#0B201B;--deep-ink:#F2F0E7;--accent-2:#A9C6A3;--model:#244238;--metal:#A9C6A3;--model-shadow:#0B201B;--shadow:rgba(0,0,0,.18);--charcoal:#0B201B;--charcoal2:#244238;--nav-muted:#F2F0E7;--nav-line:#48665A;--nav-active:#244238;color-scheme:dark;}
+html[data-theme="pure-white"],html[data-theme="pure-white"] body{background:#fff!important;color:#000!important}
+html[data-theme="pure-black"],html[data-theme="pure-black"] body{background:#000!important;color:#fff!important}
+body{background-color:var(--paper)!important;color:var(--ink)}
+.room-copy,.language-card,.language-card-ru,.language-card-de,.detail-card,.contact-card,.story-copy,.intro-card,.content-card,.info-card,.text-card,.copy-card,.surface-card{background:var(--surface)!important;color:var(--ink)!important}
+.room-copy :is(h1,h2,h3,h4,p,span,strong,small,li),.language-card :is(h1,h2,h3,h4,p,span,strong,small),.language-card-ru :is(h1,h2,h3,h4,p,span,strong,small),.language-card-de :is(h1,h2,h3,h4,p,span,strong,small),.detail-card :is(h1,h2,h3,h4,p,span,strong,small),.contact-card :is(h1,h2,h3,h4,p,span,strong,small),.story-copy :is(h1,h2,h3,h4,p,span,strong,small){color:inherit}
+.room-copy .soft,.room-copy .designation,.room-copy .body-copy,.room-copy .room-meta,.room-copy .fact-label{color:var(--muted)!important}
+.contact-panel,.contact,.story-copy.deep-panel{background:var(--deep)!important;color:var(--deep-ink)!important}
+.contact-panel :is(h1,h2,h3,h4,p,span,strong,small,a),.contact :is(h1,h2,h3,h4,p,span,strong,small,a){color:var(--deep-ink)}
+.palette,.theme-tools,.swatches{max-width:min(44vw,300px);overflow-x:auto;scrollbar-width:none;white-space:nowrap;flex-wrap:nowrap}
+.palette::-webkit-scrollbar,.theme-tools::-webkit-scrollbar,.swatches::-webkit-scrollbar{display:none}
+.palette button,.theme-tools button,.swatches button{flex:0 0 13px}
+
 </style>
 </head>
 <body>
@@ -166,6 +184,10 @@ main{width:100%;overflow:hidden}
 <button style="background:#a35f49" data-theme="clay" aria-label="Ton-Palette" data-aria-de="Ton-Palette" data-aria-ru="Глиняная палитра" aria-pressed="false"></button>
 <button style="background:#8b9291" data-theme="concrete" aria-label="Beton-Palette" data-aria-de="Beton-Palette" data-aria-ru="Бетонная палитра" aria-pressed="false"></button>
 <button style="background:#59666c" data-theme="steel" aria-label="Stahl-Palette" data-aria-de="Stahl-Palette" data-aria-ru="Стальная палитра" aria-pressed="false"></button>
+<button type="button" style="background:#FFFFFF;--swatch:linear-gradient(135deg,#FFFFFF 50%,#000000 50%)" data-theme="pure-white" aria-label="Pure White" data-aria-de="Pure White" data-aria-ru="Чистый белый" aria-pressed="false"></button>
+<button type="button" style="background:#000000;--swatch:linear-gradient(135deg,#000000 50%,#FFFFFF 50%)" data-theme="pure-black" aria-label="Pure Black" data-aria-de="Pure Black" data-aria-ru="Чистый чёрный" aria-pressed="false"></button>
+<button type="button" style="background:#25292D;--swatch:linear-gradient(135deg,#25292D 50%,#B8C8CC 50%)" data-theme="graphite" aria-label="Graphite" data-aria-de="Graphite" data-aria-ru="Графит" aria-pressed="false"></button>
+<button type="button" style="background:#142D27;--swatch:linear-gradient(135deg,#142D27 50%,#A9C6A3 50%)" data-theme="forest" aria-label="Forest" data-aria-de="Forest" data-aria-ru="Лес" aria-pressed="false"></button>
 </div>
 <button class="lang" id="lang" type="button" aria-label="Sprache wechseln" data-aria-de="Sprache wechseln" data-aria-ru="Сменить язык">DE / RU</button>
 </div>
