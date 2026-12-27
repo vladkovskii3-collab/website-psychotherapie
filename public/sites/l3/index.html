@@ -199,7 +199,7 @@ button{font:inherit}
   <figcaption class="photo-credit"><span data-i18n="photoNote">Architekturmotiv · keine Aufnahme der Praxisräume</span><br>
    <span id="corridorCredit"><a href="https://commons.wikimedia.org/wiki/File:Budapest,_Lip%C3%B3tmez%C5%91,_OPNI,_21.jpg" target="_blank" rel="noopener">Random photos 1989 · Wikimedia Commons</a> ·
    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></span>
-   <span id="amberRoomCredit" hidden data-i18n="amberRoomCredit">Zusätzliches Architekturmotiv · bereitgestelltes Foto</span>
+   <span id="amberRoomCredit" hidden><span data-i18n="amberRoomCredit">Bildquelle:</span> <a href="https://images.pexels.com/photos/15616010/pexels-photo-15616010.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2000" target="_blank" rel="noopener">Pexels</a></span>
   </figcaption>
  </figure>
 
@@ -249,7 +249,7 @@ const copy = {
   heroTitle:"Psychodynamische Gruppentherapie",imageAlt:"Verlassener Krankenhauskorridor im ehemaligen Lipótmező-Komplex in Budapest",
   photoNote:"Architekturmotiv · keine Aufnahme der Praxisräume",
   photoSwitchLabel:"FOTOMOTIVE",photoCorridor:"01 / KORRIDOR",photoAmberRoom:"02 / RAUM",
-  amberRoomCredit:"Zusätzliches Architekturmotiv · bereitgestelltes Foto",
+  amberRoomCredit:"Bildquelle:",
   introIndex:"01 / DER ANSATZ",personLabel:"PSYCHOTHERAPEUTIN",profession:"Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie",
   therapyTitle:"Ein Raum für Begegnung.",
   groupStatement:"Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können.",
@@ -268,7 +268,7 @@ const copy = {
   heroTitle:"Психодинамическая групповая терапия",imageAlt:"Коридор заброшенной больницы Липотмезё в Будапеште",
   photoNote:"Архитектурный образ · не фотография помещений практики",
   photoSwitchLabel:"ФОТОМОТИВЫ",photoCorridor:"01 / КОРИДОР",photoAmberRoom:"02 / КОМНАТА",
-  amberRoomCredit:"Дополнительный архитектурный кадр · фото предоставлено для концепта",
+  amberRoomCredit:"Источник:",
   introIndex:"01 / ПОДХОД",personLabel:"ПСИХОЛОГ-ПСИХОТЕРАПЕВТ",profession:"Психологический психотерапевт · глубинно-психологически ориентированная психотерапия",
   therapyTitle:"Пространство для встречи.",
   groupStatement:"Группа — это больше, чем место для общения. Это пространство отношений, в котором внутренние конфликты и привычные модели отношений проявляются в совместном опыте и могут быть поняты по-новому.",
@@ -303,7 +303,7 @@ function setLanguage(next){
 document.getElementById("langToggle").addEventListener("click",()=>setLanguage(language==="de"?"ru":"de"));
 const photoOptions={
  corridor:{src:"../../assets/l3/lipotmez-opni-corridor.jpg",alt:{de:copy.de.imageAlt,ru:copy.ru.imageAlt}},
- "amber-room":{src:"../../assets/l3/amber-room.webp",alt:{de:"Verlassener Raum mit warmen ockerfarbenen Wänden und einer Folge offener Türrahmen",ru:"Заброшенное помещение с тёплыми охристыми стенами и перспективой дверных проёмов"}}
+ "amber-room":{src:"https://images.pexels.com/photos/15616010/pexels-photo-15616010.jpeg?auto=compress&cs=tinysrgb&w=2000",alt:{de:"Verlassener Raum mit warmen ockerfarbenen Wänden und einer Folge offener Türrahmen",ru:"Заброшенное помещение с тёплыми охристыми стенами и перспективой дверных проёмов"}}
 };
 function setPhoto(key){
  const option=photoOptions[key];
