@@ -837,3 +837,15 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Final artifact was smoke-tested again in local Chromium at 360×800, 390×844, 768×1024 and 1440×1000: all six assets loaded; frame selection, exposure, silver mode, magnifier, contact sheet and frame selection, full viewer/Escape, and DE/RU passed; no JavaScript errors or horizontal overflow. The language control, arrows, pill switches, and tool buttons measured at least 44px in their relevant viewport styles.
 - Desktop and mobile screenshots from the extracted artifact visually inspected in the local browser. This is simulated local browser QA, not physical-device user acceptance. Next step is the user's own Android review and visual approval.
 - No files from M1–M4, B1–B4 or L1–L3 were modified. No Cloudflare or TinyFish actions were performed.
+
+
+### PSY-2026-12-27-L4-REVISION-001 — completed — 2026-12-27T08:13:45+01:00
+
+- Applied all five owner requests to L4: dedicated full portrait presentation for frame 03 in main print/film/contact sheet; horizontal + vertical magnifier sliders with clamped positioning; 12 L3 palettes plus default Darkroom (13 total) with 44×44px hit areas; public hero/title/footer use “Räume für innere Bewegung” instead of AFTERIMAGE; psychologist's exact German no-waiting-room notice plus Russian translation at the end of the page.
+- Current L4 source commit: `4a7b14e12771cdb8969ca3fd75d57af466a56791` on `design/12-sites-gallery`.
+- Pages workflow validator was updated to check the 13 palette options, 44px palette targets, portrait frame treatment, both loupe sliders, exact German/Russian notice and practice-name heading.
+- GitHub Actions run #157 / ID `52073494433` completed SUCCESS. The job checked out exact source commit `4a7b14e12771cdb8969ca3fd75d57af466a56791`, validated all L4 checks, uploaded Pages artifact `17960849301` (77,388,579 bytes) and deployed successfully.
+- Downloaded final artifact and verified Node.js syntax; 13 palette buttons; two-axis loupe code; portrait main/contact/film treatment; practice heading; both waiting-room copy variants; no public AFTERIMAGE heading/footer; all six local JPEGs valid.
+- Local Playwright navigation was blocked by sandbox local-URL restrictions during this turn. Do not claim fresh browser interaction QA for this revision. Physical Android visual acceptance is still pending from the owner.
+- Final links: [L4](https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l4/) · [Pages run #157](https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52073494433) · [12-concept catalog](https://vladkovskii3-collab.github.io/website-psychotherapie/).
+- No other design concepts or photo assets were changed.
