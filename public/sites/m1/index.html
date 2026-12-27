@@ -202,6 +202,24 @@ body[data-geometry="chaos"] .section-label{letter-spacing:.22em}
 .concept-directory a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:600px){.concept-directory{width:calc(100% - 28px);gap:4px;margin-bottom:16px;padding:5px 0 7px}.concept-directory a{min-width:29px;padding:5px 7px;font-size:9px}}
 
+
+/* Extended shared palette: background / surface / accent are independent semantic levels. */
+html[data-theme="pure-white"]{--paper:#FFFFFF;--paper2:#FFFFFF;--surface:#FFFFFF;--ink:#000000;--muted:#292929;--line:#D8D8D8;--accent:#000000;--accent-text:#000000;--deep:#FFFFFF;--deep-ink:#000000;--accent-2:#000000;--model:#FFFFFF;--metal:#000000;--model-shadow:#FFFFFF;--shadow:rgba(0,0,0,.18);--charcoal:#FFFFFF;--charcoal2:#FFFFFF;--nav-muted:#000000;--nav-line:#D8D8D8;--nav-active:#FFFFFF;color-scheme:light;}
+html[data-theme="pure-black"]{--paper:#000000;--paper2:#000000;--surface:#000000;--ink:#FFFFFF;--muted:#E0E0E0;--line:#444444;--accent:#FFFFFF;--accent-text:#FFFFFF;--deep:#000000;--deep-ink:#FFFFFF;--accent-2:#FFFFFF;--model:#000000;--metal:#FFFFFF;--model-shadow:#000000;--shadow:rgba(0,0,0,.18);--charcoal:#000000;--charcoal2:#000000;--nav-muted:#FFFFFF;--nav-line:#444444;--nav-active:#000000;color-scheme:dark;}
+html[data-theme="graphite"]{--paper:#25292D;--paper2:#343A3F;--surface:#343A3F;--ink:#F2F4F3;--muted:#C2C9C9;--line:#596267;--accent:#B8C8CC;--accent-text:#F2F4F3;--deep:#171B1E;--deep-ink:#F2F4F3;--accent-2:#B8C8CC;--model:#343A3F;--metal:#B8C8CC;--model-shadow:#171B1E;--shadow:rgba(0,0,0,.18);--charcoal:#171B1E;--charcoal2:#343A3F;--nav-muted:#F2F4F3;--nav-line:#596267;--nav-active:#343A3F;color-scheme:dark;}
+html[data-theme="forest"]{--paper:#142D27;--paper2:#244238;--surface:#244238;--ink:#F2F0E7;--muted:#C7D2C5;--line:#48665A;--accent:#A9C6A3;--accent-text:#F2F0E7;--deep:#0B201B;--deep-ink:#F2F0E7;--accent-2:#A9C6A3;--model:#244238;--metal:#A9C6A3;--model-shadow:#0B201B;--shadow:rgba(0,0,0,.18);--charcoal:#0B201B;--charcoal2:#244238;--nav-muted:#F2F0E7;--nav-line:#48665A;--nav-active:#244238;color-scheme:dark;}
+html[data-theme="pure-white"],html[data-theme="pure-white"] body{background:#fff!important;color:#000!important}
+html[data-theme="pure-black"],html[data-theme="pure-black"] body{background:#000!important;color:#fff!important}
+body{background-color:var(--paper)!important;color:var(--ink)}
+.room-copy,.language-card,.language-card-ru,.language-card-de,.detail-card,.contact-card,.story-copy,.intro-card,.content-card,.info-card,.text-card,.copy-card,.surface-card{background:var(--surface)!important;color:var(--ink)!important}
+.room-copy :is(h1,h2,h3,h4,p,span,strong,small,li),.language-card :is(h1,h2,h3,h4,p,span,strong,small),.language-card-ru :is(h1,h2,h3,h4,p,span,strong,small),.language-card-de :is(h1,h2,h3,h4,p,span,strong,small),.detail-card :is(h1,h2,h3,h4,p,span,strong,small),.contact-card :is(h1,h2,h3,h4,p,span,strong,small),.story-copy :is(h1,h2,h3,h4,p,span,strong,small){color:inherit}
+.room-copy .soft,.room-copy .designation,.room-copy .body-copy,.room-copy .room-meta,.room-copy .fact-label{color:var(--muted)!important}
+.contact-panel,.contact,.story-copy.deep-panel{background:var(--deep)!important;color:var(--deep-ink)!important}
+.contact-panel :is(h1,h2,h3,h4,p,span,strong,small,a),.contact :is(h1,h2,h3,h4,p,span,strong,small,a){color:var(--deep-ink)}
+.palette,.theme-tools,.swatches{max-width:min(44vw,300px);overflow-x:auto;scrollbar-width:none;white-space:nowrap;flex-wrap:nowrap}
+.palette::-webkit-scrollbar,.theme-tools::-webkit-scrollbar,.swatches::-webkit-scrollbar{display:none}
+.palette button,.theme-tools button,.swatches button{flex:0 0 13px}
+
 </style>
   <meta name="google" content="notranslate">
 </head>
@@ -219,7 +237,11 @@ body[data-geometry="chaos"] .section-label{letter-spacing:.22em}
    <button class="swatch" type="button" data-theme-choice="clay" aria-label="Ton und Lichtpetrol" aria-pressed="false" style="background:linear-gradient(135deg,#986655 50%,#b4cac4 50%)"></button>
    <button class="swatch" type="button" data-theme-choice="concrete" aria-label="Betongrau und Graphit" aria-pressed="false" style="background:linear-gradient(135deg,#777d7e 50%,#202526 50%)"></button>
    <button class="swatch" type="button" data-theme-choice="steel" aria-label="Stahlblau und kühles Silber" aria-pressed="false" style="background:linear-gradient(135deg,#59666c 50%,#c0c9c8 50%)"></button>
-  </div>
+  <button class="swatch" type="button" data-theme-choice="pure-white" aria-label="Pure White" data-de-label="Pure White" data-ru-label="Чистый белый" aria-pressed="false" style="background:linear-gradient(135deg,#FFFFFF 50%,#000000 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="pure-black" aria-label="Pure Black" data-de-label="Pure Black" data-ru-label="Чистый чёрный" aria-pressed="false" style="background:linear-gradient(135deg,#000000 50%,#FFFFFF 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="graphite" aria-label="Graphite" data-de-label="Graphite" data-ru-label="Графит" aria-pressed="false" style="background:linear-gradient(135deg,#25292D 50%,#B8C8CC 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="forest" aria-label="Forest" data-de-label="Forest" data-ru-label="Лес" aria-pressed="false" style="background:linear-gradient(135deg,#142D27 50%,#A9C6A3 50%)"></button>
+</div>
   <label class="geometry-picker"><span data-de="Geometrie" data-ru="Геометрия">Geometrie</span><select id="geometry" aria-label="Geometriestil wählen">
    <option value="none">01 · Ohne</option>
    <option value="line">02 · Linien</option>
