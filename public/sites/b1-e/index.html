@@ -214,7 +214,8 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:20px 0 30px;f
 @media(max-width:600px){.a-series-directory{width:calc(100% - 28px)!important;margin:0 auto 15px!important;padding:7px 0 9px!important;gap:10px!important}.a-series-label{font-size:8px!important}.a-series-links{gap:4px!important}.a-series-directory .a-series-links a{flex-basis:30px!important;min-width:30px!important;height:29px!important;font-size:9px!important}}
 /* A5 uses the large, full-bleed L1 Drapetsona photograph while retaining the B1 content grid. */
 .hero.b1-e{min-height:min(820px,calc(100svh - 150px));}
-.hero.b1-e:after{background:linear-gradient(90deg,rgba(239,242,235,.10),rgba(239,242,235,.12)),linear-gradient(0deg,rgba(239,242,235,.12),rgba(239,242,235,.12))}
+.hero.b1-e .hero-bg img{filter:saturate(.78) brightness(.82)}
+.hero.b1-e:after{background:linear-gradient(90deg,rgba(239,242,235,.08),rgba(239,242,235,.096)),linear-gradient(0deg,rgba(239,242,235,.096),rgba(239,242,235,.096))}
 .hero.b1-e .hero-copy{min-height:clamp(540px,72vw,820px);padding-top:90px;padding-bottom:72px}
 .hero.b1-e .hero-copy h1,.hero.b1-e .hero-copy .eyebrow{color:#fff;text-shadow:0 1px 9px rgba(20,25,25,.45)}
 @media(max-width:760px){.hero.b1-e{min-height:0}.hero.b1-e .hero-copy{min-height:clamp(540px,145vw,760px);padding:48px 22px 44px}.hero.b1-e:before,.hero.b1-e:after{height:100%}}
