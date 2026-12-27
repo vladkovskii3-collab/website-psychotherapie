@@ -219,6 +219,28 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:20px 0 30px;f
 .hero.b1-e .hero-copy h1,.hero.b1-e .hero-copy .eyebrow{color:#fff;text-shadow:0 1px 9px rgba(20,25,25,.45)}
 @media(max-width:760px){.hero.b1-e{min-height:0}.hero.b1-e .hero-copy{min-height:clamp(540px,145vw,760px);padding:48px 22px 44px}.hero.b1-e:before,.hero.b1-e:after{height:100%}}
 
+
+/* Mobile information layout copied from A4: keep the three metric columns,
+   stack the two language cards, and collapse the section grid cleanly. */
+@media(max-width:760px){
+ .section{grid-template-columns:1fr}
+ .section-index{grid-column:1/-1;padding:17px 0 0}
+ .section-body{grid-column:1/-1;border-left:0;padding:16px 0 34px}
+ h2{font-size:clamp(31px,9vw,45px);margin-bottom:22px}
+ .copy-grid{grid-template-columns:1fr;gap:18px}
+ .lead{max-width:unset}
+ .facts{margin-top:22px}
+ .fact{min-height:112px;padding:12px 10px}
+ .fact strong{font-size:clamp(24px,7vw,36px)}
+ .fact span{font-size:10px}
+ .language-groups{grid-template-columns:1fr}
+ .language-group{border-right:0;border-bottom:1px solid var(--ink);padding:14px}
+ .language-group:last-child{border-bottom:0}
+ .contact-panel{grid-template-columns:1fr;gap:14px;margin:24px 0}
+ .contact-label,.contact-content{grid-column:1/-1}
+ .contact-content h2{margin-bottom:20px}
+ footer{flex-direction:column;gap:8px}
+}
 </style>
 </head>
 <body>
