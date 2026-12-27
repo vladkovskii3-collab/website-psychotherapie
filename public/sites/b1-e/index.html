@@ -263,6 +263,29 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:20px 0 30px;f
  .contact-label,.contact-content{grid-column:1/-1!important;min-width:0!important}
  footer{flex-direction:column!important;gap:8px!important}
 }
+
+/* Touch devices: use device capability as well as viewport width.
+   Android browsers can expose a desktop-sized CSS viewport while rendering
+   on a narrow physical screen; the width-only breakpoint then misses. */
+@media (hover: none) and (pointer: coarse){
+ .rail{display:none!important;position:static!important;transform:none!important}
+ .section{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important;min-width:0!important}
+ .section-index{grid-column:1/-1!important;padding:17px 22px 0!important}
+ .section-body{grid-column:1/-1!important;min-width:0!important;width:100%!important;border-left:0!important;padding:16px 22px 34px!important}
+ .copy-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:18px!important}
+ .copy,.lead{min-width:0!important;max-width:none!important}
+ .facts{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;width:100%!important}
+ .fact{min-width:0!important;min-height:112px!important;padding:12px 10px!important}
+ .fact strong{font-size:clamp(24px,7vw,36px)!important}
+ .fact span{font-size:10px!important;overflow-wrap:anywhere}
+ .language-groups{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important}
+ .language-group{min-width:0!important;border-right:0!important;border-bottom:1px solid var(--ink)!important;padding:14px!important}
+ .language-group:last-child{border-bottom:0!important}
+ .language-group p,.note{overflow-wrap:anywhere}
+ .contact-panel{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important;min-width:0!important;gap:14px!important;margin:24px 0!important}
+ .contact-label,.contact-content{grid-column:1/-1!important;min-width:0!important}
+ footer{flex-direction:column!important;gap:8px!important}
+}
 </style>
 </head>
 <body>
