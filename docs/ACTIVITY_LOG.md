@@ -870,3 +870,16 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Local Playwright navigation was blocked by sandbox local-URL restrictions during this turn. Do not claim fresh browser interaction QA for this revision. Physical Android visual acceptance is still pending from the owner.
 - Final links: [L4](https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l4/) · [Pages run #157](https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52073494433) · [12-concept catalog](https://vladkovskii3-collab.github.io/website-psychotherapie/).
 - No other design concepts or photo assets were changed.
+
+
+## PSY-2026-12-27-L4-LOUPE-REMOVE-001 — STARTED
+
+- Date/time: 2026-12-27T08:29:30+01:00 (Europe/Berlin).
+- Status: started.
+- Action: remove the unreliable magnifier/loupe feature from L4 while preserving the approved photo archive, film-strip frame selection, exposure slider, colour/monochrome switch, 13-theme palette, contact sheet, full-size viewer, DE/RU toggle, content and layout.
+- Purpose: owner explicitly requested removing the loupe because it works poorly and closing the L4 iteration without further design changes.
+- Scope: public/sites/l4/index.html on design/12-sites-gallery; existing Pages validator/deploy trigger on main/.github/workflows/pages.yml. No other concept or assets are in scope.
+- Evidence before edit: L4 source blob d8cd93c397574070ae4f80772dcdcc6f84f0c291; prior published loupe controls are wired to lensToggle, two range inputs and pointermove. Existing workflow validator requires those controls and must be adjusted to the new accepted scope.
+- Planned checks: no remaining loupe/lens code or visible copy; exactly six film frames and 13 palette buttons; previous/next, exposure, silver mode, contact sheet, full viewer, DE/RU retained; Node.js syntax check; updated L4 validator; exact Pages run and URL check.
+- Not checked: real Android browser QA after publication; user acceptance of final no-loupe version.
+- Next: update only L4 and its validator, deploy through the established workflow, verify Actions run and mirror the result to Notion.
