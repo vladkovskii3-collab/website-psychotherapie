@@ -51,10 +51,11 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .head-right{display:flex;align-items:center;gap:clamp(12px,2vw,28px);flex:none}
 .palette{display:flex;align-items:center;justify-content:center;gap:7px;max-width:38vw;min-width:0;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding:8px 5px}
 .palette::-webkit-scrollbar{display:none}
-.palette button{width:13px;height:13px;flex:0 0 13px;padding:0;border:1px solid color-mix(in srgb,var(--chalk) 58%,transparent);border-radius:50%;cursor:pointer;transition:transform .18s,border-color .18s}
-.palette button:hover{transform:scale(1.2)}
-.palette button[aria-pressed=true]{outline:1px solid var(--chalk);outline-offset:3px;transform:scale(1.08)}
-.palette button:focus-visible{outline:2px solid var(--safelight);outline-offset:4px}
+.palette button{width:44px;height:44px;flex:0 0 44px;padding:0;border:0;background:transparent!important;border-radius:50%;display:grid;place-items:center;cursor:pointer}
+.palette button:before{content:"";display:block;width:14px;height:14px;border:1px solid color-mix(in srgb,var(--chalk) 58%,transparent);border-radius:50%;background:var(--swatch);transition:transform .18s}
+.palette button:hover:before{transform:scale(1.18)}
+.palette button[aria-pressed=true]:before{outline:1px solid var(--chalk);outline-offset:3px;transform:scale(1.08)}
+.palette button:focus-visible{outline:2px solid var(--safelight);outline-offset:1px}
 .nav{display:flex;align-items:center;gap:clamp(10px,1.8vw,24px)}
 .nav a{font:9px var(--mono);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--muted);opacity:.86;transition:opacity .2s,color .2s}
 .nav a:hover{opacity:1;color:var(--safelight-soft)}
@@ -205,7 +206,7 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
  .site-head{height:auto;min-height:62px;padding:8px 16px;gap:8px;flex-wrap:wrap}
  .site-head .wordmark{flex:1 1 auto}
  .palette{order:3;flex:1 0 100%;width:100%;max-width:none;justify-content:flex-start;padding:7px 3px 8px;gap:10px}
- .palette button{width:16px;height:16px;flex-basis:16px}
+ .palette button{width:44px;height:44px;flex-basis:44px}
  .wordmark-text{font-size:9px;letter-spacing:0;white-space:nowrap}
  .head-right{gap:8px;flex:0 0 auto}
  .nav{gap:9px;flex:0 1 auto;justify-content:flex-end}
@@ -276,19 +277,19 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
   <span class="mark">L4</span><span class="wordmark-text">RÄUME FÜR INNERE BEWEGUNG</span>
  </a>
  <div class="palette" id="palette" role="group" aria-label="Farbvarianten">
-  <button type="button" data-theme="darkroom" style="background:#e56a43" aria-label="Darkroom" aria-pressed="true"></button>
-  <button type="button" data-theme="opaline" style="background:#a77d89" aria-label="Opal" aria-pressed="false"></button>
-  <button type="button" data-theme="sage" style="background:#b7c8b0" aria-label="Sage" aria-pressed="false"></button>
-  <button type="button" data-theme="night-teal" style="background:#183b3a" aria-label="Night teal" aria-pressed="false"></button>
-  <button type="button" data-theme="wine" style="background:#4c3038" aria-label="Wine" aria-pressed="false"></button>
-  <button type="button" data-theme="blue" style="background:#35607b" aria-label="Blue" aria-pressed="false"></button>
-  <button type="button" data-theme="clay" style="background:#a35f49" aria-label="Clay" aria-pressed="false"></button>
-  <button type="button" data-theme="concrete" style="background:#8b9291" aria-label="Concrete" aria-pressed="false"></button>
-  <button type="button" data-theme="steel" style="background:#59666c" aria-label="Steel" aria-pressed="false"></button>
-  <button type="button" data-theme="pure-white" style="background:linear-gradient(135deg,#fff 50%,#000 50%)" aria-label="Pure white" aria-pressed="false"></button>
-  <button type="button" data-theme="pure-black" style="background:linear-gradient(135deg,#000 50%,#fff 50%)" aria-label="Pure black" aria-pressed="false"></button>
-  <button type="button" data-theme="graphite" style="background:linear-gradient(135deg,#25292d 50%,#b8c8cc 50%)" aria-label="Graphite" aria-pressed="false"></button>
-  <button type="button" data-theme="forest" style="background:linear-gradient(135deg,#142d27 50%,#a9c6a3 50%)" aria-label="Forest" aria-pressed="false"></button>
+  <button type="button" data-theme="darkroom" style="--swatch:#e56a43" aria-label="Darkroom" aria-pressed="true"></button>
+  <button type="button" data-theme="opaline" style="--swatch:#a77d89" aria-label="Opal" aria-pressed="false"></button>
+  <button type="button" data-theme="sage" style="--swatch:#b7c8b0" aria-label="Sage" aria-pressed="false"></button>
+  <button type="button" data-theme="night-teal" style="--swatch:#183b3a" aria-label="Night teal" aria-pressed="false"></button>
+  <button type="button" data-theme="wine" style="--swatch:#4c3038" aria-label="Wine" aria-pressed="false"></button>
+  <button type="button" data-theme="blue" style="--swatch:#35607b" aria-label="Blue" aria-pressed="false"></button>
+  <button type="button" data-theme="clay" style="--swatch:#a35f49" aria-label="Clay" aria-pressed="false"></button>
+  <button type="button" data-theme="concrete" style="--swatch:#8b9291" aria-label="Concrete" aria-pressed="false"></button>
+  <button type="button" data-theme="steel" style="--swatch:#59666c" aria-label="Steel" aria-pressed="false"></button>
+  <button type="button" data-theme="pure-white" style="--swatch:linear-gradient(135deg,#fff 50%,#000 50%)" aria-label="Pure white" aria-pressed="false"></button>
+  <button type="button" data-theme="pure-black" style="--swatch:linear-gradient(135deg,#000 50%,#fff 50%)" aria-label="Pure black" aria-pressed="false"></button>
+  <button type="button" data-theme="graphite" style="--swatch:linear-gradient(135deg,#25292d 50%,#b8c8cc 50%)" aria-label="Graphite" aria-pressed="false"></button>
+  <button type="button" data-theme="forest" style="--swatch:linear-gradient(135deg,#142d27 50%,#a9c6a3 50%)" aria-label="Forest" aria-pressed="false"></button>
  </div>
  <div class="head-right">
   <nav class="nav" aria-label="Hauptnavigation">
