@@ -190,3 +190,17 @@
 - Source commit: `d1833811c781dd3cfebec1fcc2723b56103d9fab`. Deployment trigger commit: `464d7d958d9d7d8592c5bc5883938017529c6404`. GitHub Pages run #199 / ID `52188694368`: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52188694368 (queued at time of record).
 - Static checks: inline JavaScript syntax parsed successfully; expected four content sections present; both navigation rows and palette controls present. Not yet verified: rendered desktop/mobile screenshots, image availability/CORS, live interactions and visual pixel comparison.
 - Next: wait for run #199 success; inspect the published A8 on phone and desktop against the supplied screenshot; tune spacing/cropping/typography; consider vendoring exact image assets into repository after verifying Pexels download/license and original resolution.
+
+
+## PSY-2026-12-28-A8-STRICT-GEOMETRY-002 — строгая геометрия по референсу
+
+- Date: 2026-12-28 (Europe/Berlin).
+- User clarification: match the supplied reference as closely as possible; prioritize separator lines, grid, section proportions, text placement and image regions. Photographs are temporary and will be selected later. No additional design interpretation.
+- Scope: only `public/sites/b1-i/index.html` on `design/12-sites-gallery`; deployment trigger comments on `main`. A1–A7 and both existing navigation rows preserved.
+- Changes: rebuilt A8 reference geometry for hero, framed hero image, concept rail, two-column copy, group facts grid, frame note and contact image. Concept image now floats within the left rail while copy begins directly after the index column; group facts and note extend left to the reference alignment; contact image uses the reference right-hand column. Narrow viewport rules explicitly restore the concept and contact images rather than hiding them.
+- Temporary image URLs were not replaced or newly selected.
+- Source commits: `cb8e9fba10fae2cdf56e9fa58f871a40224186a5`, `f343a643040e07de0000f4f839f24f4103c3fb3d`, `217113ce6509d9bdc95acf263e5b548f213612b8`.
+- Deployment trigger: `4dd288c4befdeb4c5882cd21df0a13b46e321fa4`; Pages run #203 / ID `52189890344` succeeded: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52189890344.
+- Static checks: balanced CSS braces; inline JavaScript parses; both navigation rows present; all M1–L4 and A1–A8 links retained; mobile CSS restores concept/contact imagery.
+- Not verified: live browser fetch inaccessible; no rendered screenshot comparison, Android/desktop browser QA or user acceptance. Do not claim pixel-identical yet.
+- Next: compare the deployed page with the reference on the user's phone and tune only measurable geometry mismatches. Do not change photos before geometry is accepted.
