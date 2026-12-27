@@ -1,3 +1,4 @@
+# Redeploy requested 2026-12-27: close L2, enable direct cross-concept navigation and repair M3's four new palettes.
 name: Deploy 12-concept design gallery to GitHub Pages
 # Deployment is triggered by a controlled commit to main.
 # The published static site is sourced from the reviewed design branch.
