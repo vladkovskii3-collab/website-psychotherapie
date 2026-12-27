@@ -1,3 +1,4 @@
+# Final deployment queued after touch QA adjustment: L4 loupe X/Y slider centers clamped to remain fully visible; branch head 4b082f34b44e52b26f5f83076ad0755a8780c733.
 # Redeploy requested 2026-12-27: publish final L4 revision commit ddcea4630adf9bd938c972efff9527f93687f041 including theme-token polish and vertical magnifier positioning.
 # Redeploy requested 2026-12-27: publish L4 practice-name heading, psychologist's waiting-room note, 13-colour palette, portrait frame 03 and two-axis loupe controls.
 # Redeploy requested 2026-12-27: remove unverified city names from AFTERIMAGE photo alt text and publish 44px mobile controls.
