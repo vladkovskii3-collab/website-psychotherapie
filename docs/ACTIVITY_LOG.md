@@ -1040,3 +1040,10 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Active variant is indicated with `aria-current="page"`; row supports horizontal scrolling on narrow mobile screens and follows the current theme.
 - Original concept navigation remains unchanged. No content or layouts changed beyond the new navigation row.
 - Pages source is `design/12-sites-gallery`.
+
+## PSY-2026-12-27-A5-L1-LARGE-HERO-016
+
+- Updated A5 (B1-E) to use the large L1 Drapetsona hero photograph as a full-bleed background with the L1-like restrained desaturation/soft overlay.
+- Increased hero height to give the photograph a more prominent, spacious presentation.
+- Preserved B1 content grid, profile band, footer details, and A1–A5 navigation. No other concept pages changed.
+- Static checks confirm the B1 content section, profile block, and A-series navigation remain in the file. Browser/mobile visual QA pending.
