@@ -268,15 +268,81 @@ jobs:
           subprocess.run(["node", "--check", str(script)], check=True)
           print(f"L3 validation passed: two switchable local JPEG photos ({len(data)} + {len(amber_data)} bytes), 12 palettes, bilingual labels, concept navigation, reduced-motion and JS syntax.")
           PY
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-      - name: Upload gallery
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: "./public"
-      - name: Validate L4 STRATA architecture study
+      - name: Download and validate L4 AFTERIMAGE photo assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="public/assets/l4"
+          mkdir -p "$target"
+
+          fetch_pexels() {
+            local photo_id="$1"
+            local filename="$2"
+            local url="https://images.pexels.com/photos/${photo_id}/pexels-photo-${photo_id}.jpeg?auto=compress&cs=tinysrgb&w=2400"
+            curl --fail --location --silent --show-error --retry 4 --retry-delay 2 \
+              -A "website-psychotherapie L4 AFTERIMAGE photo import" \
+              "$url" -o "$target/$filename"
+            test -s "$target/$filename"
+            file --mime-type "$target/$filename" | grep -q "image/jpeg"
+          }
+
+          fetch_pexels 14062414 "01-overgrowth.jpg"
+          fetch_pexels 1411408 "02-remains.jpg"
+          fetch_pexels 7383258 "03-stairwell.jpg"
+          fetch_pexels 5747390 "04-industrial.jpg"
+          fetch_pexels 25312094 "05-daylight.jpg"
+          fetch_pexels 34686275 "06-silver.jpg"
+
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+
+          def jpeg_dimensions(data: bytes):
+              if data[:3] != bytes.fromhex("ffd8ff"):
+                  raise ValueError("not a JPEG")
+              i = 2
+              while i < len(data) - 9:
+                  if data[i] != 0xFF:
+                      i += 1
+                      continue
+                  marker = data[i + 1]
+                  i += 2
+                  if marker in (0xD8, 0xD9) or 0xD0 <= marker <= 0xD7:
+                      continue
+                  if i + 2 > len(data):
+                      break
+                  length = int.from_bytes(data[i:i+2], "big")
+                  if marker in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+                      height = int.from_bytes(data[i+3:i+5], "big")
+                      width = int.from_bytes(data[i+5:i+7], "big")
+                      return width, height
+                  i += length
+              raise ValueError("JPEG dimensions not found")
+
+          root = Path("public/assets/l4")
+          names = [
+              "01-overgrowth.jpg", "02-remains.jpg", "03-stairwell.jpg",
+              "04-industrial.jpg", "05-daylight.jpg", "06-silver.jpg"
+          ]
+          for name in names:
+              path = root / name
+              data = path.read_bytes()
+              width, height = jpeg_dimensions(data)
+              if len(data) < 100_000 or max(width, height) < 1500:
+                  raise SystemExit(f"{name}: image too small ({width}x{height}, {len(data)} bytes)")
+              print(f"{name}: {width}x{height}, {len(data)} bytes, SHA256 {hashlib.sha256(data).hexdigest()}")
+          PY
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$target"
+          if git diff --cached --quiet; then
+            echo "L4 Pexels photo assets already match the repository."
+          else
+            git commit -m "Add six licensed Pexels photo assets for L4 AFTERIMAGE"
+            git push origin HEAD:design/12-sites-gallery
+          fi
+      - name: Validate L4 AFTERIMAGE darkroom and photo interactions
         shell: bash
         run: |
           set -euo pipefail
@@ -291,56 +357,70 @@ jobs:
           class L4Parser(HTMLParser):
               def __init__(self):
                   super().__init__()
-                  self.views = []
-                  self.layers = []
-                  self.themes = []
+                  self.frames = []
+                  self.buttons = []
+                  self.images = []
                   self.links = []
               def handle_starttag(self, tag, attrs):
                   a = dict(attrs)
-                  if tag == "g" and "data-view" in a:
-                      self.views.append(a["data-view"])
-                  if tag == "button" and "data-layer" in a:
-                      self.layers.append(a["data-layer"])
-                  if tag == "button" and "data-theme" in a:
-                      self.themes.append(a["data-theme"])
+                  if tag == "button" and "data-frame" in a:
+                      self.frames.append(a["data-frame"])
+                  if tag == "img":
+                      self.images.append(a)
                   if tag == "a" and "href" in a:
                       self.links.append(a["href"])
 
           parser = L4Parser()
           parser.feed(source)
-          expected_views = ["section", "plan", "elevation"]
-          expected_layers = ["structure", "traces", "growth"]
-          expected_themes = ["opaline", "sage", "night-teal", "wine", "blue", "clay", "concrete", "steel", "pure-white", "pure-black", "graphite", "forest"]
-          if parser.views != expected_views:
-              raise SystemExit(f"L4 views mismatch: {parser.views}")
-          if parser.layers != expected_layers:
-              raise SystemExit(f"L4 layers mismatch: {parser.layers}")
-          if parser.themes != expected_themes:
-              raise SystemExit(f"L4 palette mismatch: {parser.themes}")
-          for view in expected_views:
-              if f'data-view="{view}"' not in source:
-                  raise SystemExit(f"Missing L4 view: {view}")
-          for layer in expected_layers:
-              if f'{layer}-layer' not in source:
-                  raise SystemExit(f"Missing L4 SVG layer: {layer}")
-          for theme in expected_themes:
-              if f'html[data-theme="{theme}"]' not in source:
-                  raise SystemExit(f"Missing L4 theme tokens: {theme}")
+          expected_frames = ["0", "1", "2", "3", "4", "5"]
+          expected_files = [
+              "01-overgrowth.jpg", "02-remains.jpg", "03-stairwell.jpg",
+              "04-industrial.jpg", "05-daylight.jpg", "06-silver.jpg"
+          ]
+          if parser.frames != expected_frames:
+              raise SystemExit(f"L4 film rail frames mismatch: {parser.frames}")
+          for name in expected_files:
+              if not (Path("public/assets/l4") / name).is_file():
+                  raise SystemExit(f"L4 local image asset missing: {name}")
+              if name not in source:
+                  raise SystemExit(f"L4 does not reference local image: {name}")
+          required_controls = [
+              'id="exposure"', 'id="silverToggle"', 'id="lensToggle"',
+              'id="lensPosition"', 'id="contactOpen"', 'id="fullOpen"',
+              'id="contactSheetDialog"', 'id="fullViewer"', 'id="fullPrev"', 'id="fullNext"'
+          ]
+          for control in required_controls:
+              if control not in source:
+                  raise SystemExit(f"Missing L4 interaction control: {control}")
+          if "images.pexels.com" in source:
+              raise SystemExit("L4 should load local photographs, not hotlink Pexels at runtime")
+          if "prefers-reduced-motion" not in source or ":focus-visible" not in source:
+              raise SystemExit("Missing reduced-motion or visible focus support")
           if "data-de=" not in source or "data-ru=" not in source:
-              raise SystemExit("L4 bilingual copy is missing")
-          if "prefers-reduced-motion" not in source or "aria-pressed" not in source or ":focus-visible" not in source:
-              raise SystemExit("L4 accessibility/motion support is incomplete")
-          if './sites/l4/' not in catalog:
-              raise SystemExit("L4 catalog link is missing")
-          start = source.find("<script>")
-          end = source.find("</script>", start)
-          if start < 0 or end < 0:
-              raise SystemExit("L4 inline script is missing")
+              raise SystemExit("L4 bilingual interface is missing")
+          if "praxis-drunk@proton.me" not in source or "0157 362 362 59" not in source:
+              raise SystemExit("L4 confirmed contact information is incomplete")
+          if "./sites/l4/" not in catalog or "AFTERIMAGE" not in catalog:
+              raise SystemExit("L4 catalog link or AFTERIMAGE label is missing")
+          if "STRATA" in source or "data-view-choice" in source:
+              raise SystemExit("Obsolete STRATA architecture UI remains in L4")
+          script_start = source.find("<script>")
+          script_end = source.find("</script>", script_start)
+          if script_start < 0 or script_end < 0:
+              raise SystemExit("L4 inline JavaScript is missing")
           script = Path("/tmp/l4-inline.js")
-          script.write_text(source[start + len("<script>"):end], encoding="utf-8")
+          script.write_text(source[script_start + len("<script>"):script_end], encoding="utf-8")
           subprocess.run(["node", "--check", str(script)], check=True)
-          print("L4 validation passed: 3 views, 3 layers, 12 themes, DE/RU, responsive/reduced-motion hooks, catalog link and JS syntax.")
+          print("L4 validation passed: 6 local photo frames, film rail, exposure, silver mode, loupe, contact sheet, full viewer, DE/RU, contact info, reduced motion and JavaScript syntax.")
           PY
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - name: Upload gallery
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "./public"
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
