@@ -141,3 +141,16 @@
 - Not verified: the final rendered page has not been independently inspected in a real browser, Android phone, or desktop browser. Web open of the live URL was unavailable in the current environment. Successful Pages deployment and static/CI validation do not equal visual acceptance.
 - Live L3 URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l3/
 - Next: owner visually reviews L3 on phone and desktop, especially crop of the single corridor hero. L4 remains unimplemented.
+
+
+## PSY-2026-12-28-A-SERIES-NAV-020 — A1–A8 navigation and overview
+
+- Date/time: 2026-12-28T00:19:32+01:00 (Europe/Berlin; deployment-trigger commit timestamp).
+- Status: source changes completed; static checks passed; Pages deployment #196 queued.
+- Purpose: preserve the global concept catalogue action, add a dedicated A-series overview action, and make navigation consistent across all eight A variants.
+- Scope: source branch `design/12-sites-gallery`; updated only navigation/CSS in `public/sites/b1-a/index.html` through `b1-e/index.html`, `b1-g/index.html`, `b1-h/index.html`, `b1-i/index.html`; added `public/sites/a-series/index.html`. A1–A5 design/content/layout were not redesigned; only their navigation was adjusted.
+- Result: every A1–A8 page now keeps **Alle Konzepte** (global M/B/L catalogue) and adds **Alle A-Konzepte** (dedicated A-series overview). A1–A8 cross-links are present on every page; the A-series overview links to all eight pages. A8 was added to the A1–A5 navigation rows where it was missing. Existing M/B/L navigation was retained.
+- Evidence: final source commit `87c6b54aa5cb7190499504d2d2560cfe5f8c3a44` on `design/12-sites-gallery`; overview page commit `7503049693574c00ac4fba2f0272bc0ef70cc568`. Deployment trigger commit on `main`: `62d27bd99b42869833cca19fa63dabb2132882ed`; GitHub Pages run #196 / ID `52187176475`: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52187176475.
+- Checks: all eight source pages contain both navigation actions; each has eight A-series links; A1–A8 inline JavaScript syntax checks passed; overview JavaScript syntax check passed.
+- Not checked: real browser rendering, Android/desktop layout, keyboard/touch interaction, live route responses and visual acceptance. Run #195 succeeded before the final CSS correction; run #196 is the deployment for the corrected final source and was queued at the time of this record.
+- Next: confirm run #196 completion, open the live A-series overview and inspect A6–A8 plus navigation on mobile and desktop. Owner to review the rendered result.
