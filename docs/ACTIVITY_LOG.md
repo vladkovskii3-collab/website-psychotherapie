@@ -969,3 +969,9 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Comparison index updated to describe the actual differences. Both A/C and the index synced to `design/b1-visual-directions`; Pages source updated on `design/12-sites-gallery`.
 - Static comparison: after normalizing the intentional image, metadata and class differences, A and C match B's HTML/CSS exactly. L3 image path and attribution are present.
 - Browser/Android visual QA is still pending. Deployment run #168 / ID `52168980070` was queued at the time of this log entry.
+
+## PSY-2026-12-27-B1-C-NATURAL-PHOTO-008 — REMOVE WASHED-OUT TREATMENT
+
+- User feedback on B1-C: the L3 corridor photograph should appear as a normal, natural photograph, not whitened.
+- Updated B1-C on `design/12-sites-gallery` and `design/b1-visual-directions`: hero image opacity set to 1, filter removed, white/grey overlay removed. Layout, typography, content and mobile sizing unchanged.
+- Pages deployment run #169 / ID `52169705510` was waiting at time of record. Visual QA remains pending.
