@@ -1,3 +1,4 @@
+# Redeploy requested 2026-12-27: remove L4 loupe and its controls; preserve photo archive, palette and all remaining interactions. Source commit b500d6adaebf559a26037565985ea9005ab75026.
 # Deploy L4 selector fix at source head 2bf331bdb17b0305a84b5667812e32c51921dd0a; regression guard checks the iterable film rail selector and click binding.
 # Final L4 palette swatches use 44px touch targets; deploy branch head 4a7b14e12771cdb8969ca3fd75d57af466a56791.
 # Final deployment queued after touch QA adjustment: L4 loupe X/Y slider centers clamped to remain fully visible; branch head 4b082f34b44e52b26f5f83076ad0755a8780c733.
@@ -400,10 +401,10 @@ jobs:
               if name not in source:
                   raise SystemExit(f"L4 does not reference local image: {name}")
           required_controls = [
-              'id="exposure"', 'id="silverToggle"', 'id="lensToggle"',
-              'id="lensPosition"', 'id="lensVerticalPosition"', 'id="palette"',
+              'id="exposure"', 'id="silverToggle"', 'id="palette"',
               'id="contactOpen"', 'id="fullOpen"', 'id="contactSheetDialog"',
-              'id="fullViewer"', 'id="fullPrev"', 'id="fullNext"'
+              'id="fullViewer"', 'id="fullPrev"', 'id="fullNext"',
+              'id="prevFrame"', 'id="nextFrame"'
           ]
           for control in required_controls:
               if control not in source:
@@ -418,8 +419,8 @@ jobs:
               raise SystemExit("L4 portrait frame adaptation for photo 03 is missing")
           if '.contact-tile[data-frame-index="2"] img' not in source or '.film-frame[data-frame="2"] img' not in source:
               raise SystemExit("L4 portrait thumbnail/contact sheet treatment for photo 03 is missing")
-          if "HORIZONTALE POSITION" not in source or "VERTIKALE POSITION" not in source or "function updateLoupePosition(xValue,yValue)" not in source:
-              raise SystemExit("L4 horizontal/vertical loupe positioning is incomplete")
+          if any(token in source.lower() for token in ["loupe", "lensToggle", "lensPosition", "detailControl", "updateLoupePosition"]):
+              raise SystemExit("L4 loupe feature must be fully removed; keep the remaining photo controls")
           if "Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend." not in source or "Зала ожидания в моей практике нет." not in source:
               raise SystemExit("L4 psychologist's waiting-room notice is missing or incomplete")
           if '<h1>Räume für<br><span>innere Bewegung.</span></h1>' not in source or '<title>Räume für innere Bewegung' not in source:
@@ -458,7 +459,7 @@ jobs:
           script = Path("/tmp/l4-inline.js")
           script.write_text(source[script_start + len("<script>"):script_end], encoding="utf-8")
           subprocess.run(["node", "--check", str(script)], check=True)
-          print("L4 validation passed: 6 local photo frames, film rail, exposure, silver mode, loupe, contact sheet, full viewer, DE/RU, contact info, reduced motion and JavaScript syntax.")
+          print("L4 validation passed: 6 local photo frames, film rail, exposure, silver mode, 13-theme palette, contact sheet, full viewer, DE/RU, contact info, reduced motion and JavaScript syntax; loupe removed.")
           PY
       - name: Configure Pages
         uses: actions/configure-pages@v5
