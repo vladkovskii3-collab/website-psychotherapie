@@ -983,3 +983,10 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - B1-A/B and all other concepts unchanged.
 - Development branch synced. Pages run #170 / ID `52170046902` status `queued`.
 - Visual QA on Android/desktop remains pending.
+
+## PSY-2026-12-27-B1-C-SLOGAN-LEFT-010 — LEFT ALIGN HERO SLOGAN
+
+- User requested moving the B1-C hero slogan from centered alignment toward the left edge.
+- Updated B1-C hero copy to left-align the eyebrow and heading, with a consistent left inset on desktop; mobile retains its existing page-edge alignment.
+- Profile panel layout and all other concepts remain unchanged.
+- Development branch synced. Pages run #171 / ID `52170280110` is waiting.
