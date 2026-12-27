@@ -154,3 +154,13 @@
 - Checks: all eight source pages contain both navigation actions; each has eight A-series links; A1–A8 inline JavaScript syntax checks passed; overview JavaScript syntax check passed.
 - Not checked: real browser rendering, Android/desktop layout, keyboard/touch interaction, live route responses and visual acceptance. Run #195 succeeded before the final CSS correction; run #196 is the deployment for the corrected final source and was queued at the time of this record.
 - Next: confirm run #196 completion, open the live A-series overview and inspect A6–A8 plus navigation on mobile and desktop. Owner to review the rendered result.
+
+
+## PSY-2026-12-28-A-SERIES-NAV-020-FOLLOWUP — Pages deployment succeeded
+
+- Date/time: 2026-12-28T00:20:03+01:00 (Europe/Berlin; workflow completion timestamp).
+- Status: deployment completed successfully; browser verification blocked.
+- Evidence: GitHub Pages run #196 / ID `52187176475`, conclusion `success`: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52187176475. All deployment job steps completed successfully, including checkout of the design gallery source, validation, artifact upload and Deploy.
+- Live URLs intended by the Pages project base path: A-series overview `/sites/a-series/`; A6 `/sites/b1-g/`; A7 `/sites/b1-h/`; A8 `/sites/b1-i/`.
+- Live browser fetch was attempted through the available web viewer but the GitHub Pages host was inaccessible there. Therefore no live rendered page, Android/desktop layout or interactive behavior is claimed as verified.
+- Next: owner opens the overview and A6–A8 on phone; browser/device visual QA remains pending.
