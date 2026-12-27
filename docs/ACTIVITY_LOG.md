@@ -1032,3 +1032,11 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Active variant is indicated with `aria-current="page"`; row supports horizontal scrolling on narrow mobile screens and follows the current theme.
 - Original concept navigation remains unchanged. No content or layouts changed beyond the new navigation row.
 - Files synced to `design/b1-visual-directions`; Pages source is `design/12-sites-gallery`.
+
+## PSY-2026-12-27-A1-A5-NAVIGATION-015 — ADD SECOND VARIANT NAVIGATION
+
+- Added a third navigation row directly below the existing concept directory on the original B1 page and B1-A through B1-E.
+- New labels map consistently: A1 → B1-A, A2 → B1-B, A3 → B1-C, A4 → B1-D, A5 → B1-E.
+- Active variant is indicated with `aria-current="page"`; row supports horizontal scrolling on narrow mobile screens and follows the current theme.
+- Original concept navigation remains unchanged. No content or layouts changed beyond the new navigation row.
+- Pages source is `design/12-sites-gallery`.
