@@ -1047,3 +1047,11 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Increased hero height to give the photograph a more prominent, spacious presentation.
 - Preserved B1 content grid, profile band, footer details, and A1–A5 navigation. No other concept pages changed.
 - Static checks confirm the B1 content section, profile block, and A-series navigation remain in the file. Browser/mobile visual QA pending.
+
+## PSY-2026-12-27-A5-L1-HERO-B1-GRID-017
+
+- Rebuilt A5 using the L1 hero section unchanged: full-bleed Drapetsona background, L1 hero visual/card and original L1 hero layout.
+- Replaced the previous A5/B1 hero composition and removed L1 gallery/places sections.
+- Below the L1 hero, A5 now uses the B1 information architecture and grid: concept copy, group framework, language groups and contact panel.
+- Kept the A1–A5 navigation. No L1 or B1 source pages changed.
+- Static source checks: L1 hero markup retained byte-for-byte; B1 copy-grid/facts/contact sections present; L1 gallery switch/mosaic removed. Browser/mobile visual QA pending.
