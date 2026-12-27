@@ -194,6 +194,13 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 .palette::-webkit-scrollbar,.theme-tools::-webkit-scrollbar,.swatches::-webkit-scrollbar{display:none}
 .palette button,.theme-tools button,.swatches button{flex:0 0 13px}
 
+
+/* Consistent return path to the concept catalogue */
+.all-concepts-cta{display:flex;justify-content:flex-end;width:min(1200px,calc(100% - 40px));margin:0 auto 12px;position:relative;z-index:5}
+.all-concepts-cta a{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:8px 13px;border:1px solid var(--line);background:var(--surface,var(--paper));color:var(--ink);font:500 9px/1.2 var(--sans,Arial,sans-serif);letter-spacing:.1em;text-decoration:none;text-transform:uppercase;transition:background-color .18s,color .18s,border-color .18s}
+.all-concepts-cta a:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.all-concepts-cta a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:600px){.all-concepts-cta{width:calc(100% - 28px);margin-bottom:8px}.all-concepts-cta a{min-height:32px;padding:7px 10px}}
 </style>
   <meta name="google" content="notranslate">
 </head>
@@ -219,8 +226,10 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 <button class="lang" id="lang" type="button">DE / RU</button>
 </div>
 </header>
+<div class="all-concepts-cta"><a href="../../" data-de="Alle Konzepte" data-ru="Все концепты">Alle Konzepte</a></div>
+
 <nav class="concept-directory" aria-label="Alle 12 Designkonzepte / Все 12 концепций">
-<a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/" aria-current="page">M3</a><a href="../m4/">M4</a><a href="../b1/">B1</a><a href="../b2/">B2</a><a href="../b3/">B3</a><a href="../b4/">B4</a><a href="../l1/">L1</a><a href="../../#concept-l2" data-pending="true" aria-label="L2 · In Arbeit / В разработке">L2</a><a href="../../#concept-l3" data-pending="true" aria-label="L3 · In Arbeit / В разработке">L3</a><a href="../../#concept-l4" data-pending="true" aria-label="L4 · In Arbeit / В разработке">L4</a>
+<a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/" aria-current="page">M3</a><a href="../m4/">M4</a><a href="../b1/">B1</a><a href="../b2/">B2</a><a href="../b3/">B3</a><a href="../b4/">B4</a><a href="../l1/">L1</a><a href="../l2/" aria-label="L2 · Lost Threshold">L2</a><a href="../../#concept-l3" data-pending="true" aria-label="L3 · In Arbeit / В разработке">L3</a><a href="../../#concept-l4" data-pending="true" aria-label="L4 · In Arbeit / В разработке">L4</a>
 </nav>
 <main class="shell">
 <div class="intro">
@@ -316,7 +325,7 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 const themeRoot=document.documentElement;
 const themeSwatches=[...document.querySelectorAll("[data-theme-choice]")];
 const themeMeta=document.querySelector('meta[name="theme-color"]');
-const themeColors={opaline:"#f6edef",sage:"#edf3ec","night-teal":"#183b3a",wine:"#4c3038",blue:"#ece4be",clay:"#dce9e3",concrete:"#8b9291",steel:"#59666c"};
+const themeColors={opaline:"#f6edef",sage:"#edf3ec","night-teal":"#183b3a",wine:"#4c3038",blue:"#ece4be",clay:"#dce9e3",concrete:"#8b9291",steel:"#59666c","pure-white":"#ffffff","pure-black":"#000000",graphite:"#25292d",forest:"#142d27"};
 function applyTheme(theme,persist=true){
  if(!themeColors[theme])theme="opaline";
  themeRoot.dataset.theme=theme;
