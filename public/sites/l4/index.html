@@ -539,8 +539,8 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
   const y=Math.max(5,Math.min(95,Number(yValue)||50));
   $("#lensValue").textContent=x+"%";$("#lensVerticalValue").textContent=y+"%";
   lensHorizontal.value=String(x);lensVertical.value=String(y);
-  $("#loupe").style.left=(10+(x/100)*80)+"%";
-  $("#loupe").style.top=(10+(y/100)*80)+"%";
+  $("#loupe").style.left=(18+((x-5)/90)*64)+"%";
+  $("#loupe").style.top=(18+((y-5)/90)*64)+"%";
   loupePhoto.style.objectPosition=x+"% "+y+"%";
  }
  function stepFrame(delta){renderFrame(active+delta)}
@@ -555,13 +555,10 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
  stage.addEventListener("pointermove",e=>{
   if(!lensOn)return;
   const rect=stage.getBoundingClientRect();
-  const x=Math.max(.05,Math.min(.95,(e.clientX-rect.left)/rect.width));
-  const y=Math.max(.08,Math.min(.92,(e.clientY-rect.top)/rect.height));
-  const px=Math.round(x*100),py=Math.round(y*100);
-  $("#loupe").style.left=(x*100)+"%";$("#loupe").style.top=(y*100)+"%";
-  loupePhoto.style.objectPosition=px+"% "+py+"%";
-  lensHorizontal.value=String(px);lensVertical.value=String(py);
-  $("#lensValue").textContent=px+"%";$("#lensVerticalValue").textContent=py+"%";
+  const px=Math.max(.18,Math.min(.82,(e.clientX-rect.left)/rect.width));
+  const py=Math.max(.18,Math.min(.82,(e.clientY-rect.top)/rect.height));
+  const sx=Math.round(5+((px-.18)/.64)*90),sy=Math.round(5+((py-.18)/.64)*90);
+  updateLoupePosition(sx,sy);
  });
  $("#contactOpen").addEventListener("click",()=>{$("#contactSheetDialog").showModal()});
  $$("[data-close-sheet]").forEach(b=>b.addEventListener("click",()=>$("#contactSheetDialog").close()));
