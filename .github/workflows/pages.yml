@@ -165,6 +165,7 @@ jobs:
 
           source = Path("public/sites/l3/index.html").read_text(encoding="utf-8")
           image_path = Path("public/assets/l3/lipotmez-opni-corridor.jpg")
+          amber_room_path = Path("public/assets/l3/amber-room.webp")
 
           class L3Parser(HTMLParser):
               def __init__(self):
@@ -196,6 +197,15 @@ jobs:
           data = image_path.read_bytes()
           if data[:3] != bytes.fromhex("ffd8ff"):
               raise SystemExit("L3 local hero asset is not a JPEG")
+          if not amber_room_path.is_file():
+              raise SystemExit("L3 user-provided second photo is missing")
+          amber_data = amber_room_path.read_bytes()
+          if amber_data[:4] != b"RIFF" or amber_data[8:12] != b"WEBP":
+              raise SystemExit("L3 user-provided second photo is not a valid WebP")
+          if 'data-photo="corridor"' not in source or 'data-photo="amber-room"' not in source or 'amber-room.webp' not in source:
+              raise SystemExit("L3 photo switcher or second-photo mapping is missing")
+          if 'function setPhoto(key)' not in source or 'amberRoomCredit' not in source:
+              raise SystemExit("L3 photo-switching behavior or credit toggle is missing")
           if parser.themes != expected_themes:
               raise SystemExit(f"L3 palette buttons mismatch: {parser.themes}")
           for theme in expected_themes:
@@ -224,7 +234,7 @@ jobs:
           script = Path("/tmp/l3-inline.js")
           script.write_text(source[start + len("<script>"):end], encoding="utf-8")
           subprocess.run(["node", "--check", str(script)], check=True)
-          print(f"L3 validation passed: one local hero image ({len(data)} bytes), 12 palettes, bilingual labels, concept navigation, reduced-motion and JS syntax.")
+          print(f"L3 validation passed: two switchable local photos ({len(data)} + {len(amber_data)} bytes), 12 palettes, bilingual labels, concept navigation, reduced-motion and JS syntax.")
           PY
       - name: Configure Pages
         uses: actions/configure-pages@v5
