@@ -990,3 +990,10 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Updated B1-C hero copy to left-align the eyebrow and heading, with a consistent left inset on desktop; mobile retains its existing page-edge alignment.
 - Profile panel layout and all other concepts remain unchanged.
 - Development branch synced. Pages run #171 / ID `52170280110` is waiting.
+
+## PSY-2026-12-27-B1-SHARED-HERO-LAYOUT-011 — APPLY APPROVED PROFILE PANEL TO A/B
+
+- User approved the B1-C composition: slogan/heading left-aligned over the photo; psychologist name and qualification moved into a full-width rectangular panel directly below the photo; no profile card overlay on the image.
+- Applied the exact approved B1-C layout CSS to B1-A and B1-B. Their individual hero photographs/treatments remain unchanged. B1-C remains the reference.
+- Synced A/B into `design/b1-visual-directions`. Other concepts and the original B1 page unchanged.
+- Static checks confirm shared layout marker on A/B and preserved original image URLs. GitHub Pages run #173 / ID `52170925951` queued; visual review after deploy still recommended.
