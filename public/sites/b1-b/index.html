@@ -216,6 +216,22 @@ html[data-theme] body{background:#4b3038!important;color:#f3e8e1!important}
 .a-series-directory a[aria-current=page],.a-series-directory a:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .a-series-directory a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:600px){.a-series-directory{width:calc(100% - 28px);gap:4px;margin:-8px auto 15px;padding:4px 0 8px}.a-series-directory a{min-width:29px;padding:5px 9px;font-size:9px}}
+
+/* Palette compatibility: all surfaces and text follow the existing theme selector. */
+html[data-theme] body{background:var(--paper)!important;color:var(--ink)!important}
+body{background:var(--paper)!important;color:var(--ink)!important}
+.hero-copy h1,.hero-copy .eyebrow{color:var(--deep-ink)!important;text-shadow:0 1px 14px color-mix(in srgb,var(--deep) 35%,transparent)!important}
+.hero-copy h1 span{color:var(--deep-ink)!important}
+.hero-side{color:var(--deep-ink)!important;border-color:var(--line)!important}
+.hero-side>div{background:color-mix(in srgb,var(--surface) 90%,transparent)!important;color:var(--ink)!important}
+.hero-side .name,.hero-side .role{color:var(--ink)!important}
+.hero-bottom{color:var(--ink)!important;border-color:var(--line)!important}
+.section,.section-body{border-color:var(--line)!important}
+.section-index,.copy,.fact span,.language-group p,.note{color:var(--muted)!important}
+.facts,.fact,.language-groups,.language-group{border-color:var(--line)!important}
+.contact-panel{background:var(--surface)!important;color:var(--ink)!important;border-color:var(--line)!important}
+.contact-panel :is(h1,h2,h3,h4,p,span,strong,small,a){color:var(--ink)!important}
+
 </style>
   <meta name="google" content="notranslate">
 </head>
@@ -249,7 +265,7 @@ html[data-theme] body{background:#4b3038!important;color:#f3e8e1!important}
 <a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/">M3</a><a href="../m4/">M4</a><a href="../b1/" aria-current="page">B1</a><a href="../b2/">B2</a><a href="../b3/">B3</a><a href="../b4/">B4</a><a href="../l1/">L1</a><a href="../l2/" aria-label="L2 · Lost Threshold">L2</a><a href="../l3/" aria-label="L3 · The Passage">L3</a><a href="../../#concept-l4" data-pending="true" aria-label="L4 · In Arbeit / В разработке">L4</a>
 </nav>
 <nav class="a-series-directory" aria-label="Neue A-Serie / New A-series" data-de-label="Neue A-Serie" data-ru-label="Новая серия A">
-<a href="../b1-a/" >A1</a><a href="../b1-b/" aria-current="page">A2</a><a href="../b1-c/" >A3</a><a href="../b1-d/" >A4</a><a href="../b1-e/" >A5</a>
+<a href="../b1-a/" >A1</a><a href="../b1-b/" aria-current="page">A2</a><a href="../b1-c/" >A3</a><a href="../b1-d/" >A4</a><a href="../b1-e/" >A5</a><a href="../b1-f/">A6</a><a href="../b1-g/">A7</a>
 </nav>
 
 <main class="shell">
