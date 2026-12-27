@@ -232,6 +232,13 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 .hero-l1-clean .primary-link{background:var(--accent);color:var(--ink)}
 .hero-l1-clean .hero-actions{margin-top:26px}
 @media(max-width:850px){.hero-l1-clean{min-height:clamp(560px,145vw,760px);padding:42px 22px 38px;gap:0}.hero-l1-clean .hero-copy{max-width:100%}.hero-l1-clean h1{font-size:clamp(52px,14vw,88px);margin:20px 0}.hero-l1-clean .identity{max-width:100%}}
+
+/* New A-series navigation below the original concept directory */
+.a-series-directory{width:min(1200px,calc(100% - 40px));margin:-12px auto 22px;display:flex;align-items:center;gap:5px;overflow-x:auto;overscroll-behavior-x:contain;white-space:nowrap;padding:5px 0 10px;border-bottom:1px solid var(--line);scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.a-series-directory a{flex:0 0 auto;min-width:31px;padding:6px 10px;border:1px solid var(--line);color:var(--muted);background:transparent;text-align:center;text-decoration:none;font:inherit;font-size:10px;letter-spacing:.08em;transition:background-color .18s,color .18s,border-color .18s}
+.a-series-directory a[aria-current=page],.a-series-directory a:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.a-series-directory a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:600px){.a-series-directory{width:calc(100% - 28px);gap:4px;margin:-8px auto 15px;padding:4px 0 8px}.a-series-directory a{min-width:29px;padding:5px 9px;font-size:9px}}
 </style>
   <meta name="google" content="notranslate">
 </head>
@@ -264,6 +271,10 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 <nav class="concept-directory" aria-label="Alle 12 Designkonzepte / Все 12 концепций">
 <a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/">M3</a><a href="../m4/">M4</a><a href="../b1/" aria-current="page">B1</a><a href="../b2/">B2</a><a href="../b3/">B3</a><a href="../b4/">B4</a><a href="../l1/">L1</a><a href="../l2/" aria-label="L2 · Lost Threshold">L2</a><a href="../l3/" aria-label="L3 · The Passage">L3</a><a href="../../#concept-l4" data-pending="true" aria-label="L4 · In Arbeit / В разработке">L4</a>
 </nav>
+<nav class="a-series-directory" aria-label="Neue A-Serie / New A-series" data-de-label="Neue A-Serie" data-ru-label="Новая серия A">
+<a href="../b1-a/" >A1</a><a href="../b1-b/" >A2</a><a href="../b1-c/" >A3</a><a href="../b1-d/" aria-current="page">A4</a><a href="../b1-e/" >A5</a>
+</nav>
+
 <main class="shell">
  <section class="hero hero-l1-clean">
 <div class="hero-bg"><img id="heroBgImg" src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Lipasmata2.jpg" alt="" aria-hidden="true"></div>
