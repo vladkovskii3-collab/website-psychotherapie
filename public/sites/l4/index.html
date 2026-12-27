@@ -470,13 +470,16 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
  ];
  let active=0,lang="de",silver=false,lensOn=false;
  const mainPhoto=$("#mainPhoto"),loupePhoto=$("#loupePhoto"),stage=$("#imageStage"),paper=$("#printPaper");
- const railButtons=$$("[data-frame]");
+ const railButtons=$("[data-frame]");
  const exposure=$("#exposure");
+ const lensHorizontal=$("#lensPosition"),lensVertical=$("#lensVerticalPosition");
  function setLanguage(next){
   lang=next;root.lang=lang;
   $$("[data-de][data-ru]").forEach(el=>{el.innerHTML=lang==="de"?el.dataset.de:el.dataset.ru});
   $("#langToggle").textContent=lang==="de"?"DE / RU":"RU / DE";
   $("#langToggle").setAttribute("aria-label",lang==="de"?"Switch language to Russian":"Переключить язык на Deutsch");
+  $("#palette").setAttribute("aria-label",lang==="de"?"Farbvarianten":"Цветовые варианты");
+  $("#palette [data-theme]").forEach(button=>button.setAttribute("aria-label",themeLabels[button.dataset.theme][lang]));
   renderFrame(active);
  }
  function setDevelop(value){
@@ -488,6 +491,7 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
  function renderFrame(index){
   active=(index+frames.length)%frames.length;
   const f=frames[active];
+  stage.classList.toggle("portrait-frame",active===2);
   paper.classList.add("is-changing");
   mainPhoto.classList.add("is-loading");
   mainPhoto.src=f.src;mainPhoto.alt=lang==="de"?f.altDe:f.altRu;
@@ -503,14 +507,14 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
   const sheetButtons=$$("[data-sheet-frame]");
   sheetButtons.forEach((b,i)=>b.setAttribute("aria-pressed",String(i===active)));
   setTimeout(()=>{mainPhoto.classList.remove("is-loading");paper.classList.remove("is-changing")},160);
-  if(lensOn) updateLoupePosition(Number($("#lensPosition").value));
+  if(lensOn) updateLoupePosition(Number(lensHorizontal.value),Number(lensVertical.value));
  }
  function renderContactSheet(){
   const grid=$("#contactSheetGrid");
   grid.innerHTML="";
   frames.forEach((f,i)=>{
    const b=document.createElement("button");b.type="button";b.className="contact-tile";b.dataset.sheetFrame=String(i);b.setAttribute("aria-label",(lang==="de"?"Aufnahme ":"Кадр ")+(i+1)+": "+(lang==="de"?f.de:f.ru));
-   const img=document.createElement("img");img.src=f.src;img.alt=lang==="de"?f.altDe:f.altRu;img.loading="lazy";
+   const img=document.createElement("img");img.src=f.src;img.alt=lang==="de"?f.altDe:f.altRu;img.loading="lazy";b.dataset.frameIndex=String(i);
    const cap=document.createElement("span");cap.innerHTML="<b>"+String(i+1).padStart(2,"0")+"</b><span>"+f.title.split(" / ")[1]+"</span>";
    b.append(img,cap);
    b.addEventListener("click",()=>{renderFrame(i);$("#contactSheetDialog").close()});
@@ -528,16 +532,16 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
   $("#lensToggle").textContent=lensOn?(lang==="de"?"AN":"ВКЛ"):(lang==="de"?"AUS":"ВЫКЛ");
   $("#detailControl").classList.toggle("visible",lensOn);
   $("#detailHint").textContent=lensOn?(lang==="de"?"LUPE AKTIV · POSITION MIT DEM REGLER ODER DIREKT IM BILD ÄNDERN":"ЛУПА ВКЛЮЧЕНА · ПЕРЕМЕЩАЙ ЕЁ ПОЛЗУНКОМ ИЛИ ПО ИЗОБРАЖЕНИЮ"):(lang==="de"?"FOTOARCHIV · SECHS FREIE AUFNAHMEN · MIT QUELLENANGABEN":"ФОТОАРХИВ · ШЕСТЬ СНИМКОВ · С УКАЗАНИЕМ ИСТОЧНИКОВ");
-  if(lensOn) updateLoupePosition(Number($("#lensPosition").value));
+  if(lensOn) updateLoupePosition(Number(lensHorizontal.value),Number(lensVertical.value));
  }
- function updateLoupePosition(value){
-  const n=Math.max(5,Math.min(95,Number(value)||50));
-  $("#lensValue").textContent=n+"%";
-  $("#lensPosition").value=String(n);
-  const x=n/100;
-  $("#loupe").style.left=(10+x*80)+"%";
-  $("#loupe").style.top="50%";
-  loupePhoto.style.objectPosition=(x*100)+"% 50%";
+ function updateLoupePosition(xValue,yValue){
+  const x=Math.max(5,Math.min(95,Number(xValue)||50));
+  const y=Math.max(5,Math.min(95,Number(yValue)||50));
+  $("#lensValue").textContent=x+"%";$("#lensVerticalValue").textContent=y+"%";
+  lensHorizontal.value=String(x);lensVertical.value=String(y);
+  $("#loupe").style.left=(10+(x/100)*80)+"%";
+  $("#loupe").style.top=(10+(y/100)*80)+"%";
+  loupePhoto.style.objectPosition=x+"% "+y+"%";
  }
  function stepFrame(delta){renderFrame(active+delta)}
  railButtons.forEach(b=>b.addEventListener("click",()=>renderFrame(Number(b.dataset.frame))));
@@ -546,15 +550,18 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
  exposure.addEventListener("input",()=>setDevelop(exposure.value));
  $("#silverToggle").addEventListener("click",()=>setSilver(!silver));
  $("#lensToggle").addEventListener("click",()=>setLens(!lensOn));
- $("#lensPosition").addEventListener("input",e=>updateLoupePosition(e.target.value));
+ lensHorizontal.addEventListener("input",()=>updateLoupePosition(lensHorizontal.value,lensVertical.value));
+ lensVertical.addEventListener("input",()=>updateLoupePosition(lensHorizontal.value,lensVertical.value));
  stage.addEventListener("pointermove",e=>{
   if(!lensOn)return;
   const rect=stage.getBoundingClientRect();
   const x=Math.max(.05,Math.min(.95,(e.clientX-rect.left)/rect.width));
   const y=Math.max(.08,Math.min(.92,(e.clientY-rect.top)/rect.height));
+  const px=Math.round(x*100),py=Math.round(y*100);
   $("#loupe").style.left=(x*100)+"%";$("#loupe").style.top=(y*100)+"%";
-  loupePhoto.style.objectPosition=(x*100)+"% "+(y*100)+"%";
-  $("#lensPosition").value=String(Math.round(x*100));$("#lensValue").textContent=Math.round(x*100)+"%";
+  loupePhoto.style.objectPosition=px+"% "+py+"%";
+  lensHorizontal.value=String(px);lensVertical.value=String(py);
+  $("#lensValue").textContent=px+"%";$("#lensVerticalValue").textContent=py+"%";
  });
  $("#contactOpen").addEventListener("click",()=>{$("#contactSheetDialog").showModal()});
  $$("[data-close-sheet]").forEach(b=>b.addEventListener("click",()=>$("#contactSheetDialog").close()));
@@ -573,6 +580,15 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
    if(e.key==="ArrowRight")stepFrame(1);
   }
  });
+ const themeLabels={darkroom:{de:"Darkroom",ru:"Тёмная фотолаборатория"},opaline:{de:"Opal",ru:"Опаловая палитра"},sage:{de:"Sage",ru:"Шалфейная палитра"},"night-teal":{de:"Night teal",ru:"Тёмная бирюза"},wine:{de:"Wine",ru:"Винная палитра"},blue:{de:"Blue",ru:"Синяя палитра"},clay:{de:"Clay",ru:"Глиняная палитра"},concrete:{de:"Concrete",ru:"Бетонная палитра"},steel:{de:"Steel",ru:"Стальная палитра"},"pure-white":{de:"Pure white",ru:"Чистый белый"},"pure-black":{de:"Pure black",ru:"Чистый чёрный"},graphite:{de:"Graphite",ru:"Графитовая палитра"},forest:{de:"Forest",ru:"Лесная палитра"}};
+ const allowedThemes=new Set(Object.keys(themeLabels));
+ $("#palette [data-theme]").forEach(button=>button.addEventListener("click",()=>{
+  const theme=button.dataset.theme;if(!allowedThemes.has(theme))return;
+  root.dataset.theme=theme;
+  $("#palette [data-theme]").forEach(item=>item.setAttribute("aria-pressed",String(item===button)));
+  const themeColor=$('meta[name="theme-color"]');
+  if(themeColor)themeColor.content=getComputedStyle(root).getPropertyValue("--night").trim();
+ }));
  $("#langToggle").addEventListener("click",()=>{setLanguage(lang==="de"?"ru":"de");renderContactSheet()});
  renderContactSheet();setDevelop(84);renderFrame(0);setLanguage("de");
 })();
