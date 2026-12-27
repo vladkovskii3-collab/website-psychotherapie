@@ -479,7 +479,7 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
   $("#langToggle").textContent=lang==="de"?"DE / RU":"RU / DE";
   $("#langToggle").setAttribute("aria-label",lang==="de"?"Switch language to Russian":"Переключить язык на Deutsch");
   $("#palette").setAttribute("aria-label",lang==="de"?"Farbvarianten":"Цветовые варианты");
-  $("#palette [data-theme]").forEach(button=>button.setAttribute("aria-label",themeLabels[button.dataset.theme][lang]));
+  document.querySelectorAll("#palette [data-theme]").forEach(button=>button.setAttribute("aria-label",themeLabels[button.dataset.theme][lang]));
   renderFrame(active);
  }
  function setDevelop(value){
@@ -582,10 +582,10 @@ dialog::backdrop{background:rgba(4,7,7,.88);backdrop-filter:blur(9px)}
  });
  const themeLabels={darkroom:{de:"Darkroom",ru:"Тёмная фотолаборатория"},opaline:{de:"Opal",ru:"Опаловая палитра"},sage:{de:"Sage",ru:"Шалфейная палитра"},"night-teal":{de:"Night teal",ru:"Тёмная бирюза"},wine:{de:"Wine",ru:"Винная палитра"},blue:{de:"Blue",ru:"Синяя палитра"},clay:{de:"Clay",ru:"Глиняная палитра"},concrete:{de:"Concrete",ru:"Бетонная палитра"},steel:{de:"Steel",ru:"Стальная палитра"},"pure-white":{de:"Pure white",ru:"Чистый белый"},"pure-black":{de:"Pure black",ru:"Чистый чёрный"},graphite:{de:"Graphite",ru:"Графитовая палитра"},forest:{de:"Forest",ru:"Лесная палитра"}};
  const allowedThemes=new Set(Object.keys(themeLabels));
- $("#palette [data-theme]").forEach(button=>button.addEventListener("click",()=>{
+ document.querySelectorAll("#palette [data-theme]").forEach(button=>button.addEventListener("click",()=>{
   const theme=button.dataset.theme;if(!allowedThemes.has(theme))return;
   root.dataset.theme=theme;
-  $("#palette [data-theme]").forEach(item=>item.setAttribute("aria-pressed",String(item===button)));
+  document.querySelectorAll("#palette [data-theme]").forEach(item=>item.setAttribute("aria-pressed",String(item===button)));
   const themeColor=$('meta[name="theme-color"]');
   if(themeColor)themeColor.content=getComputedStyle(root).getPropertyValue("--night").trim();
  }));
