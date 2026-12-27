@@ -1,64 +1,79 @@
-# L4 — STRATA / Layered Architecture Study
+# L4 — AFTERIMAGE / Interactive Darkroom
 
-**ID:** PSY-2026-12-27-L4-001  
-**Status:** First implementation committed; static/browser QA and deployment pending  
+**ID:** PSY-2026-12-27-L4-002  
+**Status:** New direction implemented in source; photograph asset import, automated validation, deployment and real-device QA pending  
 **Date:** 2026-12-27 (Europe/Berlin)
 
 ## Concept statement
 
-L4 treats abandoned architecture as a layered record rather than a location tour or a cinematic corridor. The central interaction is an architectural survey instrument: the visitor can inspect the same abstract ruin as a section, floor plan, or elevation, then reveal structural, erosion/trace, and regrowth layers under different light conditions.
+L4 becomes an interactive photographic darkroom rather than an architectural drawing or another photo-led landing page. The visitor handles a set of six independent photographic plates as if working at a light table: select a frame from a perforated film rail, develop its exposure, switch between colour and silver-gelatin monochrome, inspect detail through a movable magnifier, open a contact sheet, or view a full-resolution print.
 
-The visual metaphor connects to psychotherapy without claiming that the building is real or that it documents a specific history: different layers can be seen from different perspectives.
+The central idea is that the photograph is both the visual material and the control surface. The interface does not use a conventional category/room selector or a large background-image hero.
 
-## Difference from L1–L3
+## Why it is different from the previous concepts
 
-- **L1 — Field Archive:** photo-led archive of several locations and photographic sequences.
-- **L2 — The Lost Threshold:** five-room navigation with a left rail, room switching, and a photographic room stage.
-- **L3 — The Passage:** single continuous hero photograph and concise editorial flow; no gallery or room selector.
-- **L4 — STRATA:** technical editorial atlas with original vector architecture, orthographic view switching, independently toggled layers, lighting presets, and an overlay reveal slider. It does not use a building-photo hero, room navigation, or a 3D object.
+- **L1 — Field Archive:** atmospheric photo-led composition, location selectors and multi-image location sequences.
+- **L2 — The Lost Threshold:** spatial/room navigation with a side rail and full-bleed architectural scene.
+- **L3 — The Passage:** one continuous photographic hero/poster and concise editorial flow.
+- **L4 — AFTERIMAGE:** a darkroom instrument with a film-frame rail, exposure development, monochrome printing, magnifier inspection and an independently opened contact sheet/full-screen viewer.
 
-## Interaction model
+The first L4 draft, STRATA, was rejected after the user's mobile review because the SVG views and layers did not produce a convincing abandoned-building experience, some controls were non-functional in practice, and the visual language repeated the technical-grid motif. It is superseded by AFTERIMAGE; do not restore STRATA.
 
-1. **View:** section A–A / floor plan / elevation.
-2. **Layers:** structure / traces / regrowth; independently enabled.
-3. **Light:** north / side / dusk.
-4. **Analysis overlay:** 0–100% slider reveals a technical grid/analysis layer.
-5. **Theme:** the shared 12 project palettes.
-6. **Language:** native DE/RU toggle.
+## Visual direction
 
-Controls are buttons/range input with pressed state and labels. Reduced-motion disables transitions and smooth scrolling.
+- Darkroom charcoal, warm photographic paper, sodium safelight orange and restrained cool-grey details.
+- Space Grotesk for expressive display and body text; IBM Plex Mono for frame numbers, technical labels and credits.
+- A paper-backed photo print in a dark workbench, with a perforated 35mm rail; no architectural grid, no green Minimalism palette, no Brutalist geometry, no floating 3D object.
+- Main interactions: six locally stored photographs, real exposure slider, COLOR/SILVER toggle, magnifier mode with position control and pointer tracking, contact-sheet modal, full-screen viewer with previous/next and keyboard arrows.
+- Mobile is a deliberately re-composed layout: print first, compact two-column process controls, horizontal scroll-snap film rail, readable photo caption and no clipped page edges.
 
-## Visual system
+## Photograph sources and credits
 
-- Warm archival paper, survey-grid lines, architectural ink, muted blueprint blue, oxidized-rust accent.
-- Newsreader display serif, DM Sans body, DM Mono technical labels.
-- Large editorial heading, asymmetric split hero, framed survey instrument, technical captions, restrained contact panel.
-- No Three.js/WebGL and no external imagery. The architectural drawing is an original abstract SVG diagram, not a depiction of a real building and not a historical survey.
-- Mobile switches to a stacked layout; controls wrap without relying on hover.
+All six selected photos are from Pexels. The official Pexels license permits free use on websites and modification; attribution is not required, but the page retains photographer and source links as a courtesy.
+- 01 — Overgrowth, Maurice Sahl: https://www.pexels.com/photo/the-interior-of-an-abandoned-building-14062414/
+- 02 — Remains, Wendelin Jacober: https://www.pexels.com/photo/photo-of-abandoned-building-interior-1411408/
+- 03 — Stairwell, Jakub Petrušek (Bratislava): https://www.pexels.com/photo/inside-of-an-abandoned-building-7383258/
+- 04 — Industrial, Antonio Friedemann (Leipzig): https://www.pexels.com/photo/inside-the-abandoned-building-5747390/
+- 05 — Daylight, Max Kladitin (Kyiv): https://www.pexels.com/photo/abandoned-building-in-sunlight-25312094/
+- 06 — Silver, İrem Dur: https://www.pexels.com/photo/abandoned-building-interior-with-stairs-34686275/
+- License: https://www.pexels.com/license/
 
-## Content rules
+Do not invent missing location/date/history for any photograph. The six frames are separate photographic works, not one building and not images of the therapist's real practice premises.
 
-- Use confirmed practice facts only.
-- German primary; Russian translation.
-- Adults 18+, groups of 3–9, separate DE/RU groups, personal preliminary meeting.
-- Contact: praxis-drunk@proton.me; 0157 362 362 59; phone availability Monday 12:00–13:40; Mainz; Alle Kassen und privat.
-- Do not invent dates, address, opening hours, treatment guarantees, client stories, or building history.
+## Reference research (inspiration, not copying)
+
+- NOIR Studio case study: distinct photographic series as sequences, full bleeds and contact sheets rather than a generic image grid. https://logos144000.com/work/noir
+- MoMA Object:Photo: photographs treated as material objects with exploration and relational viewing tools. https://www.moma.org/interactives/objectphoto/the_project.html
+- Obsidian Urbex portfolio: coherent photo categories and photographer-first presentation; its images are copyrighted and were not reused. https://www.obsidianurbexphotography.com/portfolio/abandoned-places/neglected-elegance/
+- Pexels license: https://www.pexels.com/license/
+
+## Confirmed practice content
+
+- Dipl.-Psych. Ekaterina Drunk; Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie.
+- Mainz; adults 18+; group size 3–9; separate German and Russian groups; personal preliminary conversation.
+- Group therapy copy is retained from approved project content.
+- Contact: praxis-drunk@proton.me; 0157 362 362 59; phone availability Monday 12:00–13:40; Alle Kassen und privat.
+- No invented street address, session dates, opening hours, guarantees, or services.
 
 ## Files and scope
 
-- New: `public/sites/l4/index.html`
-- Updated: `public/index.html` to activate L4 in the 12-concept catalog.
-- Documentation: this passport, `docs/PROJECT_CONTEXT.md`, `docs/ACTIVITY_LOG.md`.
+- New/rewritten: `public/sites/l4/index.html`
+- New local image assets: `public/assets/l4/01-overgrowth.jpg` through `06-silver.jpg`.
+- Updated: `public/index.html` L4 catalog label.
+- Updated workflow: fetches and validates the six Pexels JPEGs before Pages artifact upload, then validates L4 markup, controls, translations, image assets and JavaScript syntax.
 - M1–M4, B1–B4, L1–L3 are not modified.
 
-## Acceptance checks
+## Acceptance checklist
 
-- [ ] HTML parser and inline JavaScript syntax.
-- [ ] All three views switch correctly.
-- [ ] All three layer toggles work independently and initialize correctly.
-- [ ] Light presets and overlay slider update the illustration.
-- [ ] 12 theme controls and DE/RU work.
-- [ ] Keyboard focus, touch targets, and reduced-motion behavior.
-- [ ] No horizontal overflow at mobile and desktop widths.
-- [ ] GitHub Pages artifact contains L4 and catalog link.
-- [ ] Real Android and desktop visual review before final acceptance.
+- [ ] Six Pexels JPEGs download as valid files, each over 100 KB and at least 1500 px on the longest side.
+- [ ] Main selected photograph updates when each of six film frames is activated.
+- [ ] Exposure slider visibly changes brightness/contrast/saturation.
+- [ ] COLOR/SILVER toggles monochrome state and accessible pressed state.
+- [ ] Magnifier button, pointer movement and accessible position slider work; disabling hides lens.
+- [ ] Contact sheet opens, each plate selects the matching image, and dialog closes.
+- [ ] Full-screen viewer opens/closes; previous/next buttons and arrow keys change the frame; Escape closes.
+- [ ] DE/RU switches all interface and practice copy.
+- [ ] Keyboard focus, 44px mobile hit targets, reduced motion and modal focus behavior are checked.
+- [ ] No horizontal overflow at 360px, 390px, tablet, laptop and wide desktop.
+- [ ] GitHub Pages artifact includes the new image assets and active L4 catalog link.
+- [ ] Real Android and desktop visual QA is still required after deployment; automated success is not user acceptance.
