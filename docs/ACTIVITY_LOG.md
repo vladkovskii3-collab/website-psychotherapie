@@ -1007,3 +1007,11 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Both new files and comparison index synced to `design/b1-visual-directions`; Pages source is `design/12-sites-gallery`.
 - Static checks: both new pages contain shared approved profile layout; E contains the exact L1 image URL and attribution; comparison index has five cards. Browser rendering and Android/desktop visual QA remain pending.
 - GitHub Pages run #174 / ID `52171539135` queued at time of record.
+
+## PSY-2026-12-27-B1-D-L1-HERO-B1-GRID-013 — PRESERVE L1 HERO, USE B1 GRID
+
+- User direction: keep L1's homepage/hero visually unchanged; replace the photo-gallery continuation with B1's content-grid layout; apply only to B1-D.
+- Replaced B1-D hero markup with the L1 hero markup: same heading, identity text, contact CTA, background/photo composition, vertical stamp and photo caption. Set its default image to the same L1 Drapetsona / Lipasmata2.jpg source and the L1 sage theme.
+- Kept B1-D's text-first sections and facts/language-group grid; no L1 place selector, chapter photo gallery, mosaic or other photo-gallery markup remains.
+- Other variants A/B/C/E and the original L1 file were not changed.
+- Static source checks: hero is first section; expected L1 hero elements exist; B1 content grid, facts and language groups exist; L1 gallery markup absent; mobile hero breakpoint present. Real browser render, image network loading and Android/desktop visual QA remain pending.
