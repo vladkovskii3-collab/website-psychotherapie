@@ -204,7 +204,7 @@ jobs:
               raise SystemExit("L3 must not contain room-switcher or gallery UI")
           if "prefers-reduced-motion" not in source or "aria-pressed" not in source:
               raise SystemExit("L3 is missing reduced-motion or accessible palette control support")
-          if not any(href == "./" for href in parser.links):
+          if "../../" not in parser.links:
               raise SystemExit("L3 is missing the All Concepts link")
           if not any(href.endswith("../l2/") for href in parser.links):
               raise SystemExit("L3 is missing direct L2 navigation")
