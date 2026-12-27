@@ -1,3 +1,4 @@
+# Final L4 palette swatches use 44px touch targets; deploy branch head 4a7b14e12771cdb8969ca3fd75d57af466a56791.
 # Final deployment queued after touch QA adjustment: L4 loupe X/Y slider centers clamped to remain fully visible; branch head 4b082f34b44e52b26f5f83076ad0755a8780c733.
 # Redeploy requested 2026-12-27: publish final L4 revision commit ddcea4630adf9bd938c972efff9527f93687f041 including theme-token polish and vertical magnifier positioning.
 # Redeploy requested 2026-12-27: publish L4 practice-name heading, psychologist's waiting-room note, 13-colour palette, portrait frame 03 and two-axis loupe controls.
@@ -427,7 +428,7 @@ jobs:
               ".pill-switch{min-width:76px;min-height:44px;",
               ".tool-button{width:100%;min-height:44px;",
               ".arrow-btn{width:44px;height:44px;",
-              ".palette button{width:16px;height:16px;flex-basis:16px}",
+              ".palette button{width:44px;height:44px;flex-basis:44px}",
               "min-height:44px"
           ]
           for rule in touch_rules:
