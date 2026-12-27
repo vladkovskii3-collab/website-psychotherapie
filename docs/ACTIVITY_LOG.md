@@ -952,3 +952,10 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Removed the visible label and its DE/RU data attributes entirely; psychologist name and qualification remain.
 - Scope: B1-B only, in Pages source branch `design/12-sites-gallery` and development branch `design/b1-visual-directions`.
 - Pages deployment run #166 / ID `52168005611` was queued at the time of this log entry.
+
+## PSY-2026-12-27-B1-SECTION-NUMBERING-006 — REMOVE 02/03 PREFIXES
+
+- User clarified that after removing numbering from the first B1-B sections, the remaining "02" and "03" labels should also be removed for consistency.
+- Removed "02 /" from the Rahmen/Формат label and "03 /" from the Kontakt/Контакты label. Section names and content remain unchanged.
+- Scope: B1-B only, in Pages source and development branches.
+- Pages run #167 / ID `52168250890` was queued at the time of this log entry.
