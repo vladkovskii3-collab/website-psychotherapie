@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de" data-theme="sage" translate="no" class="notranslate" data-title-de="B1-D · L1 Hero / B1 Grid | Räume für innere Bewegung" data-title-ru="B1 · Concrete Structure | Пространство для внутренних измерений">
+<html lang="de" data-theme="sage" translate="no" class="notranslate" data-title-de="B1-D · L1 Clean Hero | Räume für innere Bewegung" data-title-ru="B1 · Concrete Structure | Пространство для внутренних измерений">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -220,6 +220,18 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 :root{--serif:"Cormorant Garamond",Georgia,serif;--mono:"DM Mono",monospace;--acid:var(--accent);--rust:var(--accent)}
 .hero-copy h1,.hero-copy .kicker{color:var(--ink)!important;text-shadow:none!important}.hero-copy h1 em{color:var(--accent-text)!important}
 @media(max-width:850px){.hero{grid-template-columns:1fr;padding:44px 22px 34px;min-height:0;height:auto;gap:28px}.hero h1{font-size:clamp(54px,15vw,100px);margin:20px 0}.hero-visual{height:clamp(330px,105vw,480px);min-height:0;max-height:480px;margin:0 8px 0 14px}}
+.hero-l1-clean{grid-template-columns:1fr;min-height:min(760px,calc(100svh - 104px));align-items:end;padding:clamp(50px,9vw,120px) clamp(24px,8vw,130px) 64px;overflow:hidden}
+.hero-l1-clean .hero-bg{opacity:1}
+.hero-l1-clean .hero-bg img{filter:saturate(.78);object-position:center 48%}
+.hero-l1-clean .hero-bg:after{background:linear-gradient(90deg,rgba(20,28,26,.40),rgba(20,28,26,.08) 76%),linear-gradient(0deg,rgba(20,28,26,.40),transparent 78%)}
+.hero-l1-clean .hero-copy{max-width:min(850px,100%);color:#fff}
+.hero-l1-clean .hero-copy h1,.hero-l1-clean .hero-copy .kicker{color:#fff!important;text-shadow:0 1px 12px rgba(0,0,0,.24)!important}
+.hero-l1-clean .hero-copy h1 em{color:#fff!important}
+.hero-l1-clean .identity{color:#fff;border-left-color:rgba(255,255,255,.75)}
+.hero-l1-clean .identity strong{color:#fff}
+.hero-l1-clean .primary-link{background:var(--accent);color:var(--ink)}
+.hero-l1-clean .hero-actions{margin-top:26px}
+@media(max-width:850px){.hero-l1-clean{min-height:clamp(560px,145vw,760px);padding:42px 22px 38px;gap:0}.hero-l1-clean .hero-copy{max-width:100%}.hero-l1-clean h1{font-size:clamp(52px,14vw,88px);margin:20px 0}.hero-l1-clean .identity{max-width:100%}}
 </style>
   <meta name="google" content="notranslate">
 </head>
@@ -253,17 +265,13 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 <a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/">M3</a><a href="../m4/">M4</a><a href="../b1/" aria-current="page">B1</a><a href="../b2/">B2</a><a href="../b3/">B3</a><a href="../b4/">B4</a><a href="../l1/">L1</a><a href="../l2/" aria-label="L2 · Lost Threshold">L2</a><a href="../l3/" aria-label="L3 · The Passage">L3</a><a href="../../#concept-l4" data-pending="true" aria-label="L4 · In Arbeit / В разработке">L4</a>
 </nav>
 <main class="shell">
- <section class="hero">
-<div class="hero-bg"><img id="heroBgImg" src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Lipasmata2.jpg" alt="" aria-hidden="true" style="opacity:.48"></div>
+ <section class="hero hero-l1-clean">
+<div class="hero-bg"><img id="heroBgImg" src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Lipasmata2.jpg" alt="" aria-hidden="true"></div>
 <div class="hero-copy">
 <p class="kicker" data-de="Psychotherapeutische Praxis in Mainz." data-ru="Психотерапевтическая практика в Майнце.">Psychotherapeutische Praxis in Mainz.</p>
 <h1 data-de="Räume für<br><em>innere Bewegung</em>" data-ru="Пространство для<br><em>внутреннего движения</em>">Räume für<br><em>innere Bewegung</em></h1>
 <div class="identity"><div class="identity-content"><strong>Dipl.-Psych. Ekaterina Drunk</strong><span data-de="Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie" data-ru="Психологический психотерапевт. Специализация — глубинно-психологически ориентированная психотерапия.">Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie</span><br><span data-de="Mainz · Erwachsene · Deutsch / Russisch" data-ru="Майнц · Взрослые · немецкий / русский">Mainz · Erwachsene · Deutsch / Russisch</span></div></div>
 <div class="hero-actions"><a class="primary-link" href="#kontakt" data-de="Kontakt aufnehmen" data-ru="Связаться">Kontakt aufnehmen</a></div>
-</div>
-<div class="hero-visual">
-<div class="hero-photo"><img id="heroImg" src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Lipasmata2.jpg" alt="Drapetsona Fertilizer Factory, Greece" fetchpriority="high"><div class="hero-caption"><span id="heroCaption">Drapetsona · Griechenland</span><span data-de="01 / 06" data-ru="01 / 06">01 / 06</span></div></div>
-<span class="hero-stamp" data-de="L1 — FELDNOTIZEN" data-ru="L1 — ПОЛЕВЫЕ ЗАМЕТКИ">L1 — FELDNOTIZEN</span>
 </div>
 </section>
  <section class="section" id="gruppenpsychotherapie">
