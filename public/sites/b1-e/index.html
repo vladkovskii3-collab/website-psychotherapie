@@ -241,6 +241,28 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:20px 0 30px;f
  .contact-content h2{margin-bottom:20px}
  footer{flex-direction:column;gap:8px}
 }
+
+/* A5 mobile correction: the fixed vertical rail was drifting over the content.
+   Force the same compact single-column layout as A4 at tablet/mobile widths. */
+@media screen and (max-width:850px){
+ .rail{display:none!important;position:absolute!important;transform:none!important}
+ .section{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important;min-width:0!important}
+ .section-index{grid-column:1/-1!important;padding:17px 22px 0!important}
+ .section-body{grid-column:1/-1!important;min-width:0!important;width:100%!important;border-left:0!important;padding:16px 22px 34px!important}
+ .copy-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:18px!important}
+ .copy,.lead{min-width:0!important;max-width:none!important}
+ .facts{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;width:100%!important}
+ .fact{min-width:0!important;min-height:112px!important;padding:12px 10px!important}
+ .fact strong{font-size:clamp(24px,7vw,36px)!important}
+ .fact span{font-size:10px!important;overflow-wrap:anywhere}
+ .language-groups{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important}
+ .language-group{min-width:0!important;border-right:0!important;border-bottom:1px solid var(--ink)!important;padding:14px!important}
+ .language-group:last-child{border-bottom:0!important}
+ .language-group p,.note{overflow-wrap:anywhere}
+ .contact-panel{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important;min-width:0!important;gap:14px!important;margin:24px 0!important}
+ .contact-label,.contact-content{grid-column:1/-1!important;min-width:0!important}
+ footer{flex-direction:column!important;gap:8px!important}
+}
 </style>
 </head>
 <body>
