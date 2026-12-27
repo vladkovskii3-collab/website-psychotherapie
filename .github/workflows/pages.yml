@@ -1,4 +1,5 @@
 # Redeploy requested 2026-12-27: close L2, enable direct cross-concept navigation and repair M3's four new palettes.
+# Redeploy requested 2026-12-27: fix L3 Russian hero heading overflow on mobile.
 name: Deploy 12-concept design gallery to GitHub Pages
 # Deployment is triggered by a controlled commit to main.
 # The published static site is sourced from the reviewed design branch.
