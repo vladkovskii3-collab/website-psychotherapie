@@ -1,4 +1,4 @@
-# Deploy L4 film-rail initialization fix; source branch head 4ef079cc53240f60d79a4c2ab8b970520239b87d. Regression guard verifies querySelectorAll collection and click handler binding.
+# Deploy verified L4 interaction fix; source branch head 2bf331bdb17b0305a84b5667812e32c51921dd0a. Regression guard checks querySelectorAll film-rail collection and listener binding.
 # Final L4 palette swatches use 44px touch targets; deploy branch head 4a7b14e12771cdb8969ca3fd75d57af466a56791.
 # Final deployment queued after touch QA adjustment: L4 loupe X/Y slider centers clamped to remain fully visible; branch head 4b082f34b44e52b26f5f83076ad0755a8780c733.
 # Redeploy requested 2026-12-27: publish final L4 revision commit ddcea4630adf9bd938c972efff9527f93687f041 including theme-token polish and vertical magnifier positioning.
