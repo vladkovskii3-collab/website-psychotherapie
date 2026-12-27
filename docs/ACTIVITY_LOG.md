@@ -975,3 +975,11 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - User feedback on B1-C: the L3 corridor photograph should appear as a normal, natural photograph, not whitened.
 - Updated B1-C on `design/12-sites-gallery` and `design/b1-visual-directions`: hero image opacity set to 1, filter removed, white/grey overlay removed. Layout, typography, content and mobile sizing unchanged.
 - Pages deployment run #169 / ID `52169705510` was waiting at time of record. Visual QA remains pending.
+
+## PSY-2026-12-27-B1-C-PROFILE-PANEL-009 — DESKTOP CARD BELOW PHOTO STUDY
+
+- User requested a one-variant test before applying globally: move the psychologist profile card from overlaying the desktop hero photograph to a wide rectangular panel directly below the photo, matching the mobile arrangement. Keep only the practice slogan on the photo and lower its placement.
+- Implemented in B1-C only. Desktop hero photo is a separate upper area; title is bottom-aligned with more breathing room. Profile name and role are arranged as a wide horizontal panel below. Footer and photo credit are outside the image. Mobile remains below-photo with stacked profile text.
+- B1-A/B and all other concepts unchanged.
+- Development branch synced. Pages run #170 / ID `52170046902` status `queued`.
+- Visual QA on Android/desktop remains pending.
