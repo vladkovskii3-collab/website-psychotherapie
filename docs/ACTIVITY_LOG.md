@@ -959,3 +959,13 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Removed "02 /" from the Rahmen/Формат label and "03 /" from the Kontakt/Контакты label. Section names and content remain unchanged.
 - Scope: B1-B only, in Pages source and development branches.
 - Pages run #167 / ID `52168250890` was queued at the time of this log entry.
+
+## PSY-2026-12-27-B1-UNIFIED-PHOTO-STUDY-007 — THREE VARIANTS ON CLEAN B1-B BASE
+
+- User decision: all three previews should use the clean B1-B composition, typography, profile card, mobile layout, palette controls, language switch and page content. Only the hero photograph/treatment varies.
+- B1-A: cloned clean B1-B; same Palermo gallery image, now natural color with `opacity:1` and `filter:none`; overlay removed.
+- B1-B: unchanged reference version.
+- B1-C: cloned clean B1-B; hero image switched to L3 asset `../../assets/l3/lipotmez-opni-corridor.jpg`. Added visible source and CC BY-SA 4.0 attribution linking to Wikimedia Commons and the license.
+- Comparison index updated to describe the actual differences. Both A/C and the index synced to `design/b1-visual-directions`; Pages source updated on `design/12-sites-gallery`.
+- Static comparison: after normalizing the intentional image, metadata and class differences, A and C match B's HTML/CSS exactly. L3 image path and attribution are present.
+- Browser/Android visual QA is still pending. Deployment run #168 / ID `52168980070` was queued at the time of this log entry.
