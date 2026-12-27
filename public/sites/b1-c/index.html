@@ -148,7 +148,27 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 @media(max-width:600px){.all-concepts-cta{width:calc(100% - 28px);margin-bottom:8px}.all-concepts-cta a{min-height:32px;padding:7px 10px}}
 
 .hero{position:relative;isolation:isolate;overflow:hidden}.hero-copy,.hero-side,.hero-bottom{position:relative;z-index:2}
-.hero:before{content:"";position:absolute;inset:0;z-index:0;background:url("../../assets/l3/lipotmez-opni-corridor.jpg") center 44%/cover no-repeat;opacity:1;filter:none}
+.hero:before{content:"";position:absolute;inset:0;z-index:0;background:url("../../assets/l3/lipotmez-opni-corridor.jpg") center 44%/cover no-repeat;opacity:.23;filter:grayscale(.5) brightness(1.45) sepia(.12)}
+body{background:#f2f0e9!important;color:#242321!important}
+html[data-theme] body{background:#f2f0e9!important;color:#242321!important}
+.hero{overflow:visible}
+.hero:after{background:linear-gradient(90deg,rgba(246,245,239,.9),rgba(246,245,239,.35) 62%,rgba(246,245,239,.1))}
+.hero-copy{width:58%!important;min-height:clamp(480px,58vw,680px);padding:70px 0 64px 3%!important}
+.hero-copy h1{font-family:Georgia,serif!important;font-weight:400!important;letter-spacing:-.055em!important;text-transform:none!important;color:#282522!important;text-shadow:none!important;font-size:clamp(54px,7vw,100px)!important;line-height:.9!important}
+.hero-copy h1 span{font-style:italic;color:#777b68!important}
+.hero-copy .eyebrow{color:#3c3934!important;text-shadow:none!important}
+.hero-side{position:absolute;right:4%;top:12%;width:min(32%,330px);min-height:360px!important;padding:0!important;display:flex!important;justify-content:flex-end!important;background:linear-gradient(0deg,rgba(20,18,16,.55),transparent 55%),url("../../assets/l4/05-daylight.jpg") center/cover no-repeat!important;border:1px solid rgba(45,42,37,.5)!important;color:#fff!important;box-shadow:0 18px 48px rgba(34,30,25,.15)}
+.hero-side>div{padding:18px;background:rgba(255,255,255,.78);color:#282522}
+.hero-side .name,.hero-side .role{color:#282522!important}
+.hero-bottom{color:#282522!important;text-shadow:none!important;border-color:rgba(50,45,38,.45)}
+.section{position:relative;isolation:isolate;border-color:rgba(50,45,38,.35)}
+.section:after{content:"";position:absolute;z-index:-1;inset:0;background:url("../../assets/l4/01-overgrowth.jpg") center/cover no-repeat;opacity:.09;pointer-events:none}
+.section-index,.copy,.fact span,.language-group p,.note{color:#514e47!important}
+.section-body{border-color:rgba(50,45,38,.35)}
+.facts,.fact,.language-groups,.language-group{border-color:rgba(50,45,38,.5)!important}
+.contact-panel{background:#e5e2d8!important;color:#282522!important;border:1px solid rgba(50,45,38,.4)}
+.contact-panel :is(h1,h2,h3,h4,p,span,strong,small,a){color:#282522!important}
+@media(max-width:760px){.hero-copy{width:100%!important;padding:38px 0 30px 0!important;min-height:clamp(360px,108vw,460px)}.hero-copy h1{font-size:clamp(48px,12vw,76px)!important}.hero-side{position:relative;right:auto;top:auto;width:100%;min-height:220px!important;margin-top:-12px!important}.hero:after{background:linear-gradient(90deg,rgba(246,245,239,.86),rgba(246,245,239,.38))}.section:after{opacity:.07}}
 .hero:after{content:"";position:absolute;inset:0;z-index:1;background:transparent}
 .hero-copy h1,.hero-copy .eyebrow,.hero-bottom{color:#fff;text-shadow:0 1px 9px rgba(20,25,25,.45)}
 .hero-copy h1 span{color:#fff}
@@ -206,6 +226,31 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 .a-series-directory a[aria-current=page],.a-series-directory a:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .a-series-directory a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:600px){.a-series-directory{width:calc(100% - 28px);gap:4px;margin:-8px auto 15px;padding:4px 0 8px}.a-series-directory a{min-width:29px;padding:5px 9px;font-size:9px}}
+
+/* A3 — light editorial treatment, photographic window and embedded section imagery */
+body,html[data-theme] body{background:#f2f0e9!important;color:#242321!important}
+.hero-copy{width:58%!important;max-width:58%!important;padding-left:3%!important;padding-right:0!important}
+.hero-copy h1{font-family:Georgia,serif!important;font-weight:400!important;letter-spacing:-.055em!important;text-transform:none!important;color:#282522!important;text-shadow:none!important;font-size:clamp(54px,7vw,100px)!important;line-height:.9!important}
+.hero-copy h1 span{font-style:italic!important;color:#777b68!important}
+.hero-copy .eyebrow{color:#3c3934!important;text-shadow:none!important}
+.hero-side{position:absolute!important;right:4%!important;top:12%!important;width:min(32%,330px)!important;min-height:360px!important;padding:0!important;display:flex!important;justify-content:flex-end!important;background:linear-gradient(0deg,rgba(20,18,16,.55),transparent 55%),url("../../assets/l4/05-daylight.jpg") center/cover no-repeat!important;border:1px solid rgba(45,42,37,.5)!important;color:#fff!important;box-shadow:0 18px 48px rgba(34,30,25,.15)}
+.hero-side>div{padding:18px;background:rgba(255,255,255,.82);color:#282522}
+.hero-side .name,.hero-side .role{color:#282522!important}
+.hero-bottom{color:#282522!important;text-shadow:none!important;border-color:rgba(50,45,38,.45)!important}
+.section{position:relative;isolation:isolate;border-color:rgba(50,45,38,.35)!important}
+.section:after{content:"";position:absolute;z-index:-1;inset:0;background:url("../../assets/l4/01-overgrowth.jpg") center/cover no-repeat;opacity:.09;pointer-events:none}
+.section-index,.copy,.fact span,.language-group p,.note{color:#514e47!important}
+.section-body{border-color:rgba(50,45,38,.35)!important}
+.facts,.fact,.language-groups,.language-group{border-color:rgba(50,45,38,.5)!important}
+.contact-panel{background:#e5e2d8!important;color:#282522!important;border:1px solid rgba(50,45,38,.4)}
+.contact-panel :is(h1,h2,h3,h4,p,span,strong,small,a){color:#282522!important}
+@media(max-width:760px){
+ .hero-copy{width:100%!important;max-width:100%!important;padding:38px 0 30px!important;min-height:clamp(360px,108vw,460px)!important}
+ .hero-copy h1{font-size:clamp(48px,12vw,76px)!important}
+ .hero-side{position:relative!important;right:auto!important;top:auto!important;width:100%!important;min-height:220px!important;margin-top:-12px!important}
+ .hero:after{background:linear-gradient(90deg,rgba(246,245,239,.86),rgba(246,245,239,.38))!important}
+ .section:after{opacity:.07}
+}
 </style>
   <meta name="google" content="notranslate">
 </head>
