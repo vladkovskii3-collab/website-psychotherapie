@@ -13,6 +13,7 @@ name: Deploy 12-concept design gallery to GitHub Pages
 # Redeploy requested 2026-12-27: extend semantic color themes across all existing concepts.
 # Redeploy requested 2026-12-27: restore square palette chips on L2.
 # Redeploy requested 2026-12-27: restore opaque L2 text panel.
+# Redeploy requested 2026-12-27: add monochrome palette support to M3.
 on:
   push:
     branches: ["main"]
