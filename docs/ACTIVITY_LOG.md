@@ -858,3 +858,15 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - **Checks planned:** inspect diff; Node.js syntax check; validator update if needed; responsive browser QA at 360/390/768/1440 CSS px; verify all palette states, frame 03 main/contact/rail presentation, magnifier slider/touch interaction, DE/RU copy and waiting-room note; run Pages workflow and inspect final artifact.
 - **Not checked yet:** actual physical Android device after new deployment; user's final acceptance.
 - **Next:** implement the smallest coherent changes on the L4 file, then run tests and deploy through the existing workflow.
+
+
+### PSY-2026-12-27-L4-REVISION-001 — completed — 2026-12-27T08:13:45+01:00
+
+- Applied all five owner requests to L4: dedicated full portrait presentation for frame 03 in main print/film/contact sheet; horizontal + vertical magnifier sliders with clamped positioning; 12 L3 palettes plus default Darkroom (13 total) with 44×44px hit areas; public hero/title/footer use “Räume für innere Bewegung” instead of AFTERIMAGE; psychologist's exact German no-waiting-room notice plus Russian translation at the end of the page.
+- Current L4 source commit: `4a7b14e12771cdb8969ca3fd75d57af466a56791` on `design/12-sites-gallery`.
+- Pages workflow validator was updated to check the 13 palette options, 44px palette targets, portrait frame treatment, both loupe sliders, exact German/Russian notice and practice-name heading.
+- GitHub Actions run #157 / ID `52073494433` completed SUCCESS. The job checked out exact source commit `4a7b14e12771cdb8969ca3fd75d57af466a56791`, validated all L4 checks, uploaded Pages artifact `17960849301` (77,388,579 bytes) and deployed successfully.
+- Downloaded final artifact and verified Node.js syntax; 13 palette buttons; two-axis loupe code; portrait main/contact/film treatment; practice heading; both waiting-room copy variants; no public AFTERIMAGE heading/footer; all six local JPEGs valid.
+- Local Playwright navigation was blocked by sandbox local-URL restrictions during this turn. Do not claim fresh browser interaction QA for this revision. Physical Android visual acceptance is still pending from the owner.
+- Final links: [L4](https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l4/) · [Pages run #157](https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52073494433) · [12-concept catalog](https://vladkovskii3-collab.github.io/website-psychotherapie/).
+- No other design concepts or photo assets were changed.
