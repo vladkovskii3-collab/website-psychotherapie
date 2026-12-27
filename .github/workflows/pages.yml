@@ -1,3 +1,4 @@
+# Redeploy requested 2026-12-27: publish B1 mobile layout update; profile card moved below the photo on mobile only. Source branch design/12-sites-gallery.
 # Redeploy requested 2026-12-27: remove L4 loupe and its controls; preserve photo archive, palette and all remaining interactions. Source commit b500d6adaebf559a26037565985ea9005ab75026.
 # Deploy L4 selector fix at source head 2bf331bdb17b0305a84b5667812e32c51921dd0a; regression guard checks the iterable film rail selector and click binding.
 # Final L4 palette swatches use 44px touch targets; deploy branch head 4a7b14e12771cdb8969ca3fd75d57af466a56791.
