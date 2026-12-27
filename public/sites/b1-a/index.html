@@ -244,7 +244,7 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 <a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/">M3</a><a href="../m4/">M4</a><a href="../b1/" aria-current="page">B1</a><a href="../b2/">B2</a><a href="../b3/">B3</a><a href="../b4/">B4</a><a href="../l1/">L1</a><a href="../l2/" aria-label="L2 · Lost Threshold">L2</a><a href="../l3/" aria-label="L3 · The Passage">L3</a><a href="../../#concept-l4" data-pending="true" aria-label="L4 · In Arbeit / В разработке">L4</a>
 </nav>
 <nav class="a-series-directory" aria-label="Neue A-Serie / New A-series" data-de-label="Neue A-Serie" data-ru-label="Новая серия A">
-<a href="../b1-a/" aria-current="page">A1</a><a href="../b1-b/" >A2</a><a href="../b1-c/" >A3</a><a href="../b1-d/" >A4</a><a href="../b1-e/" >A5</a>
+<a href="../b1-a/" aria-current="page">A1</a><a href="../b1-b/" >A2</a><a href="../b1-c/" >A3</a><a href="../b1-d/" >A4</a><a href="../b1-e/" >A5</a><a href="../b1-f/">A6</a><a href="../b1-g/">A7</a>
 </nav>
 
 <main class="shell">
@@ -257,7 +257,7 @@ body{background-color:var(--paper)!important;color:var(--ink)}
    <div><p class="name">Dipl.-Psych. Ekaterina Drunk</p><p class="role" data-de="Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie" data-ru="Психолог-психотерапевт, специалист по глубинно-психологически ориентированной психотерапии">Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie</p></div>
   </aside>
   <div class="hero-bottom"><span data-de="Gruppenpsychotherapie" data-ru="Групповая психотерапия">Gruppenpsychotherapie</span><span>Mainz · DE / RU</span></div>
-  <div class="photo-switch" role="group" aria-label="Fotografie auswählen"><p class="photo-count" id="photo-count">01 / 04</p><button type="button" data-photo="0" aria-label="Foto 1" aria-pressed="true"></button><button type="button" data-photo="1" aria-label="Foto 2" aria-pressed="false"></button><button type="button" data-photo="2" aria-label="Foto 3" aria-pressed="false"></button><button type="button" data-photo="3" aria-label="Foto 4" aria-pressed="false"></button></div>
+  <div class="photo-switch" role="group" aria-label="Fotografie auswählen"><p class="photo-count" id="photo-count">01 / 05</p><button type="button" data-photo="0" aria-label="Foto 1" aria-pressed="true"></button><button type="button" data-photo="1" aria-label="Foto 2" aria-pressed="false"></button><button type="button" data-photo="2" aria-label="Foto 3" aria-pressed="false"></button><button type="button" data-photo="3" aria-label="Foto 4" aria-pressed="false"></button><button type="button" data-photo="4" aria-label="Foto 5" aria-pressed="false"></button></div>
  </section>
  <section class="section" id="gruppenpsychotherapie">
   <p class="section-index" data-de="Konzept" data-ru="Концепция">Konzept</p>
@@ -302,9 +302,9 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 <footer class="shell"><span data-de="Alle Kassen und privat" data-ru="Все государственные страховые кассы и частная оплата">Alle Kassen und privat</span><span data-de="Räume für innere Bewegung · Mainz" data-ru="Пространство для внутренних измерений · Майнц">Räume für innere Bewegung · Mainz</span></footer>
 <script>
 const root=document.documentElement;
-const photoChoices=["../../assets/l3/lipotmez-opni-corridor.jpg","../../assets/l4/01-overgrowth.jpg","../../assets/l4/03-stairwell.jpg","../../assets/l4/05-daylight.jpg"];
+const photoChoices=["../../assets/l3/lipotmez-opni-corridor.jpg","../../assets/l4/01-overgrowth.jpg","../../assets/l4/03-stairwell.jpg","../../assets/l4/05-daylight.jpg","../../assets/l4/06-silver.jpg"];
 const photoButtons=[...document.querySelectorAll("[data-photo]")];
-photoButtons.forEach((button,index)=>button.addEventListener("click",()=>{root.style.setProperty("--hero-photo",`url("${photoChoices[index]}")`);photoButtons.forEach((item,i)=>item.setAttribute("aria-pressed",String(i===index)));document.getElementById("photo-count").textContent=`0${index+1} / 04`;}));
+photoButtons.forEach((button,index)=>button.addEventListener("click",()=>{root.style.setProperty("--hero-photo",`url("${photoChoices[index]}")`);photoButtons.forEach((item,i)=>item.setAttribute("aria-pressed",String(i===index)));document.getElementById("photo-count").textContent=`0${index+1} / 05`;}));
 const swatches=[...document.querySelectorAll("[data-theme-choice]")];
 function setTheme(theme,save=true){
  const active=swatches.find(button=>button.dataset.themeChoice===theme);
