@@ -1074,3 +1074,16 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Static checks passed for all four HTML documents (doctype, viewport, closing html), A1 selector hooks, A2/A3 design markers, and three-option review page.
 - Deployment trigger: GitHub Pages run #189 / 52179308911. Deployment was in progress at the time of this log entry; do not mark as successful until the run reports success.
 - Not yet verified: rendered browser appearance, actual mobile/desktop layout, photo crop, and touch behavior on Android. A1 uses existing L3/L4 photo assets; check source/attribution before production reuse.
+
+## PSY-2026-12-27-B1-A1-A7-EDITORIAL-EXPANSION-019 — 2026-12-27
+
+- Preserved the existing A1–A3 pages as their own versions; retained A4/A5 and existing B1-F without overwriting them.
+- A1: restored a fifth photo-selector control and added the existing local L4 asset `public/assets/l4/06-silver.jpg`; selector now has five buttons and displays a 01 / 05 counter.
+- A2 and A3: removed the fixed wine/ivory body color overrides from their effective cascade. Page backgrounds, text, surfaces, hero/profile areas, section borders and contact panel now resolve through the existing palette variables (`--paper`, `--surface`, `--ink`, `--muted`, `--line`, `--deep`, `--deep-ink`, `--accent`). Palette switching remains the source of color.
+- A6 created at `public/sites/b1-g/index.html`: immersive full-bleed photo hero, large uppercase display title, profile band, and architectural image column in the concept section.
+- A7 created at `public/sites/b1-h/index.html`: warm editorial layout, serif title, framed hero photo/profile card, and architectural image column in the concept section.
+- Comparison page now lists A1–A7. Navigation links A6/A7 were added to A1–A5 and the B1 entry; A6/A7 have their own active navigation state.
+- All variants preserve the supplied B1 German/Russian copy, facts, contact data, and existing palette selector. No M1–M4, B2–B4, or L1–L4 pages were edited.
+- Development branch `design/b1-visual-directions` synced with A1–A7, comparison, and B1 navigation updates.
+- Static checks passed: doctype, closing HTML, viewport; A1 has five photo buttons and a 5-photo counter; A2/A3/A6/A7 include palette-variable overrides; all A1–A7 pages have correct A6/A7 destinations; comparison includes seven cards.
+- Not yet verified: live browser rendering, Android touch behavior, photo crops, and palette switching in a real browser. These require user visual QA after deployment. The fifth A1 photo uses the existing local L4 asset `06-silver.jpg`; verify it is the exact intended gallery frame during visual review.
