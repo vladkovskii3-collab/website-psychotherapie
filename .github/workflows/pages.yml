@@ -276,6 +276,71 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: "./public"
+      - name: Validate L4 STRATA architecture study
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          import subprocess
+
+          source = Path("public/sites/l4/index.html").read_text(encoding="utf-8")
+          catalog = Path("public/index.html").read_text(encoding="utf-8")
+
+          class L4Parser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.views = []
+                  self.layers = []
+                  self.themes = []
+                  self.links = []
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == "g" and "data-view" in a:
+                      self.views.append(a["data-view"])
+                  if tag == "button" and "data-layer" in a:
+                      self.layers.append(a["data-layer"])
+                  if tag == "button" and "data-theme" in a:
+                      self.themes.append(a["data-theme"])
+                  if tag == "a" and "href" in a:
+                      self.links.append(a["href"])
+
+          parser = L4Parser()
+          parser.feed(source)
+          expected_views = ["section", "plan", "elevation"]
+          expected_layers = ["structure", "traces", "growth"]
+          expected_themes = ["opaline", "sage", "night-teal", "wine", "blue", "clay", "concrete", "steel", "pure-white", "pure-black", "graphite", "forest"]
+          if parser.views != expected_views:
+              raise SystemExit(f"L4 views mismatch: {parser.views}")
+          if parser.layers != expected_layers:
+              raise SystemExit(f"L4 layers mismatch: {parser.layers}")
+          if parser.themes != expected_themes:
+              raise SystemExit(f"L4 palette mismatch: {parser.themes}")
+          for view in expected_views:
+              if f'data-view="{view}"' not in source:
+                  raise SystemExit(f"Missing L4 view: {view}")
+          for layer in expected_layers:
+              if f'{layer}-layer' not in source:
+                  raise SystemExit(f"Missing L4 SVG layer: {layer}")
+          for theme in expected_themes:
+              if f'html[data-theme="{theme}"]' not in source:
+                  raise SystemExit(f"Missing L4 theme tokens: {theme}")
+          if "data-de=" not in source or "data-ru=" not in source:
+              raise SystemExit("L4 bilingual copy is missing")
+          if "prefers-reduced-motion" not in source or "aria-pressed" not in source or ":focus-visible" not in source:
+              raise SystemExit("L4 accessibility/motion support is incomplete")
+          if './sites/l4/' not in catalog:
+              raise SystemExit("L4 catalog link is missing")
+          start = source.find("<script>")
+          end = source.find("</script>", start)
+          if start < 0 or end < 0:
+              raise SystemExit("L4 inline script is missing")
+          script = Path("/tmp/l4-inline.js")
+          script.write_text(source[start + len("<script>"):end], encoding="utf-8")
+          subprocess.run(["node", "--check", str(script)], check=True)
+          print("L4 validation passed: 3 views, 3 layers, 12 themes, DE/RU, responsive/reduced-motion hooks, catalog link and JS syntax.")
+          PY
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
