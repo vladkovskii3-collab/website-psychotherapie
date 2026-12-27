@@ -1,3 +1,4 @@
+# Redeploy requested 2026-12-27: publish L4 practice-name heading, psychologist's waiting-room note, 13-colour palette, portrait frame 03 and two-axis loupe controls.
 # Redeploy requested 2026-12-27: remove unverified city names from AFTERIMAGE photo alt text and publish 44px mobile controls.
 # Redeploy requested 2026-12-27: publish L4 AFTERIMAGE with six locally stored Pexels photographs, darkroom controls and mobile film rail.
 # Redeploy requested 2026-12-27: publish Katya-approved waiting-room text across all existing concepts and restore the L3 room photo.
@@ -361,12 +362,15 @@ jobs:
                   super().__init__()
                   self.frames = []
                   self.buttons = []
+                  self.themes = []
                   self.images = []
                   self.links = []
               def handle_starttag(self, tag, attrs):
                   a = dict(attrs)
                   if tag == "button" and "data-frame" in a:
                       self.frames.append(a["data-frame"])
+                  if tag == "button" and "data-theme" in a:
+                      self.themes.append(a["data-theme"])
                   if tag == "img":
                       self.images.append(a)
                   if tag == "a" and "href" in a:
@@ -388,12 +392,31 @@ jobs:
                   raise SystemExit(f"L4 does not reference local image: {name}")
           required_controls = [
               'id="exposure"', 'id="silverToggle"', 'id="lensToggle"',
-              'id="lensPosition"', 'id="contactOpen"', 'id="fullOpen"',
-              'id="contactSheetDialog"', 'id="fullViewer"', 'id="fullPrev"', 'id="fullNext"'
+              'id="lensPosition"', 'id="lensVerticalPosition"', 'id="palette"',
+              'id="contactOpen"', 'id="fullOpen"', 'id="contactSheetDialog"',
+              'id="fullViewer"', 'id="fullPrev"', 'id="fullNext"'
           ]
           for control in required_controls:
               if control not in source:
                   raise SystemExit(f"Missing L4 interaction control: {control}")
+          expected_themes = [
+              "darkroom", "opaline", "sage", "night-teal", "wine", "blue", "clay",
+              "concrete", "steel", "pure-white", "pure-black", "graphite", "forest"
+          ]
+          if parser.themes != expected_themes:
+              raise SystemExit(f"L4 colour palette mismatch: {parser.themes}")
+          if ".image-stage.portrait-frame" not in source or 'stage.classList.toggle("portrait-frame",active===2)' not in source:
+              raise SystemExit("L4 portrait frame adaptation for photo 03 is missing")
+          if '.contact-tile[data-frame-index="2"] img' not in source or '.film-frame[data-frame="2"] img' not in source:
+              raise SystemExit("L4 portrait thumbnail/contact sheet treatment for photo 03 is missing")
+          if "HORIZONTALE POSITION" not in source or "VERTIKALE POSITION" not in source or "function updateLoupePosition(xValue,yValue)" not in source:
+              raise SystemExit("L4 horizontal/vertical loupe positioning is incomplete")
+          if "Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend." not in source or "Зала ожидания в моей практике нет." not in source:
+              raise SystemExit("L4 psychologist's waiting-room notice is missing or incomplete")
+          if '<h1>Räume für<br><span>innere Bewegung.</span></h1>' not in source or '<title>Räume für innere Bewegung' not in source:
+              raise SystemExit("L4 practice name has not replaced the public AFTERIMAGE headline")
+          if "L4 / AFTERIMAGE" in source:
+              raise SystemExit("L4 internal concept label is still displayed in the public footer")
           if "images.pexels.com" in source:
               raise SystemExit("L4 should load local photographs, not hotlink Pexels at runtime")
           if "prefers-reduced-motion" not in source or ":focus-visible" not in source:
@@ -402,6 +425,7 @@ jobs:
               ".pill-switch{min-width:76px;min-height:44px;",
               ".tool-button{width:100%;min-height:44px;",
               ".arrow-btn{width:44px;height:44px;",
+              ".palette button{width:16px;height:16px;flex-basis:16px}",
               "min-height:44px"
           ]
           for rule in touch_rules:
