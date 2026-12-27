@@ -148,7 +148,7 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 @media(max-width:600px){.all-concepts-cta{width:calc(100% - 28px);margin-bottom:8px}.all-concepts-cta a{min-height:32px;padding:7px 10px}}
 
 .hero{position:relative;isolation:isolate;overflow:hidden}.hero-copy,.hero-side,.hero-bottom{position:relative;z-index:2}
-.hero:before{content:"";position:absolute;inset:0;z-index:0;background:url("https://upload.wikimedia.org/wikipedia/commons/c/ce/Lipasmata2.jpg") center 44%/cover no-repeat;opacity:1;filter:none}
+.hero:before{content:"";position:absolute;inset:0;z-index:0;background:url("https://upload.wikimedia.org/wikipedia/commons/c/ce/Lipasmata2.jpg") center 50%/cover no-repeat;opacity:1;filter:saturate(.72)}
 .hero:after{content:"";position:absolute;inset:0;z-index:1;background:transparent}
 .hero-copy h1,.hero-copy .eyebrow,.hero-bottom{color:#fff;text-shadow:0 1px 9px rgba(20,25,25,.45)}
 .hero-copy h1 span{color:#fff}
@@ -205,6 +205,13 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 .a-series-directory a[aria-current=page],.a-series-directory a:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .a-series-directory a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:600px){.a-series-directory{width:calc(100% - 28px);gap:4px;margin:-8px auto 15px;padding:4px 0 8px}.a-series-directory a{min-width:29px;padding:5px 9px;font-size:9px}}
+
+/* A5 uses the large, full-bleed L1 Drapetsona photograph while retaining the B1 content grid. */
+.hero.b1-e{min-height:min(820px,calc(100svh - 150px));}
+.hero.b1-e:after{background:linear-gradient(90deg,rgba(239,242,235,.10),rgba(239,242,235,.12)),linear-gradient(0deg,rgba(239,242,235,.12),rgba(239,242,235,.12))}
+.hero.b1-e .hero-copy{min-height:clamp(540px,72vw,820px);padding-top:90px;padding-bottom:72px}
+.hero.b1-e .hero-copy h1,.hero.b1-e .hero-copy .eyebrow{color:#fff;text-shadow:0 1px 9px rgba(20,25,25,.45)}
+@media(max-width:760px){.hero.b1-e{min-height:0}.hero.b1-e .hero-copy{min-height:clamp(540px,145vw,760px);padding:48px 22px 44px}.hero.b1-e:before,.hero.b1-e:after{height:100%}}
 </style>
   <meta name="google" content="notranslate">
 </head>
