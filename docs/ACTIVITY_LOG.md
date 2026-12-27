@@ -883,3 +883,18 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Planned checks: no remaining loupe/lens code or visible copy; exactly six film frames and 13 palette buttons; previous/next, exposure, silver mode, contact sheet, full viewer, DE/RU retained; Node.js syntax check; updated L4 validator; exact Pages run and URL check.
 - Not checked: real Android browser QA after publication; user acceptance of final no-loupe version.
 - Next: update only L4 and its validator, deploy through the established workflow, verify Actions run and mirror the result to Notion.
+
+
+## PSY-2026-12-27-L4-LOUPE-REMOVE-001 — COMPLETED / PUBLISHED
+
+- Date/time: 2026-12-27T08:30:44+01:00 (Europe/Berlin).
+- Status: completed and deployed; owner visual check remains optional final confirmation.
+- Action: removed the loupe completely from L4: lens overlay, lens toggle, both position sliders, pointer-follow behavior, CSS, JS state and loupe-related helper functions. Updated the control guidance so it no longer references the loupe.
+- Preserved: all six locally hosted photographs and their sequence; portrait treatment for frame 03; previous/next frame controls and film-strip selector; exposure slider; colour/monochrome switch; all 13 palette options; contact sheet and its frame selection; full-size viewer and previous/next navigation; DE/RU switch; practice name, psychologist-approved waiting-room note, contacts, layout and remaining visual styling.
+- Scope: only public/sites/l4/index.html on design/12-sites-gallery, plus the L4 validator and deployment trigger in main/.github/workflows/pages.yml. No other concept pages or photo assets changed.
+- Source commit: b500d6adaebf559a26037565985ea9005ab75026. Activity-log start record: 01189abcaa4652bd1b4bc039f902aaa94909b051. Workflow/validator commit: fd1f4eec6b726d988801d78bebeaa9cba9faa5c4.
+- Static checks: JavaScript syntax parsed successfully in the editing environment; exactly six film-frame buttons and 13 palette buttons; all retained controls present; no loupe/lens identifiers or visible copy remain.
+- CI/deployment: GitHub Pages run #161 / ID 52075289920 completed / success. L4 asset validation, L4 interaction validator, Configure Pages, Upload gallery and Deploy all passed. The validator now requires the loupe to be absent and verifies the retained controls. Run: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52075289920.
+- Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l4/.
+- Not checked: independent browser E2E on a physical Android device after this deployment. The Pages URL could not be opened by the current web preview tool. CI/deployment success does not prove physical-device behavior.
+- Next: no further design work planned. Owner can sleep; if desired, refresh L4 later and check the remaining controls. Do not reintroduce the loupe or change other parts without a new request.
