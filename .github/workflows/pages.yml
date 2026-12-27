@@ -298,3 +298,5 @@ jobs:
 # Redeploy requested 2026-12-27: publish L2 mobile heading overflow fix and full-bleed desktop room photography.
 
 # Redeploy requested 2026-12-27: move L2 desktop text panel to the top of the full-bleed room image; mobile layout unchanged.
+
+# Redeploy requested 2026-12-27: publish the five generated L2 room images (entrance, corridor, group, office, garden exit) and validate the exact mapping.
