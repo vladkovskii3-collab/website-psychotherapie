@@ -165,6 +165,18 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 .photo-stage{position:relative;isolation:isolate;width:100%;aspect-ratio:640/427;height:auto;overflow:hidden;background:#d7d0c6}
 .photo-stage>.photo-room-background{display:block;width:100%;height:100%;object-fit:fill;object-position:center}
 .photo-stage>.photo-art-canvas{position:absolute;z-index:2;left:30.7%;top:14.45%;width:38.2%;height:25.1%;display:block;object-fit:cover;object-position:center;border:0;padding:0;box-sizing:border-box;pointer-events:none}
+
+/* M3 monochrome palettes: true full-page black/white modes; room photography stays untouched. */
+html[data-theme="pure-white"]{--paper:#fff;--surface:#fff;--ink:#000;--muted:#292929;--accent:#000;--line:#d8d8d8;color-scheme:light}
+html[data-theme="pure-black"]{--paper:#000;--surface:#000;--ink:#fff;--muted:#e0e0e0;--accent:#fff;--line:#444;color-scheme:dark}
+html[data-theme="pure-white"] body,html[data-theme="pure-black"] body{background:var(--paper);color:var(--ink)}
+html[data-theme="pure-white"] .artwork-card,html[data-theme="pure-black"] .artwork-card,
+html[data-theme="pure-white"] .artwork-preview,html[data-theme="pure-black"] .artwork-preview,
+html[data-theme="pure-white"] .contact,html[data-theme="pure-black"] .contact,
+html[data-theme="pure-white"] .room-switch,html[data-theme="pure-black"] .room-switch,
+html[data-theme="pure-white"] .nav,html[data-theme="pure-black"] .nav{background:var(--surface);color:var(--ink);border-color:var(--line)}
+html[data-theme="pure-white"] .room-choice[aria-pressed=true],html[data-theme="pure-black"] .room-choice[aria-pressed=true],
+html[data-theme="pure-white"] .poster-choice[aria-pressed=true],html[data-theme="pure-black"] .poster-choice[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 </style>
 </head>
 <body>
@@ -180,7 +192,9 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 <button class="swatch" type="button" data-theme-choice="blue" aria-label="Architekturblau und Perlgold" aria-pressed="false" style="--swatch:linear-gradient(135deg,#35607b 50%,#ece4be 50%)"></button>
 <button class="swatch" type="button" data-theme-choice="clay" aria-label="Ton und Lichtpetrol" aria-pressed="false" style="--swatch:linear-gradient(135deg,#986655 50%,#b4cac4 50%)"></button>
 <button class="swatch" type="button" data-theme-choice="concrete" aria-label="Betongrau und Graphit" aria-pressed="false" style="--swatch:linear-gradient(135deg,#777d7e 50%,#202526 50%)"></button>
-<button class="swatch" type="button" data-theme-choice="steel" aria-label="Stahlblau und kühles Silber" aria-pressed="false" style="--swatch:linear-gradient(135deg,#59666c 50%,#c0c9c8 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="steel" aria-label="Stahlblau und kühles Silber" aria-pressed="false" style="--swatch:linear-gradient(135deg,#59666c 50%,#c0c9c8 50%)"></button
+ <button class="swatch" type="button" data-theme-choice="pure-white" aria-label="Чистый белый сайт с чёрным текстом" aria-pressed="false" style="--swatch:linear-gradient(135deg,#FFFFFF 50%,#000000 50%)"></button>
+ <button class="swatch" type="button" data-theme-choice="pure-black" aria-label="Чистый чёрный сайт с белым текстом" aria-pressed="false" style="--swatch:linear-gradient(135deg,#000000 50%,#FFFFFF 50%)"></button>>
 </div>
 <button class="lang" id="lang" type="button">DE / RU</button>
 </div>
@@ -279,7 +293,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;display:flex;justify-cont
 const themeRoot=document.documentElement;
 const themeSwatches=[...document.querySelectorAll("[data-theme-choice]")];
 const themeMeta=document.querySelector('meta[name="theme-color"]');
-const themeColors={opaline:"#f6edef",sage:"#edf3ec","night-teal":"#183b3a",wine:"#4c3038",blue:"#ece4be",clay:"#dce9e3",concrete:"#8b9291",steel:"#59666c"};
+const themeColors={opaline:"#f6edef",sage:"#edf3ec","night-teal":"#183b3a",wine:"#4c3038",blue:"#ece4be",clay:"#dce9e3",concrete:"#8b9291",steel:"#59666c","pure-white":"#ffffff","pure-black":"#000000"};
 function applyTheme(theme,persist=true){
  if(!themeColors[theme])theme="opaline";
  themeRoot.dataset.theme=theme;
