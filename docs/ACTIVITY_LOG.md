@@ -90,3 +90,20 @@
 Публичный адрес: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l2/
 
 Следующий шаг: владелец обновляет L2 и смотрит последовательность пяти сцен. При необходимости меняем только кадрирование/размер файлов или конкретные изображения, не трогая композицию и тексты без отдельного запроса.
+
+
+## PSY-2026-12-27-NAV-001 — L2 acceptance, cross-concept navigation and M3 palette repair
+
+- Date/time: 2026-12-27T02:26:40+01:00 (Europe/Berlin).
+- Status: source changes and Pages deployment completed; L2 accepted by owner.
+- Action: recorded the owner's explicit instruction that L2 can be closed. Replaced the stale L2 placeholder links with direct `../l2/` routes across M1–M4, B1–B4 and L1. Added a consistent “Alle Konzepte / Все концепты” catalogue button to all ten existing concept pages. Added a full direct concept-navigation strip to L2 so users can move from L2 to every existing concept without returning to the catalogue.
+- M3 palette diagnosis: its four new swatches and CSS token definitions were present, but the JavaScript `themeColors` allow-list still contained only the original eight keys. Selecting any of the four new palettes therefore fell back to Opaline. Added `pure-white`, `pure-black`, `graphite` and `forest` to the allow-list; did not alter the room photographs or the existing palette values.
+- Scope: source branch `design/12-sites-gallery`; `public/sites/{m1,m2,m3,m4,b1,b2,b3,b4,l1,l2}/index.html`. Deployment trigger only: `main/.github/workflows/pages.yml`. No images, psychologist copy, room sequence or other concept layouts were changed.
+- Source commits: M1 `78516a5cebfe6ad5cf6e69547da8506f5e1fcb38`; M2 `41b84e6d9e2acc0d6702319e1f30a8f393338b00`; M3 `9ef7925e361553785f5f2e001c3b68b400e0680b`; M4 `1da70a7f2dea87c9e9bf29e11eef2bb60a29eaaf`; B1 `9f573f298a85333f9b84c96fb56d0079ea1c8aa8`; B2 `6722f65aa18a2cf2006a6ec7587963b6efe2e514`; B3 `906653fd1278614e57fce2d4c2c4ea69ef511a67`; B4 `f742fb425b363eabf2e2f45d040265a3c1dcacbb`; L1 `09d874b4210f59fe47c32e86dc81b1e06addd27c`; L2 `ded284672212f3950751da64dad2fe94f849c881`.
+- Deployment trigger commit: `ad371d25c74751c4e548cf2ea72bf96797f77762`. GitHub Pages run #139 / ID `52037779996` completed / success; all job steps, including L2 validation, artifact upload and Deploy, succeeded.
+- Static source checks: inspected all ten current HTML files; confirmed the catalogue button exists on all ten; confirmed direct L2 links from M1–M4, B1–B4 and L1; confirmed L2 has its own full concept directory; confirmed M3's theme allow-list contains all four new keys and the malformed extra closing angle bracket is absent.
+- CI checks: existing workflow validator passed five L2 room mappings, inline JavaScript syntax, five local JPEG signatures, reduced-motion and ARIA markers. Deployment completed successfully.
+- Not checked: real-browser interaction on Android/desktop, actual click-through for every link, runtime console/network, and actual M3 palette rendering on a device. A local browser/runtime check was unavailable; CI and static source inspection are not browser QA.
+- Process note: the required pre-change `started` activity entry was not written before the source edits; this completion entry records the deviation rather than backdating a fabricated entry.
+- Acceptance: owner's explicit “L2 можно закрывать” is recorded as L2 design acceptance. Further L2 work is limited to concrete defects or explicit owner requests.
+- Next: owner checks M3's Pure Black, Graphite and Forest swatches and uses the new catalogue/direct L2 navigation on mobile. L3 is the next Lost Places concept, subject to recovering its approved brief first.
