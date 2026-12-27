@@ -175,3 +175,18 @@
 - Commit: `752757587beae4c588641fb493164cabc25f2421`.
 - Deployment trigger: `507d7ec30cc0fccf0d76f49e860c5c5fb264dc9d`; GitHub Pages run #198 / ID `52188074607` queued at last check: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52188074607.
 - Static source check confirms the intended desktop/mobile rules. Live visual/browser QA pending.
+
+
+## PSY-2026-12-28-A8-REFERENCE-REBUILD-001 — полная пересборка A8 по утверждённому референсу
+
+- Date: 2026-12-28 (Europe/Berlin).
+- Approval: user explicitly approved replacing A8 completely to match the supplied light editorial screenshot; A1–A7 and existing navigation must remain untouched.
+- Skills/guides consulted: Notion Frontend Design (USK-143), UI/UX Pro Max (USK-147, status remains "В работе"), Web Design Guidelines (USK-149); project operating documentation and current A8 source. UI/UX Pro Max is used as review criteria; upstream test suite has not been run.
+- Scope: only `public/sites/b1-i/index.html` on `design/12-sites-gallery`; deployment workflow trigger comment on `main`. No A1–A7 files changed.
+- Reference implementation: replaced the prior A8 content with the light editorial composition from the supplied design-study reference: full-width photographic hero and typographic title/profile block; framed hero image; concept section with left image and two-column copy; framed group facts and language groups over a photographic background; contact block with side image; editorial footer.
+- Image sources reused from the supplied Bolt design-study export: Pexels photo IDs 10083099 (hero corridor), 18302308 (hero window card), 60611 (brick vault detail), 12956182 (group-frame background), 13003822 (contact detail). This matches the images specified in the ZIP source; remote Pexels URLs remain external dependencies and are not yet locally vendored.
+- Existing palette controls and DE/RU switch retained. Existing global M/B/L navigation and A1–A8 navigation retained unchanged. A8 hero card now has working previous/next and four dot controls.
+- Existing verified psychologist copy, contact details, group size/age and language-group facts retained; no new services, dates or qualifications added.
+- Source commit: `d1833811c781dd3cfebec1fcc2723b56103d9fab`. Deployment trigger commit: `464d7d958d9d7d8592c5bc5883938017529c6404`. GitHub Pages run #199 / ID `52188694368`: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52188694368 (queued at time of record).
+- Static checks: inline JavaScript syntax parsed successfully; expected four content sections present; both navigation rows and palette controls present. Not yet verified: rendered desktop/mobile screenshots, image availability/CORS, live interactions and visual pixel comparison.
+- Next: wait for run #199 success; inspect the published A8 on phone and desktop against the supplied screenshot; tune spacing/cropping/typography; consider vendoring exact image assets into repository after verifying Pexels download/license and original resolution.
