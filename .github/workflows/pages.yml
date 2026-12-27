@@ -11,6 +11,7 @@ name: Deploy 12-concept design gallery to GitHub Pages
 
 # Redeploy requested 2026-12-27: add shared eight-color L1 palette switcher to L2.
 # Redeploy requested 2026-12-27: extend semantic color themes across all existing concepts.
+# Redeploy requested 2026-12-27: restore square palette chips on L2.
 on:
   push:
     branches: ["main"]
