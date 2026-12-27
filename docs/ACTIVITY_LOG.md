@@ -1062,3 +1062,15 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - At <=760px: information sections collapse to one column; section labels move above content; the concept copy columns stack; language-group cards stack vertically; contact panel becomes one column.
 - The three metric cards (18+, 3–9, 2) remain in one row, matching A4's mobile layout.
 - Desktop layout and L1 hero are unchanged. Static CSS checks passed; physical-device/browser visual QA pending.
+
+## PSY-2026-12-27-B1-A1-A3-PHOTO-DIRECTIONS-018 — 2026-12-27
+
+- Reworked B1-A (A1) into a four-image hero photo selector using existing local L3/L4 assets; only the hero image changes.
+- Reworked B1-B (A2) into a dark wine atmospheric treatment with a muted corridor hero and translucent architectural imagery behind content sections.
+- Reworked B1-C (A3) into a light editorial treatment with serif display typography, a framed architectural hero image, and subtle imagery in content sections.
+- Simplified `public/sites/b1-review/index.html` to show only A1–A3.
+- Kept the existing A1–A5 navigation and B1 content. Did not modify original B1, A4/A5, M1–M4, B2–B4, or L1–L4.
+- Source branch: `design/12-sites-gallery`; development branch synced: `design/b1-visual-directions`.
+- Static checks passed for all four HTML documents (doctype, viewport, closing html), A1 selector hooks, A2/A3 design markers, and three-option review page.
+- Deployment trigger: GitHub Pages run #189 / 52179308911. Deployment was in progress at the time of this log entry; do not mark as successful until the run reports success.
+- Not yet verified: rendered browser appearance, actual mobile/desktop layout, photo crop, and touch behavior on Android. A1 uses existing L3/L4 photo assets; check source/attribution before production reuse.
