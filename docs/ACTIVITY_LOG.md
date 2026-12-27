@@ -801,3 +801,15 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Checks performed: inspected the eight current asset files and all eight source image uploads; verified the three working Base64 files by their RIFF/WEBP headers and file lengths; identified five damaged payloads.
 - Not checked: browser rendering, live Pages delivery, Android/desktop visual QA, and final user acceptance.
 - Next: use a supported binary upload path to commit the five repaired assets, verify their WebP signatures after GitHub readback, then deploy and inspect the published L1 page.
+
+
+## L4 — STRATA / Layered Architecture Study — 2026-12-27
+
+- L4 implemented as the fourth and final Lost Places concept. The direction is an interactive architectural survey atlas, not another photo archive, corridor tour, or 3D object.
+- New file: `public/sites/l4/index.html`; catalog updated at `public/index.html`; design passport: `docs/L4_DESIGN_PASSPORT.md`.
+- Core interaction: three orthographic views (section, floor plan, elevation); independent structure/traces/regrowth layers; three light presets; 0–100 analysis-overlay slider; 12 shared palette themes; DE/RU toggle.
+- Visual language: archival paper, survey grid, architectural ink, blueprint blue, oxidized-rust accent; Newsreader / DM Sans / DM Mono. The architectural SVG is an abstract original diagram, explicitly not a real location or historical survey. No external image assets or 3D/WebGL dependency.
+- Practice content uses confirmed details only: adults, 3–9 participants, separate German/Russian groups, personal preliminary meeting, Mainz, email/phone and Monday phone availability, Alle Kassen und privat. No dates, street address, guarantees, or building history invented.
+- Scope isolation: no changes to M1–M4, B1–B4, L1–L3.
+- Source commits: L4 page `334fdf15af8611604f11e7041d559eb3ba4bb52e`; copy/initial-layer correction `b9419c3a4be2a4af863179698b699729b05bc77c`; catalog `552855c3d7bd8c8f0b5ba132625fea3c0b49229a`; passport `ae19dfebe9e623c77260efbe7f6cde17f3f6b199`.
+- Static code review and deployment are pending. Need validate HTML/JS, controls, accessibility, responsive behavior, reduced motion, then publish using existing Pages workflow. User review on Android and desktop remains mandatory; do not call L4 accepted based on source commit or deployment alone.
