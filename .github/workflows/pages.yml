@@ -72,7 +72,7 @@ jobs:
             git commit -m "Add original Krowiarki Commons photo assets"
             git push origin HEAD:design/12-sites-gallery
           fi
-      - name: Validate L2 room page, JavaScript and local image assets
+      - name: Validate L2 room page, JavaScript and supplied image attachments
         shell: bash
         run: |
           set -euo pipefail
@@ -97,44 +97,33 @@ jobs:
           subprocess.run(["node", "--check", str(js)], check=True)
 
           required_rooms = ["praxis", "therapie", "gruppen", "kosten", "kontakt"]
+          attachments = {
+              "praxis": "5011c744-84b0-4593-854e-ed7e80ec5f2c",
+              "therapie": "d3e64e1c-f55f-4d79-9895-6c43d065cee2",
+              "gruppen": "ea0860c4-4971-414b-85a4-05bb2e627fd5",
+              "kosten": "7ede2a50-e2c3-4355-ab3f-2db12ab9e557",
+              "kontakt": "8e404654-ac8f-4a89-8069-a11fbc3c4272",
+          }
           for room in required_rooms:
               if f'data-room="{room}"' not in source or f"{room}:{{" not in source:
                   raise SystemExit(f"Missing room navigation/data: {room}")
-
-          expected_assets = [
-              "generated-01-entrance.avif",
-              "generated-02-corridor.avif",
-              "generated-03-group.avif",
-              "generated-04-costs.avif",
-              "generated-05-exit.avif",
-          ]
-          expected_room_mapping = {
-              "praxis": "generated-01-entrance.avif",
-              "therapie": "generated-02-corridor.avif",
-              "gruppen": "generated-03-group.avif",
-              "kosten": "generated-04-costs.avif",
-              "kontakt": "generated-05-exit.avif",
-          }
-          for room, name in expected_room_mapping.items():
               room_start = source.find(f"{room}:{{")
               content_start = source.find("content:{", room_start)
-              if room_start < 0 or content_start < 0 or name not in source[room_start:content_start]:
-                  raise SystemExit(f"Incorrect photo mapping for room {room}: expected {name}")
-          for name in expected_assets:
-              if f"assets/l2/{name}" not in source:
-                  raise SystemExit(f"Page does not reference expected asset: {name}")
-              asset = Path("public/assets/l2") / name
-              if not asset.is_file() or asset.stat().st_size < 3000:
-                  raise SystemExit(f"Missing or suspiciously small image: {asset}")
-              data = asset.read_bytes()
-              if data[4:12] != b"ftypavif":
-                  raise SystemExit(f"Not a valid AVIF file signature: {asset}")
+              expected_url = "https://github.com/user-attachments/assets/" + attachments[room]
+              if room_start < 0 or content_start < 0 or expected_url not in source[room_start:content_start]:
+                  raise SystemExit(f"Incorrect image mapping for room {room}")
+
+          for room, attachment in attachments.items():
+              url = "https://github.com/user-attachments/assets/" + attachment
+              target = Path("/tmp") / (room + ".jpg")
+              subprocess.run(["curl", "--fail", "--location", "--silent", "--show-error", url, "-o", str(target)], check=True)
+              data = target.read_bytes()
+              if len(data) < 100000 or data[:3] != b"\\xff\\xd8\\xff":
+                  raise SystemExit(f"Attachment failed JPEG validation: {room}")
 
           if "prefers-reduced-motion" not in source or "aria-pressed" not in source:
               raise SystemExit("Missing reduced-motion or accessible room-selection support")
-          if "commons.wikimedia.org" in source:
-              raise SystemExit("Old documentary photo attribution still appears in L2 HTML")
-          print(f"L2 validation passed: {len(required_rooms)} rooms, {len(expected_assets)} local AVIF assets, exact room mapping, JavaScript syntax OK.")
+          print(f"L2 validation passed: {len(required_rooms)} rooms, five owner-supplied JPEGs downloaded and verified, exact room mapping, JavaScript syntax OK.")
           PY
       - name: Configure Pages
         uses: actions/configure-pages@v5
