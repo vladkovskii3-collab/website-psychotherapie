@@ -56,7 +56,7 @@ button{font:inherit}
 .concepts a:hover{border-color:var(--accent);color:var(--ink)}
 .concepts .all-link{margin-left:auto;text-transform:uppercase;letter-spacing:.12em}
 .hero{position:relative;margin:0;min-height:0;background:#25241f;isolation:isolate;overflow:hidden}
-.hero-image{display:block;width:100%;height:min(88svh,1040px);min-height:570px;object-fit:cover;object-position:center 52%;filter:saturate(.78) contrast(1.02);transform:scale(1.001)}
+.hero-image{display:block;width:100%;height:min(88svh,1040px);min-height:570px;object-fit:cover;object-position:center 52%;filter:none;transform:none}
 .hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(13,16,14,.18) 0%,transparent 30%,transparent 48%,rgba(13,16,14,.68) 100%)}
 .hero-topline{position:absolute;z-index:2;left:clamp(20px,4vw,60px);right:clamp(20px,4vw,60px);top:clamp(18px,3vw,42px);display:flex;justify-content:space-between;gap:20px;color:#fff;font:9px var(--mono);letter-spacing:.16em;text-transform:uppercase;text-shadow:0 1px 12px rgba(0,0,0,.4)}
 .hero-title{position:absolute;z-index:2;left:clamp(22px,6vw,88px);bottom:clamp(34px,7vw,92px);max-width:min(780px,82vw);color:#fff}
@@ -231,7 +231,7 @@ const copy = {
  de:{
   skip:"Zum Inhalt springen",allConcepts:"Alle Konzepte ↗",palette:"Farbvarianten",
   heroEyebrow:"Räume für innere Bewegung · Mainz",
-  heroTitle:"Psychodynamische Gruppentherapie",
+  heroTitle:"Psychodynamische Gruppentherapie",imageAlt:"Verlassener Krankenhauskorridor im ehemaligen Lipótmező-Komplex in Budapest",
   photoNote:"Architekturmotiv · keine Aufnahme der Praxisräume",
   introIndex:"01 / DER ANSATZ",personLabel:"PSYCHOTHERAPEUTIN",profession:"Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie",
   therapyTitle:"Ein Raum für Begegnung.",
@@ -248,7 +248,7 @@ const copy = {
  ru:{
   skip:"Перейти к содержанию",allConcepts:"Все концепции ↗",palette:"Цветовые варианты",
   heroEyebrow:"Räume für innere Bewegung · Майнц",
-  heroTitle:"Психодинамическая групповая терапия",
+  heroTitle:"Психодинамическая групповая терапия",imageAlt:"Коридор заброшенной больницы Липотмезё в Будапеште",
   photoNote:"Архитектурный образ · не фотография помещений практики",
   introIndex:"01 / ПОДХОД",personLabel:"ПСИХОЛОГ-ПСИХОТЕРАПЕВТ",profession:"Психологический психотерапевт · глубинно-психологически ориентированная психотерапия",
   therapyTitle:"Пространство для встречи.",
@@ -274,6 +274,8 @@ function setLanguage(next){
  const button=document.getElementById("langToggle");
  button.textContent=copy[language].langButton;
  button.setAttribute("aria-label",copy[language].langAria);
+ document.getElementById("heroImage").alt=copy[language].imageAlt;
+ document.title=language==="de"?"L3 — The Passage · Räume für innere Bewegung":"L3 — The Passage · Räume für innere Bewegung";
  document.querySelector(".palette").setAttribute("aria-label",copy[language].palette);
 }
 document.getElementById("langToggle").addEventListener("click",()=>setLanguage(language==="de"?"ru":"de"));
