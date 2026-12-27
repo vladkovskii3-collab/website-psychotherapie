@@ -898,3 +898,15 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Public URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l4/.
 - Not checked: independent browser E2E on a physical Android device after this deployment. The Pages URL could not be opened by the current web preview tool. CI/deployment success does not prove physical-device behavior.
 - Next: no further design work planned. Owner can sleep; if desired, refresh L4 later and check the remaining controls. Do not reintroduce the loupe or change other parts without a new request.
+
+
+## PSY-2026-12-27-PROJECT-CLOSE-PALETTES-001 — DESIGN SHOWCASE CLOSED
+
+- Date/time: 2026-12-27T08:31+01:00 (Europe/Berlin).
+- Owner request: add all 12 palettes from earlier concepts, then close the current website-design project.
+- Verification: the 12 unique palette buttons in L3 (`public/sites/l3/index.html`) are all already present in L4 (`public/sites/l4/index.html`). Exact set: opaline, sage, night-teal, wine, blue, clay, concrete, steel, pure-white, pure-black, graphite, forest. L4 additionally retains its original Darkroom palette, for 13 total choices. No palette implementation change was necessary; avoid duplicating buttons or touching the working palette.
+- L4 source SHA checked: `97e8f8f2c39ae816893da15cc77638ebc8f6c2a7`; L3 source SHA checked: `41472c594186d470d05081859b37c02c58620d5c`.
+- Final L4 loupe-free deployment: GitHub Pages run #161 / ID `52075289920`, completed / success. The L4 validator and deployment steps passed.
+- Scope closed: the 12-concept visual showcase/editor phase. This does not claim that a separate production website has been built or launched; any future production implementation depends on Katya selecting a concept and confirming content.
+- Remaining handoff item: owner has already drafted a letter to Katya and will provide it for formatting/organization. No further design/code changes planned.
+- No other site concepts, assets, branches, repository visibility, or infrastructure changed in this closure step.
