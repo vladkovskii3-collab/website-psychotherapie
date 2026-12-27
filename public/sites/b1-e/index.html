@@ -204,13 +204,14 @@ h2{font:600 clamp(30px,5vw,58px)/.98 var(--display);letter-spacing:-.065em;margi
 .contact-meta{font-size:12px;opacity:.75;margin:18px 0 0}
 footer{display:flex;justify-content:space-between;gap:16px;padding:20px 0 30px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 :focus-visible{o
-/* New A-series navigation below the original concept directory */
-.a-series-directory{width:min(1200px,calc(100% - 40px));margin:-12px auto 22px;display:flex;align-items:center;gap:5px;overflow-x:auto;overscroll-behavior-x:contain;white-space:nowrap;padding:5px 0 10px;border-bottom:1px solid var(--line);scrollbar-width:thin;-webkit-overflow-scrolling:touch}
-.a-series-directory a{flex:0 0 auto;min-width:31px;padding:6px 10px;border:1px solid var(--line);color:var(--muted);background:transparent;text-align:center;text-decoration:none;font:inherit;font-size:10px;letter-spacing:.08em;transition:background-color .18s,color .18s,border-color .18s}
-.a-series-directory a[aria-current=page],.a-series-directory a:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.a-series-directory a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-@media(max-width:600px){.a-series-directory{width:calc(100% - 28px);gap:4px;margin:-8px auto 15px;padding:4px 0 8px}.a-series-directory a{min-width:29px;padding:5px 9px;font-size:9px}}
-
+/* A-series navigation: visually distinct second row, matching the concept-directory controls. */
+.a-series-directory{width:min(1200px,calc(100% - 40px))!important;margin:0 auto 22px!important;padding:9px 0 12px!important;display:flex!important;align-items:center!important;gap:14px!important;border-bottom:1px solid var(--line)!important;overflow-x:auto!important;white-space:nowrap!important;scrollbar-width:thin}
+.a-series-label{flex:0 0 auto!important;font:600 9px/1.2 var(--sans,Arial,sans-serif)!important;letter-spacing:.14em!important;color:var(--muted)!important}
+.a-series-links{display:flex!important;align-items:center!important;gap:5px!important}
+.a-series-directory .a-series-links a{display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 34px!important;min-width:34px!important;height:32px!important;padding:0!important;border:1px solid var(--line)!important;background:transparent!important;color:var(--muted)!important;text-decoration:none!important;text-align:center!important;font:500 10px/1 var(--sans,Arial,sans-serif)!important;letter-spacing:.08em!important;transition:background-color .18s,color .18s,border-color .18s}
+.a-series-directory .a-series-links a[aria-current=page],.a-series-directory .a-series-links a:hover{background:var(--ink)!important;color:var(--paper)!important;border-color:var(--ink)!important}
+.a-series-directory .a-series-links a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:600px){.a-series-directory{width:calc(100% - 28px)!important;margin:0 auto 15px!important;padding:7px 0 9px!important;gap:10px!important}.a-series-label{font-size:8px!important}.a-series-links{gap:4px!important}.a-series-directory .a-series-links a{flex-basis:30px!important;min-width:30px!important;height:29px!important;font-size:9px!important}}
 /* A5 uses the large, full-bleed L1 Drapetsona photograph while retaining the B1 content grid. */
 .hero.b1-e{min-height:min(820px,calc(100svh - 150px));}
 .hero.b1-e:after{background:linear-gradient(90deg,rgba(239,242,235,.10),rgba(239,242,235,.12)),linear-gradient(0deg,rgba(239,242,235,.12),rgba(239,242,235,.12))}
@@ -248,8 +249,15 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:20px 0 30px;f
 <nav class="concept-nav" aria-label="12 Designkonzepte" data-label-de="12 Designkonzepte" data-label-ru="12 дизайн-концепций">
 <a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/">M3</a><a href="../m4/">M4</a><a href="../b1/">B1</a><a href="../b2/">B2</a><a href="../b3/">B3</a><a href="../b4/">B4</a><a href="./" aria-current="page">L1</a><a href="../l2/">L2</a><a href="../l3/">L3</a><a href="../../#concept-l4" data-pending="true">L4</a>
 </nav>
-<nav class="a-series-directory" aria-label="Neue A-Serie / New A-series" data-de-label="Neue A-Serie" data-ru-label="Новая серия A">
-<a href="../b1-a/" >A1</a><a href="../b1-b/" >A2</a><a href="../b1-c/" >A3</a><a href="../b1-d/" >A4</a><a href="../b1-e/" aria-current="page">A5</a>
+<nav class="a-series-directory" aria-label="A-Serie / Neue Varianten">
+  <span class="a-series-label" data-de="NEUE VARIANTEN" data-ru="НОВЫЕ ВАРИАНТЫ">NEUE VARIANTEN</span>
+  <div class="a-series-links">
+    <a href="../b1-a/" aria-label="A1">A1</a>
+    <a href="../b1-b/" aria-label="A2">A2</a>
+    <a href="../b1-c/" aria-label="A3">A3</a>
+    <a href="../b1-d/" aria-label="A4">A4</a>
+    <a href="../b1-e/" aria-current="page" aria-label="A5 — aktuelle Variante">A5</a>
+  </div>
 </nav>
 <div class="rail"><span>Räume für innere Bewegung</span><span data-de="Psychotherapie · Mainz" data-ru="Психотерапия · Майнц">Psychotherapie · Mainz</span></div>
 <main id="main">
