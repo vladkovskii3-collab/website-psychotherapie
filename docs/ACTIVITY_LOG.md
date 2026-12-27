@@ -204,3 +204,15 @@
 - Static checks: balanced CSS braces; inline JavaScript parses; both navigation rows present; all M1–L4 and A1–A8 links retained; mobile CSS restores concept/contact imagery.
 - Not verified: live browser fetch inaccessible; no rendered screenshot comparison, Android/desktop browser QA or user acceptance. Do not claim pixel-identical yet.
 - Next: compare the deployed page with the reference on the user's phone and tune only measurable geometry mismatches. Do not change photos before geometry is accepted.
+
+
+## PSY-2026-12-28-A8-MOBILE-GRID-FIX-003 — исправление вертикального разделителя и горизонтального переполнения
+
+- Date: 2026-12-28 (Europe/Berlin).
+- User supplied a mobile screenshot showing the A8 index divider at roughly 37% of the visible width instead of the reference's 17.7%; the group heading/table were clipped off the right edge.
+- Root correction: mobile viewport width on the A8 main container is explicitly set to 100vw; all A8 descendants can shrink with min-width:0; light sections are explicitly CSS grids with a 17.7% index rail and minmax(0,1fr) content rail. Group facts and note retain the negative offset that aligns their left edge with the reference; text is allowed to wrap. Contact section uses a bounded 17.7% / flexible / 20% grid.
+- Scope: only `public/sites/b1-i/index.html` on `design/12-sites-gallery`; A1–A7, both navigation rows, and temporary photos unchanged. Desktop rules are not modified; fix is inside max-width:820px.
+- Source commits: `ebf0aa320f2a174386a4e2059d84326a7b10614f`, `e9fb58c76575fc5cd10e1643a5ef3b6c84f335dd`.
+- Deployment trigger: `9f99cfdf3f2502cba81edbc81dd40580ff5d21ef`; GitHub Pages run #204 / ID `52190465842`: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52190465842. At time of writing, all validation and artifact-upload steps succeeded; Deploy step remained in progress.
+- Static checks: expected main selector matches actual `<main class="a8-reference light-page">`; CSS braces balanced; inline JavaScript syntax passes; both navigation rows and all M1–L4/A1–A8 links retained.
+- Not verified: final live mobile rendering; await deployment completion and user screenshot comparison.
