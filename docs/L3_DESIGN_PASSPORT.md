@@ -50,7 +50,7 @@ L3 must not become a recolored L1 or a reduced L2.
 - Original dimensions: **4096 × 3072**
 - License: **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**
 - File page: https://commons.wikimedia.org/wiki/File:Budapest,_Lipótmező,_OPNI,_21.jpg
-- Original: https://upload.wikimedia.org/wikipedia/commons/9/97/Budapest%2C_Lip%C3%B3tmez%C5%91%2C_OPNI%2C_21.jpg
+- Original download route: Wikimedia Commons `Special:FilePath` using the exact filename; the Pages workflow resolves the original upload and stores the unmodified JPEG locally. The `upload.wikimedia.org` hash path is not hardcoded.
 - Attribution and license are visible beside the hero image. The source is not presented as the practice's actual premises.
 
 The owner's upload 11983.jpg informed the warm, repeated-doorway mood only. It is not copied into production.
