@@ -910,3 +910,22 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Scope closed: the 12-concept visual showcase/editor phase. This does not claim that a separate production website has been built or launched; any future production implementation depends on Katya selecting a concept and confirming content.
 - Remaining handoff item: owner has already drafted a letter to Katya and will provide it for formatting/organization. No further design/code changes planned.
 - No other site concepts, assets, branches, repository visibility, or infrastructure changed in this closure step.
+
+
+## PSY-2026-12-27-B1-VISUAL-REVIEW-DEPLOY-002 — THREE OPTIONS PUBLISHED
+
+- Date/time: 2026-12-27T20:10+01:00 (Europe/Berlin).
+- Status: GitHub Pages deployment completed successfully; browser/device visual QA not completed.
+- User request: publish the three B1 variants so they can be opened and compared.
+- Publication strategy: kept the isolated development branch `design/b1-visual-directions`; copied only the four preview HTML files into the existing Pages source branch `design/12-sites-gallery`. The original `public/sites/b1/index.html` and existing concepts were not edited.
+- Published paths: `public/sites/b1-review/index.html`, `public/sites/b1-a/index.html`, `public/sites/b1-b/index.html`, `public/sites/b1-c/index.html`.
+- Public URLs:
+  - Review index: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-review/
+  - B1-A: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-a/
+  - B1-B: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-b/
+  - B1-C: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-c/
+- Pages workflow trigger: minimal comment-only commit to `.github/workflows/pages.yml` on `main`, commit `00a2849cb3fa0290f9be5a9dc89f7abc4a55d5d7`. Existing workflow still checks out `design/12-sites-gallery`; no workflow deployment source or domain settings changed.
+- GitHub Actions run #162 / ID `52164758467`: completed / success. Checkout, existing L2/L3/L4 validations, Pages configuration, artifact upload and Deploy all succeeded. Run: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52164758467.
+- Readback: fetched all four published-source HTML files from `design/12-sites-gallery`; each contains a closing HTML document. Three variant pages contain the B1 back-link and the gallery image reference; review index links to A/B/C and original B1.
+- Not checked: live HTTP response, browser rendering, image host availability, mobile/desktop layout, keyboard/focus behavior and physical Android review. Web preview and container network could not access GitHub Pages in this session. A successful Pages deployment confirms publication of the artifact, not visual acceptance.
+- Next: owner opens the review index on Android and compares A/B/C; collect a selection before changing the visual direction or creating a production site.
