@@ -276,7 +276,7 @@ function setLanguage(next){
  button.textContent=copy[language].langButton;
  button.setAttribute("aria-label",copy[language].langAria);
  document.getElementById("heroImage").alt=copy[language].imageAlt;
- document.title=language==="de"?"L3 — The Passage · Räume für innere Bewegung":"L3 — The Passage · Räume für innere Bewegung";
+ document.title=language==="de"?"L3 — The Passage · Räume für innere Bewegung":"L3 — Переход · Психодинамическая групповая терапия";
  document.querySelector(".palette").setAttribute("aria-label",copy[language].palette);
  document.querySelectorAll(".palette [data-theme]").forEach(item=>item.setAttribute("aria-label",themeLabels[item.dataset.theme][language]));
  document.getElementById("conceptNav").setAttribute("aria-label",language==="de"?"Designkonzepte":"Дизайн-концепции");
