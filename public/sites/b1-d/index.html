@@ -244,6 +244,48 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 .all-concepts-cta{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:initial}
 .all-concepts-cta a{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:7px 10px;border:1px solid var(--line);background:var(--surface,var(--paper));color:var(--ink);font:500 9px/1.2 var(--mono,var(--sans,Arial,sans-serif));letter-spacing:.08em;text-decoration:none;text-transform:uppercase}
 .all-concepts-cta a:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+/* A4 responsive repair — align the tablet breakpoint with the full content grid. */
+@media(max-width:900px){
+ .shell{width:calc(100% - 28px);max-width:100%}
+ .hero-l1-clean{
+  grid-template-columns:minmax(0,1fr);
+  min-width:0;
+  min-height:clamp(560px,125vw,720px);
+  padding:42px 22px 38px;
+  gap:0;
+  overflow:hidden;
+ }
+ .hero-l1-clean .hero-copy{
+  grid-column:1/-1;
+  width:100%;
+  min-width:0;
+  max-width:100%;
+  padding:0;
+ }
+ .hero-l1-clean .hero-copy h1{
+  width:100%;
+  max-width:100%;
+  font-size:clamp(38px,7vw,58px);
+  line-height:.94;
+  letter-spacing:-.065em;
+  overflow-wrap:normal;
+  word-break:normal;
+ }
+ .hero-l1-clean .identity{width:100%;max-width:100%;min-width:0;overflow-wrap:anywhere}
+ .hero-l1-clean .primary-link{background:var(--deep);color:var(--deep-ink)!important}
+ .section{grid-template-columns:minmax(0,1fr);min-width:0}
+ .section-index,.section-body{grid-column:1/-1;min-width:0}
+ .section-index{padding:17px 0 0}
+ .section-body{border-left:0;padding:16px 0 34px}
+ .section-body h2{max-width:100%;font-size:clamp(31px,6vw,45px);overflow-wrap:anywhere}
+ .copy-grid{grid-template-columns:minmax(0,1fr);gap:18px}
+ .lead,.copy{max-width:100%;min-width:0}
+ .facts,.language-groups{min-width:0}
+ .contact-panel{grid-template-columns:minmax(0,1fr);min-width:0}
+ .contact-label,.contact-content{grid-column:1/-1;min-width:0}
+}
+
 </style>
   <meta name="google" content="notranslate">
 </head>
