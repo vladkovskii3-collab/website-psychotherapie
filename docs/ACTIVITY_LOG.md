@@ -1130,3 +1130,10 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Updated the A-series navigation labels to state 9 concepts. The remaining nine pages are A1–A5 and A8–A11; their public IDs/names were intentionally preserved.
 - Verified all nine remaining A pages have nine A-series navigation links, no remaining `b1-g/` links, and no old A1–A11 / 11-count label. The A6 source file returns 404 on the branch.
 - Deployment trigger and live Pages verification pending.
+
+## 2026-12-28 — A8 hero photograph selected from GitHub intake
+- User supplied a reference screenshot of an abandoned interior: doorway framing a multi-pane window, graffiti and sunlight on the floor; explicitly requested this photo as the A8 main image.
+- Located the A8 photo intake in GitHub Issue #9, first A8 comment. Selected candidate #13, `pexels-hakan-bicak-2156466064-39071503` (original 3046 × 4546 px), attachment `https://github.com/user-attachments/assets/1d8d7bd4-1f33-4ab4-ba9d-e0095a21e4f8`. Prior A8 visual shortlist describes #13 as a strong vertical window image. Exact pixel-level comparison of the attachment against the newly supplied screenshot was not available in this runtime; treat the visual match as a best-supported identification pending owner confirmation.
+- In `public/sites/b1-i/index.html`, replaced only the two A8 hero-background references (base and theme override) from the temporary Pexels image to the selected GitHub attachment. Preserved existing gradient overlay, `center 48% / cover`, layout, content, other A8 photos, navigation and all other concepts.
+- Source commit: `94b16fd0526b20a47106c4312ac0c0e91837efc2` on `design/12-sites-gallery`.
+- Source verification: exactly two hero URL occurrences now point to the selected attachment; old Pexels hero URL no longer appears in A8 HTML. Live browser rendering and mobile/desktop crop verification remain pending.
