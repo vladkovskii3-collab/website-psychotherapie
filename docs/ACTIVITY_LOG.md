@@ -265,3 +265,17 @@
 - Licensing clarification: Pexels content is governed by Pexels License, not unlicensed. Free commercial use and no mandatory attribution are allowed, subject to prohibited uses and possible third-party rights in depicted people, brands, artwork, buildings or other property. Official terms: https://www.pexels.com/license/ and https://www.pexels.com/terms-of-service/.
 - No photographs have been received, reviewed, committed or deployed yet.
 - Next: user sorts shortlisted originals into four phone-gallery folders and attaches them to Issue #9 comments; then review composition, image role, source and rights before any repository change.
+
+
+## PSY-2026-12-28-A8-DETAIL-TWEAK-005 — две точечные правки фото в A8–A11 — started
+
+- Date/time: 2026-12-28T03:16:00+01:00 (Europe/Berlin; minute-level timestamp from session clock).
+- Status: started.
+- Owner approval: confirmed scope is only A8–A11 (public/sites/b1-i/index.html through public/sites/b1-l/index.html).
+- Action: make two shared geometry corrections across the four A-series pages: widen the narrow vertical Hero-side photograph without changing its anchoring/height; shift the photograph beside the group-therapy text left so it no longer crosses the vertical index-rail line.
+- Purpose: correct two visible layout defects from the owner's Android screenshot before resuming photo selection.
+- Planned values: .aN-hero-card width 32.3% → 38% (+17.6%, same right/top/height); .aN-concept-image left 3.6% → 0.6% (same width/top/height). Apply matching values in the base and max-width:760px rules.
+- Scope: branch design/12-sites-gallery; only public/sites/b1-i/index.html, b1-j/index.html, b1-k/index.html, b1-l/index.html, plus this activity log and the matching Notion working-history entry. No images, copy, navigation, other concept series or deployment workflow changes.
+- Evidence before change: current source blob SHAs — A8 6d073ce4f85cbafe16c2112a96e2981bc71324a3; A9 330fa38234f7ed03c3f34015b46271410906ed25; A10 805fd8b27a037f0634c082458071421b6cf24a0b; A11 2569b5715aa8e8132fc1dca89c469aaf572f43aa. Owner screenshot in conversation shows the narrow Hero-side image and the group-concept image crossing the rail line.
+- Checks planned: confirm exact replacements and unchanged surrounding selectors; compare diffs for only the two declarations in both responsive scopes; verify CSS braces and all four pages' image/nav structure remains intact. No browser screenshot or device rendering is available in this operation; visual result remains pending owner refresh.
+- Next: apply the four-file CSS-only patch, run source/static checks, then publish only if the existing A-series Pages workflow can be safely triggered from the approved branch. Mirror outcome to Notion.
