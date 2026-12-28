@@ -526,3 +526,15 @@
 - Использован оригинал GitHub attachment: https://github.com/user-attachments/assets/d28e85a8-ef4d-46a9-a692-7b6fe66914a0 .
 - Изменён только src и описательный alt у #a11-hero-card-image в public/sites/b1-l/index.html на design/12-sites-gallery. Геометрия карточки, object-fit:cover, стили, палитра, основной Hero-фон, тексты и остальные изображения сохранены.
 - Commit: bf5974a478c2410cb2af908cc67528aa5c80c142. Повторное чтение файла подтвердило новый src и отсутствие старого src. Deployment/browser QA не подтверждены.
+
+
+## PSY-2026-12-28-A11-PAGES-DEPLOY-020 — Успешная публикация A11 Green
+
+- Дата/время: 2026-12-28T04:03:46Z.
+- Причина: ранее изменения A11 были закоммичены только в design/12-sites-gallery; workflow GitHub Pages запускается push в main, поэтому до отдельного триггера они не публиковались.
+- Выполнен контролируемый trigger commit в main: 3dbb83a182e9bd7c12c69abce687b5f245bb12e0 (изменён только комментарий в .github/workflows/pages.yml; без изменения сайта).
+- GitHub Actions run #223, ID 52221251251: completed / success. Все шаги, включая Checkout, validation, Configure Pages, Upload gallery и Deploy, завершились success.
+- Логи подтверждают, что workflow checkout сделал именно design/12-sites-gallery на commit bf5974a478c2410cb2af908cc67528aa5c80c142, то есть включил обе последние правки A11 (главный Hero фон и малая Hero-card фотография).
+- GitHub Pages deploy action сообщил Reported success. Опубликованный адрес: https://vladkovskii3-collab.github.io/website-psychotherapie/ ; A11: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-l/ .
+- Ограничение проверки: внешний браузерный просмотр опубликованной страницы из среды агента недоступен, поэтому визуальное появление фото на реальном клиенте пока не подтверждено. Попросить владельца открыть прямую A11 ссылку и обновить страницу без кэша; если фото всё ещё не появятся, отдельно перевести два GitHub attachment URL в локальные public/assets и перепубликовать.
+- Main не сливался с design branch; workflow только забрал branch head для сборки. Другие концепты и страницы не редактировались в этом deploy trigger.
