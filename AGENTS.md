@@ -1,6 +1,8 @@
 # Repository operating rules for AI agents
 
-These rules apply to every agent and every session working in this repository.\n\nDocument revision: 1.1 · Updated: 2026-12-28.
+These rules apply to every agent and every session working in this repository.
+
+Document revision: 1.1 · Updated: 2026-12-28.
 
 ## 1. Mandatory context recovery
 
@@ -62,12 +64,12 @@ Therefore:
 ## 5. Design and content requirements
 
 - Work on one concept at a time. M1–M4 and B1–B4 / L1–L4 must be meaningfully different in composition and visual language, not merely recolored.
-- M4 is currently deployed but NOT accepted. Do not begin M5 or another concept until M4 is reviewed and accepted.
+- The separate A-series currently has nine active pages: A1–A5 and A8–A11; A6/A7 were removed. The current owner-designated A-series focus is A9. Acceptance is per concept; a historical M4 gate does not block explicitly requested work on another concept.
 - Prioritize the real mobile result; inspect desktop as a second viewport.
 - Separate static code checks, browser rendering checks, accessibility checks and user acceptance. Never conflate them.
 - Use only facts and copy confirmed by the psychologist. Do not invent qualifications, services, prices, testimonials, therapy outcomes, launch dates or participation conditions.
 - User-supplied photographs and images sent as references are reference-only until the owner explicitly selects/authorizes a particular original for a particular site placement. A direct instruction to use a specified image in a specified site location is explicit authorization for that use; preserve the exact original and record its source/credit.
-- Do not introduce heavy 3D into M4; its direction is editorial composition, large typography, layering, geometry, asymmetry, architectural imagery, light and texture.
+- Follow the latest owner-approved design brief for each concept. Do not reuse historical M4-specific constraints as global rules for other concepts.
 
 ## 6. Quality and privacy
 
@@ -103,4 +105,12 @@ For any task involving user-selected photographs, screenshots, archives or image
 6. Do not claim “fixed” based only on commit, upload or deployment success. Separate source validation, artifact validation, browser rendering and owner acceptance.
 7. Do not ask the owner to re-send numbers, images or constraints already recoverable from project sources. If a source cannot be accessed, identify the exact missing source and ask one narrow question only.
 8. Keep the owner informed only when a decision or input is needed; do not send speculative progress claims. When asked to stay silent until completion, work silently and report only verified results.
-\n\n## 9. Documentation consistency and version control\n\n- Treat code, current user decisions and live workflow configuration as evidence. If README, project context, operating rules, Notion summary or activity records contradict current verified work, do not repeat the stale instruction. Record the conflict and update the affected canonical document in the same task.\n- Bump the document's own revision when normative instructions change; update its revision date and a short version-history note. Do not confuse repository protocol versions with Notion MCP `instructions_version=0.0.7`.\n- Preserve historical activity and decisions as append-only records. Mark superseded guidance as historical; do not silently erase the evidence.\n- After a documentation correction, search the edited files for the obsolete claims, re-fetch the saved files, and verify that links, branch names, paths and versions agree.\n- Keep the existing two-way GitHub/Notion logging. Do not ask the owner to repeat the rules or create another regulation.\n
+
+
+## 9. Documentation consistency and version control
+
+- Treat code, current user decisions and live workflow configuration as evidence. If README, project context, operating rules, Notion summary or activity records contradict current verified work, do not repeat the stale instruction. Record the conflict and update the affected canonical document in the same task.
+- Bump the document's own revision when normative instructions change; update its revision date and a short version-history note. Do not confuse repository protocol versions with Notion MCP `instructions_version=0.0.7`.
+- Preserve historical activity and decisions as append-only records. Mark superseded guidance as historical; do not silently erase the evidence.
+- After a documentation correction, search the edited files for the obsolete claims, re-fetch the saved files, and verify that links, branch names, paths and versions agree.
+- Keep the existing two-way GitHub/Notion logging. Do not ask the owner to repeat the rules or create another regulation.
