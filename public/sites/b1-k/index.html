@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="de" data-theme="pure-white" translate="no" class="notranslate" data-title-de="A10 — Brick Archive" data-title-ru="A10 — Кирпичный архив">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff"><meta name="description" content="Dipl.-Psych. Ekaterina Drunk · Psychologische Psychotherapeutin in Mainz.">
+<title>A10 — Brick Archive · Räume für innere Bewegung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fff;--surface:#f7f5ef;--ink:#242220;--muted:#625e57;--line:#d3cec4;--accent:#73806a;--deep:#f0ede5;--deep-ink:#242220;--photo-overlay:rgba(255,255,255,.78);--sans:"DM Sans",Arial,sans-serif;--display:"Manrope",Arial,sans-serif;--mono:"DM Mono",monospace;color-scheme:light}
+html[data-theme="pure-white"]{--paper:#fff;--surface:#f7f5ef;--ink:#242220;--muted:#625e57;--line:#d3cec4;--accent:#73806a;--deep:#f0ede5;--deep-ink:#242220;--photo-overlay:rgba(255,255,255,.78);color-scheme:light}
+html[data-theme="opaline"]{--paper:#f6edef;--surface:#fffaf9;--ink:#352d30;--muted:#6d6260;--line:#cdbdc1;--accent:#a77d89;--deep:#f0e5e8;--deep-ink:#352d30;--photo-overlay:rgba(246,237,239,.8);color-scheme:light}
+html[data-theme="sage"]{--paper:#edf3ec;--surface:#fbfcf8;--ink:#29352d;--muted:#59685c;--line:#bdcbbd;--accent:#738d75;--deep:#e2ebe1;--deep-ink:#29352d;--photo-overlay:rgba(237,243,236,.82);color-scheme:light}
+html[data-theme="night-teal"]{--paper:#183b3a;--surface:#204644;--ink:#f0eee6;--muted:#d0d7cf;--line:#6c8c85;--accent:#c5d5c8;--deep:#102c2b;--deep-ink:#f0eee6;--photo-overlay:rgba(24,59,58,.76);color-scheme:dark}
+html[data-theme="wine"]{--paper:#4c3038;--surface:#5a3a43;--ink:#f4eadf;--muted:#e0cfc2;--line:#987b7c;--accent:#d8b99c;--deep:#342027;--deep-ink:#f4eadf;--photo-overlay:rgba(76,48,56,.78);color-scheme:dark}
+html[data-theme="blue"]{--paper:#ece4be;--surface:#f7f2dc;--ink:#263d4c;--muted:#536875;--line:#b8c2ad;--accent:#35607b;--deep:#e3ddbd;--deep-ink:#263d4c;--photo-overlay:rgba(236,228,190,.82);color-scheme:light}
+html[data-theme="clay"]{--paper:#dce9e3;--surface:#eef4ef;--ink:#3b302b;--muted:#655b52;--line:#a9bbb2;--accent:#a35f49;--deep:#d2e0d9;--deep-ink:#3b302b;--photo-overlay:rgba(220,233,227,.82);color-scheme:light}
+html[data-theme="concrete"]{--paper:#8b9291;--surface:#9ba09f;--ink:#202526;--muted:#303738;--line:#333a3b;--accent:#d6d8d5;--deep:#202526;--deep-ink:#f0f1ed;--photo-overlay:rgba(139,146,145,.7);color-scheme:light}
+html[data-theme="steel"]{--paper:#59666c;--surface:#718087;--ink:#f0f1ed;--muted:#e6e9e7;--line:#9ca8a9;--accent:#c0c9c8;--deep:#303b40;--deep-ink:#f0f1ed;--photo-overlay:rgba(89,102,108,.74);color-scheme:dark}
+html[data-theme="pure-black"]{--paper:#000;--surface:#111;--ink:#fff;--muted:#ddd;--line:#555;--accent:#fff;--deep:#111;--deep-ink:#fff;--photo-overlay:rgba(0,0,0,.78);color-scheme:dark}
+html[data-theme="graphite"]{--paper:#25292d;--surface:#30363a;--ink:#f2f4f3;--muted:#c2c9c9;--line:#596267;--accent:#b8c8cc;--deep:#1b2023;--deep-ink:#f2f4f3;--photo-overlay:rgba(37,41,45,.76);color-scheme:dark}
+html[data-theme="forest"]{--paper:#142d27;--surface:#1d3b33;--ink:#f2f0e7;--muted:#c7d2c5;--line:#48665a;--accent:#a9c6a3;--deep:#0f241f;--deep-ink:#f2f0e7;--photo-overlay:rgba(20,45,39,.76);color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.55 var(--sans);transition:background-color .2s,color .2s}
+a{color:inherit}button{font:inherit}img{display:block;max-width:100%}
+.shell{width:min(1360px,calc(100% - 72px));margin-inline:auto}
+.topbar{border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:24px;padding:17px 0}
+.wordmark{font:500 24px/.88 "Playfair Display",Georgia,serif;letter-spacing:-.045em;text-decoration:none;display:flex;flex-direction:column}
+.wordmark em{font-size:.92em}
+.controls{display:flex;align-items:center;justify-content:flex-end;gap:18px;flex-wrap:wrap}
+.palette{display:flex;align-items:center;gap:5px}
+.swatch{width:19px;height:19px;padding:0;border:1px solid var(--line);border-radius:0;cursor:pointer;outline-offset:3px}
+.swatch[aria-pressed="true"]{outline:2px solid var(--accent);outline-offset:3px}
+.lang{border:1px solid var(--line);background:transparent;color:var(--ink);padding:7px 10px;font:500 10px var(--mono);letter-spacing:.08em;cursor:pointer}
+.all-concepts-cta{width:min(1360px,calc(100% - 72px));margin:0 auto;text-align:right;padding:8px 0}
+.all-concepts-cta a{font:500 9px var(--mono);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
+.concept-directory,.a-series-directory{width:min(1360px,calc(100% - 72px));margin:0 auto;display:flex;gap:0;overflow-x:auto;scrollbar-width:thin;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.concept-directory a,.a-series-directory a{flex:0 0 auto;min-width:42px;text-align:center;padding:10px 12px;text-decoration:none;font:500 10px var(--mono);letter-spacing:.08em;border-right:1px solid var(--line);color:var(--muted)}
+.concept-directory a[aria-current="page"],.a-series-directory a[aria-current="page"]{background:var(--ink);color:var(--paper)}
+.a-series-directory{border-top:0;margin-bottom:0}
+.a-series-directory a{min-width:48px}
+.eyebrow,.section-index,.micro{font:500 9px/1.4 var(--mono);letter-spacing:.18em;text-transform:uppercase}
+.hero{position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-photo{position:absolute;inset:0;z-index:-2;background-position:center;background-size:cover;filter:saturate(.58) contrast(.94)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--photo-overlay)}
+.hero-bottom{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);margin-top:30px;padding-top:12px;font:500 9px var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.section{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.section-index{grid-column:span 2;padding:27px 14px 0 0;color:var(--muted)}
+.section-body{grid-column:span 10;border-left:1px solid var(--line);padding:clamp(30px,5vw,64px) 0 clamp(36px,6vw,72px) clamp(24px,4vw,56px)}
+h2{font:500 clamp(34px,4.4vw,62px)/.98 var(--display);letter-spacing:-.065em;margin:0 0 27px;max-width:900px}
+.copy-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,58px)}
+.lead{font:500 clamp(19px,2.1vw,27px)/1.2 var(--display);letter-spacing:-.035em;margin:0;max-width:440px}
+.copy{max-width:640px;color:var(--muted);font-size:12px;line-height:1.48}
+.copy p{margin:0 0 12px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);margin-top:30px}
+.fact{min-height:110px;padding:15px 17px;border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}
+.fact:last-child{border-right:0}
+.fact strong{font:500 clamp(27px,3.2vw,42px)/1 var(--display);letter-spacing:-.05em}
+.fact span{font-size:10px;line-height:1.4;color:var(--muted)}
+.language-groups{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-top:0}
+.language-group{padding:16px 18px;border-right:1px solid var(--line)}
+.language-group:last-child{border-right:0}
+.language-group h3{font:500 18px/1.2 var(--display);margin:0 0 8px}
+.language-group p{font-size:11px;line-height:1.45;color:var(--muted);margin:0}
+.note{margin:18px 0 0;font-size:11px;line-height:1.45;color:var(--muted);max-width:820px}
+.contact-panel{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px;padding:32px 0;border-bottom:1px solid var(--line)}
+.contact-label{grid-column:span 2;font:500 9px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.contact-content{grid-column:span 7}
+.contact-content h2{font-size:clamp(25px,3vw,38px);margin:0 0 17px}
+.contact-content p{font-size:12px;line-height:1.5;color:var(--muted);max-width:58ch}
+.contact-links{display:flex;flex-wrap:wrap;gap:10px 28px;border-top:1px solid var(--line);padding-top:14px;margin-top:20px}
+.contact-links a{font:500 12px var(--mono);text-decoration:underline;text-underline-offset:4px}
+.contact-meta{font-size:10px!important;margin:13px 0 0}
+.contact-photo{grid-column:span 3;width:100%;height:150px;object-fit:cover;filter:saturate(.55) sepia(.12)}
+footer{display:flex;justify-content:space-between;gap:16px;padding:18px 0 26px;font:500 9px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+@media(max-width:760px){
+ .shell,.all-concepts-cta,.concept-directory,.a-series-directory{width:calc(100% - 28px)}
+ .topbar{align-items:flex-start;flex-direction:column;gap:13px;padding:13px 0}
+ .controls{justify-content:flex-start;gap:12px;width:100%}
+ .palette{flex-wrap:wrap;gap:7px}
+ .swatch{width:17px;height:17px}
+ .concept-directory a,.a-series-directory a{padding:9px 10px}
+ .section{grid-template-columns:1fr}
+ .section-index{grid-column:1/-1;padding:16px 0 0}
+ .section-body{grid-column:1/-1;border-left:0;padding:16px 0 30px}
+ .copy-grid{grid-template-columns:1fr;gap:18px}
+ .facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .fact{min-height:92px;padding:10px}
+ .fact strong{font-size:clamp(22px,6vw,32px)}
+ .language-groups{grid-template-columns:1fr}
+ .language-group{border-right:0;border-bottom:1px solid var(--line);padding:13px}
+ .language-group:last-child{border-bottom:0}
+ .contact-panel{grid-template-columns:1fr;gap:12px;padding:25px 0}
+ .contact-label,.contact-content,.contact-photo{grid-column:1/-1}
+ .contact-photo{height:170px}
+ footer{flex-direction:column;gap:8px}
+}
+@media(max-width:430px){.facts{grid-template-columns:1fr}.fact{min-height:75px;border-right:0;border-bottom:1px solid var(--line)}.fact:last-child{border-bottom:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+
+/* A8 — clean reconstruction on the shared A-series 12-column grid. */
+:root{
+ --a10-paper:#f2efe7;--a10-ink:#262522;--a10-muted:#514f49;
+ --a10-rule:rgba(38,37,34,.78);--a10-sage:#777f70;
+}
+html,body{background:var(--a10-paper);color:var(--a10-ink)}
+main.a10-page{display:block;width:100%;max-width:none;margin:0;overflow:hidden;background:var(--a10-paper);color:var(--a10-ink)}
+.a10-page *{box-sizing:border-box;min-width:0}
+.a10-page .eyebrow,.a10-page .a10-index,.a10-page .a10-meta{
+ font:500 clamp(7px,.95vw,10px)/1.35 var(--mono);letter-spacing:.14em;text-transform:uppercase;
+}
+.a10-hero{
+ position:relative;isolation:isolate;overflow:hidden;
+ width:100%;height:68vw;min-height:0;max-height:none;
+ display:grid;grid-template-columns:repeat(12,minmax(0,1fr));
+ border-bottom:1px solid var(--a10-rule);
+}
+.a10-hero-bg{position:absolute;inset:0;z-index:-1;background:
+ linear-gradient(90deg,rgba(242,239,231,.94) 0%,rgba(242,239,231,.75) 34%,rgba(242,239,231,.15) 70%,rgba(242,239,231,.22) 100%),
+ url("https://images.pexels.com/photos/10083099/pexels-photo-10083099.jpeg?auto=compress&cs=tinysrgb&h=1200&w=1800") center 48%/cover no-repeat;
+}
+.a10-hero-copy{grid-column:1/span 7;align-self:start;margin:11.7vw 0 0 6.4vw;position:relative;z-index:2}
+.a10-hero-copy .eyebrow{margin:0 0 2.4vw;color:var(--a10-ink)}
+.a10-hero-copy h1{
+ margin:0 0 3.4vw;color:var(--a10-ink);
+ font:500 9.2vw/.86 "Playfair Display",Georgia,serif;
+ letter-spacing:-.075em;text-transform:none;
+}
+.a10-hero-copy h1 em{display:block;color:var(--a10-sage);font-style:italic}
+.a10-profile{border-left:1px solid var(--a10-rule);padding:3px 0 3px 2.4%;display:flex;flex-direction:column;gap:3px;width:78%}
+.a10-profile strong{font:600 clamp(10px,1.55vw,14px)/1.3 var(--sans);color:var(--a10-ink)}
+.a10-profile span{font:400 clamp(9px,1.35vw,12px)/1.45 var(--sans);color:var(--a10-ink)}
+.a10-cta{
+ display:inline-flex;align-items:center;margin-top:2.8vw;padding:1.45vw 2.5vw;
+ background:#c5cdb9;color:#292a25;border:0;text-decoration:none;
+ font:500 clamp(7px,.9vw,9px)/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;
+}
+.a10-hero-card{
+ grid-column:8/span 5;position:absolute;z-index:2;right:6.5%;top:13.3%;
+ width:32.3%;height:73%;margin:0;border:1px solid #fff;overflow:hidden;
+}
+.a10-hero-card img{width:100%;height:100%;object-fit:cover}
+.a10-hero-card .a10-card-tag{
+ position:absolute;right:0;top:0;padding:10px 11px;background:#c5cdb9;color:#292a25;
+ writing-mode:vertical-rl;font:500 9px var(--mono);letter-spacing:.13em;
+}
+.a10-hero-card .a10-card-count{position:absolute;left:20px;bottom:17px;color:#fff;font:10px var(--mono)}
+.a10-card-arrows{position:absolute;right:17px;bottom:11px;display:flex;gap:15px}
+.a10-card-arrows button{padding:0;border:0;background:transparent;color:#fff;font:400 25px/1 var(--sans);cursor:pointer}
+.a10-hero-dots{position:absolute;left:47.4%;bottom:4.2%;display:flex;gap:7px;z-index:2}
+.a10-hero-dots button{width:10px;height:10px;border:1px solid #393832;border-radius:50%;padding:0;background:#f2efe7}
+.a10-hero-dots button[aria-current="true"]{background:#292824}
+.a10-section{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));width:100%;border-bottom:1px solid var(--a10-rule)}
+.a10-index{grid-column:span 2;align-self:stretch;padding:4.3vw 1.5vw 0 3.7vw;color:var(--a10-ink);border-right:1px solid var(--a10-rule)}
+.a10-concept{min-height:48.8vw}
+.a10-concept-image{position:absolute;z-index:1;left:3.6%;top:23.8%;width:16.1%;height:31.7vw;max-height:270px;object-fit:cover}
+.a10-concept-content{grid-column:3/span 10;border-left:0;padding:4.8vw 4.4vw 3.5vw 5.6vw}
+.a10-concept-content h2,.a10-group-content h2{
+ margin:0 0 2.7vw;color:var(--a10-ink);
+ font:500 4.45vw/.98 "Playfair Display",Georgia,serif;letter-spacing:-.055em;
+}
+.a10-concept-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:4vw}
+.a10-lead{margin:0;color:var(--a10-ink);font:400 2.3vw/1.23 var(--sans);letter-spacing:-.025em}
+.a10-copy{border-left:1px solid var(--a10-rule);padding-left:3.8vw;color:var(--a10-ink);font:400 1.3vw/1.42 var(--sans)}
+.a10-copy p{margin:0 0 1.1vw}
+.a10-group{min-height:45.5vw;background:
+ linear-gradient(90deg,rgba(242,239,231,.96) 0%,rgba(242,239,231,.9) 63%,rgba(242,239,231,.47) 100%),
+ url("https://images.pexels.com/photos/12956182/pexels-photo-12956182.jpeg?auto=compress&cs=tinysrgb&h=1200&w=1800") center/cover no-repeat;
+}
+.a10-group-content{grid-column:3/span 10;border-left:0;padding:3.8vw 0 3.1vw 4.1vw}
+.a10-group-content h2{margin-bottom:2.8vw}
+.a10-facts{
+ position:relative;z-index:2;background:var(--a10-paper);
+ display:grid;grid-template-columns:repeat(6,minmax(0,1fr));
+ width:87%;margin-left:-14.5%;border:1px solid var(--a10-rule);
+}
+.a10-fact{grid-column:span 2;min-height:11.7vw;padding:1.55vw 1.8vw;display:flex;flex-direction:column;justify-content:space-between;border-right:1px solid var(--a10-rule);border-bottom:1px solid var(--a10-rule)}
+.a10-fact:nth-child(3){border-right:0}
+.a10-fact:nth-child(4),.a10-fact:nth-child(5){grid-column:span 3;min-height:11.7vw;border-bottom:0}
+.a10-fact:nth-child(4){border-right:1px solid var(--a10-rule)}
+.a10-fact:nth-child(5){border-right:0}
+.a10-fact strong{font:500 2.8vw/1 var(--sans);letter-spacing:-.04em;color:var(--a10-ink)}
+.a10-fact span{font:400 1.15vw/1.4 var(--sans);color:var(--a10-ink)}
+.a10-fact:nth-child(n+4) strong{font-size:1.8vw;font-weight:600}
+.a10-frame-note{width:87%;margin:1.8vw 0 0 -19.5%;font:400 1.25vw/1.45 var(--sans);color:var(--a10-ink)}
+.a10-contact{min-height:27.5vw;align-items:stretch}
+.a10-contact .a10-index{padding-top:5.2vw}
+.a10-contact-content{grid-column:3/span 7;padding:4.8vw 1vw 3.8vw 5vw;border-left:0;align-self:center}
+.a10-contact-content h2{margin:0 0 1.7vw;font:500 2.65vw/1.05 "Playfair Display",Georgia,serif;letter-spacing:-.04em;color:var(--a10-ink)}
+.a10-contact-content p{margin:0 0 2.2vw;font:400 1.3vw/1.5 var(--sans);color:var(--a10-ink);max-width:60ch}
+.a10-contact-links{display:flex;align-items:center;gap:3vw;border-top:1px solid var(--a10-rule);padding-top:1.4vw;white-space:nowrap}
+.a10-contact-links a{font:500 1.3vw/1.3 var(--mono);color:var(--a10-ink);text-decoration:underline;text-underline-offset:4px}
+.a10-contact-content small{display:block;margin-top:1.6vw;font:400 1.05vw/1.4 var(--sans);color:var(--a10-ink)}
+.a10-contact-image{grid-column:10/span 3;align-self:center;justify-self:start;width:76%;height:19vw;object-fit:cover;margin-left:8%}
+.a10-footer{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;padding:2.1vw 4.5% 2.5vw;border-top:0;background:var(--a10-paper);color:var(--a10-ink);font:500 .95vw/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:760px){
+ .a10-hero{height:68vw}
+ .a10-hero-copy{margin-top:11.7vw}
+ .a10-hero-copy h1{font-size:9.2vw}
+ .a10-profile{width:76%;padding-left:2.2vw}
+ .a10-profile strong{font-size:1.55vw}
+ .a10-profile span{font-size:1.35vw}
+ .a10-cta{margin-top:2.8vw;padding:1.45vw 2.5vw;font-size:.9vw}
+ .a10-hero-card{right:6.5%;top:13.3%;width:32.3%;height:73%}
+ .a10-hero-card .a10-card-tag{font-size:.9vw;padding:1vw}
+ .a10-hero-card .a10-card-count{left:2.3vw;bottom:2vw;font-size:1.1vw}
+ .a10-card-arrows{right:2vw;bottom:1.4vw;gap:1.8vw}
+ .a10-card-arrows button{font-size:2.9vw}
+ .a10-hero-dots{bottom:4.2%;gap:.8vw}
+ .a10-hero-dots button{width:1.2vw;height:1.2vw}
+ .a10-section{grid-template-columns:repeat(12,minmax(0,1fr))}
+ .a10-index{grid-column:span 2;padding:4.3vw 1.5vw 0 2.2vw;font-size:1.05vw}
+ .a10-concept{min-height:48.8vw}
+ .a10-concept-image{left:3.6%;top:23.8%;width:16.1%;height:31.7vw}
+ .a10-concept-content{grid-column:3/span 10;padding:4.8vw 4.4vw 3.5vw 5.6vw}
+ .a10-concept-content h2,.a10-group-content h2{font-size:4.45vw;margin-bottom:2.7vw}
+ .a10-concept-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:4vw}
+ .a10-lead{font-size:2.3vw}
+ .a10-copy{font-size:1.3vw;padding-left:3.8vw}
+ .a10-group{min-height:45.5vw}
+ .a10-group-content{grid-column:3/span 10;padding:3.8vw 0 3.1vw 4.1vw}
+ .a10-facts{width:87%;margin-left:-14.5%;grid-template-columns:repeat(6,minmax(0,1fr))}
+ .a10-fact{min-height:11.7vw;padding:1.55vw 1.8vw}
+ .a10-fact:nth-child(4),.a10-fact:nth-child(5){grid-column:span 3;min-height:11.7vw}
+ .a10-fact strong{font-size:2.8vw}
+ .a10-fact span{font-size:1.15vw}
+ .a10-fact:nth-child(n+4) strong{font-size:1.8vw}
+ .a10-frame-note{width:87%;margin:1.8vw 0 0 -19.5%;font-size:1.25vw}
+ .a10-contact{min-height:27.5vw}
+ .a10-contact-content{grid-column:3/span 7;padding:4.8vw 1vw 3.8vw 5vw}
+ .a10-contact-content h2{font-size:2.65vw}
+ .a10-contact-content p{font-size:1.3vw}
+ .a10-contact-links{gap:3vw;padding-top:1.4vw}
+ .a10-contact-links a{font-size:1.3vw}
+ .a10-contact-content small{font-size:1.05vw}
+ .a10-contact-image{grid-column:10/span 3;width:76%;height:19vw;margin-left:8%}
+ .a10-footer{padding:2.1vw 4.5% 2.5vw;font-size:.95vw}
+}
+@media(max-width:420px){
+ .a10-contact-links{flex-wrap:wrap;gap:1.5vw 3vw;white-space:normal}
+ .a10-contact-links a{font-size:1.5vw}
+}
+@media(prefers-reduced-motion:reduce){.a10-page *{transition:none!important;animation:none!important}}
+
+:root{--a10-paper:#e9dfd2;--a10-ink:#30251f;--a10-muted:#66554a;--a10-rule:rgba(48,37,31,.72);--a10-sage:#9a6048}
+html,body{background:var(--a10-paper);color:var(--a10-ink)}
+main.a10-page{background:var(--a10-paper);color:var(--a10-ink)}
+.a10-hero-bg{background:linear-gradient(90deg,rgba(233,223,210,.94) 0%,rgba(233,223,210,.73) 40%,rgba(104,64,48,.12) 100%),url("https://images.pexels.com/photos/60611/vaulted-cellar-tunnel-arches-keller-60611.jpeg?auto=compress&cs=tinysrgb&h=1200&w=1800") center 48%/cover no-repeat}
+.a10-hero-copy .eyebrow,.a10-hero-copy h1,.a10-profile strong,.a10-profile span,.a10-index,.a10-fact strong,.a10-fact span,.a10-frame-note,.a10-contact-content h2,.a10-contact-content p,.a10-contact-links a,.a10-contact-content small{color:var(--a10-ink)}
+.a10-hero-copy h1 em{color:#895b46}
+.a10-profile{border-color:var(--a10-rule)}
+.a10-cta,.a10-hero-card .a10-card-tag{background:#b98b70;color:#2c211c}
+.a10-hero-card{border-color:#f6eee5}
+.a10-hero-dots button{border-color:#30251f;background:#eee4d8}
+.a10-hero-dots button[aria-current="true"]{background:#30251f}
+.a10-section{border-color:var(--a10-rule)}
+.a10-index{border-color:var(--a10-rule)}
+.a10-copy{color:var(--a10-ink);border-color:var(--a10-rule)}
+.a10-group{background:linear-gradient(90deg,rgba(233,223,210,.96) 0%,rgba(233,223,210,.9) 63%,rgba(233,223,210,.46) 100%),url("https://images.pexels.com/photos/12956182/pexels-photo-12956182.jpeg?auto=compress&cs=tinysrgb&h=1200&w=1800") center/cover no-repeat}
+.a10-facts{background:#eee5da;border-color:var(--a10-rule)}
+.a10-fact{border-color:var(--a10-rule)}
+.a10-language-groups{border-color:var(--a10-rule)}
+.a10-language-group{border-color:var(--a10-rule)}
+.a10-footer{background:var(--a10-paper);color:var(--a10-ink)}
+.a10-contact-links{border-color:var(--a10-rule)}
+.a10-contact-image{filter:sepia(.28) saturate(.8)}
+</style></head><body>
+<header class="shell topbar">
+<a class="wordmark" href="../../"><span>Räume für</span><em>innere Bewegung</em></a>
+<div class="controls">
+<div class="palette" role="group" aria-label="Farbthema wählen" data-de-label="Farbthema wählen" data-ru-label="Цветовая палитра">
+<button class="swatch" type="button" data-theme-choice="opaline" aria-label="Opaline" aria-pressed="false" style="background:linear-gradient(135deg,#be9ea8 50%,#f5f1ed 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="sage" aria-label="Sage" aria-pressed="false" style="background:linear-gradient(135deg,#738d75 50%,#f0f2ec 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="night-teal" aria-label="Night Teal" aria-pressed="false" style="background:linear-gradient(135deg,#183b3a 50%,#d6d2c7 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="wine" aria-label="Wine" aria-pressed="false" style="background:linear-gradient(135deg,#4c3038 50%,#bda68a 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="blue" aria-label="Blue" aria-pressed="false" style="background:linear-gradient(135deg,#35607b 50%,#ece4be 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="clay" aria-label="Clay" aria-pressed="false" style="background:linear-gradient(135deg,#986655 50%,#b4cac4 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="concrete" aria-label="Concrete" aria-pressed="false" style="background:linear-gradient(135deg,#777d7e 50%,#202526 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="steel" aria-label="Steel" aria-pressed="false" style="background:linear-gradient(135deg,#59666c 50%,#c0c9c8 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="pure-white" aria-label="Pure White" aria-pressed="true" style="background:linear-gradient(135deg,#FFFFFF 50%,#000000 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="pure-black" aria-label="Pure Black" aria-pressed="false" style="background:linear-gradient(135deg,#000000 50%,#FFFFFF 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="graphite" aria-label="Graphite" aria-pressed="false" style="background:linear-gradient(135deg,#25292D 50%,#B8C8CC 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="forest" aria-label="Forest" aria-pressed="false" style="background:linear-gradient(135deg,#142D27 50%,#A9C6A3 50%)"></button>
+</div><button class="lang" id="language" type="button" aria-label="Sprache wechseln">DE / RU</button></div>
+</header>
+<div class="all-concepts-cta"><a href="../../" data-de="Alle Konzepte" data-ru="Все концепты">Alle Konzepte</a><a class="all-a-concepts" href="../a-series/" data-de="Alle A-Konzepte" data-ru="Все концепты A">Alle A-Konzepte</a></div>
+<nav class="concept-directory" aria-label="Alle 12 Designkonzepte / Все 12 концепций">
+<a href="../m1/">M1</a><a href="../m2/">M2</a><a href="../m3/">M3</a><a href="../m4/">M4</a><a href="../b1/">B1</a><a href="../b2/">B2</a><a href="../b3/">B3</a><a href="../b4/">B4</a><a href="../l1/">L1</a><a href="../l2/" aria-label="L2 · Lost Threshold">L2</a><a href="../l3/" aria-label="L3 · The Passage">L3</a><a href="../../#concept-l4" data-pending="true" aria-label="L4 · In Arbeit / В разработке">L4</a>
+</nav>
+<nav class="a-series-directory" aria-label="Neue A-Serie / Новые варианты" data-de-label="Neue A-Serie" data-ru-label="Новые варианты">
+<a href="../b1-a/">A1</a><a href="../b1-b/">A2</a><a href="../b1-c/">A3</a><a href="../b1-d/">A4</a><a href="../b1-e/">A5</a><a href="../b1-g/">A6</a><a href="../b1-h/" >A7</a><a href="../b1-i/">A8</a><a href="../b1-j/" >A9</a><a href="../b1-k/" aria-current="page">A10</a><a href="../b1-l/" >A11</a>
+</nav>
+
+<main class="a10-page">
+ <section class="a10-hero">
+  <div class="a10-hero-bg"></div>
+  <div class="a10-hero-copy">
+   <p class="eyebrow" data-de="Psychotherapeutische Praxis in Mainz." data-ru="Психотерапевтическая практика в Майнце.">Psychotherapeutische Praxis in Mainz.</p>
+   <h1>Räume für<em>innere<br>Bewegung</em></h1>
+   <div class="a10-profile">
+    <strong>Dipl.-Psych. Ekaterina Drunk</strong>
+    <span data-de="Psychologische Psychotherapeutin für" data-ru="Психолог-психотерапевт, специалист по">Psychologische Psychotherapeutin für</span>
+    <span data-de="tiefenpsychologisch fundierte Psychotherapie" data-ru="глубинно-психологически ориентированной психотерапии">tiefenpsychologisch fundierte Psychotherapie</span>
+    <span data-de="Mainz · Erwachsene · Deutsch / Russisch" data-ru="Майнц · Взрослые · Немецкий / Русский">Mainz · Erwachsene · Deutsch / Russisch</span>
+   </div>
+   <a class="a10-cta" href="#kontakt" data-de="Kontakt aufnehmen ↘" data-ru="Связаться ↘">Kontakt aufnehmen ↘</a>
+  </div>
+  <figure class="a10-hero-card">
+   <img id="a10-hero-card-image" src="https://images.pexels.com/photos/18302308/pexels-photo-18302308.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Fenster in einem historischen Gebäude">
+   <span class="a10-card-tag">A10 · LOST PLACES</span><small class="a10-card-count" id="a10-slide-count">01 / 04</small>
+   <div class="a10-card-arrows"><button type="button" id="a10-prev" aria-label="Vorheriges Bild">←</button><button type="button" id="a10-next" aria-label="Nächstes Bild">→</button></div>
+  </figure>
+  <div class="a10-hero-dots" id="a10-dots"><button type="button" aria-label="Bild 1" aria-current="true"></button><button type="button" aria-label="Bild 2"></button><button type="button" aria-label="Bild 3"></button><button type="button" aria-label="Bild 4"></button></div>
+ </section>
+ <section class="a10-section a10-concept" id="gruppenpsychotherapie">
+  <div class="a10-index" data-de="01 / Konzept" data-ru="01 / Концепция">01 / KONZEPT</div>
+  <img class="a10-concept-image" src="https://images.pexels.com/photos/60611/vaulted-cellar-tunnel-arches-keller-60611.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Gewölbte Backsteinbögen">
+  <div class="a10-concept-content">
+   <h2 data-de="Psychodynamische Gruppentherapie" data-ru="Психодинамическая групповая терапия">Psychodynamische<br>Gruppentherapie</h2>
+   <div class="a10-concept-grid">
+    <p class="a10-lead" data-de="Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können." data-ru="Группа — это больше, чем место для общения. Это пространство отношений, в котором во взаимодействии с другими могут проявляться внутренние конфликты и привычные модели отношений, чтобы их можно было по-новому осмыслить.">Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können.</p>
+    <div class="a10-copy">
+     <p data-de="Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie." data-ru="Одно из основных направлений моей практики — психодинамическая групповая терапия.">Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.</p>
+     <p data-de="In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar." data-ru="В группе встречаются люди с разными жизненными историями и опытом. В совместном переживании и общении становятся заметны личные темы, внутренние конфликты и повторяющиеся модели отношений.">In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar.</p>
+     <p data-de="Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken." data-ru="Отношения внутри группы дают возможность по-новому воспринимать себя и других, а также замечать связи в собственных переживаниях, которые раньше оставались непонятными.">Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken.</p>
+     <p data-de="So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden." data-ru="Так возникает пространство, в котором становятся возможны личное развитие, новый опыт и внутренние изменения.">So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden.</p>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section class="a10-section a10-group" id="teilnahme">
+  <div class="a10-index" data-de="02 / Rahmen" data-ru="02 / Формат">02 / RAHMEN</div>
+  <div class="a10-group-content">
+   <h2 data-de="Der Rahmen der Gruppen" data-ru="Формат групп">Der Rahmen der Gruppen</h2>
+   <div class="a10-facts">
+    <div class="a10-fact"><strong>18+</strong><span data-de="Für Erwachsene" data-ru="Для взрослых">Für Erwachsene</span></div>
+    <div class="a10-fact"><strong>3–9</strong><span data-de="Teilnehmende pro Gruppe" data-ru="Участников в каждой группе">Teilnehmende pro Gruppe</span></div>
+    <div class="a10-fact"><strong>2</strong><span data-de="Getrennte Sprachgruppen" data-ru="Отдельные языковые группы">Getrennte Sprachgruppen</span></div>
+    <div class="a10-fact"><strong data-de="Russischsprachige Gruppe" data-ru="Русскоязычная группа">Russischsprachige Gruppe</strong><span data-de="Für russischsprachige Erwachsene in Deutschland, darunter Menschen aus der Ukraine und Russland." data-ru="Для русскоязычных взрослых в Германии, в том числе выходцев из Украины и России.">Für russischsprachige Erwachsene in Deutschland, darunter Menschen aus der Ukraine und Russland.</span></div>
+    <div class="a10-fact"><strong data-de="Deutschsprachige Gruppe" data-ru="Немецкоязычная группа">Deutschsprachige Gruppe</strong><span data-de="Eine eigenständige Gruppe für deutschsprachige Interessierte." data-ru="Отдельная группа для немецкоязычных участников.">Eine eigenständige Gruppe für deutschsprachige Interessierte.</span></div>
+   </div>
+   <p class="a10-frame-note" data-de="Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest." data-ru="Перед участием проводится индивидуальная предварительная встреча. Группы начинают работу после набора необходимого числа участников. Конкретные даты начала пока не определены.">Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest.</p>
+  </div>
+ </section>
+ <section class="a10-section a10-contact" id="kontakt">
+  <div class="a10-index" data-de="03 / Kontakt" data-ru="03 / Контакты">03 / KONTAKT</div>
+  <div class="a10-contact-content">
+   <h2 data-de="Wartezimmer und Türöffnung" data-ru="Зал ожидания и вход">Wartezimmer und Türöffnung</h2>
+   <p data-de="Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend." data-ru="В моей практике нет зала ожидания. Пожалуйста, позвоните в звонок к согласованному времени. Я сразу же открою Вам.">Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend.</p>
+   <div class="a10-contact-links"><a href="tel:+4915736236259">0157 362 362 59</a><a href="mailto:praxis-drunk@proton.me">praxis-drunk@proton.me</a></div>
+   <small data-de="Telefonisch erreichbar montags · 12:00–13:40 Uhr" data-ru="Телефонные обращения по понедельникам · 12:00–13:40">Telefonisch erreichbar montags · 12:00–13:40 Uhr</small>
+  </div>
+  <img class="a10-contact-image" src="https://images.pexels.com/photos/13003822/pexels-photo-13003822.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Architektonisches Detail eines historischen Gebäudes">
+ </section>
+ <footer class="a10-footer"><span>© RÄUME FÜR INNERE BEWEGUNG</span><span>A10 / LOST PLACES · INFORMATIONSRASTER</span></footer>
+</main>
+<script>
+const root=document.documentElement;
+const swatches=[...document.querySelectorAll("[data-theme-choice]")];
+function setTheme(theme,save=true){
+ const active=swatches.find(button=>button.dataset.themeChoice===theme);
+ if(!active)return;
+ root.dataset.theme=theme;
+ swatches.forEach(button=>button.setAttribute("aria-pressed",String(button===active)));
+ const meta=document.querySelector('meta[name="theme-color"]');
+ if(meta)meta.content=getComputedStyle(root).getPropertyValue("--paper").trim();
+ if(save){try{localStorage.setItem("a10-theme",theme)}catch(e){}}
+}
+swatches.forEach(button=>button.addEventListener("click",()=>setTheme(button.dataset.themeChoice)));
+try{const saved=localStorage.getItem("a10-theme");if(saved)setTheme(saved,false)}catch(e){}
+let language="de";root.lang=language;
+document.querySelectorAll("[data-de-label][data-ru-label]").forEach(el=>el.setAttribute("aria-label",el.dataset.deLabel));
+document.getElementById("language").addEventListener("click",()=>{
+ language=language==="de"?"ru":"de";root.lang=language;
+ document.title=root.dataset[language==="de"?"titleDe":"titleRu"];
+ document.getElementById("language").textContent=language==="de"?"DE / RU":"RU / DE";
+ document.getElementById("language").setAttribute("aria-label",language==="de"?"Sprache wechseln":"Переключить язык");
+ document.querySelectorAll("[data-de-label][data-ru-label]").forEach(el=>el.setAttribute("aria-label",el.dataset[language+"Label"]));
+ document.querySelectorAll("[data-de][data-ru]").forEach(el=>{el.textContent=el.getAttribute("data-"+language)});
+});
+
+// A8 reference-matched hero image selector.
+(()=>{
+ const images=[
+  {src:"https://images.pexels.com/photos/18302308/pexels-photo-18302308.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",alt:"Fenster in einem historischen Gebäude"},
+  {src:"https://images.pexels.com/photos/10083099/pexels-photo-10083099.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",alt:"Historischer steinerner Korridor"},
+  {src:"https://images.pexels.com/photos/60611/vaulted-cellar-tunnel-arches-keller-60611.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",alt:"Gewölbte Backsteinbögen"},
+  {src:"https://images.pexels.com/photos/13003822/pexels-photo-13003822.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",alt:"Architektonisches Detail eines historischen Gebäudes"}
+ ];
+ const image=document.getElementById("a10-hero-card-image"),count=document.getElementById("a10-slide-count"),dots=[...document.querySelectorAll("#a10-dots button")];let index=0;
+ function show(next){index=(next+images.length)%images.length;image.src=images[index].src;image.alt=images[index].alt;count.textContent=String(index+1).padStart(2,"0")+" / 04";dots.forEach((dot,i)=>{if(i===index)dot.setAttribute("aria-current","true");else dot.removeAttribute("aria-current")});}
+ document.getElementById("a10-prev").addEventListener("click",()=>show(index-1));document.getElementById("a10-next").addEventListener("click",()=>show(index+1));dots.forEach((dot,i)=>dot.addEventListener("click",()=>show(i)));
+})();
+</script></body></html>
