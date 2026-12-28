@@ -594,3 +594,14 @@
 - A11 Hero (#4 `pexels-pixabay-208119`) и Group (#5 `pexels-jackgittoes-761528`) не менялись. Остальные концепты и страницы не менялись.
 - Source commit: `581bbb7caf7fa912634a016db0224976e079d1a6`.
 - Pages trigger commit: `21f17c2b4f62241483171edce7df3460b67d885b`; workflow run #226 / ID `52223980191` — queued на момент записи. Публикация и визуальная проверка ещё не подтверждены.
+
+
+## PSY-2026-12-28-A8-GROUP-BACKGROUND-025 — Полупрозрачное фото в Der Rahmen der Gruppen
+
+- Запрос владельца: перейти к A8 Light и поставить присланную фотографию в качестве полупрозрачного фона секции с заголовком **Der Rahmen der Gruppen**.
+- Точное совпадение найдено в GitHub Issue #9, комментарий A8 (8135963336): фото #4 `pexels-ygtphoto-14987344`, оригинал 3157 × 3157 px. Оригинал скачан из GitHub attachment и визуально сверен с присланным изображением. Attachment: https://github.com/user-attachments/assets/9c390027-45b1-4c1d-9164-b69693682420 .
+- В `public/sites/b1-h/index.html` на ветке `design/12-sites-gallery` добавлен один CSS override для `#teilnahme`: изображение как section background с A10-derived overlay stops (96%, 90%, 47%), цвет берётся из текущей A8 theme token `--paper`; сохранены `center/cover/no-repeat`. Это делает фотографию полупрозрачной под контентом и адаптирует overlay к выбранной палитре A8.
+- HTML секции, заголовок, таблица, тексты, сетка, навигации, остальные изображения и другие концепции не изменялись. Мобильный layout использует тот же section background; отдельный мобильный crop QA не выполнялся.
+- Source commit: `9a4c6b3c13cf307162237b58eadd399cde63a799`.
+- Pages trigger commit: `eca87f0d329f9a39e63acf08fdc07feb1933fab3`. GitHub Actions run #227 / ID `52224388722`: completed / success. Job logs подтверждают checkout именно ветки `design/12-sites-gallery` на source commit `9a4c6b3c13cf307162237b58eadd399cde63a799`; Upload gallery и Deploy — success.
+- Ограничение: live browser render и screenshot на Android/desktop из среды агента не выполнены. Публикация подтверждена, визуальную приёмку на устройстве должен подтвердить владелец.
