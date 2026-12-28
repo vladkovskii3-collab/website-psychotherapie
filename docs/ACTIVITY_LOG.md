@@ -232,3 +232,11 @@
 - Not verified: browser screenshot/pixel-diff and live Android/desktop render. Do not mark visual acceptance until screenshots are captured and compared.
 - Separate Lovable prototype attempt returned an internal tool error and did not create a project.
 - Next: verify deployment #206, capture exact-size browser screenshots and compare with reference, then adjust only measurable differences. Do not change photos before geometry acceptance.
+
+
+## PSY-2026-12-28-A8-CLEAN-GRID-003-FOLLOWUP — финальная публикация
+
+- Date: 2026-12-28 (Europe/Berlin).
+- Final source includes group facts/note left offset of 14.5% of the content rail width (source commit b5ecdc0c1995953978f9ac84be6ff0c36787a6e9).
+- GitHub Pages run #206 / ID 52196070873 completed successfully: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52196070873.
+- Browser screenshot comparison is still pending; the available web viewer cannot access the GitHub Pages URL. Do not claim pixel-identical or visually accepted until a rendered screenshot is compared.
