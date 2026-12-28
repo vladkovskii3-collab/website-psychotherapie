@@ -50,3 +50,17 @@ Append new decisions; do not silently rewrite earlier decisions. If a decision i
 - Decision: the owner explicitly approved closing L2. Treat L2 as a completed/accepted concept; do not continue redesigning it without a concrete defect or a new explicit request.
 - Rationale: the owner confirmed that the L2 result is ready to close while requesting only cross-concept navigation and M3 palette fixes.
 - Consequence: L2 remains directly reachable from all other existing concepts; L2 itself links to the full concept set and catalogue. L3 is the next Lost Places concept, after recovering its approved brief.
+
+
+## DEC-007 — клиентская подборка ограничивается тремя направлениями; A10 становится базовым вариантом
+
+- Date: 2026-12-28
+- Status: active; A11 Green is a recommendation pending owner confirmation.
+- Decision: do not fully polish all four A8–A11 as photo-heavy sites. A10 Brick is considered ready for client presentation and should not receive more speculative polish until Katya responds. The owner has sent Katya the references and finished A10 site; client feedback is pending.
+- Rationale: Katya found the L2 curtain interaction interesting but considered a new abandoned-place photograph on every reveal too much. A smaller set of clear directions is more useful than four elaborate photo experiences.
+- Next presentation scope: target three directions total. Complete only one more simplified alternative; A11 Green is the assistant's recommended candidate because it gives a calmer, distinct mood. A8 Light remains a reserve; do not polish both in parallel without a new decision.
+- Image rule for the additional option: use fewer, mostly static images/partial overlays; no rotating photo curtain or constant image changes unless specifically requested.
+- A10 optional enhancement: plan a warm Terracotta / Brick / Ochre / Brown palette so the owner can preview a fully warm brick treatment. Not implemented yet; exact token values remain open.
+- Reusable photo workflow: owner supplies/selects the original and identifies placement; agent recovers the exact original from GitHub/source, validates identity, dimensions, quality and rights/credit, maps it to the correct slot, tunes crop and palette-aware fade/white overlay, preserves copy/grid/navigation, checks mobile/desktop rules and asset URLs, verifies CI deployment, and reports any missing browser QA. Phone screenshots are layout references, not production assets unless explicitly approved.
+- Client acceptance is not implied by sending the preview. Wait for Katya's actual feedback before adapting the concept.
+- No code or deployment changed in this decision entry.
