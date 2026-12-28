@@ -704,3 +704,5 @@ jobs:
 # Redeploy requested 2026-12-28: A9 main Hero card uses exact user-supplied GitHub Issue #9 photo #6 (pexels-onkysf-27530488); restore separate original hero background and do not duplicate the card image as page background.
 
 # Redeploy requested 2026-12-28: set the exact user-selected A9 photo #6 as the full Hero background in all palettes; restore the separate small Hero card to its prior image.
+
+# Redeploy requested 2026-12-28: A9's actual Hero background (base and all palette overrides) uses exact supplied doorway original from Issue #9 photo #6; small card remains separate.
