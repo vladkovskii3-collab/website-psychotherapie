@@ -355,3 +355,11 @@
 - Files on `design/12-sites-gallery`: A8 `bd03d44b67d25d7d9fd9463b12167b45c3c30874`; A9 `9ae67d7918eedea81a02cdf686e950c033f1b853`; A10 `1895773f1a0321a2760aef6277225c5295e4fa3c`; A11 `f0ffaf6d58edb66051be04c425826aa58e707547`.
 - Static verification: confirmed tag remains exactly once per page; no counter IDs, arrow controls, dot markup or selector script remain; HTML script open/close counts match; CSS brace balance is zero.
 - Next: trigger existing Pages deployment, verify success, then ask owner to confirm the clean Hero appearance.
+
+
+### PSY-2026-12-28-A8-DETAIL-TWEAK-009 — deployment result
+
+- GitHub Actions Pages run #213 / ID `52210065256` completed successfully. All validation, artifact upload, Deploy and post-checkout steps passed.
+- Published pages: A8 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-i/ ; A9 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-j/ ; A10 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ ; A11 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-l/ .
+- Static verification: counter, previous/next arrows, four Hero dots and related selector script are absent from all four pages; the vertical A-series card label remains; CSS brace balance and script tag pairing are valid.
+- Browser/device screenshot was not independently captured. Owner should refresh and confirm visual result.
