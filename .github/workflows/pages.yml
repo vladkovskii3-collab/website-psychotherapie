@@ -1,3 +1,4 @@
+# A8 clean rebuild: shared A-series 12-column grid, one coherent stylesheet, no stacked override patches; preserve A1-A7 and both navigation systems.
 # Redeploy requested 2026-12-28: A8 mobile viewport overflow/divider correction; desktop geometry, both navigation rows and all other concepts preserved.
 # Redeploy requested 2026-12-28: final A8 strict reference pass — precise concept image rail, group facts grid and contact image offsets; photos remain temporary.
 # Redeploy requested 2026-12-28: include final A8 reference correction — left-rail image overlaps index column while text grid begins at 17.7%; keep photos unchanged.
