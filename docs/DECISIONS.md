@@ -76,3 +76,14 @@ Append new decisions; do not silently rewrite earlier decisions. If a decision i
 - Ask a clarification only if a target slot is genuinely ambiguous or the A10 template has no matching treatment. Never silently remove existing page elements or photos to force a four-image count.
 - A11 Green is the next active concept. At the time of this decision, no A11 source code or images were changed; its current five image placements must be mapped to the owner's four selected image roles before editing.
 - Reference screenshot supplied in this conversation is a separate visual reference for a possible future concept; do not silently redesign A11 to match it.
+
+
+## DEC-009 — A9 is the current A-series completion focus; acceptance is per concept
+
+- Date: 2026-12-28
+- Status: active
+- Decision: for the current work sequence, A9 — Dark Passage is the owner's designated A-series focus and was described by the owner as likely the last A-series site still to finish. Follow this latest instruction rather than the older DEC-007/DEC-008 recommendation that A11 should be the next active A-series concept.
+- Scope: this changes the immediate work priority only. It does not silently reverse the earlier client-presentation strategy, claim that every A-series page is accepted, or authorize redesign of A8/A10/A11.
+- Acceptance: track approval independently for each concept. A historical M4 acceptance gate does not block A9 or another concept the owner explicitly requests.
+- Evidence: owner's explicit statement in the 2026-12-28 project conversation; current source branch `design/12-sites-gallery`; A-series overview contains A1–A5 and A8–A11 (nine entries).
+- Consequence: finish/review A9 first; ask before changing the scope or moving to a different concept.
