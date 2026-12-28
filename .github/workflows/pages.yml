@@ -1,4 +1,4 @@
-# Deploy approved A4 hero CTA fix from design/12-sites-gallery at commit 360958457c1ad407fa206678eb501c83e596d159.
+# Deploy approved A11 default palette change: Sage green is the initial theme (source commit 273b91e3b75559086538db59b62501953c9f693d).
 # Manual Pages deploy trigger 2026-12-28: correct A8 group background with exact GitHub original.
 # Redeploy requested 2026-12-28: A10 contact section now uses the original Pexels #13 brick facade photo as a left-side background with a palette-aware fade to the right. Only public/sites/b1-k/index.html changed on design/12-sites-gallery.
 # Redeploy requested 2026-12-28: shift only A10 group frame note right so the paragraph clears the vertical rail; preserve the photo, table, text and all other concepts.
