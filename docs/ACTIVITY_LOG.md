@@ -324,3 +324,14 @@
 - Preview routes: A8 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-i/ ; A9 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-j/ ; A10 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ ; A11 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-l/ .
 - No independent browser/device screenshot captured. The CSS values are committed and Pages deployment succeeded, but the owner must verify the visual 5% reduction and 1 mm left shift on phone/desktop.
 - Next: owner refreshes the four preview pages and confirms the image's final scale/position before any further changes.
+
+
+## PSY-2026-12-28-A8-DETAIL-TWEAK-007 — увеличить Hero slider card и приблизить к квадрату
+
+- Owner clarified the target: the narrow photo card in the main Hero, beside the practice name and psychologist details, above the main background image. Not the concept image or contact image.
+- Applied only to A8–A11 (`public/sites/b1-i` through `b1-l`) on `design/12-sites-gallery`.
+- Replaced fixed card height with a stable near-square aspect ratio: width 42%, `aspect-ratio: .82`, height auto. Right offset changed 6.5% → 2.5% so the card's left edge remains at the same horizontal position while the card expands to the right. Top remains 13.3%. Matching base and mobile rules updated.
+- Reason: fixed percentage width/height made the portrait card overly elongated at some viewport proportions. Aspect ratio keeps the shape consistent and slightly portrait-oriented.
+- Commits: A8 `c37cd8696efa738a79c9ac7877c16a0d1d5f0a56`; A9 `75eaff0f838cc13fb3e1968057dd7ce92e70edf2`; A10 `4493addcc2a429e686adf2380c99b6663dda9383`; A11 `fd3de113004a6dc72332f732f211c0e8efdadae7`.
+- No image assets, text, navigation, other image slots, or other concept series changed.
+- Static verification and Pages deployment result to be recorded separately. Browser/device screenshot not captured; owner visual check required.
