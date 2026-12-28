@@ -605,3 +605,12 @@
 - Source commit: `9a4c6b3c13cf307162237b58eadd399cde63a799`.
 - Pages trigger commit: `eca87f0d329f9a39e63acf08fdc07feb1933fab3`. GitHub Actions run #227 / ID `52224388722`: completed / success. Job logs подтверждают checkout именно ветки `design/12-sites-gallery` на source commit `9a4c6b3c13cf307162237b58eadd399cde63a799`; Upload gallery и Deploy — success.
 - Ограничение: live browser render и screenshot на Android/desktop из среды агента не выполнены. Публикация подтверждена, визуальную приёмку на устройстве должен подтвердить владелец.
+
+
+## PSY-2026-12-28-A1-PHOTO-5-M3-GALLERY-026 — Замена пятой фотографии A1
+
+- Запрос владельца: в A1 заменить фотографию №5 в переключателе из 5 hero-фотографий на изображение «Старая галерея», уже используемое в M3.
+- Источник подтверждён в `public/sites/m3/index.html`: карточка `data-artwork="corridor"`, подпись `Alter Korridor / Старая галерея`, изображение `https://festivation.com/images/authentic-palermo-neighborhoods.webp`.
+- В `public/sites/b1-a/index.html` заменён только пятый элемент массива `photoChoices`: прежний `../../assets/l4/06-silver.jpg` → URL изображения M3. Первые четыре изображения, разметка переключателя (01 / 05), CSS, hero layout и остальные секции не изменялись.
+- Source commit: `98164a1d48094ccc817cdfc2888509079ab13e6b`.
+- Pages trigger commit: `f2952fbf8df1f5beadbcde70b3645b5591ed3791`; GitHub Actions run #229 / ID `52225263328` — queued на момент записи. Live deployment и визуальная проверка ещё не подтверждены.
