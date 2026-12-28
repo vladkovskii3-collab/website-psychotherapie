@@ -315,3 +315,12 @@
 - Files: public/sites/b1-i/index.html (commit 7ee9d0c46e412f3bf5614ed15a5054322bf1e9e4); b1-j/index.html (b62f1c20df83fec00b8b6cbb4705157e6abc14da); b1-k/index.html (0ba39107318b87fbf380f37cd0d11bc7d770ba31); b1-l/index.html (1cfee22d195d7afeac9860582ed6a2e9b70b4be0). Branch: design/12-sites-gallery.
 - No photographs, text, navigation, unrelated selectors or other concept series changed.
 - Next: trigger the existing Pages workflow through its existing main-branch push trigger, verify the run, then request owner visual confirmation on mobile and desktop. No browser capture is currently available.
+
+
+### PSY-2026-12-28-A8-DETAIL-TWEAK-006 — deployment result
+
+- Status: deployed successfully; visual acceptance pending.
+- GitHub Actions Pages run #210 / ID `52208727745` completed with conclusion `success`. All deployment steps, validators, artifact upload and Deploy completed successfully.
+- Preview routes: A8 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-i/ ; A9 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-j/ ; A10 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ ; A11 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-l/ .
+- No independent browser/device screenshot captured. The CSS values are committed and Pages deployment succeeded, but the owner must verify the visual 5% reduction and 1 mm left shift on phone/desktop.
+- Next: owner refreshes the four preview pages and confirms the image's final scale/position before any further changes.
