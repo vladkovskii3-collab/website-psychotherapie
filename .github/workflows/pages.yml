@@ -702,3 +702,5 @@ jobs:
 # Redeploy requested 2026-12-28: A9 visible Hero image card now uses original GitHub Issue #9 photo #4 with arched windows; background remains on the same approved original.
 
 # Redeploy requested 2026-12-28: A9 main Hero card uses exact user-supplied GitHub Issue #9 photo #6 (pexels-onkysf-27530488); restore separate original hero background and do not duplicate the card image as page background.
+
+# Redeploy requested 2026-12-28: set the exact user-selected A9 photo #6 as the full Hero background in all palettes; restore the separate small Hero card to its prior image.
