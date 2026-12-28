@@ -216,3 +216,19 @@
 - Deployment trigger: `9f99cfdf3f2502cba81edbc81dd40580ff5d21ef`; GitHub Pages run #204 / ID `52190465842`: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52190465842. At time of writing, all validation and artifact-upload steps succeeded; Deploy step remained in progress.
 - Static checks: expected main selector matches actual `<main class="a8-reference light-page">`; CSS braces balanced; inline JavaScript syntax passes; both navigation rows and all M1–L4/A1–A8 links retained.
 - Not verified: final live mobile rendering; await deployment completion and user screenshot comparison.
+
+
+## PSY-2026-12-28-A8-CLEAN-GRID-003 — чистая пересборка на сетке A-series
+
+- Date: 2026-12-28 (Europe/Berlin).
+- User decision: stop incremental CSS patching; rebuild A8 on the established A-series grid. The supplied reference remains the sole design source of truth; photos are temporary.
+- Method: applied UI From Image high-fidelity workflow: reference inventory, exact reference geometry, grid-first implementation, screenshot comparison required before acceptance, responsive behavior derived after reference-size layout. Read Grid Architect and Typography Director project skills. External references: Playwright visual comparisons and MDN CSS Grid/responsive layout.
+- Scope: only public/sites/b1-i/index.html on design/12-sites-gallery. A1–A7 untouched. Existing theme controls, language switch, hero slider controls, both navigation systems and all page copy/contact facts preserved.
+- Rebuild: removed the accumulated A8 CSS override stack and rebuilt the page on the shared 12-column A-series grid. Geometry derived from the 851px reference: hero 68vw; concept 48.8vw; group frame 45.5vw; contact 27.5vw; 2/12 left index rail; concept copy split 5:7; group facts with 3 equal top cells and 2 equal bottom cells; contact content/image spans 7/3.
+- Final table/note left offset calibrated to 14.5% of the content rail width, giving x≈48px at 851px reference width.
+- Source commits: clean rebuild 0b8f9af38add907ba984d6b1a8fd7b12ba561869; final group offset b5ecdc0c1995953978f9ac84be6ff0c36787a6e9.
+- Deployment #205 / ID 52195928540 succeeded for the clean rebuild before the final offset calibration. Deployment #206 / ID 52196070873 includes the final calibration and is queued/in progress at time of record: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52196070873.
+- Static checks: CSS braces balanced; inline JavaScript syntax parsed; all 5 fact cells present; equal bottom-row spans confirmed; both navs and all M/B/L + A1–A8 links retained; slider element IDs retained.
+- Not verified: browser screenshot/pixel-diff and live Android/desktop render. Do not mark visual acceptance until screenshots are captured and compared.
+- Separate Lovable prototype attempt returned an internal tool error and did not create a project.
+- Next: verify deployment #206, capture exact-size browser screenshots and compare with reference, then adjust only measurable differences. Do not change photos before geometry acceptance.
