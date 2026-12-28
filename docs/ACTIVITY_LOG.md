@@ -1,3 +1,13 @@
+## PSY-2026-12-28-A1-PHOTO-TREATMENT-002 — stronger white fade matched to A2
+
+- Date: 2026-12-28 (Europe/Berlin).
+- Owner feedback: previous A1 photo adjustment was not visibly sufficient; make the photographs much whiter/semi-transparent, following the lighter A2 reference screenshot.
+- Changed only `public/sites/b1-a/index.html` on `design/12-sites-gallery`.
+- Hero photo layer now uses `opacity:.38` with a restrained grayscale/sepia treatment and `brightness(.92) contrast(.9)`, following the low-opacity photographic treatment used in the A2 source while retaining A1's dynamic `--hero-photo` selection.
+- Removed the dark 8% overlay; the hero overlay is transparent again.
+- Commit: `c9e1966d5c1ee9385e96ac6c57684f43560ecbff`.
+- Readback: verified the new opacity/filter and absence of the prior dark treatment; both A-series and global concept navigation blocks remain in the file.
+- Not checked: browser visual QA or live Pages deployment. The treatment applies to the A1 hero photograph and all images selected by its photo switch; it does not automatically change unrelated section backgrounds.
 ## PSY-2026-12-28-A1-PHOTO-TREATMENT-001 — subtle darkening and transparency for A1 photos
 
 - Date/time: 2026-12-28T14:19:00+01:00 (Europe/Berlin; session-local).
