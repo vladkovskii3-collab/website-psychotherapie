@@ -495,3 +495,13 @@
 - A11 inspected: public/sites/b1-l/index.html, SHA 0fcdd75dcbb238befb22680d0033518c96d37971. На момент инспекции содержит hero background, portrait Hero card, group background и contact image; у A10 дополнительно имеются partial photo overlays в Konzept и Kontakt. До выбора владельцем конкретных фото/слотов код не менялся; не удалять существующие изображения или элементы по предположению.
 - Не проверялось/не выполнено: конкретные четыре фотографии для A11 ещё не выбраны; соответствие пяти существующих A11 photo slots требуемой схеме из четырёх фото требует точной привязки к тем блокам, которые назовёт владелец. Никаких исходников, коммитов или deployments не меняли.
 - Следующий шаг: владелец присылает/указывает фотографии и только говорит, в какие блоки их поставить; ассистент применяет настройки A10 без повторного согласования эффектов.
+
+
+## A11 Green — selected hero background installed (2026-12-28 (Europe/Berlin))
+
+- User selected the main/hero photograph by sending a gallery screenshot. The screenshot itself was not used as a site asset.
+- Matched it against A11's original 15-photo intake in GitHub Issue #9: exact match is A11 batch photo #4, original filename `pexels-pixabay-208119`, original dimensions 6016 × 4014 px, GitHub attachment `c4aa7617-781a-4244-925a-58aab44e4ef0`.
+- Replaced only the image URL in the two existing A11 hero-background declarations in `public/sites/b1-l/index.html`. Existing A11 gradient/overlay, crop position (center 48%), cover sizing, palette behavior, structure, copy and other photo slots were preserved. No other A-series page was changed.
+- Branch: `design/12-sites-gallery`; commit: `252840e6635840a7a60687e2a8cc5776b252d3b8`.
+- Verification: re-fetched A11 source; confirmed old hero URL absent and selected original URL appears exactly twice (both hero background declarations). No browser screenshot, mobile/desktop visual QA, or deployment verification performed yet.
+- Next: wait for owner's next photo and destination. Continue applying A10 photo treatment; do not ask for effect/opacity instructions again.
