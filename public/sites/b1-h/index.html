@@ -120,6 +120,15 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:18px 0 26px;f
 .all-concepts-cta{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:initial}
 .all-concepts-cta a{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:7px 10px;border:1px solid var(--line);background:var(--surface,var(--paper));color:var(--ink);font:500 9px/1.2 var(--mono,var(--sans,Arial,sans-serif));letter-spacing:.08em;text-decoration:none;text-transform:uppercase}
 .all-concepts-cta a:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+/* A8 Light — translucent architectural image behind the group framework section, using A10's overlay proportions */
+#teilnahme{
+ background:linear-gradient(90deg,
+  color-mix(in srgb,var(--paper) 96%,transparent) 0%,
+  color-mix(in srgb,var(--paper) 90%,transparent) 63%,
+  color-mix(in srgb,var(--paper) 47%,transparent) 100%),
+ url("https://github.com/user-attachments/assets/9c390027-45b1-4c1d-9164-b69693682420") center/cover no-repeat;
+}
 </style></head><body>
 <header class="shell topbar">
 <a class="wordmark" href="../../"><span>Räume für</span><em>innere Bewegung</em></a>
