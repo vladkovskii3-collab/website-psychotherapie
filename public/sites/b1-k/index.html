@@ -147,12 +147,6 @@ main.a10-page{display:block;width:100%;max-width:none;margin:0;overflow:hidden;b
  position:absolute;right:0;top:0;padding:10px 11px;background:#c5cdb9;color:#292a25;
  writing-mode:vertical-rl;font:500 9px var(--mono);letter-spacing:.13em;
 }
-.a10-hero-card .a10-card-count{position:absolute;left:20px;bottom:17px;color:#fff;font:10px var(--mono)}
-.a10-card-arrows{position:absolute;right:17px;bottom:11px;display:flex;gap:15px}
-.a10-card-arrows button{padding:0;border:0;background:transparent;color:#fff;font:400 25px/1 var(--sans);cursor:pointer}
-.a10-hero-dots{position:absolute;left:47.4%;bottom:4.2%;display:flex;gap:7px;z-index:2}
-.a10-hero-dots button{width:10px;height:10px;border:1px solid #393832;border-radius:50%;padding:0;background:#f2efe7}
-.a10-hero-dots button[aria-current="true"]{background:#292824}
 .a10-section{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));width:100%;border-bottom:1px solid var(--a10-rule)}
 .a10-index{grid-column:span 2;align-self:stretch;padding:4.3vw 1.5vw 0 3.7vw;color:var(--a10-ink);border-right:1px solid var(--a10-rule)}
 .a10-concept{min-height:48.8vw}
@@ -206,12 +200,7 @@ main.a10-page{display:block;width:100%;max-width:none;margin:0;overflow:hidden;b
  .a10-cta{margin-top:2.8vw;padding:1.45vw 2.5vw;font-size:.9vw}
  .a10-hero-card{right:16%;top:13.3%;width:78%;height:auto;aspect-ratio:.65}
  .a10-hero-card .a10-card-tag{font-size:.9vw;padding:1vw}
- .a10-hero-card .a10-card-count{left:2.3vw;bottom:2vw;font-size:1.1vw}
- .a10-card-arrows{right:2vw;bottom:1.4vw;gap:1.8vw}
- .a10-card-arrows button{font-size:2.9vw}
- .a10-hero-dots{bottom:4.2%;gap:.8vw}
- .a10-hero-dots button{width:1.2vw;height:1.2vw}
- .a10-section{grid-template-columns:repeat(12,minmax(0,1fr))}
+      .a10-section{grid-template-columns:repeat(12,minmax(0,1fr))}
  .a10-index{grid-column:span 2;padding:4.3vw 1.5vw 0 2.2vw;font-size:1.05vw}
  .a10-concept{min-height:48.8vw}
  .a10-concept-image{left:calc(0.6% - 1mm);top:23.8%;width:15.3%;height:30.1vw}
@@ -254,8 +243,6 @@ main.a10-page{background:var(--a10-paper);color:var(--a10-ink)}
 .a10-profile{border-color:var(--a10-rule)}
 .a10-cta,.a10-hero-card .a10-card-tag{background:#b98b70;color:#2c211c}
 .a10-hero-card{border-color:#f6eee5}
-.a10-hero-dots button{border-color:#30251f;background:#eee4d8}
-.a10-hero-dots button[aria-current="true"]{background:#30251f}
 .a10-section{border-color:var(--a10-rule)}
 .a10-index{border-color:var(--a10-rule)}
 .a10-copy{color:var(--a10-ink);border-color:var(--a10-rule)}
@@ -310,10 +297,8 @@ main.a10-page{background:var(--a10-paper);color:var(--a10-ink)}
   </div>
   <figure class="a10-hero-card">
    <img id="a10-hero-card-image" src="https://images.pexels.com/photos/18302308/pexels-photo-18302308.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Fenster in einem historischen Gebäude">
-   <span class="a10-card-tag">A10 · LOST PLACES</span><small class="a10-card-count" id="a10-slide-count">01 / 04</small>
-   <div class="a10-card-arrows"><button type="button" id="a10-prev" aria-label="Vorheriges Bild">←</button><button type="button" id="a10-next" aria-label="Nächstes Bild">→</button></div>
+   <span class="a10-card-tag">A10 · LOST PLACES</span>
   </figure>
-  <div class="a10-hero-dots" id="a10-dots"><button type="button" aria-label="Bild 1" aria-current="true"></button><button type="button" aria-label="Bild 2"></button><button type="button" aria-label="Bild 3"></button><button type="button" aria-label="Bild 4"></button></div>
  </section>
  <section class="a10-section a10-concept" id="gruppenpsychotherapie">
   <div class="a10-index" data-de="01 / Konzept" data-ru="01 / Концепция">01 / KONZEPT</div>
@@ -382,16 +367,5 @@ document.getElementById("language").addEventListener("click",()=>{
  document.querySelectorAll("[data-de][data-ru]").forEach(el=>{el.textContent=el.getAttribute("data-"+language)});
 });
 
-// A8 reference-matched hero image selector.
-(()=>{
- const images=[
-  {src:"https://images.pexels.com/photos/18302308/pexels-photo-18302308.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",alt:"Fenster in einem historischen Gebäude"},
-  {src:"https://images.pexels.com/photos/10083099/pexels-photo-10083099.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",alt:"Historischer steinerner Korridor"},
-  {src:"https://images.pexels.com/photos/60611/vaulted-cellar-tunnel-arches-keller-60611.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",alt:"Gewölbte Backsteinbögen"},
-  {src:"https://images.pexels.com/photos/13003822/pexels-photo-13003822.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",alt:"Architektonisches Detail eines historischen Gebäudes"}
- ];
- const image=document.getElementById("a10-hero-card-image"),count=document.getElementById("a10-slide-count"),dots=[...document.querySelectorAll("#a10-dots button")];let index=0;
- function show(next){index=(next+images.length)%images.length;image.src=images[index].src;image.alt=images[index].alt;count.textContent=String(index+1).padStart(2,"0")+" / 04";dots.forEach((dot,i)=>{if(i===index)dot.setAttribute("aria-current","true");else dot.removeAttribute("aria-current")});}
- document.getElementById("a10-prev").addEventListener("click",()=>show(index-1));document.getElementById("a10-next").addEventListener("click",()=>show(index+1));dots.forEach((dot,i)=>dot.addEventListener("click",()=>show(i)));
-})();
+
 </script></body></html>
