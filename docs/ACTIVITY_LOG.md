@@ -416,3 +416,14 @@
 - GitHub Actions Pages run #217 / ID `52212054264` completed successfully. Validation, asset upload, Deploy and post-checkout all passed.
 - Published A10: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ .
 - Contact photo uses the original 3373×4522 attachment from Issue #9, not the screenshot. Browser screenshot not independently captured; owner should refresh and visually confirm.
+
+
+## PSY-2026-12-28-A8-A11-REMOVE-CONCEPT-IMAGE-013 — убрать маленькую фотографию рядом с текстом групповой терапии
+
+- Owner requested removal of the small standalone photo beside the Group Therapy copy in the `01 / Konzept` section on A8, A9, A10 and A11 only.
+- Removed the `<img>` element `.a8-concept-image` / `.a9-concept-image` / `.a10-concept-image` / `.a11-concept-image` and its two corresponding desktop/responsive CSS rules from each page.
+- Preserved the section, index/left column, headings, group therapy copy, text grid, borders, section height and every other image/background. No other concept series or navigation changed.
+- Source commits on `design/12-sites-gallery`: A8 `c1011071fa015fd2c2e47d50a5d1d3747a125aa0`; A9 `8895a253acddb2ac7109623d4273661505b5ca55`; A10 `865f729db542505adc809e760e29ff078fd9a573`; A11 `24bebfc2ba4ec0d73c868e2db2ffc467afda0bed`.
+- Static verification: each page had exactly one matching image element and two CSS rules; all were removed and no references remain.
+- GitHub Pages run #218 / ID `52212455323` completed successfully. All image validation, asset upload, Deploy and post-checkout steps passed.
+- Published pages: A8 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-i/ ; A9 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-j/ ; A10 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ ; A11 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-l/ . Browser screenshots were not independently captured; owner visual check required.
