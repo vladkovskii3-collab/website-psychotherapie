@@ -439,3 +439,14 @@
 - Source commits on `design/12-sites-gallery`: A8 `ae16c34e91b2a7763459cbac170c3854c3a6cfbc`; A9 `a775624b5123c2426ff5fe313e28500f78b5c149`; A10 `b6893df6a8d7a60c8b60c8138519e29fc2570a71`; A11 `3b78a59e7bb6af11d639c20c945b9b57e4d3e4d5`.
 - Static verification after commit: each page contains 12 palette mappings and 12 buttons, per-page persistence logic, dynamic hero/group overlays, balanced CSS braces and exactly one style/script block. GitHub Pages run #219 / ID `52212995774` completed successfully; validation, asset upload, Deploy and post-checkout steps passed.
 - Published pages: A8 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-i/ ; A9 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-j/ ; A10 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ ; A11 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-l/ . No independent browser screenshot was captured; owner should test several light/dark palettes on mobile and desktop.
+
+
+## PSY-2026-12-28-A10-CONCEPT-LEFT-PHOTO-015 — частичная фотографическая подложка в блоке групповой терапии
+
+- Owner clarified the target is A10 Brick only (not A3, not A8/A9/A11): the photo belongs on the LEFT half of section `01 / KONZEPT`, in the marked area behind the heading and lead paragraph.
+- Identified the exact original high-resolution source in GitHub Issue #9, A10 supplemental batch: `pexels-leefinvrede-27015943`, attachment `4ed2056f-7e5a-40b3-a603-5c04dd1acab9` (4000×6000). Did not use the phone screenshot as an asset.
+- Added a left-anchored partial background layer to `.a10-concept::before`, width about 59% of the section (62% on narrow screens), with horizontal fade into the right-side copy and a stronger lower fade so the image visually ends around the lead text block. Layer uses `--a10-paper`, so it follows the active palette.
+- Raised the section index and content above the photo layer. No markup, text, dimensions, section structure, navigation, other photos, or other concept pages changed.
+- Source commit on `design/12-sites-gallery`: `3f62f42236fb5de0f1c9310ce6a74f54ccf73cb4`.
+- GitHub Pages run #220 / ID `52213843539` completed successfully; validation, asset upload, Deploy and post-checkout steps passed.
+- Published A10: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ . Independent browser screenshot not captured; owner visual check required for final crop/fade calibration.
