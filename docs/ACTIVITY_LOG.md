@@ -279,3 +279,16 @@
 - Evidence before change: current source blob SHAs — A8 6d073ce4f85cbafe16c2112a96e2981bc71324a3; A9 330fa38234f7ed03c3f34015b46271410906ed25; A10 805fd8b27a037f0634c082458071421b6cf24a0b; A11 2569b5715aa8e8132fc1dca89c469aaf572f43aa. Owner screenshot in conversation shows the narrow Hero-side image and the group-concept image crossing the rail line.
 - Checks planned: confirm exact replacements and unchanged surrounding selectors; compare diffs for only the two declarations in both responsive scopes; verify CSS braces and all four pages' image/nav structure remains intact. No browser screenshot or device rendering is available in this operation; visual result remains pending owner refresh.
 - Next: apply the four-file CSS-only patch, run source/static checks, then publish only if the existing A-series Pages workflow can be safely triggered from the approved branch. Mirror outcome to Notion.
+
+
+## PSY-2026-12-28-A8-DETAIL-TWEAK-005 — source correction completed; Pages deployment running
+
+- Date/time: 2026-12-28T03:20:00+01:00 (Europe/Berlin; approximate minute-level timestamp).
+- Status: source changes completed; Pages deployment in progress.
+- Result: all four approved pages now use 38% width for the narrow Hero-side portrait and 0.6% left offset for the group-concept portrait. Matching base and mobile rules were updated. The Hero card's right/top/height and both photographs' height/positioning otherwise remain unchanged.
+- Changed files: public/sites/b1-i/index.html (commit 06e74f0575afd3220bc9a0c99503c341c6e67cb2); public/sites/b1-j/index.html (8401e79775150da96441b9f8b260c2d81b027321); public/sites/b1-k/index.html (7bb1573e16492e62a5bb0457baf89e18ffcc8926); public/sites/b1-l/index.html (a1022f0df9b128911881c7396e926eb29adf6dc8). All commits are on design/12-sites-gallery.
+- Static verification: read back all four updated files. In each file, both intended selectors occur in the base and mobile rules (2 occurrences each); old 32.3% Hero width and 3.6% image offset have zero remaining matches. CSS brace balance is zero. Both existing navigation systems remain present (2 directory navs per page); image element counts and page structure remain unchanged.
+- Deployment: existing Pages workflow was triggered by a comment-only commit on main, `0cb8f07c26ea6067f6a5ccceae84e8d44023b842`. Run #209 / ID `52208372581` is in progress. The checkout, image-import, L2/L3/L4 validators, Pages configuration and artifact upload steps all report success; Deploy step is still running. No workflow logic or deployment source was changed.
+- Not checked: browser rendering, screenshot comparison, actual Android/desktop layout, and owner visual acceptance. Static source verification and deployment status do not prove the visual result.
+- Scope respected: no image assets, text, page content, navigation, M1–M4, B1–B4, L1–L4 source files were edited by this correction. The existing workflow's normal asset preparation/validation ran as part of deployment.
+- Next: verify Pages run #209 completion; owner refreshes A8–A11 on phone and desktop and confirms whether the two adjustments now match the intended visual result. Resume photo selection only after that check.
