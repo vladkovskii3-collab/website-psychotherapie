@@ -240,3 +240,16 @@
 - Final source includes group facts/note left offset of 14.5% of the content rail width (source commit b5ecdc0c1995953978f9ac84be6ff0c36787a6e9).
 - GitHub Pages run #206 / ID 52196070873 completed successfully: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52196070873.
 - Browser screenshot comparison is still pending; the available web viewer cannot access the GitHub Pages URL. Do not claim pixel-identical or visually accepted until a rendered screenshot is compared.
+
+
+## PSY-2026-12-28-A8-GROUP-RAIL-CLEANUP-004 — убрать линию под таблицей групп
+
+- Date: 2026-12-28 (Europe/Berlin).
+- User approved the A8 composition and requested one final visual correction: remove the left index-rail vertical rule where it crosses the 18+ facts cell.
+- Changed only `.a8-facts` in `public/sites/b1-i/index.html`: added an opaque paper background and `position:relative; z-index:2` so the facts table covers the underlying rail rule. No section geometry, copy, navigation, or other concept files changed.
+- Source commit: 762b440520e4dfcbb4bd405669d7f223f632344c.
+- Deployment #207 / ID 52197001412 completed successfully: https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52197001412.
+- Static check after change: 5 fact cells present; both navigation systems and all legacy M/B/L + A1–A8 links remain; CSS braces balanced.
+- Live visual confirmation of the single-line removal still awaits user's refreshed screenshot; public Pages URL is not accessible to the browser capture tool in this environment.
+- Photo research: shortlist of high-resolution Pexels options gathered; no images replaced or uploaded yet pending selection/approval. Candidate pages: 34570253 (abandoned church, arched windows, 6000×3376), 33714196 (abandoned Chemnitz interior, tall windows, 3867×5801), 18279439 (arched abandoned corridor, 5822×3881), 6705404 (historic corridor with arched windows, 5000×3322), 7216014 (large-window abandoned room, 6240×4160). Pexels license permits free commercial use without attribution, but depicted property/architecture rights may still require consideration.
+- Next: refresh A8 and confirm the rule is gone; then select and locally store a cohesive set of photos, preserving all layout and navigation.
