@@ -505,3 +505,14 @@
 - Branch: `design/12-sites-gallery`; commit: `252840e6635840a7a60687e2a8cc5776b252d3b8`.
 - Verification: re-fetched A11 source; confirmed old hero URL absent and selected original URL appears exactly twice (both hero background declarations). No browser screenshot, mobile/desktop visual QA, or deployment verification performed yet.
 - Next: wait for owner's next photo and destination. Continue applying A10 photo treatment; do not ask for effect/opacity instructions again.
+
+
+## PSY-2026-12-28-A11-HERO-PHOTO-019 — A11 Green: выбран оригинал главного фона
+
+- Дата/время: 2026-12-28T04:56+01:00 (Europe/Berlin).
+- Владелец назначил присланную фотографию главным изображением A11 Green (Hero background).
+- Найдено точное совпадение среди 15 оригинальных изображений в GitHub Issue #9, комментарий A11 Green (8136017648): фото №5, Pexels asset pexels-jackgittoes-761528.
+- Источник оригинала: https://github.com/user-attachments/assets/6f7c43e2-feaa-47fa-9fe9-10e677a200dc ; опубликованные размеры 6000×4000 px. Исходный экранный скриншот не используется.
+- Изменён только фон .a11-hero-bg в public/sites/b1-l/index.html на ветке design/12-sites-gallery: три соответствующих CSS background URL (fallback, Green palette, theme-aware overlay) указывают на выбранный оригинал. Градиенты, прозрачность, позиционирование, размеры, layout, hero card, текст, другие фото и навигация сохранены.
+- Commit: c6697b464a605e046aae4c1001bfed3d9a2a0080. Повторное чтение файла подтвердило три вхождения целевого оригинала. Отдельный Pages workflow run для commit пока не обнаружен; deployment и browser QA не подтверждены.
+- Остальные фото A11 не менялись. Следующий шаг — получать от владельца назначения для следующих фотографий, строго используя обработку A10.
