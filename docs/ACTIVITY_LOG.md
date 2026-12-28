@@ -550,3 +550,14 @@
 - Source commit: `22f7c6bcf1534fca6dfdfd2828bb7ccd7c9bcecd`. Повторный fetch подтвердил: новый Hero URL — 3 вхождения; перенесённый прежний Hero URL — 3 вхождения в Group; старый временный Pexels placeholder отсутствует.
 - Не проверено: browser screenshot, реальное mobile/desktop отображение, live deployment. Workflow на `main` запускается отдельным trigger; до его выполнения опубликованный сайт не считается обновлённым.
 - Следующий шаг: запустить Pages workflow для актуального head `design/12-sites-gallery`, проверить Actions run и попросить владельца подтвердить crop на телефоне.
+
+
+## PSY-2026-12-28-A11-PHOTO-DEPLOY-022 — Запущена публикация исправленного A11
+
+- Дата/время: 2026-12-28T05:18:00+01:00 (Europe/Berlin; время приблизительное).
+- Статус: started — GitHub Actions run #224 / ID `52223045795` выполняется.
+- Для публикации добавлен только комментарий-триггер в `.github/workflows/pages.yml` на `main`; логика workflow и источник сайта не менялись. Trigger commit: `38e9c830156511164bf9b8df717997b19b9d7f20`.
+- Workflow проверяет ветку `design/12-sites-gallery`; шаги Checkout, подготовка Krowiarki originals, все L2/L3/L4 validations, Configure Pages и Upload gallery завершились success. Шаг Deploy на момент записи выполняется.
+- Source commit A11: `22f7c6bcf1534fca6dfdfd2828bb7ccd7c9bcecd`.
+- Не проверено: финальный conclusion workflow, live browser render, mobile/desktop crop и пользовательская визуальная приёмка.
+- Следующий шаг: дождаться завершения run #224; записать итог отдельно, не считать сайт опубликованным до статуса success.
