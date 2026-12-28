@@ -1,3 +1,16 @@
+## PSY-2026-12-28-A1-PHOTO-TREATMENT-001 — subtle darkening and transparency for A1 photos
+
+- Date/time: 2026-12-28T14:19:00+01:00 (Europe/Berlin; session-local).
+- User request: make all photographs on A1 slightly darker and semi-transparent.
+- Changed only `public/sites/b1-a/index.html` on `design/12-sites-gallery`.
+- Hero photo layer: opacity changed from `1` to `.92`; brightness set to `.94`.
+- Overlay layer: changed from transparent to a subtle `rgba(0,0,0,.08)` tint. The overlay remains below the hero text, preserving text stacking and click controls.
+- Source commit: `d76ac780f71e8e55f0ea94fba1009e16c6e6ebf0`.
+- Readback: confirmed the updated opacity, brightness and overlay declarations; confirmed the previous unmodified declarations are absent. Both concept-navigation blocks and the language toggle remain in A1.
+- Scope: no other site pages, navigation, text, photos or assets changed.
+- Not checked: browser rendering, live GitHub Pages deployment, and visual comparison on mobile/desktop. The CSS change applies to A1's shared hero photo layer, including images selected through its photo switch.
+- Next: inspect A1 on mobile and desktop; adjust the subtle treatment only if the owner requests a different intensity.
+
 ## PSY-2026-12-26-032 — L1 Drapetsona gallery deployed
 
 - Date/time: 2026-12-26T19:27:00+01:00 (Europe/Berlin; approximate)
