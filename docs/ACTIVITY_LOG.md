@@ -345,3 +345,13 @@
 - The current A10 main background photo (Pexels 10083099) was not changed. No other photos, text, navigation, concept/contact image slots or other series were edited.
 - Files/commits on `design/12-sites-gallery`: A8 `27f1792373ada3b3ca9337a2a66f5803e4671585`; A9 `5b22ae4245ba58e413bf13bcb25154624e6e0f32`; A10 `7667ea6b8b70a6bfe55272018929d29801c775c8`; A11 `af46e1311a83b5f02efc1371fc1d7bdf72030dec`.
 - Next: verify static values and deploy; owner visual check required after publication.
+
+
+## PSY-2026-12-28-A8-DETAIL-TWEAK-009 — убрать счётчик/стрелки карточки и декоративные точки Hero
+
+- Owner approved the larger A-series hero photo card and requested two additional cleanups across A8–A11 only.
+- Removed `01 / 04` counter and previous/next arrows from the portrait Hero card. Removed the four dots centered at the bottom of the main Hero. These controls previously operated the same four-image card selector; the user wants a clean static Hero photo presentation without visible selection controls, so the unused selector markup, styling and JavaScript were removed. The first existing card image remains as the static image; the card tag remains.
+- No hero background image, card dimensions/position, copy, navigation, concept photo, contact photo or other concept series changed.
+- Files on `design/12-sites-gallery`: A8 `bd03d44b67d25d7d9fd9463b12167b45c3c30874`; A9 `9ae67d7918eedea81a02cdf686e950c033f1b853`; A10 `1895773f1a0321a2760aef6277225c5295e4fa3c`; A11 `f0ffaf6d58edb66051be04c425826aa58e707547`.
+- Static verification: confirmed tag remains exactly once per page; no counter IDs, arrow controls, dot markup or selector script remain; HTML script open/close counts match; CSS brace balance is zero.
+- Next: trigger existing Pages deployment, verify success, then ask owner to confirm the clean Hero appearance.
