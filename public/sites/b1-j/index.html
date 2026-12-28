@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de" data-theme="pure-white" translate="no" class="notranslate" data-title-de="A9 — Dark Passage" data-title-ru="A9 — Тёмный проход">
+<html lang="de" data-theme="a9-default" translate="no" class="notranslate" data-title-de="A9 — Dark Passage" data-title-ru="A9 — Тёмный проход">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#ffffff"><meta name="description" content="Dipl.-Psych. Ekaterina Drunk · Psychologische Psychotherapeutin in Mainz.">
@@ -31,7 +31,7 @@ a{color:inherit}button{font:inherit}img{display:block;max-width:100%}
 .controls{display:flex;align-items:center;justify-content:flex-end;gap:18px;flex-wrap:wrap}
 .palette{display:flex;align-items:center;gap:5px}
 .swatch{width:19px;height:19px;padding:0;border:1px solid var(--line);border-radius:0;cursor:pointer;outline-offset:3px}
-.swatch[aria-pressed="true"]{outline:2px solid var(--accent);outline-offset:3px}
+.swatch[aria-pressed="false"]{outline:2px solid var(--accent);outline-offset:3px}
 .lang{border:1px solid var(--line);background:transparent;color:var(--ink);padding:7px 10px;font:500 10px var(--mono);letter-spacing:.08em;cursor:pointer}
 .all-concepts-cta{width:min(1360px,calc(100% - 72px));margin:0 auto;text-align:right;padding:8px 0}
 .all-concepts-cta a{font:500 9px var(--mono);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
@@ -253,6 +253,28 @@ main.a9-page{background:var(--a9-paper);color:var(--a9-ink)}
 .a9-contact-links{border-color:var(--a9-rule)}
 .a9-contact-image{filter:grayscale(.55) sepia(.2) brightness(.72)}
 @media(max-width:760px){.a9-facts{background:#33262e}}
+
+/* Functional shared A-series palette system: A9 */
+html[data-theme="a9-default"]{--paper:#292126;--surface:#33262e;--ink:#f1e8df;--muted:#c8b9b4;--line:rgba(241,232,223,.62);--accent:#c9a5a0;--deep:#1e171c;--deep-ink:#f1e8df;--button-ink:#241a20;color-scheme:dark;--a9-paper:var(--paper);--a9-ink:var(--ink);--a9-muted:var(--muted);--a9-rule:color-mix(in srgb,var(--ink) 70%,transparent);--a9-accent:var(--accent);--a9-surface:var(--surface);--a9-button-ink:var(--button-ink);--a9-card-border:color-mix(in srgb,var(--ink) 34%,var(--paper));}
+html[data-theme="opaline"]{--a9-paper:var(--paper);--a9-ink:var(--ink);--a9-muted:var(--muted);--a9-rule:color-mix(in srgb,var(--ink) 70%,transparent);--a9-accent:var(--accent);--a9-surface:var(--surface);--a9-button-ink:#2d2428;--a9-card-border:color-mix(in srgb,var(--ink) 34%,var(--paper));}
+html[data-theme="sage"]{--a9-paper:var(--paper);--a9-ink:var(--ink);--a9-muted:var(--muted);--a9-rule:color-mix(in srgb,var(--ink) 70%,transparent);--a9-accent:var(--accent);--a9-surface:var(--surface);--a9-button-ink:#202b22;--a9-card-border:color-mix(in srgb,var(--ink) 34%,var(--paper));}
+html[data-theme="night-teal"]{--a9-paper:var(--paper);--a9-ink:var(--ink);--a9-muted:var(--muted);--a9-rule:color-mix(in srgb,var(--ink) 70%,transparent);--a9-accent:var(--accent);--a9-surface:var(--surface);--a9-button-ink:#183b3a;--a9-card-border:color-mix(in srgb,var(--ink) 34%,var(--paper));}
+html[data-theme="wine"]{--a9-paper:var(--paper);--a9-ink:var(--ink);--a9-muted:var(--muted);--a9-rule:color-mix(in srgb,var(--ink) 70%,transparent);--a9-accent:var(--accent);--a9-surface:var(--surface);--a9-button-ink:#342027;--a9-card-border:color-mix(in srgb,var(--ink) 34%,var(--paper));}
+html[data-theme="blue"]{--a9-paper:var(--paper);--a9-ink:var(--ink);--a9-muted:var(--muted);--a9-rule:color-mix(in srgb,var(--ink) 70%,transparent);--a9-accent:var(--accent);--a9-surface:var(--surface);--a9-button-ink:#f7f2dc;--a9-card-border:color-mix(in srgb,var(--ink) 34%,var(--paper));}
+html[data-theme="clay"]{--a9-paper:var(--paper);--a9-ink:var(--ink);--a9-muted:var(--muted);--a9-rule:color-mix(in srgb,var(--ink) 70%,transparent);--a9-accent:var(--accent);--a9-surface:var(--surface);--a9-button-ink:#eef4ef;--a9-card-border:color-mix(in srgb,var(--ink) 34%,var(--paper));}
+html[data-theme="concrete"]{--a9-paper:var(--paper);--a9-ink:var(--ink);--a9-muted:var(--muted);--a9-rule:color-mix(in srgb,var(--ink) 70%,transparent);--a9-accent:var(--accent);--a9-surface:var(--surface);--a9-button-ink:#202526;--a9-card-border:color-mix(in srgb,var(--ink) 34%,var(--paper));}
+html[data-theme="steel"]{--a9-paper:var(--paper);--a9-ink:var(--ink);--a9-muted:var(--muted);--a9-rule:color-mix(in srgb,var(--ink) 70%,transparent);--a9-accent:var(--accent);--a9-surface:var(--surface);--a9-button-ink:#303b40;--a9-card-border:color-mix(in srgb,var(--ink) 34%,var(--paper));}
+html[data-theme="pure-white"]{--a9-paper:var(--paper);--a9-ink:var(--ink);--a9-muted:var(--muted);--a9-rule:color-mix(in srgb,var(--ink) 70%,transparent);--a9-accent:var(--accent);--a9-surface:var(--surface);--a9-button-ink:#242220;--a9-card-border:color-mix(in srgb,var(--ink) 34%,var(--paper));}
+html[data-theme="pure-black"]{--a9-paper:var(--paper);--a9-ink:var(--ink);--a9-muted:var(--muted);--a9-rule:color-mix(in srgb,var(--ink) 70%,transparent);--a9-accent:var(--accent);--a9-surface:var(--surface);--a9-button-ink:#000000;--a9-card-border:color-mix(in srgb,var(--ink) 34%,var(--paper));}
+html[data-theme="graphite"]{--a9-paper:var(--paper);--a9-ink:var(--ink);--a9-muted:var(--muted);--a9-rule:color-mix(in srgb,var(--ink) 70%,transparent);--a9-accent:var(--accent);--a9-surface:var(--surface);--a9-button-ink:#171b1e;--a9-card-border:color-mix(in srgb,var(--ink) 34%,var(--paper));}
+html[data-theme="forest"]{--a9-paper:var(--paper);--a9-ink:var(--ink);--a9-muted:var(--muted);--a9-rule:color-mix(in srgb,var(--ink) 70%,transparent);--a9-accent:var(--accent);--a9-surface:var(--surface);--a9-button-ink:#0b201b;--a9-card-border:color-mix(in srgb,var(--ink) 34%,var(--paper));}
+.a9-hero-bg{background:linear-gradient(90deg,color-mix(in srgb,var(--a9-paper) 88%,transparent) 0%,color-mix(in srgb,var(--a9-paper) 66%,transparent) 42%,color-mix(in srgb,var(--a9-paper) 18%,transparent) 100%),url("https://images.pexels.com/photos/18302308/pexels-photo-18302308.jpeg?auto=compress&cs=tinysrgb&h=1200&w=1800") center 48%/cover no-repeat}
+.a9-group{background:linear-gradient(90deg,color-mix(in srgb,var(--a9-paper) 96%,transparent) 0%,color-mix(in srgb,var(--a9-paper) 90%,transparent) 63%,color-mix(in srgb,var(--a9-paper) 47%,transparent) 100%),url("https://images.pexels.com/photos/12956182/pexels-photo-12956182.jpeg?auto=compress&cs=tinysrgb&h=1200&w=1800") center/cover no-repeat}
+.a9-hero-copy h1 em{color:var(--a9-accent)}
+.a9-cta,.a9-hero-card .a9-card-tag{background:var(--a9-accent);color:var(--a9-button-ink)}
+.a9-hero-card{border-color:var(--a9-card-border)}
+.a9-facts{background:var(--a9-surface);border-color:var(--a9-rule)}
+.a9-fact,.a9-language-groups,.a9-language-group{border-color:var(--a9-rule)}
 </style></head><body>
 <header class="shell topbar">
 <a class="wordmark" href="../../"><span>Räume für</span><em>innere Bewegung</em></a>
@@ -266,7 +288,7 @@ main.a9-page{background:var(--a9-paper);color:var(--a9-ink)}
 <button class="swatch" type="button" data-theme-choice="clay" aria-label="Clay" aria-pressed="false" style="background:linear-gradient(135deg,#986655 50%,#b4cac4 50%)"></button>
 <button class="swatch" type="button" data-theme-choice="concrete" aria-label="Concrete" aria-pressed="false" style="background:linear-gradient(135deg,#777d7e 50%,#202526 50%)"></button>
 <button class="swatch" type="button" data-theme-choice="steel" aria-label="Steel" aria-pressed="false" style="background:linear-gradient(135deg,#59666c 50%,#c0c9c8 50%)"></button>
-<button class="swatch" type="button" data-theme-choice="pure-white" aria-label="Pure White" aria-pressed="true" style="background:linear-gradient(135deg,#FFFFFF 50%,#000000 50%)"></button>
+<button class="swatch" type="button" data-theme-choice="pure-white" aria-label="Pure White" aria-pressed="false" style="background:linear-gradient(135deg,#FFFFFF 50%,#000000 50%)"></button>
 <button class="swatch" type="button" data-theme-choice="pure-black" aria-label="Pure Black" aria-pressed="false" style="background:linear-gradient(135deg,#000000 50%,#FFFFFF 50%)"></button>
 <button class="swatch" type="button" data-theme-choice="graphite" aria-label="Graphite" aria-pressed="false" style="background:linear-gradient(135deg,#25292D 50%,#B8C8CC 50%)"></button>
 <button class="swatch" type="button" data-theme-choice="forest" aria-label="Forest" aria-pressed="false" style="background:linear-gradient(135deg,#142D27 50%,#A9C6A3 50%)"></button>
@@ -343,17 +365,19 @@ main.a9-page{background:var(--a9-paper);color:var(--a9-ink)}
 <script>
 const root=document.documentElement;
 const swatches=[...document.querySelectorAll("[data-theme-choice]")];
+const defaultTheme=root.dataset.theme;
+const themeChoices=new Set(swatches.map(button=>button.dataset.themeChoice));
 function setTheme(theme,save=true){
+ if(theme!==defaultTheme&&!themeChoices.has(theme))return;
  const active=swatches.find(button=>button.dataset.themeChoice===theme);
- if(!active)return;
  root.dataset.theme=theme;
  swatches.forEach(button=>button.setAttribute("aria-pressed",String(button===active)));
  const meta=document.querySelector('meta[name="theme-color"]');
  if(meta)meta.content=getComputedStyle(root).getPropertyValue("--paper").trim();
- if(save){try{localStorage.setItem("a9-theme",theme)}catch(e){}}
+ if(save){try{if(theme===defaultTheme)localStorage.removeItem("a9-theme");else localStorage.setItem("a9-theme",theme)}catch(e){}}
 }
 swatches.forEach(button=>button.addEventListener("click",()=>setTheme(button.dataset.themeChoice)));
-try{const saved=localStorage.getItem("a9-theme");if(saved)setTheme(saved,false)}catch(e){}
+try{const saved=localStorage.getItem("a9-theme");setTheme(saved&&(themeChoices.has(saved)||saved===defaultTheme)?saved:defaultTheme,false)}catch(e){setTheme(defaultTheme,false)}
 let language="de";root.lang=language;
 document.querySelectorAll("[data-de-label][data-ru-label]").forEach(el=>el.setAttribute("aria-label",el.dataset.deLabel));
 document.getElementById("language").addEventListener("click",()=>{
