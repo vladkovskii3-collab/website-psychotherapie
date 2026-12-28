@@ -670,3 +670,12 @@
 - Skills loaded and applied for this documentation task: GitHub Repository Operator (repository/branch/diff verification); Technical Documentation (Diátaxis, stale-claim reconciliation and source verification); GitHub Pages & Deployment Verifier (read-only verification of the actual Pages source ref). Full instructions were read. No Skill status is promoted: owner acceptance of this documentation result is still pending.
 - Not checked: full automated markdown link checker, live browser QA, actual Pages deployment, and PR merge. These are not required for this docs-only change; PR review/owner acceptance remains pending.
 - Next: owner can review the updated documentation in PR #6. Continue using this existing PR; do not create another regulation or merge without permission.
+
+### PSY-2026-12-28-DOC-REFRESH-001 — Notion synchronization and PR metadata completed — 2026-12-28T08:31:10+01:00
+
+- Matching completion record appended to the existing Notion working-history page: https://app.notion.com/p/44189dc36bd1818e9001dc59b28375a8 .
+- Main Notion project page updated at the top with the current nine-entry A-series, A9 focus, active source branch and documentation PR; the existing `Следующий шаг` property now points to A9 review/closure rather than the obsolete A11 deployment note: https://app.notion.com/p/43f89dc36bd1816092faf84d0faf5f8f .
+- Existing Skill cards updated with factual usage histories: GitHub Repository Operator, GitHub Pages & Deployment Verifier and Technical Documentation. Full instructions were loaded and used within scope; no status was promoted because user acceptance is pending.
+- PR #6 description refreshed to match the actual changed files, current branch architecture and verification boundaries: https://github.com/vladkovskii3-collab/website-psychotherapie/pull/6 . PR remains Draft/open/unmerged.
+- Readback verification confirmed the new Notion main summary, A9 next-step property, working-history entry and all three Skill history entries.
+- GitHub and Notion documentation records are now synchronized for this documentation refresh.
