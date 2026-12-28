@@ -692,3 +692,4 @@ jobs:
 # Redeploy requested 2026-12-27: publish A1 five-photo selector, palette-driven A2/A3, and new A6/A7 editorial variants.
 # Redeploy requested 2026-12-28: remove the rejected A7 concept page, its A-series gallery card and A7 navigation entries; preserve all other concepts and navigation.
 # Redeploy requested 2026-12-28: remove A6 and A7, correct the A-series catalog and navigation to nine concepts.
+# Redeploy requested 2026-12-28: A8 hero now uses selected GitHub intake photo #13 (Hakan Bicak); only hero background URL changed.
