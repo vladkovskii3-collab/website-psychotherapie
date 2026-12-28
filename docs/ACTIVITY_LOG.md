@@ -292,3 +292,14 @@
 - Not checked: browser rendering, screenshot comparison, actual Android/desktop layout, and owner visual acceptance. Static source verification and deployment status do not prove the visual result.
 - Scope respected: no image assets, text, page content, navigation, M1–M4, B1–B4, L1–L4 source files were edited by this correction. The existing workflow's normal asset preparation/validation ran as part of deployment.
 - Next: verify Pages run #209 completion; owner refreshes A8–A11 on phone and desktop and confirms whether the two adjustments now match the intended visual result. Resume photo selection only after that check.
+
+
+### PSY-2026-12-28-A8-DETAIL-TWEAK-005 — deployment result
+
+- Date/time: 2026-12-28T03:21:00+01:00 (Europe/Berlin; approximate minute-level timestamp).
+- Status: deployment completed successfully; visual acceptance pending.
+- GitHub Actions: Pages run #209 / ID `52208372581` completed with conclusion `success`. All 25 job steps completed successfully, including all validators, artifact upload and Deploy.
+- Pages artifact: ID `18013754460`; size 77,509,093 bytes; SHA-256 `ee67041e75a28f3b1df122d5b50b6e2c2c88183f2d65992f47d64e464cee7e23`.
+- Published preview routes: A8 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-i/ ; A9 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-j/ ; A10 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ ; A11 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-l/ .
+- Important limitation: no independent browser screenshot or real-device render was captured in this run. Deployment success proves the Pages artifact was deployed, not that the image widths/offsets look correct at every viewport. Owner refresh and visual confirmation remain required.
+- Next: owner checks A8–A11 on phone and desktop. After the two geometry details are accepted, resume photo selection; do not introduce transparent text overlays yet.
