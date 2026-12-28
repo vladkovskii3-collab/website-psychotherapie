@@ -1122,3 +1122,11 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Preserved A1–A6, A8–A11, the global M/B/L navigation, and all other navigation entries.
 - Verified the A7 file returns 404 on the source branch and checked representative A-series pages for remaining A7 links.
 - GitHub Pages deployment requested through the main-branch workflow trigger; deployment run pending at the time of this log entry.
+
+## 2026-12-28 — A6 concept removed; A-series count corrected to nine
+- Removed A6 (Editorial Rooms) by deleting `public/sites/b1-g/index.html` from `design/12-sites-gallery`.
+- Removed the A6 card from `public/sites/a-series/index.html` and removed the A6 navigation item from A1–A5 and A8–A11.
+- Corrected the catalog card totals to `/ 9`, the catalog accessible label to `A-Serie — 9 Konzepte`, and the footer to `A-SERIE · 9 KONZEPTE`.
+- Updated the A-series navigation labels to state 9 concepts. The remaining nine pages are A1–A5 and A8–A11; their public IDs/names were intentionally preserved.
+- Verified all nine remaining A pages have nine A-series navigation links, no remaining `b1-g/` links, and no old A1–A11 / 11-count label. The A6 source file returns 404 on the branch.
+- Deployment trigger and live Pages verification pending.
