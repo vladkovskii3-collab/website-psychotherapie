@@ -1153,3 +1153,12 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - In `public/sites/b1-i/index.html`, changed only the `.a8-contact-image` element's `src` to that exact attachment. Preserved image element, alt text, dimensions, layout, and all other page content.
 - Verified A8 image mapping after the edit: hero background still points to selected #6 `pexels-zhro-164968584-31067859` (two CSS occurrences); small hero card still points to #2 `pexels-liuuu-_61-2383408-35408828` (one occurrence); contact thumbnail now points to #5 (one occurrence).
 - Source commit: `b7997a9c0369efe14c87d0fb017b3dc02804b48f` on `design/12-sites-gallery`. Pages deployment pending.
+
+## 2026-12-28 — A8/A9/A11 group note aligned to A10 offset
+- User asked to inspect A10's positioning for the group note beginning “Vor der Teilnahme findet ein individuelles Vorgespräch statt.” and apply the same settings to A8, A9 and A11.
+- Compared the actual CSS in all four source files. A10 uses `margin: 1.8vw 0 0 4%`; A8/A9/A11 incorrectly used `margin: 1.8vw 0 0 -19.5%`. The same mismatch existed in both base and mobile rules.
+- Changed only the left margin from `-19.5%` to `4%` in the base and mobile declarations for `.a8-frame-note`, `.a9-frame-note` and `.a11-frame-note`. Preserved width (87%), top margin (1.8vw), font family, size (1.25vw), line height (1.45), color tokens, exact German/Russian text, markup and all other page content.
+- Files: `public/sites/b1-i/index.html`, `public/sites/b1-j/index.html`, `public/sites/b1-l/index.html` on `design/12-sites-gallery`.
+- Source commits: A8 `a3bb89aea4c577692efa26b57bd6d8f4ac1f0d95`; A9 `e432f47b097d867fb68f890c96e4f08b6a2f030c`; A11 `58f3e8700a3aeb201e855a55a8c80cd312873148`.
+- Readback verification: all four pages (including A10 reference) now have `4%` left margin in both base and mobile rules; all three target pages contain the exact original note; old `-19.5%` declarations are absent from A8/A9/A11. No other page files changed in this task.
+- Browser screenshot/mobile/desktop visual QA and Pages deployment remain pending.
