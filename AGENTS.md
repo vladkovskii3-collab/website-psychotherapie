@@ -1,6 +1,6 @@
 # Repository operating rules for AI agents
 
-These rules apply to every agent and every session working in this repository.
+These rules apply to every agent and every session working in this repository.\n\nDocument revision: 1.1 · Updated: 2026-12-28.
 
 ## 1. Mandatory context recovery
 
@@ -47,7 +47,7 @@ A bounded group of tiny read operations may be recorded as one inspection action
 
 ## 4. Branch and deployment safety
 
-The repository's default branch is `main`, but it is NOT the current website-content source. The Pages workflow on `main` checks out `design/m3-art-space` and deploys its `public/` directory.
+The repository's default branch is `main`. The Pages workflow is triggered from `main`, but its current source checkout is `design/12-sites-gallery`; it uploads that branch's `public/` directory. Always re-read `.github/workflows/pages.yml` before relying on this snapshot.
 
 Therefore:
 - Never assume that a commit to `main` changes the published website.
@@ -66,7 +66,7 @@ Therefore:
 - Prioritize the real mobile result; inspect desktop as a second viewport.
 - Separate static code checks, browser rendering checks, accessibility checks and user acceptance. Never conflate them.
 - Use only facts and copy confirmed by the psychologist. Do not invent qualifications, services, prices, testimonials, therapy outcomes, launch dates or participation conditions.
-- User-supplied photographs and images sent as references are reference-only. Do not copy, crop, edit, upload or use them as site assets without explicit permission.
+- User-supplied photographs and images sent as references are reference-only until the owner explicitly selects/authorizes a particular original for a particular site placement. A direct instruction to use a specified image in a specified site location is explicit authorization for that use; preserve the exact original and record its source/credit.
 - Do not introduce heavy 3D into M4; its direction is editorial composition, large typography, layering, geometry, asymmetry, architectural imagery, light and texture.
 
 ## 6. Quality and privacy
@@ -103,3 +103,4 @@ For any task involving user-selected photographs, screenshots, archives or image
 6. Do not claim “fixed” based only on commit, upload or deployment success. Separate source validation, artifact validation, browser rendering and owner acceptance.
 7. Do not ask the owner to re-send numbers, images or constraints already recoverable from project sources. If a source cannot be accessed, identify the exact missing source and ask one narrow question only.
 8. Keep the owner informed only when a decision or input is needed; do not send speculative progress claims. When asked to stay silent until completion, work silently and report only verified results.
+\n\n## 9. Documentation consistency and version control\n\n- Treat code, current user decisions and live workflow configuration as evidence. If README, project context, operating rules, Notion summary or activity records contradict current verified work, do not repeat the stale instruction. Record the conflict and update the affected canonical document in the same task.\n- Bump the document's own revision when normative instructions change; update its revision date and a short version-history note. Do not confuse repository protocol versions with Notion MCP `instructions_version=0.0.7`.\n- Preserve historical activity and decisions as append-only records. Mark superseded guidance as historical; do not silently erase the evidence.\n- After a documentation correction, search the edited files for the obsolete claims, re-fetch the saved files, and verify that links, branch names, paths and versions agree.\n- Keep the existing two-way GitHub/Notion logging. Do not ask the owner to repeat the rules or create another regulation.\n
