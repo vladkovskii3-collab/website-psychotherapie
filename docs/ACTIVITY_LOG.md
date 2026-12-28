@@ -1146,3 +1146,10 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Corrected only the two CSS background URLs for `.a8-hero-bg` and the `src` of `#a8-hero-card-image` in `public/sites/b1-i/index.html`. Existing overlays, crop/position, card dimensions, text, layout, navigation and all other concepts remain unchanged. The earlier #13 choice was superseded and is no longer used as the hero image.
 - Source commit: `d951fbb8ed13888e53b2f6cce67b86dd6b076e7f` on `design/12-sites-gallery`. Source re-read confirms exactly two main-background references to photo #6 and one card image reference to photo #2; the mistaken #13 and prior temporary card URL are absent.
 - Pages deployment for this corrected commit is pending; browser visual QA and owner confirmation remain outstanding.
+
+## 2026-12-28 — A8 contact thumbnail replaced with exact spiral-staircase original
+- User supplied a screenshot of a spiral staircase and requested it for the small image beside “Wartezimmer und Türöffnung”.
+- Compared the screenshot against all 13 original A8 Light images attached to GitHub Issue #9 (comment #8135963336), not against external search results. Exact match: photo #5, `pexels-pham-huynh-tuan-vy-903011268-32804897`, 6000 × 4000 px; attachment `https://github.com/user-attachments/assets/fd976d8d-0178-441b-b2c0-fc08eeee2fa8`.
+- In `public/sites/b1-i/index.html`, changed only the `.a8-contact-image` element's `src` to that exact attachment. Preserved image element, alt text, dimensions, layout, and all other page content.
+- Verified A8 image mapping after the edit: hero background still points to selected #6 `pexels-zhro-164968584-31067859` (two CSS occurrences); small hero card still points to #2 `pexels-liuuu-_61-2383408-35408828` (one occurrence); contact thumbnail now points to #5 (one occurrence).
+- Source commit: `b7997a9c0369efe14c87d0fb017b3dc02804b48f` on `design/12-sites-gallery`. Pages deployment pending.
