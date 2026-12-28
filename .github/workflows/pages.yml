@@ -1,3 +1,4 @@
+# A8 final grid calibration: group facts/note left edge is 14.5% inset from the content rail, matching the reference's measured x≈48/851; preserve clean shared 12-column system.
 # A8 clean rebuild: shared A-series 12-column grid, one coherent stylesheet, no stacked override patches; preserve A1-A7 and both navigation systems.
 # Redeploy requested 2026-12-28: A8 mobile viewport overflow/divider correction; desktop geometry, both navigation rows and all other concepts preserved.
 # Redeploy requested 2026-12-28: final A8 strict reference pass — precise concept image rail, group facts grid and contact image offsets; photos remain temporary.
