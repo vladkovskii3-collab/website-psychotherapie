@@ -382,3 +382,11 @@
 - Corrected only `public/sites/b1-k/index.html`: Hero card image now references the original high-resolution GitHub Issue attachment URL. No screenshot is used. No A8/A9/A11 page, main Hero background, card geometry, other images or content changed.
 - Source commit on `design/12-sites-gallery`: `27a7ce3567ba883c438ba99e6f7f3785422a2344`.
 - Pages workflow run #215 / ID `52211112683` is in progress. Visual verification after deploy is still required; do not claim the new image is live until run success.
+
+
+### PSY-2026-12-28-A10-ORIGINAL-PHOTO-010 — deployment result
+
+- GitHub Actions Pages run #215 / ID `52211112683` completed successfully; all 25 steps passed, including validators, artifact upload and Deploy.
+- A10 page: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ .
+- The Hero card now references the original 4000×6000 Pexels image attachment from Issue #9, not the user's screenshot. The original source image is confirmed visually matching.
+- No independent browser screenshot after deployment was captured. Owner should refresh A10 (hard refresh if cache persists) and confirm rendered sharpness.
