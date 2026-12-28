@@ -632,5 +632,5 @@
 - A1–A10, фотографии, тексты, layout, навигации и остальные страницы не изменялись.
 - Source commit: `273b91e3b75559086538db59b62501953c9f693d`.
 - Source verification: повторный fetch подтвердил начальную тему `sage`, соответствующий meta theme-color, выбранное состояние Sage, CSS-переменные Sage и существующую инициализацию темы; все 6 проверок прошли.
-- Pages trigger commit: `3f841fd1d9b7de642ffb56bbe0cdd39b0dbff4a9`; GitHub Actions run #236 / ID `52231420674` поставлен в очередь. На момент записи deployment ещё не завершён.
+- Pages trigger commit: `3f841fd1d9b7de642ffb56bbe0cdd39b0dbff4a9`; GitHub Actions run #236 / ID `52231420674`: completed / success. Job logs подтверждают checkout ветки `design/12-sites-gallery` на source commit `273b91e3b75559086538db59b62501953c9f693d`, Upload gallery и Deploy — success. Live browser render не подтверждён.
 - Не проверено: опубликованный render в браузере, mobile/desktop screenshot и визуальная приёмка владельцем.
