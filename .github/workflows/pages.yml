@@ -706,3 +706,5 @@ jobs:
 # Redeploy requested 2026-12-28: set the exact user-selected A9 photo #6 as the full Hero background in all palettes; restore the separate small Hero card to its prior image.
 
 # Redeploy requested 2026-12-28: A9's actual Hero background (base and all palette overrides) uses exact supplied doorway original from Issue #9 photo #6; small card remains separate.
+
+# Redeploy requested 2026-12-28: A9 Hero card uses original GitHub Issue #9 photo #2 (pexels-mogilat-5525034, 7952x5304) with subtle brightness(0.82); existing full-page Hero background remains photo #6.
