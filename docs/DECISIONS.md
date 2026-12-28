@@ -64,3 +64,15 @@ Append new decisions; do not silently rewrite earlier decisions. If a decision i
 - Reusable photo workflow: owner supplies/selects the original and identifies placement; agent recovers the exact original from GitHub/source, validates identity, dimensions, quality and rights/credit, maps it to the correct slot, tunes crop and palette-aware fade/white overlay, preserves copy/grid/navigation, checks mobile/desktop rules and asset URLs, verifies CI deployment, and reports any missing browser QA. Phone screenshots are layout references, not production assets unless explicitly approved.
 - Client acceptance is not implied by sending the preview. Wait for Katya's actual feedback before adapting the concept.
 - No code or deployment changed in this decision entry.
+
+
+## DEC-008 — A11 Green uses A10's established photo treatment without re-specification
+
+- Date: 2026-12-28
+- Status: active
+- Decision: A10 Brick is the source template for photo treatment on A11 Green. Copy its established dimensions, placement, crop behavior, gradients, transparency/overlay treatment and responsive behavior for corresponding roles. Do not invent or ask the owner to re-explain these settings.
+- A11 image plan: exactly two translucent/gradient-treated photos and two ordinary photos; all text remains plain. Avoid unnecessary extra imagery and rotating photo sequences.
+- Owner's input is limited to selecting/providing the image and naming its destination block. The assistant handles original-source recovery, validation, placement, implementation and checks.
+- Ask a clarification only if a target slot is genuinely ambiguous or the A10 template has no matching treatment. Never silently remove existing page elements or photos to force a four-image count.
+- A11 Green is the next active concept. At the time of this decision, no A11 source code or images were changed; its current five image placements must be mapped to the owner's four selected image roles before editing.
+- Reference screenshot supplied in this conversation is a separate visual reference for a possible future concept; do not silently redesign A11 to match it.
