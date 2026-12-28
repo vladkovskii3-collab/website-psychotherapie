@@ -572,3 +572,15 @@
 - Опубликованный A11: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-l/ .
 - Ограничение: браузерный просмотр GitHub Pages из среды агента недоступен. Успешный Actions подтверждает публикацию, но не подтверждает визуальный crop на Android/desktop и пользовательскую приёмку.
 - Следующий шаг: владелец открывает A11 и проверяет новый Hero кадр и полупрозрачную Group-фотографию; остальные блоки не менялись.
+
+
+## PSY-2026-12-28-A11-HERO-REPLACEMENT-023 — Выбран правильный оригинал главного фото
+
+- Дата/время: 2026-12-28T05:22+01:00 (Europe/Berlin).
+- Владелец прислал фото заброшенного здания с лестницей и указал заменить им главную фотографию Hero.
+- Сопоставил фото с контактным листом 15 оригиналов A11 в GitHub Issue #9 (comment 8136017648): точное совпадение — **A11 photo #4, `pexels-pixabay-208119`**, GitHub attachment https://github.com/user-attachments/assets/c4aa7617-781a-4244-925a-58aab44e4ef0 . Оригинал скачан и визуально сверен с изображением владельца; фактический размер скачанного файла 4419 × 3314 px.
+- В `public/sites/b1-l/index.html` на `design/12-sites-gallery` заменены только 3 URL фонового изображения Hero (base / Green palette / theme-aware palette): ошибочно использовавшийся #9 `pexels-chudin-alexey-27568955` заменён на выбранный #4. Сохранены A10-derived gradient, opacity, position `center 48%`, `cover`, размеры и вся композиция.
+- Фото Group (#5 `pexels-jackgittoes-761528`) сохранено без изменений; Hero card (#7) и остальные изображения/тексты/навигация/структура не менялись.
+- Source commit: `33fa5743f4b998b9ff74935b4e00b87fa7125cc6`. Повторная проверка исходника: целевой URL — 3 вхождения; старый ошибочный URL — 0; Group URL — 3.
+- Trigger commit для Pages: `6b094bab19b3926eeff58613e1dbdc1b15177a20`. Workflow run #225 / ID `52223630182` поставлен в очередь; deployment ещё не подтверждён на момент записи.
+- Не проверено: live browser render, mobile/desktop crop и визуальная приёмка владельцем.
