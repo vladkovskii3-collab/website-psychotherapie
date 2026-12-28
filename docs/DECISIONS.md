@@ -21,9 +21,9 @@ Append new decisions; do not silently rewrite earlier decisions. If a decision i
 ## DEC-003 — Keep documentation changes isolated from the website deployment source
 
 - Date: 2026-12-25
-- Status: active, pending owner review
+- Status: superseded 2026-12-28 by DEC-010; historical rationale retained.
 - Decision: create repository-wide operating documentation on `docs/project-operating-system`, based on `main`, and do not merge it automatically.
-- Rationale: `main` triggers Pages deployment but the workflow deploys content from `design/m3-art-space`. A documentation-only merge would trigger an unnecessary deployment and would modify the default branch without review.
+- Historical rationale: at the time, the Pages workflow deployed content from `design/m3-art-space`. The deployment source was later changed to `design/12-sites-gallery`; see DEC-010.
 - Consequence: the documentation branch remains reviewable; no production files or workflow are changed by this documentation setup.
 
 ## DEC-004 — M4 remains active and unaccepted
@@ -87,3 +87,13 @@ Append new decisions; do not silently rewrite earlier decisions. If a decision i
 - Acceptance: track approval independently for each concept. A historical M4 acceptance gate does not block A9 or another concept the owner explicitly requests.
 - Evidence: owner's explicit statement in the 2026-12-28 project conversation; current source branch `design/12-sites-gallery`; A-series overview contains A1–A5 and A8–A11 (nine entries).
 - Consequence: finish/review A9 first; ask before changing the scope or moving to a different concept.
+
+
+## DEC-010 — GitHub Pages source is design/12-sites-gallery; documentation PR stays isolated
+
+- Date: 2026-12-28
+- Status: active
+- Decision: the Pages workflow is triggered from `main`, checks out `design/12-sites-gallery`, and publishes that branch's `public/` directory. Repository-wide documentation remains on `docs/project-operating-system` in Draft PR #6.
+- Rationale: the deployed site is maintained on the design branch; merging design branches wholesale into `main` is unsafe because the branches have materially diverged. Documentation changes should not modify production content or trigger a Pages deployment.
+- Consequence: keep PR #6 open/Draft until the owner reviews it. Do not merge design branches into `main`; inspect the Pages workflow before any deployment change.
+- Evidence: `.github/workflows/pages.yml` on `main`; PR #6 metadata; current repository compare shows `design/12-sites-gallery` is 684 commits ahead and 237 behind `main`.
