@@ -450,3 +450,14 @@
 - Source commit on `design/12-sites-gallery`: `3f62f42236fb5de0f1c9310ce6a74f54ccf73cb4`.
 - GitHub Pages run #220 / ID `52213843539` completed successfully; validation, asset upload, Deploy and post-checkout steps passed.
 - Published A10: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ . Independent browser screenshot not captured; owner visual check required for final crop/fade calibration.
+
+
+## PSY-2026-12-28-A10-CONTACT-PHOTO-016 — кирпичная фотография в секции контактов
+
+- Owner requested the supplied brick-facade photo as a translucent partial background on the LEFT side of A10 Brick's `03 / KONTAKT` section, behind `Wartezimmer und Türöffnung`, with the image fading toward the right.
+- Located the exact original in GitHub Issue #9, A10 batch photo #13: `pexels-irrabagon-40545316`, original 4000×6000, attachment `165bd66b-95e9-44ad-95fa-39facc2b6eab`. Did not use the phone screenshot/letterboxed copy.
+- Added a palette-aware background layer to `.a10-contact::before`, covering 80% of the section on desktop and 88% on mobile. It remains visible on the left and fades progressively into the active A10 background color toward the right. Existing contact content and small contact image stay above it.
+- Only `public/sites/b1-k/index.html` changed on `design/12-sites-gallery`; no text, contact details, thumbnail, other sections or other concepts changed.
+- Source commit: `c6b9e9ad599ce23e402890a22a977f2ee34af510`.
+- GitHub Pages run #222 / ID `52215038540` completed successfully; validation, asset upload, Deploy and post-checkout steps passed.
+- Published A10: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ . Independent browser screenshot not captured; owner visual check recommended for crop and fade strength.
