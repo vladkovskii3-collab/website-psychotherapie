@@ -634,3 +634,13 @@
 - Source verification: повторный fetch подтвердил начальную тему `sage`, соответствующий meta theme-color, выбранное состояние Sage, CSS-переменные Sage и существующую инициализацию темы; все 6 проверок прошли.
 - Pages trigger commit: `3f841fd1d9b7de642ffb56bbe0cdd39b0dbff4a9`; GitHub Actions run #236 / ID `52231420674`: completed / success. Job logs подтверждают checkout ветки `design/12-sites-gallery` на source commit `273b91e3b75559086538db59b62501953c9f693d`, Upload gallery и Deploy — success. Live browser render не подтверждён.
 - Не проверено: опубликованный render в браузере, mobile/desktop screenshot и визуальная приёмка владельцем.
+
+## PSY-2026-12-28-DOC-REFRESH-001 — started — 2026-12-28T08:28:07+01:00
+
+- Action: reconcile repository documentation with the verified current website state and existing operating rules.
+- Purpose: root README and project context still describe the obsolete M4-only stage, 12 A-series pages, and Pages source `design/m3-art-space`; current workflow and source branch now use `design/12-sites-gallery`, and the A-series catalog contains nine pages (A1–A5, A8–A11). The documentation branch also contains stale M4-specific global restrictions.
+- Scope: documentation-only branch `docs/project-operating-system`; planned files: `README.md`, `AGENTS.md`, `docs/OPERATING_PROTOCOL.md`, `docs/PROJECT_CONTEXT.md`, and this activity log. No site HTML/assets, design branch, Pages workflow, PR merge or production settings will be changed.
+- Evidence before edit: PR #6 is open/Draft/unmerged; current Pages workflow on `main` checks out `design/12-sites-gallery` and publishes `public/`; current A-series catalog source states nine concepts; current source branch contains A1–A5 and A8–A11, with A6/A7 removed. Latest A9 photo and A-series count corrections are recorded in the source branch.
+- Planned versioning: update operating protocol from v1.0 to v1.1 because normative branch, acceptance and documentation-reconciliation rules are being corrected. Keep Notion MCP API `instructions_version=0.0.7` unchanged; it is unrelated to the project protocol version.
+- Checks planned: re-read exact diffs; search for obsolete M4-only/A-series-12/m3-art-space deployment claims; verify docs links and current branch/workflow references; append completion to GitHub and Notion. No deployment or browser QA applies to documentation-only changes.
+- Next: update the four documentation files on the existing PR branch, preserve historical records, then synchronize the completed record to the existing Notion project working-history page.
