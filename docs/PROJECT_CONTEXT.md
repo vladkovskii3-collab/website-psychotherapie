@@ -1,113 +1,128 @@
 # Project context — website for a psychotherapeutic practice
 
-Last reconstructed: 2026-12-25  
-Status: active project; M4 deployed but not accepted.
+Last reconciled: 2026-12-28  
+Status: active; multiple concept families are maintained independently. The current owner-designated A-series focus is A9.
 
-## 1. Goal and audience
+## 1. Purpose and audience
 
-Build a bilingual website for a psychologist's practice in Germany. The principal goal is to present and promote planned group psychotherapy. The primary audience is Russian-speaking people in Germany, including migrants from Ukraine and people from Russia. German-speaking visitors are also welcome.
+Build and present bilingual German/Russian website concepts for the psychotherapeutic practice **Räume für innere Bewegung** in Mainz, Germany. The principal content focus is psychodynamic group psychotherapy. The primary audience includes Russian-speaking adults in Germany; German-speaking visitors are also included. All public facts and copy must come from the psychologist's confirmed materials.
 
-This is a free first real web project for the developer's practice and portfolio. The developer is responsible for design, implementation and technical delivery.
+This is the developer's first real client website project and a portfolio case. Do not present an unselected design concept as the final accepted practice website.
 
-## 2. Confirmed site scope
+## 2. Source of truth
 
-The site is expected to contain:
-- psychologist profile and professional activity;
-- group psychotherapy description;
-- separate Russian-language and German-language group information;
-- participation process and conditions, only when confirmed;
-- phone and email contacts;
-- later, a contact form that sends inquiries to email without permanent storage of inquiry content on the website.
+- **Project intent, client feedback, original copy and owner decisions:** the two existing Notion pages below.
+- **Technical implementation, files, branches, commits and CI/deployment evidence:** GitHub repository and the active source branch.
+- **Chronology:** `docs/ACTIVITY_LOG.md` and the matching Notion working-history page.
+- **Durable technical/design decisions:** `docs/DECISIONS.md` and Notion working history.
+- **Mandatory workflow:** `AGENTS.md` and `docs/OPERATING_PROTOCOL.md`.
 
-Do not invent qualifications, services, testimonials, medical promises, prices, dates, therapy conditions or outcomes. Use source material confirmed by the psychologist.
+Notion:
+- Main project page: https://app.notion.com/p/43f89dc36bd1816092faf84d0faf5f8f
+- Working history, decisions, original text and design matrix: https://app.notion.com/p/44189dc36bd1818e9001dc59b28375a8
 
-## 3. Design programme
+When sources conflict, follow the current explicit owner instruction for intent and the current repository/workflow for technical facts. Record and correct the stale document; do not preserve an obsolete instruction as if it were current.
 
-Twelve independent concepts are planned:
-- M1–M4: Minimal;
-- B1–B4: Brutalism;
-- L1–L4: Lost Places.
+## 3. Separate design programmes
 
-The concepts must differ in visual language, composition and spatial logic, not only in color. Work one concept at a time.
+### 3.1 Original 12-concept programme
 
-Developed concepts:
-- M1 — Minimal / Extended.
-- M2 — Image / Nature / Form.
-- M3 — Art Space / Wechselbild.
-- M4 — Experimental Minimalism.
+The original design programme consists of three families with four complexity levels each:
 
-M4 is the active concept. Do not start M5 or B/L concepts until M4 is explicitly accepted.
+- M1–M4 — Minimalism.
+- B1–B4 — Brutalism.
+- L1–L4 — Lost Places.
 
-## 4. M4 design brief
+Concepts must differ in composition, interaction and visual language, not merely in palette. Acceptance is per concept. Do not apply a historical M4-specific gate as a global blocker for work the owner explicitly requests elsewhere.
 
-M4 is an independent editorial/architectural direction:
-- oversized typography as a structural part of the layout;
-- deliberate layering and asymmetry;
-- geometric constructions and framing;
-- architectural photography, light and material texture;
-- restrained motion;
-- no heavy 3D.
+### 3.2 Additional A-series
 
-The first implementation uses a mineral off-white background, graphite text, cobalt blue and orange accents, Space Grotesk display typography and DM Sans body typography. This is an implementation record, not proof that the design succeeded.
+The A-series is a separate nine-entry design gallery, not a renumbering of the M/B/L programme.
 
-The owner reviewed the published first implementation and considered it unsuccessful. M4 is **not accepted**. The next design task is to diagnose the actual visual shortcomings and redesign the page. Do not defend the first version merely because it was implemented or deployed.
+- Active public IDs: A1, A2, A3, A4, A5, A8, A9, A10 and A11.
+- A6 and A7 were removed at the owner's request. Do not recreate them or renumber the remaining IDs without explicit instruction.
+- A-series overview source: `public/sites/a-series/index.html`.
+- Public overview: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/a-series/
+- A8 — Light Editorial.
+- A9 — Dark Passage.
+- A10 — Brick Archive.
+- A11 — Green Reclaim.
+- A1–A5 remain existing earlier A-series variants.
 
-## 5. Repository and deployment architecture — verified 2026-12-25
+On 2026-12-28 the owner said A9 appears to be the last A-series site still to finish. Therefore A9 is the current owner-designated focus. This does not imply that every other concept is accepted or that all client presentation decisions are closed.
 
-Repository: [website-psychotherapie](https://github.com/vladkovskii3-collab/website-psychotherapie)  
+## 4. Current A9 state
+
+Source: `public/sites/b1-j/index.html` on `design/12-sites-gallery`.
+
+Final photo mapping recovered from GitHub Issue #9, A9 Dark comment:
+- Hero background: photo #6, `pexels-onkysf-27530488`, 6000×4000.
+- Separate Hero card: photo #2, `pexels-mogilat-5525034`, 7952×5304; subtle `brightness(.82)` retained.
+- Translucent background under “Der Rahmen der Gruppen”: photo #4, `pexels-betusmusum-13967486`, 5184×3456.
+- Small image beside “Wartezimmer und Türöffnung”: photo #5, `pexels-faceless-36449565`, 3993×2994.
+
+The group-note horizontal offset was aligned to A10: `margin-left:4%` in both base and mobile CSS. The exact German/Russian note, typography and other layout properties were preserved.
+
+A-series overview copy and metadata now state nine concepts. A6/A7 are absent; A1–A5 and A8–A11 remain.
+
+The final source mappings were re-read and the related Pages runs completed successfully. The owner reviewed the mobile result and approved the final photo sequence. Agent-side independent browser/network and desktop viewport QA were not performed; do not claim those checks.
+
+See the dated A9 entries in `docs/ACTIVITY_LOG.md` and the Notion working history for exact commits, run IDs and correction history.
+
+## 5. Repository and deployment architecture — verified 2026-12-28
+
+Repository: https://github.com/vladkovskii3-collab/website-psychotherapie  
 Default branch: `main`  
-Current `main` head at reconstruction: `ea6d0d6a0e45340cbd27b8a5251fdd4bbd42fd42`.
+Website source branch: `design/12-sites-gallery`  
+Current source head at this reconciliation: `7b15d8daf5cf02bcb735d724ca9195dc9c790d20` (documentation-history commit; source pages contain the preceding A9/A-series changes).
 
-Important distinction:
-- `main` is the repository default branch and the trigger branch for GitHub Pages.
-- `.github/workflows/pages.yml` on `main` checks out `design/m3-art-space` and uploads its `public/` directory.
-- Therefore `design/m3-art-space` is the actual published website-content branch for the current Pages workflow.
-- `design/m4-experimental-minimalism` is the isolated M4 working branch.
-- The M4 HTML was copied to `public/sites/m4/index.html` on the deployment-source branch; the published M4 file blob SHA observed during reconstruction was `d332bf70d945d7cac5176d5920e042a3717c75fb`.
-- M4 source file: `public/sites/m4/index.html`.
-- M4 implementation passport: `docs/M4-EXPERIMENTAL-MINIMALISM.md` on the M4 working branch.
-- Public M4 URL: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/
-- Public catalogue: https://vladkovskii3-collab.github.io/website-psychotherapie/
+GitHub Pages:
+- The workflow is triggered from `main`.
+- The workflow checks out `design/12-sites-gallery`.
+- It publishes the `public/` directory from that source branch.
+- The root catalogue is `public/index.html`.
+- The A-series overview is `public/sites/a-series/index.html`.
+- Individual concept pages are under `public/sites/`.
 
-GitHub Actions:
-- Pages workflow run #57, run ID `51814191617`, completed with conclusion `success` on 2026-12-25.
-- This confirms deployment completed; it does not confirm visual quality, browser behavior or acceptance.
+Always inspect `.github/workflows/pages.yml` before deployment; this description is a dated snapshot, not a substitute for checking the actual workflow. A commit to `main` can trigger publication but does not itself supply the website HTML.
 
-Other verified repository facts:
-- The root `README.md` on `main` was only 94 bytes at reconstruction.
-- Recursive tree inspection of `main` showed no root `AGENTS.md` and no `docs/` directory.
-- Open PR #5 is an M3 PR from `design/m3-art-space` to `design/12-sites-gallery`; it is not an M4 PR and must not be mistaken for one.
-- The existing workflow name still says “M1–M3” although its source branch now contains M4. This is a documentation inconsistency to review later; do not change the deployment workflow as part of this documentation setup.
+Documentation:
+- Repository-wide operating documentation is maintained separately on `docs/project-operating-system`.
+- Draft PR #6: https://github.com/vladkovskii3-collab/website-psychotherapie/pull/6
+- PR #6 is open, Draft and unmerged. Documentation updates belong on that existing branch/PR. Do not merge it or change `main` without explicit owner authorization.
+- The active design branch also has its own activity log; keep the two records aligned where the current work is mirrored.
 
-## 6. Branch safety
+## 6. Content boundaries
 
-Do not merge design branches wholesale into `main`. Do not change the deployment source or workflow without a separate plan and explicit authorization. Before changing any branch, inspect its current head and diff.
+- Use only facts and original copy confirmed by the psychologist.
+- Do not invent qualifications, services, testimonials, outcomes, fees, dates, opening hours, group schedules or insurance guarantees.
+- Keep the psychologist's original German text distinct from editorial Russian translations.
+- Do not imply that individual-therapy availability or terms automatically apply to future group therapy.
+- Do not add an online booking system or FAQ unless the owner explicitly changes scope.
+- See the detailed confirmed content passport and historical source notes below before changing public copy.
 
-Documentation work is being prepared on a separate branch so the existing default/deployment trigger branch is not modified without review.
+## 7. Image and asset rules
 
-## 7. Visual references and user assets
+- Recover exact selections from the current conversation, Notion history and GitHub Issue #9 / activity log before asking the owner to repeat them.
+- A direct owner instruction to use a specific original in a specific page location is explicit authorization for that placement. Do not extend that permission to other pages or uses.
+- Preserve the original source, dimensions, author/credit and permission information. Do not substitute similar images for exact selected images.
+- Check every mapping and image reference independently. Deployment success does not prove that the correct image rendered in the browser.
 
-The architectural images supplied in the 2026-12-25 conversation are design references only. They are not approved site assets. Do not copy, crop, edit, upload or embed them in M4 without explicit permission.
+## 8. Verification and acceptance
 
-## 8. Current state and next actions
+Report evidence separately:
+1. source/diff readback;
+2. static validation or automated tests;
+3. Pages workflow and artifact;
+4. actual browser rendering/network behavior at named viewports;
+5. owner visual acceptance.
 
-1. Establish and review the repository operating documentation.
-2. Inspect the actual published M4 page and compare it with the agreed Experimental Minimalism brief and the owner's visual feedback.
-3. Create a written defect diagnosis with evidence, prioritizing the mobile layout.
-4. Propose a materially different M4 composition before implementation.
-5. Implement only after the direction is clear; keep M4 isolated.
-6. Run static checks, then real browser QA on mobile and desktop.
-7. Verify deployment separately and obtain explicit owner acceptance.
-8. Only after M4 acceptance may work move to M5.
+A commit or successful Pages run is not browser QA. A user screenshot/approval is valid owner feedback, but does not imply that the agent independently ran browser checks. Acceptance is tracked per concept.
 
-## 9. Source links
+## 9. Current next action
 
-- [Notion — main project page](https://app.notion.com/p/43f89dc36bd1816092faf84d0faf5f8f)
-- [Notion — working page and development history](https://app.notion.com/p/44189dc36bd1818e9001dc59b28375a8)
-- [GitHub repository](https://github.com/vladkovskii3-collab/website-psychotherapie)
-- [Pages workflow](https://github.com/vladkovskii3-collab/website-psychotherapie/blob/main/.github/workflows/pages.yml)
-- [M4 implementation branch](https://github.com/vladkovskii3-collab/website-psychotherapie/tree/design/m4-experimental-minimalism)
-- [M4 published page](https://vladkovskii3-collab.github.io/website-psychotherapie/sites/m4/)
+Continue with A9 as the current owner-designated A-series focus. Do not start a different concept, change unrelated pages, alter global navigation or redesign the site unless the owner asks. If A9 is considered complete after the current visual review, ask for/record explicit closure rather than assuming it.
+
 
 
 ## 10. Psychologist-confirmed content and operational constraints — recovered from Notion
