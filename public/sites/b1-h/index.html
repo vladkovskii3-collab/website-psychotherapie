@@ -123,12 +123,15 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:18px 0 26px;f
 
 /* A8 Light — translucent architectural image behind the group framework section, using A10's overlay proportions */
 #teilnahme{
+ position:relative;
  background:linear-gradient(90deg,
-  color-mix(in srgb,var(--paper) 96%,transparent) 0%,
-  color-mix(in srgb,var(--paper) 90%,transparent) 63%,
-  color-mix(in srgb,var(--paper) 47%,transparent) 100%),
+  color-mix(in srgb,var(--paper) 88%,transparent) 0%,
+  color-mix(in srgb,var(--paper) 76%,transparent) 55%,
+  color-mix(in srgb,var(--paper) 38%,transparent) 100%),
  url("https://github.com/user-attachments/assets/9c390027-45b1-4c1d-9164-b69693682420") center/cover no-repeat;
 }
+/* Remove the inherited A7 section-body photo so it cannot cover the requested A8 background. */
+#teilnahme .section-body{background:none!important}
 </style></head><body>
 <header class="shell topbar">
 <a class="wordmark" href="../../"><span>Räume für</span><em>innere Bewegung</em></a>
