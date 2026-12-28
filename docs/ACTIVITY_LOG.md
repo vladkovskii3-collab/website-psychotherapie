@@ -644,3 +644,29 @@
 - Planned versioning: update operating protocol from v1.0 to v1.1 because normative branch, acceptance and documentation-reconciliation rules are being corrected. Keep Notion MCP API `instructions_version=0.0.7` unchanged; it is unrelated to the project protocol version.
 - Checks planned: re-read exact diffs; search for obsolete M4-only/A-series-12/m3-art-space deployment claims; verify docs links and current branch/workflow references; append completion to GitHub and Notion. No deployment or browser QA applies to documentation-only changes.
 - Next: update the four documentation files on the existing PR branch, preserve historical records, then synchronize the completed record to the existing Notion project working-history page.
+
+## PSY-2026-12-28-DOC-REFRESH-001 — completed — 2026-12-28T08:31:10+01:00
+
+- Status: completed; documentation-only. No website source, assets, Pages workflow, deployment settings or production pages changed.
+- Reconciled the existing documentation branch `docs/project-operating-system` and existing Draft PR #6 (base `main`; remains open/unmerged).
+- Updated:
+  - `README.md`: current project overview, nine-entry A-series, A9 as current owner-designated focus, source/deployment architecture and documentation links.
+  - `AGENTS.md`: revision 1.1; corrected the active Pages source branch; removed obsolete M4-only global blocker; clarified per-concept acceptance and explicit authorization for owner-selected original photos; added mandatory documentation-drift correction and versioning.
+  - `docs/OPERATING_PROTOCOL.md`: version 1.1; added version history, corrected Pages source to `design/12-sites-gallery`, clarified A-series vs original M/B/L programme, per-concept acceptance, same-task documentation correction and version updates.
+  - `docs/PROJECT_CONTEXT.md`: replaced the obsolete M4-only current-state header with verified current programme structure, A1–A5/A8–A11 inventory, A9 final photo mapping, current source branch, Pages architecture and QA boundaries. Preserved all detailed psychologist-confirmed content and dated historical notes below the content-passport boundary.
+  - `docs/README.md`: updated the documentation index and current source/PR references.
+  - `docs/DECISIONS.md`: appended DEC-009, recording A9 as the current A-series focus and per-concept acceptance, without deleting DEC-007/DEC-008 history.
+- Commits on `docs/project-operating-system`:
+  - README: `b0ad0824386ce1f1f604278bdbc68b94a307daf5`
+  - AGENTS first update: `3bb85ad1e0a228dad61c397a905b0be4dd7c5c17`; formatting/stale-rule correction: `d5d821806b9db3197fbb67086806c6101722e8a9`
+  - Operating Protocol v1.1: `77bc9d6a584b5552680472f92f7f839bb0b40fd3`
+  - Project Context: `232ae7943e274566dac80d7848ad61c6b2fbf44a`
+  - Documentation index: `dbda37b4c140c791f75178a188c26a3b81b57124`
+  - Decision DEC-009: `5b4f50c3bd4c89655987bc1680992ff2ea0e19cb`
+- Verification: re-fetched all five updated documents; confirmed AGENTS contains no literal escaped-newline formatting errors, no obsolete M4 global blocker and no old `design/m3-art-space` deployment source. Confirmed protocol version 1.1. Project Context now distinguishes the 12 M/B/L programme from the nine-entry A-series and records A9 as current focus. Old dated records remain as history; historical entries may still mention superseded states.
+- Current Pages workflow was independently re-read on `main`: it checks out `design/12-sites-gallery` and uploads `public/`. No workflow modification or deployment was performed.
+- PR #6 remains Draft/open/unmerged: https://github.com/vladkovskii3-collab/website-psychotherapie/pull/6 . Documentation changes are isolated from the website source and production branch.
+- Notion: matching project-history record and current project summary/next step are being synchronized on the existing pages; verify before claiming full synchronization.
+- Skills loaded and applied for this documentation task: GitHub Repository Operator (repository/branch/diff verification); Technical Documentation (Diátaxis, stale-claim reconciliation and source verification); GitHub Pages & Deployment Verifier (read-only verification of the actual Pages source ref). Full instructions were read. No Skill status is promoted: owner acceptance of this documentation result is still pending.
+- Not checked: full automated markdown link checker, live browser QA, actual Pages deployment, and PR merge. These are not required for this docs-only change; PR review/owner acceptance remains pending.
+- Next: owner can review the updated documentation in PR #6. Continue using this existing PR; do not create another regulation or merge without permission.
