@@ -303,3 +303,15 @@
 - Published preview routes: A8 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-i/ ; A9 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-j/ ; A10 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ ; A11 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-l/ .
 - Important limitation: no independent browser screenshot or real-device render was captured in this run. Deployment success proves the Pages artifact was deployed, not that the image widths/offsets look correct at every viewport. Owner refresh and visual confirmation remain required.
 - Next: owner checks A8–A11 on phone and desktop. After the two geometry details are accepted, resume photo selection; do not introduce transparent text overlays yet.
+
+
+## PSY-2026-12-28-A8-DETAIL-TWEAK-006 — уменьшить Concept Image на 5% и сдвинуть влево на 1 мм
+
+- Date/time: 2026-12-28, Europe/Berlin; exact minute not independently captured.
+- Status: source edits completed; deployment pending.
+- Owner request: on the displayed portrait image beside the group-therapy concept text, reduce the photo by approximately 5% and move it 1 mm farther left.
+- Scope: same corresponding image slot across A8, A9, A10 and A11 only. No other layout or content changes.
+- CSS changes in base and responsive rules: width 16.1% → 15.3% (about 5% smaller); height 31.7vw → 30.1vw (about 5% smaller); max-height 270px → 256.5px; left 0.6% → calc(0.6% - 1mm). Top remains 23.8%; object-fit remains cover.
+- Files: public/sites/b1-i/index.html (commit 7ee9d0c46e412f3bf5614ed15a5054322bf1e9e4); b1-j/index.html (b62f1c20df83fec00b8b6cbb4705157e6abc14da); b1-k/index.html (0ba39107318b87fbf380f37cd0d11bc7d770ba31); b1-l/index.html (1cfee22d195d7afeac9860582ed6a2e9b70b4be0). Branch: design/12-sites-gallery.
+- No photographs, text, navigation, unrelated selectors or other concept series changed.
+- Next: trigger the existing Pages workflow through its existing main-branch push trigger, verify the run, then request owner visual confirmation on mobile and desktop. No browser capture is currently available.
