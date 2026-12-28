@@ -427,3 +427,15 @@
 - Static verification: each page had exactly one matching image element and two CSS rules; all were removed and no references remain.
 - GitHub Pages run #218 / ID `52212455323` completed successfully. All image validation, asset upload, Deploy and post-checkout steps passed.
 - Published pages: A8 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-i/ ; A9 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-j/ ; A10 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ ; A11 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-l/ . Browser screenshots were not independently captured; owner visual check required.
+
+
+## PSY-2026-12-28-A8-A11-PALETTE-SWITCHER-014 — рабочие 12 палитр на A8–A11
+
+- Owner requested a functioning palette switcher on A8 Light, A9 Dark, A10 Brick and A11 Green.
+- Root cause: the 12 palette buttons and generic `data-theme` variables already existed, but each A-page used separate hard-coded `--aX-*` colors and hard-coded hero/group overlays; clicking a swatch therefore did not recolor the complete page.
+- Implemented the shared 12 palettes on all four pages: Opaline, Sage, Night Teal, Wine, Blue, Clay, Concrete, Steel, Pure White, Pure Black, Graphite and Forest. Mapped page-specific semantic tokens for canvas/surface, text, muted text, rules, accents, button foregrounds and card borders; made hero and group image overlays respond to the selected palette; connected CTA/tag/facts panels and borders to the tokens.
+- Preserved each concept's original first-load appearance with a page-specific default theme (`a8-default`, `a9-default`, `a10-default`, `a11-default`). Existing user-selected palette persistence remains per page (`a8-theme` … `a11-theme`) and restores on reload. Swatch `aria-pressed` state and browser theme-color metadata update with the selection.
+- No photos, copy, geometry, navigation or other concept pages were changed.
+- Source commits on `design/12-sites-gallery`: A8 `ae16c34e91b2a7763459cbac170c3854c3a6cfbc`; A9 `a775624b5123c2426ff5fe313e28500f78b5c149`; A10 `b6893df6a8d7a60c8b60c8138519e29fc2570a71`; A11 `3b78a59e7bb6af11d639c20c945b9b57e4d3e4d5`.
+- Static verification after commit: each page contains 12 palette mappings and 12 buttons, per-page persistence logic, dynamic hero/group overlays, balanced CSS braces and exactly one style/script block. GitHub Pages run #219 / ID `52212995774` completed successfully; validation, asset upload, Deploy and post-checkout steps passed.
+- Published pages: A8 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-i/ ; A9 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-j/ ; A10 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ ; A11 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-l/ . No independent browser screenshot was captured; owner should test several light/dark palettes on mobile and desktop.
