@@ -409,3 +409,10 @@
 - Changed only the `src` of `.a10-contact-image` in `public/sites/b1-k/index.html`. Contact layout, dimensions, text, other A10 photos and A8/A9/A11 remain unchanged.
 - Source commit on `design/12-sites-gallery`: `5ea6a731e734c996498501a8b92aa33c39406c51`.
 - A Pages workflow trigger commit was created on `main`: `fbffcb3af16fd844e8644cf267ee0ffa597a8c2b`. At log time GitHub had not yet returned a workflow run or status; deployment is NOT confirmed.
+
+
+### PSY-2026-12-28-A10-CONTACT-PHOTO-012 — deployment result
+
+- GitHub Actions Pages run #217 / ID `52212054264` completed successfully. Validation, asset upload, Deploy and post-checkout all passed.
+- Published A10: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ .
+- Contact photo uses the original 3373×4522 attachment from Issue #9, not the screenshot. Browser screenshot not independently captured; owner should refresh and visually confirm.
