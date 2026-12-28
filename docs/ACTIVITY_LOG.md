@@ -584,3 +584,13 @@
 - Source commit: `33fa5743f4b998b9ff74935b4e00b87fa7125cc6`. Повторная проверка исходника: целевой URL — 3 вхождения; старый ошибочный URL — 0; Group URL — 3.
 - Trigger commit для Pages: `6b094bab19b3926eeff58613e1dbdc1b15177a20`. Workflow run #225 / ID `52223630182` поставлен в очередь; deployment ещё не подтверждён на момент записи.
 - Не проверено: live browser render, mobile/desktop crop и визуальная приёмка владельцем.
+
+
+## PSY-2026-12-28-A11-CONTACT-THUMBNAIL-024 — Фото в секции Wartezimmer und Türöffnung
+
+- Владелец прислал фотографию внутреннего пространства заброшенного здания с открытой крышей и окнами и указал заменить маленькую фотографию в нижней секции рядом с текстом **Wartezimmer und Türöffnung**.
+- Сопоставление с 15 оригиналами A11 из GitHub Issue #9: точное совпадение — **A11 photo #8 `pexels-eamon-up-north-366537414-18911980`**, attachment https://github.com/user-attachments/assets/1d947151-059c-468b-b928-f49e403baa48 .
+- В `public/sites/b1-l/index.html` на `design/12-sites-gallery` изменён только `src` элемента `.a11-contact-image` и соответствующий alt-текст. Сохранены CSS-размеры, позиция, crop/object-fit, секционная сетка, тексты и контакты.
+- A11 Hero (#4 `pexels-pixabay-208119`) и Group (#5 `pexels-jackgittoes-761528`) не менялись. Остальные концепты и страницы не менялись.
+- Source commit: `581bbb7caf7fa912634a016db0224976e079d1a6`.
+- Pages trigger commit: `21f17c2b4f62241483171edce7df3460b67d885b`; workflow run #226 / ID `52223980191` — queued на момент записи. Публикация и визуальная проверка ещё не подтверждены.
