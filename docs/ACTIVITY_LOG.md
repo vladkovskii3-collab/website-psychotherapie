@@ -253,3 +253,15 @@
 - Live visual confirmation of the single-line removal still awaits user's refreshed screenshot; public Pages URL is not accessible to the browser capture tool in this environment.
 - Photo research: shortlist of high-resolution Pexels options gathered; no images replaced or uploaded yet pending selection/approval. Candidate pages: 34570253 (abandoned church, arched windows, 6000×3376), 33714196 (abandoned Chemnitz interior, tall windows, 3867×5801), 18279439 (arched abandoned corridor, 5822×3881), 6705404 (historic corridor with arched windows, 5000×3322), 7216014 (large-window abandoned room, 6240×4160). Pexels license permits free commercial use without attribution, but depicted property/architecture rights may still require consideration.
 - Next: refresh A8 and confirm the rule is gone; then select and locally store a cohesive set of photos, preserving all layout and navigation.
+
+
+## PSY-2026-12-28-LOST-PLACES-PHOTO-INBOX-001 — создать inbox для отбора фотографий A8–A11
+
+- Date: 2026-12-28 (Europe/Berlin).
+- Created GitHub Issue #9: https://github.com/vladkovskii3-collab/website-psychotherapie/issues/9.
+- Purpose: collect user-selected Pexels originals for A8 Light, A9 Dark, A10 Brick, A11 Green; plan placement before changing site code.
+- Requested shortlist: approximately 10–15 candidates per concept, with originals and source page URLs where available. Target final set is about 10 images per site (1 hero, 4 gallery, 3 section images, 2 detail/background), flexible after layout review.
+- Issue explicitly prohibits changing HTML/CSS, production assets, existing images, other concept series or navigation during this selection stage.
+- Licensing clarification: Pexels content is governed by Pexels License, not unlicensed. Free commercial use and no mandatory attribution are allowed, subject to prohibited uses and possible third-party rights in depicted people, brands, artwork, buildings or other property. Official terms: https://www.pexels.com/license/ and https://www.pexels.com/terms-of-service/.
+- No photographs have been received, reviewed, committed or deployed yet.
+- Next: user sorts shortlisted originals into four phone-gallery folders and attaches them to Issue #9 comments; then review composition, image role, source and rights before any repository change.
