@@ -1137,3 +1137,12 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - In `public/sites/b1-i/index.html`, replaced only the two A8 hero-background references (base and theme override) from the temporary Pexels image to the selected GitHub attachment. Preserved existing gradient overlay, `center 48% / cover`, layout, content, other A8 photos, navigation and all other concepts.
 - Source commit: `94b16fd0526b20a47106c4312ac0c0e91837efc2` on `design/12-sites-gallery`.
 - Source verification: exactly two hero URL occurrences now point to the selected attachment; old Pexels hero URL no longer appears in A8 HTML. Live browser rendering and mobile/desktop crop verification remain pending.
+
+## 2026-12-28 — Correct A8 hero and small hero card after exact visual comparison
+- User supplied a second reference screenshot and clarified placement: this photo belongs in the small card opposite the hero heading `Psychotherapeutische Praxis in Mainz. Räume für innere Bewegung`, above/on the main hero composition. The prior candidate #13 was not the requested photo.
+- Downloaded and visually compared all 13 original A8 attachments from GitHub Issue #9 against both supplied screenshots. Exact visual matches:
+  - Main hero background: A8 photo #6, `pexels-zhro-164968584-31067859`, 4640 × 6960 px, attachment `https://github.com/user-attachments/assets/35bb0381-6659-4de1-b9d6-a0e41af99a46` (doorway, graffiti, large central window and sunlight on floor).
+  - Small image card beside the heading: A8 photo #2, `pexels-liuuu-_61-2383408-35408828`, 4032 × 6048 px, attachment `https://github.com/user-attachments/assets/395ebe0a-e79e-423e-97b0-9dedeba7bbc6` (damaged room, broken window on left and sunlight across the wall).
+- Corrected only the two CSS background URLs for `.a8-hero-bg` and the `src` of `#a8-hero-card-image` in `public/sites/b1-i/index.html`. Existing overlays, crop/position, card dimensions, text, layout, navigation and all other concepts remain unchanged. The earlier #13 choice was superseded and is no longer used as the hero image.
+- Source commit: `d951fbb8ed13888e53b2f6cce67b86dd6b076e7f` on `design/12-sites-gallery`. Source re-read confirms exactly two main-background references to photo #6 and one card image reference to photo #2; the mistaken #13 and prior temporary card URL are absent.
+- Pages deployment for this corrected commit is pending; browser visual QA and owner confirmation remain outstanding.
