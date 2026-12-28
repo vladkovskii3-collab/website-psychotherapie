@@ -390,3 +390,13 @@
 - A10 page: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ .
 - The Hero card now references the original 4000×6000 Pexels image attachment from Issue #9, not the user's screenshot. The original source image is confirmed visually matching.
 - No independent browser screenshot after deployment was captured. Owner should refresh A10 (hard refresh if cache persists) and confirm rendered sharpness.
+
+
+## PSY-2026-12-28-A10-GROUP-BACKGROUND-011 — заменить полупрозрачный фон секции групп
+
+- Owner clarified placement: the new red-brick photo with two arched windows belongs behind the `Der Rahmen der Gruppen` section, under the facts/table (`18+`, `3–9`, `2`) and its text, replacing only the current semi-transparent background image. Do not replace the table or text.
+- Located the exact original in the existing A10 Brick batch in GitHub Issue #9: image #15, `pexels-baikoo-36784223`, attachment `398764b1-2818-4f7e-90c3-3811197eca15` (original listed as 2000×3000). This is the exact matching double-arched red-brick facade, not the user's screenshot.
+- Changed only the two A10 `.a10-group` background URL declarations in `public/sites/b1-k/index.html`; retained the existing warm overlay gradient and background sizing/position. All group facts, table, copy, layout and all other concept pages remain unchanged.
+- Source commit on `design/12-sites-gallery`: `9abda7ed06724e55dd9fa7d39f932ce4b43a9d7b`.
+- GitHub Pages run #216 / ID `52211543909` completed successfully. All validation, asset upload, Deploy and post-checkout steps passed.
+- Published A10: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ . Browser screenshot not independently captured; owner visual check still required.
