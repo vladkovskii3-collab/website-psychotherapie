@@ -1162,3 +1162,29 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Source commits: A8 `a3bb89aea4c577692efa26b57bd6d8f4ac1f0d95`; A9 `e432f47b097d867fb68f890c96e4f08b6a2f030c`; A11 `58f3e8700a3aeb201e855a55a8c80cd312873148`.
 - Readback verification: all four pages (including A10 reference) now have `4%` left margin in both base and mobile rules; all three target pages contain the exact original note; old `-19.5%` declarations are absent from A8/A9/A11. No other page files changed in this task.
 - Browser screenshot/mobile/desktop visual QA and Pages deployment remain pending.
+
+
+## PSY-2026-12-28-A9-IMAGE-MAPPING-001 — Финальная карта фотографий A9 и разбор ошибок — 2026-12-28
+
+- Дата/время ретроспективной фиксации: 2026-12-28T08:11:29+01:00 (Europe/Berlin, CET).
+- Запрос владельца: найти в GitHub Issue #9 точные оригиналы присланных фотографий и поставить их в четыре конкретных места A9; затем исправить счётчик концептов в каталоге A-series с 8 на 9.
+- Источник изображений: комментарий GitHub Issue #9, ID 8135977983, «А9 Дарк», содержит 12 оригиналов. Совпадения подтверждены по alt/name, attachment URL и размеру из исходного комментария:
+  - Hero background — фото #6 `pexels-onkysf-27530488`, 6000×4000, attachment `2cd29255-9b0c-4c3f-ba38-f259b26c1f50`. Используется в background rules `.a9-hero-bg` для базовой/тематической палитры.
+  - Hero card поверх фона — фото #2 `pexels-mogilat-5525034`, 7952×5304, attachment `a23ed6e0-a2fb-42dc-be4d-991985355919`; отдельная карточка затемняется через существующий CSS `brightness(.82)`.
+  - Полупрозрачный фон секции «Der Rahmen der Gruppen» — фото #4 `pexels-betusmusum-13967486`, 5184×3456, attachment `4cae22e5-c670-4d61-9e57-13c1369d80d4`; сохранён текстовый overlay.
+  - Маленькое фото напротив «Wartezimmer und Türöffnung» — фото #5 `pexels-faceless-36449565`, 3993×2994, attachment `021a8437-1c1f-416c-b764-bc7bf114ca48`.
+- Дополнительная правка: A-series overview `public/sites/a-series/index.html` — заголовок, описание и метаданные исправлены на 9 концептов (DE/RU и SEO). A6 и A7 удалены ранее; оставшиеся ID A1–A5 и A8–A11 дают 9 карточек.
+- Изменения исходников в `design/12-sites-gallery`:
+  - A9 group-note offset по образцу A10: `e432f47b097d867fb68f890c96e4f08b6a2f030c` (вместе с A8/A11 commits, уже отражено в предыдущем Notion record).
+  - A9 Hero background: `1222b6bcd3c8d3c4aa890b043439b4335b3f70c0`.
+  - A9 Hero card: `fb06f0796696e6a5ea2ddabb31d9b09fd1503c9d`.
+  - A9 group background: `fbf51571095a8091ee45588b3d8b661713380be3`.
+  - A9 contact thumbnail: `722ac0740456fdbb77fe339c65eee01ce43ee393`.
+  - A-series count correction: `a16ad51999b0a98c017458e0c61e3bbcb70ecdd5`.
+- Readback of the final `public/sites/b1-j/index.html` confirmed: Hero background URL points to photo #6 in both theme-specific rules; Hero card src points to #2 and the existing `brightness(.82)` remains; group background points to #4 with translucent overlay; contact image src points to #5. Other site sections were not part of these targeted edits.
+- GitHub Pages runs: A9 Hero background run ID `52239519668` — success; Hero card `52240005473` — success; group section `52240755132` — success; contact thumbnail `52241245584` — success. A-series overview count run `52242106613` — success. Run success confirms publication pipeline, not independent browser/network QA.
+- Owner reviewed the live mobile page/screenshots and explicitly approved the final sequence with feedback («Аллилуйя», «Красавчик», «Супер», «Наконец то»). Agent-side live browser, HTTP/content-type, console/network and desktop viewport checks were not performed.
+- Incident: the initial A9 photo mapping was wrong several times, leading to repeated corrective commits and unnecessary user re-checks. The A9 work was not appended to this activity log at the time it was performed, despite the README requirement. This entry is a retrospective repair; earlier incorrect intermediate assignments are superseded by the final mapping above.
+- Skills audit: no relevant Notion Skills were loaded before the original A9 edits, so none are claimed as applied during implementation. After-the-fact review loaded GitHub Repository Operator, GitHub Media & Image Asset Pipeline and GitHub Pages & Deployment Verifier. Their checklists identify missed preflight/diff discipline and missing live URL/browser smoke tests. All three remain «На проверке»; no status was promoted to «Проверено». Individual audit notes were appended to their existing Notion Skill cards.
+- Root cause: mandatory project README and Notion agent/Skills protocol were not followed at task start; no pre-edit inventory/mapping plan was prepared; deployment success was treated as if it confirmed visual output. No additional regulation is required from the owner.
+- Next: use the existing Notion get-context + project guide + GitHub README/PROJECT_CONTEXT + relevant 1–3 Skills before the next non-trivial task; record every meaningful source change in this log and mirror it to the existing Notion project working-history page before reporting completion.
