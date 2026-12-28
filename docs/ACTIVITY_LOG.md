@@ -1115,3 +1115,10 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Published URLs: `/sites/b1-j/` (A9), `/sites/b1-k/` (A10), `/sites/b1-l/` (A11), `/sites/a-series/` (updated overview).
 - Browser limitation: web browser fetch tool could not access GitHub Pages URLs in this session; no actual Android/desktop browser screenshot or visual inspection was performed. Deployment success confirms publication pipeline, not visual QA.
 - Next: user checks A9–A11 on phone/desktop; then replace provisional A8-derived images with a curated set for dark, brick and green atmospheres, and add one footer credits drawer for all image authors/sources.
+
+## 2026-12-28 — A7 concept removed
+- Removed `public/sites/b1-h/index.html` (A7 — Architektur der Bewegung) from `design/12-sites-gallery` at the user's request.
+- Removed only the A7 card from `public/sites/a-series/index.html` and the A7 item from the A-series navigation on A1–A6 and A8–A11.
+- Preserved A1–A6, A8–A11, the global M/B/L navigation, and all other navigation entries.
+- Verified the A7 file returns 404 on the source branch and checked representative A-series pages for remaining A7 links.
+- GitHub Pages deployment requested through the main-branch workflow trigger; deployment run pending at the time of this log entry.
