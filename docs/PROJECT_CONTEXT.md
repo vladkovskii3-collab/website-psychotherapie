@@ -849,3 +849,17 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Local Playwright navigation was blocked by sandbox local-URL restrictions during this turn. Do not claim fresh browser interaction QA for this revision. Physical Android visual acceptance is still pending from the owner.
 - Final links: [L4](https://vladkovskii3-collab.github.io/website-psychotherapie/sites/l4/) · [Pages run #157](https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52073494433) · [12-concept catalog](https://vladkovskii3-collab.github.io/website-psychotherapie/).
 - No other design concepts or photo assets were changed.
+
+
+## A-Serie erweitert: A8–A11 Lost Places — 2026-12-28
+
+- A8 bleibt die freigegebene helle Editorial-Referenz mit Architektur, großen Fenstern und hellem Tageslicht. Das Layout wird als unveränderte Basis für drei zusätzliche Varianten wiederverwendet.
+- A9 — Dark Passage: dunkle verlassene Architektur, tiefe Schatten und dramatisches Licht.
+- A10 — Brick Archive: Backstein, Gewölbe, Bögen und historische Mauern.
+- A11 — Green Reclaim: verlassene Gebäude, die von Pflanzen, Moos und Grün zurückerobert werden.
+- Neue Seiten: `public/sites/b1-j/index.html`, `public/sites/b1-k/index.html`, `public/sites/b1-l/index.html`.
+- Die A-Serien-Navigation A1–A8 wurde additiv auf A1–A11 erweitert; die bestehende M/B/L-Navigation blieb erhalten. A1–A8 wurden nur in ihrem A-Serien-Navigationsblock ergänzt, ihre übrigen Inhalte nicht geändert.
+- Die drei neuen Seiten kopieren das bestätigte A8-Raster, die Inhaltsstruktur und die bestätigten Praxisinformationen. Farb- und Lichtstimmungen unterscheiden sich.
+- Fotomaterial in A9–A11 ist vorläufig aus dem bestehenden A8-Fotosatz übernommen/neu zugeordnet. Es ist ausdrücklich noch keine finale Bildauswahl. Nächster Fotodurchgang: passende hochauflösende Lost-Places-Originale für die vier Atmosphären recherchieren/erzeugen, Quellen und Urheber zentral dokumentieren und Credits als ausklappbaren Footer-Bereich bündeln, nicht unter jedem Bild.
+- Keine neuen Leistungen, Qualifikationen, Termine oder Zusicherungen ergänzt.
+- Deployment muss separat geprüft werden; erfolgreicher Build/Pages-Deploy ersetzt keine visuelle Android-/Desktop-Abnahme.
