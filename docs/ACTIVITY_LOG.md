@@ -335,3 +335,13 @@
 - Commits: A8 `c37cd8696efa738a79c9ac7877c16a0d1d5f0a56`; A9 `75eaff0f838cc13fb3e1968057dd7ce92e70edf2`; A10 `4493addcc2a429e686adf2380c99b6663dda9383`; A11 `fd3de113004a6dc72332f732f211c0e8efdadae7`.
 - No image assets, text, navigation, other image slots, or other concept series changed.
 - Static verification and Pages deployment result to be recorded separately. Browser/device screenshot not captured; owner visual check required.
+
+
+## PSY-2026-12-28-A8-DETAIL-TWEAK-008 — исправить масштаб Hero-карточки по референсу A3
+
+- Owner feedback: A10 Brick main hero background image is approved and must remain unchanged. The portrait card opposite the title/name was still far too small compared with the supplied A3 reference.
+- Root cause: `.a10-hero-card` is an absolutely positioned grid child with `grid-column:8/span 5`; its percentage width is resolved against that 5-column grid area, not the full hero. Previous `42%` therefore rendered at roughly 17.5% of the viewport, not 42% of the viewport.
+- Corrected A8–A11: card width `78%` of the 5-column grid area (about 32.5% of full viewport), `aspect-ratio:.65` (portrait, similar to A3 reference), `height:auto`, `right:16%` of grid area (about 6.7% of viewport), `top:13.3%`. Matching base and mobile rules updated.
+- The current A10 main background photo (Pexels 10083099) was not changed. No other photos, text, navigation, concept/contact image slots or other series were edited.
+- Files/commits on `design/12-sites-gallery`: A8 `27f1792373ada3b3ca9337a2a66f5803e4671585`; A9 `5b22ae4245ba58e413bf13bcb25154624e6e0f32`; A10 `7667ea6b8b70a6bfe55272018929d29801c775c8`; A11 `af46e1311a83b5f02efc1371fc1d7bdf72030dec`.
+- Next: verify static values and deploy; owner visual check required after publication.
