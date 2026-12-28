@@ -1105,3 +1105,13 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Deployment trigger commit на `main`: `f0a68576075d31dcf16a5cd634bb281e6bc561f2`.
 - Не проверено: фактическая загрузка изображений в браузере, Android/desktop screenshot QA, визуальное соответствие атмосферам и live Pages deployment.
 - Следующий шаг: проверить GitHub Pages Actions run; затем открыть A9–A11 на телефоне и desktop. После этого отдельно подобрать/создать фото, собрать авторов/источники и сделать общий выдвижной credits drawer.
+
+
+## PSY-2026-12-28-A9-A11-DEPLOY-002 — GitHub Pages успешно опубликовал A9–A11 — 2026-12-28
+
+- Статус: deployment completed / success.
+- Workflow: [run #208](https://github.com/vladkovskii3-collab/website-psychotherapie/actions/runs/52199743191), run ID `52199743191`; все 12 шагов job `deploy` завершились success, включая Upload gallery и Deploy.
+- Artifact: `github-pages`, ID `18012400509`, 77,509,095 bytes, digest `sha256:4621fef6157482e8e4f5dbb265b3c84c35f12d45ed1762c4e7a1b84479b15a6c`, expired=false.
+- Published URLs: `/sites/b1-j/` (A9), `/sites/b1-k/` (A10), `/sites/b1-l/` (A11), `/sites/a-series/` (updated overview).
+- Browser limitation: web browser fetch tool could not access GitHub Pages URLs in this session; no actual Android/desktop browser screenshot or visual inspection was performed. Deployment success confirms publication pipeline, not visual QA.
+- Next: user checks A9–A11 on phone/desktop; then replace provisional A8-derived images with a curated set for dark, brick and green atmospheres, and add one footer credits drawer for all image authors/sources.
