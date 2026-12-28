@@ -373,3 +373,12 @@
 - Commit on `design/12-sites-gallery`: `d09a00b69a0a2ad32aacd76255bebfcf34ed9d62`.
 - GitHub Pages Actions run #214 / ID `52210532289` completed successfully; validation, artifact upload, Deploy and post-checkout all passed.
 - Published A10: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ . Browser/device screenshot was not independently captured; owner should refresh and visually confirm the image/crop.
+
+
+## PSY-2026-12-28-A10-ORIGINAL-PHOTO-010 — заменить скриншот на исходник из GitHub Issue #9
+
+- Owner reported severe quality loss in the A10 Brick Hero card because the previous implementation had used the uploaded screenshot rather than the original photo.
+- Located the exact original in GitHub Issue #9, A10 Brick upload batch, image #14: `pexels-pratik-patil-921241306-28242881` (attachment `8c71f059-dd75-4e16-9ded-9c4fbefc4281`). Confirmed it visually matches the user's image and verified original JPEG dimensions: 4000×6000, 3.48 MB.
+- Corrected only `public/sites/b1-k/index.html`: Hero card image now references the original high-resolution GitHub Issue attachment URL. No screenshot is used. No A8/A9/A11 page, main Hero background, card geometry, other images or content changed.
+- Source commit on `design/12-sites-gallery`: `27a7ce3567ba883c438ba99e6f7f3785422a2344`.
+- Pages workflow run #215 / ID `52211112683` is in progress. Visual verification after deploy is still required; do not claim the new image is live until run success.
