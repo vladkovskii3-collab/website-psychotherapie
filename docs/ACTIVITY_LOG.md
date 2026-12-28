@@ -363,3 +363,13 @@
 - Published pages: A8 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-i/ ; A9 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-j/ ; A10 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ ; A11 https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-l/ .
 - Static verification: counter, previous/next arrows, four Hero dots and related selector script are absent from all four pages; the vertical A-series card label remains; CSS brace balance and script tag pairing are valid.
 - Browser/device screenshot was not independently captured. Owner should refresh and confirm visual result.
+
+
+## PSY-2026-12-28-A10-HERO-PHOTO-010 — новая фотография карточки A10
+
+- User supplied a portrait photograph of an ivy-covered brick facade with an arched upper window.
+- Replaced only the portrait Hero card image in `public/sites/b1-k/index.html` (A10 Brick). Kept the main Hero background (brick arches), card geometry/position, A10 label, all page copy and every other image unchanged. A8, A9 and A11 were not modified.
+- Added optimized WebP asset `public/assets/a10-hero-card-brick.webp` (180×391; derived from the supplied image) and updated the A10 image alt text.
+- Commit on `design/12-sites-gallery`: `d09a00b69a0a2ad32aacd76255bebfcf34ed9d62`.
+- GitHub Pages Actions run #214 / ID `52210532289` completed successfully; validation, artifact upload, Deploy and post-checkout all passed.
+- Published A10: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ . Browser/device screenshot was not independently captured; owner should refresh and visually confirm the image/crop.
