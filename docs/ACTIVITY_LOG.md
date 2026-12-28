@@ -614,3 +614,11 @@
 - В `public/sites/b1-a/index.html` заменён только пятый элемент массива `photoChoices`: прежний `../../assets/l4/06-silver.jpg` → URL изображения M3. Первые четыре изображения, разметка переключателя (01 / 05), CSS, hero layout и остальные секции не изменялись.
 - Source commit: `98164a1d48094ccc817cdfc2888509079ab13e6b`.
 - Pages trigger commit: `f2952fbf8df1f5beadbcde70b3645b5591ed3791`; GitHub Actions run #229 / ID `52225263328` — queued на момент записи. Live deployment и визуальная проверка ещё не подтверждены.
+
+
+## A6 — удалить лишнюю фотографию — 2026-12-28
+
+- По скриншоту пользователя убрана только лишняя фотография старой галереи из CSS-слоя A6: в `public/sites/b1-f/index.html` декларация `.hero:before` больше не загружает `https://festivation.com/images/authentic-palermo-neighborhoods.webp` (background:none).
+- Основное hero-фото `https://upload.wikimedia.org/wikipedia/commons/c/ce/Lipasmata2.jpg` сохранено. Разметка, текст, сетка, палитры, навигации и остальные концепции не менялись.
+- Source commit: `8f5474e37f82fa2e2400c53dc9a028a99f61de1b` в `design/12-sites-gallery`.
+- GitHub Pages run #229 / ID `52225263328` завершился success, но стартовал до этого source commit и не включает данную правку. Для нового deployment требуется отдельный trigger; live-проверка этой правки пока не выполнена.
