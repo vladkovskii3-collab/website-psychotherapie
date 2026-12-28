@@ -538,3 +538,15 @@
 - GitHub Pages deploy action сообщил Reported success. Опубликованный адрес: https://vladkovskii3-collab.github.io/website-psychotherapie/ ; A11: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-l/ .
 - Ограничение проверки: внешний браузерный просмотр опубликованной страницы из среды агента недоступен, поэтому визуальное появление фото на реальном клиенте пока не подтверждено. Попросить владельца открыть прямую A11 ссылку и обновить страницу без кэша; если фото всё ещё не появятся, отдельно перевести два GitHub attachment URL в локальные public/assets и перепубликовать.
 - Main не сливался с design branch; workflow только забрал branch head для сборки. Другие концепты и страницы не редактировались в этом deploy trigger.
+
+
+## PSY-2026-12-28-A11-PHOTO-021 — Исправлено назначение двух фотографий A11 Green
+
+- Дата/время: 2026-12-28T05:17:15+01:00 (Europe/Berlin).
+- Статус: completed — исходник A11 обновлён; публикация ожидает отдельного запуска Pages workflow.
+- По скриншоту владельца точное совпадение найдено в GitHub Issue #9, A11 Green, фото №9: `pexels-chudin-alexey-27568955`, оригинал 2180 × 3268 px. Файл скачан из исходного GitHub attachment: https://github.com/user-attachments/assets/eaa632f6-895a-4710-abe8-f044a08aae20 .
+- В `public/sites/b1-l/index.html`, ветка `design/12-sites-gallery`, выполнено только перераспределение двух фото: выбранный оригинал установлен в Hero background (3 URL для fallback / Green palette / theme-aware overlay); прежнее Hero background фото `pexels-jackgittoes-761528` перенесено в фон секции Group, под заголовок `Der Rahmen der Gruppen`.
+- Для Group сохранён существующий A10-derived gradient/overlay и crop-паттерн A11; тексты, сетка, навигация, Hero card, другие изображения и остальные страницы не менялись.
+- Source commit: `22f7c6bcf1534fca6dfdfd2828bb7ccd7c9bcecd`. Повторный fetch подтвердил: новый Hero URL — 3 вхождения; перенесённый прежний Hero URL — 3 вхождения в Group; старый временный Pexels placeholder отсутствует.
+- Не проверено: browser screenshot, реальное mobile/desktop отображение, live deployment. Workflow на `main` запускается отдельным trigger; до его выполнения опубликованный сайт не считается обновлённым.
+- Следующий шаг: запустить Pages workflow для актуального head `design/12-sites-gallery`, проверить Actions run и попросить владельца подтвердить crop на телефоне.
