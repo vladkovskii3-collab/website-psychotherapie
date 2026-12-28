@@ -400,3 +400,12 @@
 - Source commit on `design/12-sites-gallery`: `9abda7ed06724e55dd9fa7d39f932ce4b43a9d7b`.
 - GitHub Pages run #216 / ID `52211543909` completed successfully. All validation, asset upload, Deploy and post-checkout steps passed.
 - Published A10: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-k/ . Browser screenshot not independently captured; owner visual check still required.
+
+
+## PSY-2026-12-28-A10-CONTACT-PHOTO-012 — заменить фото в нижнем контактном блоке
+
+- Owner requested the newly supplied image to replace the small image at the end of A10 beside `Wartezimmer und Türöffnung`.
+- Matched the upload to the existing A10 Brick batch in GitHub Issue #9: image #4, `pexels-azamat-hatypov-97167739-26711212`, original 3373×4522, attachment `4f1db9fc-713a-4a63-bf6c-405391b1182d`. Confirmed visually against the user's uploaded image; used the original attachment, not the screenshot.
+- Changed only the `src` of `.a10-contact-image` in `public/sites/b1-k/index.html`. Contact layout, dimensions, text, other A10 photos and A8/A9/A11 remain unchanged.
+- Source commit on `design/12-sites-gallery`: `5ea6a731e734c996498501a8b92aa33c39406c51`.
+- A Pages workflow trigger commit was created on `main`: `fbffcb3af16fd844e8644cf267ee0ffa597a8c2b`. At log time GitHub had not yet returned a workflow run or status; deployment is NOT confirmed.
