@@ -561,3 +561,14 @@
 - Source commit A11: `22f7c6bcf1534fca6dfdfd2828bb7ccd7c9bcecd`.
 - Не проверено: финальный conclusion workflow, live browser render, mobile/desktop crop и пользовательская визуальная приёмка.
 - Следующий шаг: дождаться завершения run #224; записать итог отдельно, не считать сайт опубликованным до статуса success.
+
+
+## PSY-2026-12-28-A11-PHOTO-DEPLOY-022-COMPLETE — A11 Green успешно опубликован
+
+- Дата/время: 2026-12-28T05:18:20+01:00 (Europe/Berlin; время приблизительное).
+- Статус: completed — GitHub Actions run #224 / ID `52223045795`: completed / success. Все шаги job завершились success, включая validations, Upload gallery, Deploy и Post Checkout.
+- Workflow использовал trigger commit `38e9c830156511164bf9b8df717997b19b9d7f20` и source branch `design/12-sites-gallery`, где A11 photo correction находится в commit `22f7c6bcf1534fca6dfdfd2828bb7ccd7c9bcecd`.
+- Artifact `github-pages`, ID `18020259570`, размер 77,512,267 bytes, digest `sha256:77b25f2c07c023742834b3ec70d0692e60a5a52bb4ead54e0531c84d72663ea9`, expired=false.
+- Опубликованный A11: https://vladkovskii3-collab.github.io/website-psychotherapie/sites/b1-l/ .
+- Ограничение: браузерный просмотр GitHub Pages из среды агента недоступен. Успешный Actions подтверждает публикацию, но не подтверждает визуальный crop на Android/desktop и пользовательскую приёмку.
+- Следующий шаг: владелец открывает A11 и проверяет новый Hero кадр и полупрозрачную Group-фотографию; остальные блоки не менялись.
