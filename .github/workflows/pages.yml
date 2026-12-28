@@ -695,3 +695,4 @@ jobs:
 # Redeploy requested 2026-12-28: A8 hero now uses selected GitHub intake photo #13 (Hakan Bicak); only hero background URL changed.
 # Redeploy requested 2026-12-28: corrected A8 hero photo #6 and hero profile card photo #2 after visual comparison of all A8 originals.
 # Redeploy requested 2026-12-28: A8 contact thumbnail now uses the exact spiral-staircase original from GitHub Issue #9 photo #5.
+# Redeploy requested 2026-12-28: align A8/A9/A11 group-note offset with A10 (4%) in desktop and mobile CSS.
