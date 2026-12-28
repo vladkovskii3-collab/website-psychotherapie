@@ -308,7 +308,7 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 <footer class="shell"><span data-de="Alle Kassen und privat" data-ru="Все государственные страховые кассы и частная оплата">Alle Kassen und privat</span><span data-de="Räume für innere Bewegung · Mainz" data-ru="Пространство для внутренних измерений · Майнц">Räume für innere Bewegung · Mainz</span></footer>
 <script>
 const root=document.documentElement;
-const photoChoices=["../../assets/l3/lipotmez-opni-corridor.jpg","../../assets/l4/01-overgrowth.jpg","../../assets/l4/03-stairwell.jpg","../../assets/l4/05-daylight.jpg","../../assets/l4/06-silver.jpg"];
+const photoChoices=["../../assets/l3/lipotmez-opni-corridor.jpg","../../assets/l4/01-overgrowth.jpg","../../assets/l4/03-stairwell.jpg","../../assets/l4/05-daylight.jpg","https://festivation.com/images/authentic-palermo-neighborhoods.webp"];
 const photoButtons=[...document.querySelectorAll("[data-photo]")];
 photoButtons.forEach((button,index)=>button.addEventListener("click",()=>{root.style.setProperty("--hero-photo",`url("${photoChoices[index]}")`);photoButtons.forEach((item,i)=>item.setAttribute("aria-pressed",String(i===index)));document.getElementById("photo-count").textContent=`0${index+1} / 05`;}));
 const swatches=[...document.querySelectorAll("[data-theme-choice]")];
