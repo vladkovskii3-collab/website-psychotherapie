@@ -1087,3 +1087,21 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Development branch `design/b1-visual-directions` synced with A1–A7, comparison, and B1 navigation updates.
 - Static checks passed: doctype, closing HTML, viewport; A1 has five photo buttons and a 5-photo counter; A2/A3/A6/A7 include palette-variable overrides; all A1–A7 pages have correct A6/A7 destinations; comparison includes seven cards.
 - Not yet verified: live browser rendering, Android touch behavior, photo crops, and palette switching in a real browser. These require user visual QA after deployment. The fifth A1 photo uses the existing local L4 asset `06-silver.jpg`; verify it is the exact intended gallery frame during visual review.
+
+
+## PSY-2026-12-28-A9-A11-LOST-PLACES-001 — Созданы три варианта Lost Places — 2026-12-28
+
+- Статус: исходники созданы; публикация и визуальная проверка ожидаются.
+- Запрос: расширить одобренную A8-сетку до четырёх атмосфер Lost Places: A8 светлая архитектура/окна; A9 мрачная заброшка; A10 кирпичная архитектура; A11 заброшенная архитектура с зеленью.
+- Ветка: `design/12-sites-gallery`.
+- Созданы страницы:
+  - `public/sites/b1-j/index.html` — A9 / Dark Passage; commit `9413f75a4feaee3725ceded49bb60be41e669d2d`.
+  - `public/sites/b1-k/index.html` — A10 / Brick Archive; commit `4b58068ab24050d0cbfcce790ddb12cac4fcec57`.
+  - `public/sites/b1-l/index.html` — A11 / Green Reclaim; commit `633b2b1090e001475062561b4d1f64f6dacda78f`.
+- Обновлена A-series navigation A1–A11 в A1–A8 (только блок новой A-навигации; существующая M/B/L навигация сохранена). Добавлены ссылки A9–A11 в `public/sites/a-series/index.html`; карточки и нумерация обновлены до 11 вариантов. Каталог commit `74ecdd6a074d61e960dd7463628d7405316339b2`, коррекция нумерации `a6edbe099e1d78657732337d579204ee1c8f1f61`.
+- Проверки исходников: inline JavaScript в A9/A10/A11 и A-series overview проходит `new Function` syntax parse; проверены наличие hero/concept/group/contact sections, ссылки A9–A11, отсутствие старого префикса `a8-` в новых страницах. Это статическая проверка, не browser rendering.
+- Изменён только A-series nav-блок в A1–A8; содержимое A1–A7 вне этого блока не менялось. Общая M/B/L навигация не менялась.
+- Фото: временно переиспользованы существующие A8 Pexels URLs. Финальные изображения для Dark Passage, Brick Archive и Green Reclaim ещё не подобраны/сгенерированы; авторские кредиты и выдвижной credits drawer пока не реализованы, так как финальный набор изображений отсутствует.
+- Deployment trigger commit на `main`: `f0a68576075d31dcf16a5cd634bb281e6bc561f2`.
+- Не проверено: фактическая загрузка изображений в браузере, Android/desktop screenshot QA, визуальное соответствие атмосферам и live Pages deployment.
+- Следующий шаг: проверить GitHub Pages Actions run; затем открыть A9–A11 на телефоне и desktop. После этого отдельно подобрать/создать фото, собрать авторов/источники и сделать общий выдвижной credits drawer.
