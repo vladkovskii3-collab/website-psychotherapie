@@ -1,3 +1,13 @@
+## PSY-2026-12-29-FINALIST-NAV-002 — обозначения F1–F4
+
+- Date: 2026-12-29 (Europe/Berlin).
+- Renamed only the visible labels in the shortlist navigation: A1 → F1, A2 → F2, A9 → F3, A11 → F4.
+- Mapping and destinations remain unchanged: F1 → A1 (`b1-a`), F2 → A2 (`b1-b`), F3 → A9 (`b1-j`), F4 → A11 (`b1-l`).
+- Updated all four candidate pages on `design/12-sites-gallery`; each page retains exactly one active/current F-label.
+- Existing full A-series and global M/B/L navigation remain unchanged.
+- Readback verification confirmed F1–F4 labels and one active item on each page.
+- Source commits: A1 `2b1dd780261d99c0c29bb920831a3954dadb9838`; A2 `6423206bc6a24305ae1618b6d37e67b1ca609cc6`; A9 `604762e9fb4b08e6c4ba336e0e66d99f3d9b8042`; A11 `b5da87292443d32ef5207fa4313968d453b1c3cf`.
+- No deployment or live browser QA performed.
 ## PSY-2026-12-29-FINALIST-NAV-001 — отдельная навигация финальных кандидатов A1/A2/A9/A11
 
 - Date: 2026-12-29 (Europe/Berlin).
