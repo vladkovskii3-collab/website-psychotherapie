@@ -1,3 +1,19 @@
+## PSY-2026-12-29-FINALIST-NAV-001 — отдельная навигация финальных кандидатов A1/A2/A9/A11
+
+- Date: 2026-12-29 (Europe/Berlin).
+- Request: create a convenient new navigation row beneath the existing navigation for the four shortlisted sites A1, A2, A9 and A11.
+- Changed only these four files on `design/12-sites-gallery`:
+  - `public/sites/b1-a/index.html` (A1), commit `33d0063a983d588c1ed429a20149cb083c8213ff`
+  - `public/sites/b1-b/index.html` (A2), commit `de689003e899685b2634567d50751cfc70b50657`
+  - `public/sites/b1-j/index.html` (A9), commit `e0c7a8a2cf0f54342f9a2e896a6d5c559a0b2b1d`
+  - `public/sites/b1-l/index.html` (A11), commit `0551cdb9e58349176442f91ac1766670817e16a5`
+- Added a fourth-candidate shortlist row directly below the existing full A-series navigation. Links use the current relative site paths. Each page marks its own candidate with `aria-current="page"`.
+- Added responsive horizontal scrolling, mobile sizing and keyboard focus styling. No visible label was added to avoid increasing navigation clutter.
+- Preserved both existing navigation systems: the global M/B/L concept directory and the complete nine-item A-series directory. No other concept pages, photos, copy or site content changed.
+- Readback verification: all four pages contain exactly one finalist row, all four expected links, exactly one active item per page, and the previous two navigation rows remain present.
+- Branch head after the four changes: `0551cdb9e58349176442f91ac1766670817e16a5`.
+- Not done: Pages deployment and live browser visual QA. This is a source-branch change only.
+- Skills loaded/applied: GitHub Repository Operator (safe scoped edits and readback verification); Web Art Director consulted for preserving the established visual system. Frontend Design page was read; its full upstream/source instruction was not available as a complete downloaded skill.
 ## PSY-2026-12-28-A1-PHOTO-TREATMENT-002 — stronger white fade matched to A2
 
 - Date: 2026-12-28 (Europe/Berlin).
