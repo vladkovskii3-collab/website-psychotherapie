@@ -1253,3 +1253,16 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Проверка readback: все четыре новые страницы существуют; F-навигация каждой содержит все четыре F-пути и ровно один `aria-current="page"`. Повторное чтение оригиналов показало исходные SHA без изменений: A1 `a22ab531b4d4fdd72d9bf641225551087482204d`; A2 `b77fded2d44b29fe5456d47fb7abdf223ee4dbdc`; A9 `15d78f27b73a5e6df3fa1dccde91cad7e3e23c32`; A11 `bccfe4bd3715e9bc70e1d9b21b041795796f05c0`.
 - Ограничения проверки: исходные ссылки на общие страницы/галереи в других навигационных рядах намеренно сохранены; визуальная проверка браузером, проверка HTTP-загрузки ресурсов и Pages deployment в этой задаче не выполнялись.
 - Дальнейшие визуальные и контентные изменения выполнять только в `public/sites/f1/`–`f4/`. Не редактировать `b1-a`, `b1-b`, `b1-j`, `b1-l`.
+
+
+## PSY-2026-12-29-FINALISTS-GROUP-SIZE-001 — замена 3–9 на 3+ во всех финалистах
+
+- Запрос владельца: первое общее изменение применить ко всем четырём изолированным сайтам F1–F4 в рабочей ветке `design/12-sites-gallery`.
+- В каждом файле заменено только отображаемое значение `3–9` на `3+` в блоке количества участников группы:
+  - F1 `public/sites/f1/index.html` — commit `e04e855e02b0eee70a2bf70d9494a6d8ff87e789`.
+  - F2 `public/sites/f2/index.html` — commit `6b51822adab6949413c69a26d2b792c52281e8f0`.
+  - F3 `public/sites/f3/index.html` — commit `7c10894c52cf1914f3454d2398d23cb92ffde90e`.
+  - F4 `public/sites/f4/index.html` — commit `7ee6bbb7a8c47ee3814dd8ceb95d1d28ab0fbd16`.
+- Readback: все четыре F-файла содержат `<strong>3+</strong>` и не содержат старое значение `3–9`.
+- Оригиналы A1/A2/A9/A11 не изменены; их SHA остались прежними: `a22ab531b4d4fdd72d9bf641225551087482204d`, `b77fded2d44b29fe5456d47fb7abdf223ee4dbdc`, `15d78f27b73a5e6df3fa1dccde91cad7e3e23c32`, `bccfe4bd3715e9bc70e1d9b21b041795796f05c0`.
+- Другие значения, тексты, стили и навигация не менялись. Deployment и browser visual QA не выполнялись.
