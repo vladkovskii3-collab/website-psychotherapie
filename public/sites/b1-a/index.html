@@ -216,6 +216,13 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 .all-concepts-cta{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:initial}
 .all-concepts-cta a{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:7px 10px;border:1px solid var(--line);background:var(--surface,var(--paper));color:var(--ink);font:500 9px/1.2 var(--mono,var(--sans,Arial,sans-serif));letter-spacing:.08em;text-decoration:none;text-transform:uppercase}
 .all-concepts-cta a:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+/* Shortlist navigation: keep the full concept directories above, add a focused row for the four final candidates. */
+.finalist-directory{width:min(1360px,calc(100% - 72px));margin:0 auto 18px;display:flex;gap:0;overflow-x:auto;overscroll-behavior-x:contain;white-space:nowrap;scrollbar-width:thin;border-bottom:1px solid var(--line)}
+.finalist-directory a{flex:0 0 auto;min-width:48px;text-align:center;padding:9px 13px;text-decoration:none;font:500 10px var(--mono,var(--sans,Arial,sans-serif));letter-spacing:.08em;border:1px solid var(--line);border-bottom:0;color:var(--muted);background:transparent}
+.finalist-directory a[aria-current="page"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.finalist-directory a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:600px){.finalist-directory{width:calc(100% - 28px);margin-bottom:14px}.finalist-directory a{min-width:42px;padding:8px 11px;font-size:9px}}
 </style>
   <meta name="google" content="notranslate">
 </head>
@@ -251,6 +258,9 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 <nav class="a-series-directory" aria-label="A-Serie — 9 Konzepte" data-de-label="9 Konzepte" data-ru-label="9 концептов">
 <a href="../b1-a/" aria-current="page">A1</a><a href="../b1-b/" >A2</a><a href="../b1-c/" >A3</a><a href="../b1-d/" >A4</a><a href="../b1-e/" >A5</a><a href="../b1-i/">A8</a>
 <a href="../b1-j/">A9</a><a href="../b1-k/">A10</a><a href="../b1-l/">A11</a>
+</nav>
+<nav class="finalist-directory" aria-label="Finale Auswahl / Финальный выбор">
+<a href="../b1-a/" aria-current="page">A1</a><a href="../b1-b/">A2</a><a href="../b1-j/">A9</a><a href="../b1-l/">A11</a>
 </nav>
 
 <main class="shell">
