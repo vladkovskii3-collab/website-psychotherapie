@@ -61,12 +61,15 @@ for name, source in sources.items():
             save_variant(im, name, width, quality)
 
 def replace_img(source, old, name, sizes):
+    new_src = f"../../assets/finalists/{name}-640.webp"
     old_attr = f'src="{old}"'
-    new_attr = (f'src="../../assets/finalists/{name}-640.webp" '
+    new_attr = (f'src="{new_src}" '
                 f'srcset="../../assets/finalists/{name}-420.webp 420w, '
                 f'../../assets/finalists/{name}-640.webp 640w, '
                 f'../../assets/finalists/{name}-960.webp 960w" sizes="{sizes}"')
     count = source.count(old_attr)
+    if count == 0 and f'src="{new_src}"' in source:
+        return source
     if count != 1:
         raise RuntimeError(f"Expected one image reference for {name}; found {count}")
     return source.replace(old_attr, new_attr, 1)
