@@ -65,15 +65,15 @@ for name, source in sources.items():
             save_variant(im, name, width, quality)
 
 def replace_img(source, old, name, sizes):
-    pattern = re.compile(r"(<img\\b[^>]*?\\bsrc=['\\\"])"+ re.escape(old) + r"(['\\\"][^>]*>)")
-    def sub(match):
-        tag = match.group(0).replace(old, f"../../assets/finalists/{name}-640.webp")
-        tag = tag[:-1] + f' srcset="../../assets/finalists/{name}-420.webp 420w, ../../assets/finalists/{name}-640.webp 640w, ../../assets/finalists/{name}-960.webp 960w" sizes="{sizes}">'
-        return tag
-    result, count = pattern.subn(sub, source, count=1)
+    old_attr = f'src="{old}"'
+    new_attr = (f'src="../../assets/finalists/{name}-640.webp" '
+                f'srcset="../../assets/finalists/{name}-420.webp 420w, '
+                f'../../assets/finalists/{name}-640.webp 640w, '
+                f'../../assets/finalists/{name}-960.webp 960w" sizes="{sizes}"')
+    count = source.count(old_attr)
     if count != 1:
         raise RuntimeError(f"Expected one image reference for {name}; found {count}")
-    return result
+    return source.replace(old_attr, new_attr, 1)
 
 pages = {
     "f1": ROOT / "sites/f1/index.html",
