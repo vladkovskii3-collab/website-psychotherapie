@@ -1,3 +1,14 @@
+## PSY-2026-12-29-FINALISTS-PERFORMANCE-001 — приоритетная загрузка критических фотографий
+
+- Date: 2026-12-29 (Europe/Berlin).
+- Scope: only independent finalist copies under `public/sites/f1/`–`f4/` on `design/12-sites-gallery`. Original A1/A2/A9/A11 paths were not edited.
+- F1 and F2: added a high-priority preload for the existing first-viewport corridor background image.
+- F3 and F4: added a high-priority preload for the existing first-viewport hero background image and a GitHub host preconnect. Hero-card images now use `fetchpriority="high"` and `decoding="async"`; contact thumbnails use `loading="lazy"` and `decoding="async"`.
+- No image bytes, image URLs, visual styles, text, layout, photo choices, or navigation were changed.
+- Commits: F1 `ed033c4e89f85172c241c91cd49943624aeb4d1f`; F2 `15ee251ac22e3fcb1e8fd526d016b00e1ebe3f49`; F3 `596bdeb4199ef3c36cbf19e191ec7a9c5a183041`; F4 `be4534c66d41f8e6d047180f37d049d07c6d46e3`.
+- Limitations: binary image optimization (WebP/AVIF generation and responsive variants) was not performed because this execution environment could not retrieve image bytes. Do not claim image payload sizes were reduced. Browser/Lighthouse/mobile/desktop verification and deployment were not performed.
+- Next: obtain original image bytes through an available file-transfer path, generate and visually compare responsive WebP/AVIF variants, then update only F1–F4 after validation.
+
 ## PSY-2026-12-29-FINALIST-NAV-002 — обозначения F1–F4
 
 - Date: 2026-12-29 (Europe/Berlin).
