@@ -24,7 +24,6 @@ LOCAL = {
     "f1-overgrowth": ROOT / "assets/l4/01-overgrowth.jpg",
     "f1-stairwell": ROOT / "assets/l4/03-stairwell.jpg",
     "f1-daylight": ROOT / "assets/l4/05-daylight.jpg",
-    "f4-contact": ROOT / "assets/f4-contact-door.webp",
 }
 sources = {}
 for name, url in REMOTE.items():
@@ -57,9 +56,6 @@ for name, source in sources.items():
     im = normalized(source.copy())
     if name.endswith(("-hero", "-group")) or name.startswith(("shared-", "f1-")):
         save_variant(im, name, 1600, 79)
-    elif name == "f4-contact":
-        # The supplied source is already only 320px wide; never upscale or claim extra detail.
-        save_variant(im, name, 320, 82)
     else:
         for width, quality in [(420, 70), (640, 78), (960, 82)]:
             save_variant(im, name, width, quality)
@@ -105,12 +101,13 @@ for key, path in pages.items():
         text = text.replace(REMOTE["f4-hero"], "../../assets/finalists/f4-hero-1600.webp")
         text = text.replace(REMOTE["f4-group"], "../../assets/finalists/f4-group-1600.webp")
         text = replace_img(text, REMOTE["f4-card"], "f4-card", "(max-width: 700px) 72vw, 32vw")
-        # Keep the existing 320px contact source at its native resolution; no fake upscaled srcset.
-        text = text.replace('src="../../assets/f4-contact-door.webp"', 'src="../../assets/finalists/f4-contact-320.webp"')
     if key in ("f3", "f4"):
         text = text.replace('href="' + REMOTE[key+"-hero"] + '"', 'href="../../assets/finalists/' + key + '-hero-1600.webp"')
     path.write_text(text, encoding="utf-8")
     report[key] = {"html_bytes_before": before, "html_bytes_after": path.stat().st_size}
 
+obsolete = OUT / "f4-contact-320.webp"
+if obsolete.exists():
+    obsolete.unlink()
 sizes = {p.name: p.stat().st_size for p in OUT.glob("*.webp")}
 print(json.dumps({"files": len(sizes), "total_bytes": sum(sizes.values()), "outputs": sizes, "pages": report}, indent=2))
