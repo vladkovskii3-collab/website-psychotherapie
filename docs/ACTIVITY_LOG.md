@@ -1237,3 +1237,19 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Skills audit: no relevant Notion Skills were loaded before the original A9 edits, so none are claimed as applied during implementation. After-the-fact review loaded GitHub Repository Operator, GitHub Media & Image Asset Pipeline and GitHub Pages & Deployment Verifier. Their checklists identify missed preflight/diff discipline and missing live URL/browser smoke tests. All three remain «На проверке»; no status was promoted to «Проверено». Individual audit notes were appended to their existing Notion Skill cards.
 - Root cause: mandatory project README and Notion agent/Skills protocol were not followed at task start; no pre-edit inventory/mapping plan was prepared; deployment success was treated as if it confirmed visual output. No additional regulation is required from the owner.
 - Next: use the existing Notion get-context + project guide + GitHub README/PROJECT_CONTEXT + relevant 1–3 Skills before the next non-trivial task; record every meaningful source change in this log and mirror it to the existing Notion project working-history page before reporting completion.
+
+
+## PSY-2026-12-29-FINALISTS-ISOLATION-001 — создание независимых F1–F4 — 29.12.2026 (Europe/Berlin)
+
+- Решение владельца: дальнейшая работа ведётся только над четырьмя финалистами; исходные A1, A2, A9 и A11 должны остаться нетронутыми.
+- Созданы самостоятельные страницы-копии на ветке `design/12-sites-gallery`:
+  - F1: `public/sites/f1/index.html` — исходник A1 `public/sites/b1-a/index.html`.
+  - F2: `public/sites/f2/index.html` — исходник A2 `public/sites/b1-b/index.html`.
+  - F3: `public/sites/f3/index.html` — исходник A9 `public/sites/b1-j/index.html`.
+  - F4: `public/sites/f4/index.html` — исходник A11 `public/sites/b1-l/index.html`.
+- Копии содержат независимый HTML каждого исходного концепта. Общие ресурсы и относительные пути сохранены, поскольку папки находятся на том же уровне вложенности.
+- Внутри только F-навигации копий ссылки перенаправлены на `../f1/`, `../f2/`, `../f3/`, `../f4/`. В каждой копии сохранён один активный пункт. Остальные навигационные ряды и ссылки исходного дизайна оставлены как в оригинале.
+- Создание файлов (отдельные Git commits): F1 `23ccd73de50b16fbfb9b8b037830c9c6cd88144c`; F2 `31b30ea846812c199833a99ee9951f4c66046588`; F3 `954411396c1789eb67e5dcde746b01dec5f341e2`; F4 `6c616651c85e7e7515ae240ff440860c773c9a94`.
+- Проверка readback: все четыре новые страницы существуют; F-навигация каждой содержит все четыре F-пути и ровно один `aria-current="page"`. Повторное чтение оригиналов показало исходные SHA без изменений: A1 `a22ab531b4d4fdd72d9bf641225551087482204d`; A2 `b77fded2d44b29fe5456d47fb7abdf223ee4dbdc`; A9 `15d78f27b73a5e6df3fa1dccde91cad7e3e23c32`; A11 `bccfe4bd3715e9bc70e1d9b21b041795796f05c0`.
+- Ограничения проверки: исходные ссылки на общие страницы/галереи в других навигационных рядах намеренно сохранены; визуальная проверка браузером, проверка HTTP-загрузки ресурсов и Pages deployment в этой задаче не выполнялись.
+- Дальнейшие визуальные и контентные изменения выполнять только в `public/sites/f1/`–`f4/`. Не редактировать `b1-a`, `b1-b`, `b1-j`, `b1-l`.
