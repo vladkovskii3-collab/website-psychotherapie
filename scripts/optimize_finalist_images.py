@@ -65,7 +65,7 @@ for name, source in sources.items():
             save_variant(im, name, width, quality)
 
 def replace_img(source, old, name, sizes):
-    pattern = re.compile(r'(<img\\b[^>]*?\\bsrc=["\\'])' + re.escape(old) + r'(["\\'][^>]*>)')
+    pattern = re.compile(r"(<img\\b[^>]*?\\bsrc=['\\\"])"+ re.escape(old) + r"(['\\\"][^>]*>)")
     def sub(match):
         tag = match.group(0).replace(old, f"../../assets/finalists/{name}-640.webp")
         tag = tag[:-1] + f' srcset="../../assets/finalists/{name}-420.webp 420w, ../../assets/finalists/{name}-640.webp 640w, ../../assets/finalists/{name}-960.webp 960w" sizes="{sizes}">'
