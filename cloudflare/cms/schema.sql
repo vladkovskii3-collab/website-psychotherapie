@@ -7,7 +7,7 @@ CREATE TABLE IF NOT EXISTS site_content (
 );
 
 CREATE TABLE IF NOT EXISTS content_revisions (
-  revision INTEGER PRIMARY KEY AUTOINCREMENT,
+  revision INTEGER PRIMARY KEY,
   content_json TEXT NOT NULL CHECK (json_valid(content_json)),
   updated_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%fZ','now')),
   updated_by TEXT NOT NULL
