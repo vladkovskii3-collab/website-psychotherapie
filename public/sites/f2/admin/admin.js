@@ -7,7 +7,7 @@ const loginStatus=document.getElementById("loginStatus"),saveStatus=document.get
 const fields=document.getElementById("fields"),search=document.getElementById("search"),revisionLabel=document.getElementById("revision");
 const saveButton=document.getElementById("saveButton");let content={},revision=0,language="de",dirty=false;
 document.getElementById("siteLabel").textContent=site.toUpperCase()+" · unabhängige Textversion";
-const api=(path,options={})=>fetch(path,{credentials:"same-origin",...options,headers:{"content-type":"application/json",...(options.headers||{})}});
+const api=(path,options={})=>fetch(path,{credentials:"same-origin",cache:"no-store",...options,headers:{"content-type":"application/json",...(options.headers||{})}});
 function status(node,message,type=""){node.textContent=message;node.className="status "+type;}
 function showEditor(){loginPanel.classList.add("hidden");editorPanel.classList.remove("hidden");}
 function showLogin(){editorPanel.classList.add("hidden");loginPanel.classList.remove("hidden");password.focus();}
@@ -44,7 +44,7 @@ async function checkSession(){
 loginForm.addEventListener("submit",async event=>{
  event.preventDefault();const button=document.getElementById("loginButton");button.disabled=true;status(loginStatus,"Проверяю пароль…");
  try{const response=await api("/api/admin/login",{method:"POST",body:JSON.stringify({password:password.value})});
-  if(!response.ok)throw Error(response.status===429?"Слишком много попыток. Попробуйте позже.":response.status===503?"Авторизация ещё не настроена владельцем сайта.":"Неверный пароль.");
+  if(!response.ok){const messages={401:"Пароль не совпадает с ADMIN_PASSWORD в Preview (HTTP 401).",403:"Запрос отклонён проверкой Origin (HTTP 403).",429:"Слишком много попыток. Подожди 15 минут перед новой попыткой.",500:"Ошибка Pages Function (HTTP 500). Возможна проблема со схемой D1; нужны логи.",503:"Preview не настроен: проверь binding DB и secret ADMIN_PASSWORD (HTTP 503)."};throw Error(messages[response.status]||`Ошибка входа: HTTP ${response.status}.`);}
   password.value="";showEditor();await loadContent();
  }catch(error){status(loginStatus,error.message,"error");}finally{button.disabled=false;}
 });
