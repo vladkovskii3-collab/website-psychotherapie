@@ -13,10 +13,8 @@ The CMS backend lives inside the existing `website-psychotherapie` Pages project
 ## Security model
 
 - No Zero Trust subscription or billing authorization is required.
-- The admin password is stored only as a Cloudflare Pages secret named `ADMIN_PASSWORD_HASH`. Never commit the password or hash to Git.
-- Password hashes use PBKDF2-HMAC-SHA-256 (310,000 iterations, random salt). Generate one locally with Node.js:
-  `ADMIN_PASSWORD='a-long-unique-password' node scripts/create-admin-password-hash.mjs`
-  Then add the printed value as a **secret** named `ADMIN_PASSWORD_HASH` in Pages Settings → Variables and Secrets for the Preview environment. Do not paste the raw password into GitHub.
+- The admin password is stored only as a Cloudflare Pages secret named `ADMIN_PASSWORD`. Never commit the password or hash to Git.
+- Set a strong unique password (at least 16 characters) as a **secret** named `ADMIN_PASSWORD` in Pages Settings → Variables and Secrets for the Preview environment. The password is only read by the server-side login Function and is never stored in Git or D1.
 - Sessions use random 256-bit tokens; only SHA-256 token hashes are stored in D1. Cookies are HttpOnly, Secure, SameSite=Strict, Path=/, and expire after 8 hours.
 - Mutating requests require an exact same-origin Origin header.
 - Failed logins are limited to five per IP hash per rolling 15-minute window.
@@ -32,7 +30,7 @@ The original `schema.sql` creates content and revision tables. If those tables a
 
 1. Keep the existing D1 binding `DB`.
 2. Apply migration `0002-admin-auth.sql` in D1 Console.
-3. In the Pages project settings, add secret `ADMIN_PASSWORD_HASH` for **Preview** only. Generate the hash locally; use a unique password of at least 16 characters.
+3. In the Pages project settings, add secret `ADMIN_PASSWORD` for **Preview** only. Generate the hash locally; use a unique password of at least 16 characters.
 4. Wait for the GitHub Preview deployment from `feature/admin-cms-cloudflare`.
 5. Test `GET /api/content`, unauthenticated admin session (must return 401), invalid login (401), valid login, authenticated save, logout and revision conflict.
 6. Only after Preview QA, configure the Production secret and deploy the selected finalist.
