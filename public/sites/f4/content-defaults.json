@@ -236,6 +236,18 @@
     "stat-languages": {
       "de": "2",
       "ru": "2"
+    },
+    "hero-title-prefix": {
+      "de": "Räume für",
+      "ru": "Пространство для"
+    },
+    "hero-title-line-1": {
+      "de": "innere",
+      "ru": "внутренние"
+    },
+    "hero-title-line-2": {
+      "de": "Bewegung",
+      "ru": "изменения"
     }
   }
 }
