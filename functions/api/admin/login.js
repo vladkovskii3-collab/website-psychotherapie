@@ -16,7 +16,8 @@ async function ipHash(value){
 }
 export async function onRequestPost({request,env}) {
   if(!isSameOrigin(request))return json({error:"forbidden_origin"},403);
-  if(!env.DB||!env.ADMIN_PASSWORD)return json({error:"admin_not_configured"},503);
+  if(!env.DB)return json({error:"database_binding_missing"},503);
+  if(!env.ADMIN_PASSWORD)return json({error:"admin_secret_missing"},503);
   try{
     const key=await ipHash(request.headers.get("CF-Connecting-IP")||"unknown");
     const start=new Date(Date.now()-15*60*1000).toISOString();
