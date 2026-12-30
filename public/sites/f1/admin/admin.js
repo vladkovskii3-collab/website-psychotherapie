@@ -44,7 +44,7 @@ async function checkSession(){
 loginForm.addEventListener("submit",async event=>{
  event.preventDefault();const button=document.getElementById("loginButton");button.disabled=true;status(loginStatus,"Проверяю пароль…");
  try{const response=await api("/api/admin/login",{method:"POST",body:JSON.stringify({password:password.value})});
-  if(!response.ok){const messages={401:"Пароль не совпадает с ADMIN_PASSWORD в Preview (HTTP 401).",403:"Запрос отклонён проверкой Origin (HTTP 403).",429:"Слишком много попыток. Подожди 15 минут перед новой попыткой.",500:"Ошибка Pages Function (HTTP 500). Возможна проблема со схемой D1; нужны логи.",503:"Preview не настроен: проверь binding DB и secret ADMIN_PASSWORD (HTTP 503)."};throw Error(messages[response.status]||`Ошибка входа: HTTP ${response.status}.`);}
+  if(!response.ok){let detail={};try{detail=await response.json();}catch{}const messages={401:"Пароль не совпадает с ADMIN_PASSWORD в Preview (HTTP 401).",403:"Запрос отклонён проверкой Origin (HTTP 403).",429:"Слишком много попыток. Подожди 15 минут перед новой попыткой.",500:"Ошибка Pages Function (HTTP 500). Возможна проблема со схемой D1; нужны логи.",503:detail.error==="database_binding_missing"?"Preview Function не получила D1 binding DB (HTTP 503).":detail.error==="admin_secret_missing"?"Preview Function не получила secret ADMIN_PASSWORD (HTTP 503).":"Preview не настроен: неизвестная причина HTTP 503."};throw Error(messages[response.status]||`Ошибка входа: HTTP ${response.status}.`);}
   password.value="";showEditor();await loadContent();
  }catch(error){status(loginStatus,error.message,"error");}finally{button.disabled=false;}
 });
