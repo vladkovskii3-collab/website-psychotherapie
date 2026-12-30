@@ -240,6 +240,10 @@
     "stat-languages": {
       "de": "2",
       "ru": "2"
+    },
+    "nav-b2-external": {
+      "de": "B2 ↗",
+      "ru": "B2 ↗"
     }
   }
 }
