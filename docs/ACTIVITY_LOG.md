@@ -1302,3 +1302,19 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Updated `cloudflare/cms/README.md` with Pages setup steps. Removed the obsolete standalone Worker entrypoint and its Wrangler configuration. No separate Worker is required.
 - No Cloudflare dashboard resources/settings were changed. D1 has not yet been created or bound; Access application and Pages environment variables are not configured. Backend is not live/production-ready.
 - Next: configure D1 + binding + Pages environment variables for Preview, protect only the preview `/api/admin/*` path with Access, verify GET/PUT/auth/conflict behavior, then implement admin UI and shared text catalog. Production configuration only after Preview acceptance.
+
+## PSY-2026-12-30-SELF-HOSTED-ADMIN-AUTH-003 — авторизация без Zero Trust
+
+- Date: 2026-12-30.
+- Cloudflare Zero Trust onboarding was cancelled by the user because it required authorization for charges beyond free limits. No paid plan was activated and no billing approval was completed.
+- Replaced Access JWT dependency with a self-managed Pages Functions login flow:
+  - `POST /api/admin/login`: checks a server-side `ADMIN_PASSWORD` secret, applies five failed attempts per hashed client IP per rolling 15-minute window, and creates a random 256-bit session token.
+  - `GET /api/admin/session`: checks the opaque session against D1.
+  - `POST /api/admin/logout`: revokes the session and expires the cookie.
+  - `PUT /api/admin/content`: requires a valid session and same-origin Origin header; applies optimistic revision checking and stores a revision snapshot in D1.
+  - `functions/api/admin/_auth.js`: shared session/password/cookie helpers.
+- Session cookie: HttpOnly, Secure, SameSite=Strict, Path=/, 8-hour expiry. Only the SHA-256 token hash is stored in D1.
+- Updated `cloudflare/cms/schema.sql` and added migration `cloudflare/cms/migrations/0002-admin-auth.sql` for `admin_sessions` and `admin_login_attempts`. Existing content tables are preserved.
+- Updated CMS README to document the no-Zero-Trust setup and Preview-first configuration. Password is expected only as a Cloudflare Pages secret `ADMIN_PASSWORD`, never committed to Git.
+- Not yet complete: admin editor UI, full inventory and stable mapping of all visible text on F1–F4, D1 migration application, Pages Preview secret configuration, browser auth/save tests, and Production setup. No Cloudflare dashboard resources were changed by the assistant.
+- Next implementation step: establish stable keys for every editable DE/RU text node across F1–F4, add shared content loader, build mobile-friendly text-only admin UI, then seed D1 and test Preview.
