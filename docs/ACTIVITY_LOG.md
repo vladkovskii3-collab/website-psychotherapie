@@ -1342,3 +1342,13 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Added four copies of the same mobile editor at `public/sites/fN/admin/`; each copy is configured for its own finalist. Text editor currently exposes bilingual nodes carrying `data-de` and `data-ru` (F1/F2: 27 fields each; F3/F4: 26 each).
 - Remaining gap: static visible text without bilingual data attributes (e.g. some names, numeric labels, phone/email text and navigation text) has not yet been fully inventoried or made editable. Do not describe the current field list as complete.
 - Not deployed or tested in a browser. D1 migrations, Pages secret, Preview deployment and mobile QA remain pending.
+
+## PSY-2026-12-30-ADMIN-TEXT-INVENTORY-006 — expanded editable text inventory and consistency audit
+
+- Date: 2026-12-30.
+- Added remaining static visible text fields to F1–F4: practice name, phone, email, brand/location or wordmark, footer copyright, repeated navigation labels (M/B/L/A/F), and numeric values 18+, 3+, 2.
+- Final CMS inventory: F1 60 unique fields / 65 HTML nodes; F2 60 / 65; F3 59 / 59; F4 59 / 59. Repeated F1/F2 navigation labels intentionally share a key so matching navigation copies stay synchronized within that finalist.
+- Readback consistency audit across each HTML and its own `content-defaults.json`: missing keys 0; DE/RU seed mismatches 0.
+- Corrected Russian practice name from the incorrect “Пространство для внутренних измерений” to “Пространство для внутренних изменений” in F1/F2 HTML and all four defaults.
+- Fixed Base64URL character replacement in the IP-hash helper used for login rate limiting.
+- Remaining: browser-visible dynamic photo counter and language toggle are UI controls, not CMS content; document `<title>` is not exposed in the editor. Browser QA, CI, D1 migration application, Cloudflare Preview secret and deployment remain unverified.
