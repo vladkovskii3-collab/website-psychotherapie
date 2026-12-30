@@ -1330,3 +1330,15 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Updated `cloudflare/cms/README.md` to describe four independent panels and separate data records.
 - Important: source implementation only. D1 migrations 0002/0003 have not been applied; Cloudflare Pages Preview secret has not been configured; no Preview deployment or browser QA is confirmed. Do not claim production readiness.
 - Next: inspect the diff and syntax, run build/CI on the feature branch, then apply migrations and configure Preview only after user-controlled Cloudflare setup is ready.
+
+## PSY-2026-12-30-ADMIN-ISOLATION-CORRECTION-005 — отдельные данные для каждого финалиста
+
+- Date: 2026-12-30.
+- Corrected the initial shared-record approach: each finalist now has an independent seed JSON and independent D1 record keyed by `f1`, `f2`, `f3`, or `f4`. No shared text record and no site selector.
+- Added `cloudflare/cms/migrations/0003-independent-finalist-content.sql`.
+- Updated public and admin content APIs to require the explicit finalist key and use separate content/revision rows.
+- Updated each finalist's frontend loader to use its own `content-defaults.json` and `GET /api/content?site=fN`.
+- Removed obsolete root-level shared `public/content-defaults.json`.
+- Added four copies of the same mobile editor at `public/sites/fN/admin/`; each copy is configured for its own finalist. Text editor currently exposes bilingual nodes carrying `data-de` and `data-ru` (F1/F2: 27 fields each; F3/F4: 26 each).
+- Remaining gap: static visible text without bilingual data attributes (e.g. some names, numeric labels, phone/email text and navigation text) has not yet been fully inventoried or made editable. Do not describe the current field list as complete.
+- Not deployed or tested in a browser. D1 migrations, Pages secret, Preview deployment and mobile QA remain pending.
