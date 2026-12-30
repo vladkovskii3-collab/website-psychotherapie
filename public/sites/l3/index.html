@@ -144,8 +144,15 @@ button{font:inherit}
  .hero-image{transform:none}
 }
 </style>
+<style>
+.portfolio-quicknav{width:min(1240px,calc(100% - 40px));margin:0 auto 18px;padding:10px 0;display:flex;flex-wrap:wrap;gap:7px;border-bottom:1px solid rgba(120,120,120,.35);font:500 10px/1.2 Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.portfolio-quicknav a{display:inline-flex;align-items:center;min-height:34px;padding:7px 11px;border:1px solid rgba(120,120,120,.45);color:inherit;text-decoration:none}
+.portfolio-quicknav a:hover,.portfolio-quicknav a:focus-visible{background:currentColor;color:inherit;outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:600px){.portfolio-quicknav{width:calc(100% - 28px);gap:5px}.portfolio-quicknav a{min-height:32px;padding:6px 9px;font-size:9px}}
+</style>
 </head>
 <body>
+<nav class="portfolio-quicknav" aria-label="Portfolio navigation"><a href="../../">12 Konzepte</a><a href="../a-series/">9 Konzepte</a><a href="../finalists/">4 Favoriten ↗</a></nav>
 <a class="skip" href="#main" data-i18n="skip">Zum Inhalt springen</a>
 <header class="topbar">
  <a class="brand" href="../../" aria-label="Räume für innere Bewegung — Alle Konzepte">
