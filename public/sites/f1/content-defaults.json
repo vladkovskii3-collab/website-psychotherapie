@@ -1,0 +1,113 @@
+{
+  "revision": 0,
+  "content": {
+    "text-01": {
+      "de": "Psychotherapie in Mainz",
+      "ru": "Психотерапия в Майнце"
+    },
+    "text-02": {
+      "de": "Alle Konzepte",
+      "ru": "Все концепты"
+    },
+    "text-03": {
+      "de": "Alle A-Konzepte",
+      "ru": "Все концепты A"
+    },
+    "text-04": {
+      "de": "Räume für innere Bewegung",
+      "ru": "Пространство для внутренних измерений"
+    },
+    "text-05": {
+      "de": "Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie",
+      "ru": "Психолог-психотерапевт, специалист по глубинно-психологически ориентированной психотерапии"
+    },
+    "text-06": {
+      "de": "Gruppenpsychotherapie",
+      "ru": "Групповая психотерапия"
+    },
+    "text-07": {
+      "de": "Konzept",
+      "ru": "Концепция"
+    },
+    "text-08": {
+      "de": "Psychodynamische Gruppentherapie",
+      "ru": "Психодинамическая групповая терапия"
+    },
+    "text-09": {
+      "de": "Die Gruppe ist mehr als ein Ort des Austauschs. Sie ist ein Beziehungsraum, in dem sich innere Konflikte und vertraute Beziehungsmuster im gemeinsamen Erleben zeigen und neu verstanden werden können.",
+      "ru": "Группа — это больше, чем место для общения. Это пространство отношений, в котором во взаимодействии с другими могут проявляться внутренние конфликты и привычные модели отношений, чтобы их можно было по-новому осмыслить."
+    },
+    "text-10": {
+      "de": "Ein besonderer Schwerpunkt meiner Praxis liegt in der psychodynamischen Gruppentherapie.",
+      "ru": "Одно из основных направлений моей практики — психодинамическая групповая терапия."
+    },
+    "text-11": {
+      "de": "In der Gruppe begegnen sich Menschen mit unterschiedlichen Lebensgeschichten und Erfahrungen. Im gemeinsamen Erleben und im Austausch miteinander werden persönliche Themen, innere Konflikte und wiederkehrende Beziehungsmuster erfahrbar.",
+      "ru": "В группе встречаются люди с разными жизненными историями и опытом. В совместном переживании и общении становятся заметны личные темы, внутренние конфликты и повторяющиеся модели отношений."
+    },
+    "text-12": {
+      "de": "Die Beziehungen innerhalb der Gruppe eröffnen die Möglichkeit, sich selbst und andere auf eine neue Weise wahrzunehmen und bisher wenig verstandene Zusammenhänge des eigenen Erlebens zu entdecken.",
+      "ru": "Отношения внутри группы дают возможность по-новому воспринимать себя и других, а также замечать связи в собственных переживаниях, которые раньше оставались непонятными."
+    },
+    "text-13": {
+      "de": "So entsteht ein Raum, in dem persönliche Entwicklung, neue Erfahrungen und innere Veränderung möglich werden.",
+      "ru": "Так возникает пространство, в котором становятся возможны личное развитие, новый опыт и внутренние изменения."
+    },
+    "text-14": {
+      "de": "Die Fähigkeit zur Introspektion, also eigene Gedanken, Gefühle und Beziehungsmuster wahrzunehmen und zu reflektieren, ist eine wichtige Voraussetzung für psychodynamische Psychotherapie.",
+      "ru": "Способность к интроспекции, то есть осознавать и осмысливать собственные мысли, чувства и модели отношений, является важной предпосылкой для психодинамической психотерапии."
+    },
+    "text-15": {
+      "de": "Rahmen",
+      "ru": "Формат"
+    },
+    "text-16": {
+      "de": "Der Rahmen der Gruppen",
+      "ru": "Формат групп"
+    },
+    "text-17": {
+      "de": "Teilnehmende pro Gruppe",
+      "ru": "Участников в каждой группе"
+    },
+    "text-18": {
+      "de": "Sprachgruppen",
+      "ru": "Языковые группы"
+    },
+    "text-19": {
+      "de": "Russischsprachige Gruppe",
+      "ru": "Русскоязычная группа"
+    },
+    "text-20": {
+      "de": "Deutschsprachige Gruppe",
+      "ru": "Немецкоязычная группа"
+    },
+    "text-21": {
+      "de": "Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest.",
+      "ru": "Перед участием проводится индивидуальная предварительная встреча. Группы начинают работу после набора необходимого числа участников. Конкретные даты начала пока не определены."
+    },
+    "text-22": {
+      "de": "Kontakt",
+      "ru": "Контакты"
+    },
+    "text-23": {
+      "de": "Wartezimmer und Türöffnung",
+      "ru": "Зал ожидания и вход"
+    },
+    "text-24": {
+      "de": "Ich biete kein Wartezimmer an. Bitte klingeln Sie zu dem vereinbarten Termin. Ich öffne Ihnen umgehend.",
+      "ru": "В моей практике нет зала ожидания. Пожалуйста, позвоните в звонок к согласованному времени. Я сразу же открою Вам."
+    },
+    "text-25": {
+      "de": "Ernst-Ludwig-Straße 12 · 55116 Mainz",
+      "ru": "Ernst-Ludwig-Straße 12 · 55116 Mainz"
+    },
+    "text-26": {
+      "de": "Telefonisch erreichbar montags · 12:00–13:40 Uhr",
+      "ru": "Телефонные обращения по понедельникам · 12:00–13:40"
+    },
+    "text-27": {
+      "de": "Alle Kassen und Selbstzahler",
+      "ru": "Все государственные страховые кассы и частная оплата"
+    }
+  }
+}
