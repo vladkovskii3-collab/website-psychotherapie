@@ -1291,3 +1291,14 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Readback: all four finalist HTML pages fetched; F1/F2 each contain 27 DE + 27 RU data attributes; F3/F4 each contain 26 DE + 26 RU data attributes. This is a preliminary inventory only, not proof that all visible text is covered. Full field mapping and non-data-attribute visible text still need audit.
 - No Worker/D1 resources deployed. No live authentication or database write test performed. Cloudflare account access is not connected in this environment.
 - Security gate before production: configure Cloudflare Access, D1, real account values, exact allowed origins; verify preflight/login behavior and authenticated writes in a browser. Do not deploy until these tests pass.
+
+## PSY-2026-12-30-PAGES-FUNCTIONS-002 — перейти на встроенные Cloudflare Pages Functions
+
+- Date: 2026-12-30.
+- Based on the confirmed existing Cloudflare Pages project `website-psychotherapie.pages.dev`, automatic GitHub deployments, and branch Preview deployments, the standalone Worker scaffold was replaced with Pages Functions in the same project.
+- Added `functions/api/content.js` for public GET of the shared content record.
+- Added `functions/api/admin/content.js` for PUT protected by Cloudflare Access JWT verification (RS256 signature, issuer, audience, expiry, nbf and explicit email allowlist), request size validation and optimistic revision control.
+- D1 binding name is `DB`; schema remains in `cloudflare/cms/schema.sql`. Snapshot insert is conditional on successful update to avoid writing duplicate revisions during concurrent saves.
+- Updated `cloudflare/cms/README.md` with Pages setup steps. Removed the obsolete standalone Worker entrypoint and its Wrangler configuration. No separate Worker is required.
+- No Cloudflare dashboard resources/settings were changed. D1 has not yet been created or bound; Access application and Pages environment variables are not configured. Backend is not live/production-ready.
+- Next: configure D1 + binding + Pages environment variables for Preview, protect only the preview `/api/admin/*` path with Access, verify GET/PUT/auth/conflict behavior, then implement admin UI and shared text catalog. Production configuration only after Preview acceptance.
