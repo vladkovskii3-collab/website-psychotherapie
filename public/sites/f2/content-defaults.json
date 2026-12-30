@@ -108,6 +108,26 @@
     "text-27": {
       "de": "Alle Kassen und Selbstzahler",
       "ru": "Все государственные страховые кассы и частная оплата"
+    },
+    "static-practice-name": {
+      "de": "Dipl.-Psych. Ekaterina Drunk",
+      "ru": "Дипломированный психолог Екатерина Друнк"
+    },
+    "static-phone": {
+      "de": "0157 362 362 59",
+      "ru": "0157 362 362 59"
+    },
+    "static-email": {
+      "de": "praxis-drunk@proton.me",
+      "ru": "praxis-drunk@proton.me"
+    },
+    "static-brand": {
+      "de": "innere Bewegung",
+      "ru": "внутренние изменения"
+    },
+    "static-location": {
+      "de": "Mainz · DE / RU",
+      "ru": "Майнц · DE / RU"
     }
   }
 }
