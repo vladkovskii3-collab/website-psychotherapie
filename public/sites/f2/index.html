@@ -370,7 +370,7 @@ document.getElementById("language").addEventListener("click",()=>{
 </script>
 
 <script>
-(async()=>{try{const fallback=await fetch('../../content-defaults.json',{cache:'no-store'}).then(r=>r.ok?r.json():null);let data=fallback;try{const live=await fetch('../../api/content',{cache:'no-store'}).then(r=>r.ok?r.json():null);if(live&&live.revision>0)data=live;}catch{}if(!data?.content)return;document.querySelectorAll('[data-cms-key]').forEach(node=>{const value=data.content[node.dataset.cmsKey];if(!value)return;node.dataset.de=value.de;node.dataset.ru=value.ru;const lang=document.documentElement.lang==='ru'?'ru':'de';node.textContent=value[lang]??value.de;});}catch(error){console.error('CMS content unavailable',error);}})();
+(async()=>{try{const fallback=await fetch('content-defaults.json',{cache:'no-store'}).then(r=>r.ok?r.json():null);let data=fallback;try{const live=await fetch('/api/content?site=f2',{cache:'no-store'}).then(r=>r.ok?r.json():null);if(live&&live.revision>0)data=live;}catch{}if(!data?.content)return;document.querySelectorAll('[data-cms-key]').forEach(node=>{const value=data.content[node.dataset.cmsKey];if(!value)return;node.dataset.de=value.de;node.dataset.ru=value.ru;const lang=document.documentElement.lang==='ru'?'ru':'de';node.textContent=value[lang]??value.de;});}catch(error){console.error('CMS content unavailable',error);}})();
 </script>
 </body>
 </html>
