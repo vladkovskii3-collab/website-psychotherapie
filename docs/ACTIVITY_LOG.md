@@ -1277,3 +1277,17 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Readback: все четыре F-файла содержат `<strong>3+</strong>` и не содержат старое значение `3–9`.
 - Оригиналы A1/A2/A9/A11 не изменены; их SHA остались прежними: `a22ab531b4d4fdd72d9bf641225551087482204d`, `b77fded2d44b29fe5456d47fb7abdf223ee4dbdc`, `15d78f27b73a5e6df3fa1dccde91cad7e3e23c32`, `bccfe4bd3715e9bc70e1d9b21b041795796f05c0`.
 - Другие значения, тексты, стили и навигация не менялись. Deployment и browser visual QA не выполнялись.
+
+## PSY-2026-12-30-CLOUDFLARE-CMS-001 — изолированный backend scaffold
+
+- Date: 2026-12-30.
+- Created branch `feature/admin-cms-cloudflare` from `design/12-sites-gallery`; current design branch and original concepts were not modified.
+- Added isolated Cloudflare CMS scaffold:
+  - `cloudflare/cms/src/index.js`: Worker API with public content read, Access JWT signature/issuer/audience/expiry/email allowlist validation for writes, strict origin allowlist, optimistic revision check and revision snapshots.
+  - `cloudflare/cms/schema.sql`: D1 tables for current content and immutable revision history.
+  - `cloudflare/cms/wrangler.toml`: deployment config with explicit placeholders; no credentials or real IDs committed.
+  - `cloudflare/cms/README.md`: resource setup and deployment gates.
+- No Supabase project was created or modified. Both WortKontext projects remain untouched.
+- Readback: all four finalist HTML pages fetched; F1/F2 each contain 27 DE + 27 RU data attributes; F3/F4 each contain 26 DE + 26 RU data attributes. This is a preliminary inventory only, not proof that all visible text is covered. Full field mapping and non-data-attribute visible text still need audit.
+- No Worker/D1 resources deployed. No live authentication or database write test performed. Cloudflare account access is not connected in this environment.
+- Security gate before production: configure Cloudflare Access, D1, real account values, exact allowed origins; verify preflight/login behavior and authenticated writes in a browser. Do not deploy until these tests pass.
