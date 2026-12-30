@@ -1318,3 +1318,15 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Updated CMS README to document the no-Zero-Trust setup and Preview-first configuration. Password is expected only as a Cloudflare Pages secret `ADMIN_PASSWORD`, never committed to Git.
 - Not yet complete: admin editor UI, full inventory and stable mapping of all visible text on F1–F4, D1 migration application, Pages Preview secret configuration, browser auth/save tests, and Production setup. No Cloudflare dashboard resources were changed by the assistant.
 - Next implementation step: establish stable keys for every editable DE/RU text node across F1–F4, add shared content loader, build mobile-friendly text-only admin UI, then seed D1 and test Preview.
+
+## PSY-2026-12-30-ADMIN-EDITOR-FOUR-INDEPENDENT-PANELS-004 — редактор текстов F1–F4
+
+- Date: 2026-12-30.
+- Added stable `data-cms-key` identifiers to all bilingual text nodes in the four finalist HTML files. Inventory: F1 27 fields, F2 27, F3 26, F4 26. The different counts reflect actual page content; no structural content was added or removed.
+- Created independent defaults files: `public/sites/f1/content-defaults.json` through `f4/content-defaults.json`.
+- Updated each finalist's loader to read its own defaults and request `GET /api/content?site=fN`. The loader updates text content while retaining the existing DE/RU language attributes and layout.
+- Created the same mobile-friendly text-only admin UI in each finalist: `public/sites/fN/admin/index.html` and `admin.js`. It includes login, DE/RU tabs, search, save, reload, logout, status feedback, and revision-conflict handling. No site selector, media editor, or design controls.
+- Changed backend content APIs to use an explicit allowlist of `f1`–`f4` and separate D1 records. Added `cloudflare/cms/migrations/0003-independent-finalist-content.sql` for `finalist_content` and `finalist_content_revisions`.
+- Updated `cloudflare/cms/README.md` to describe four independent panels and separate data records.
+- Important: source implementation only. D1 migrations 0002/0003 have not been applied; Cloudflare Pages Preview secret has not been configured; no Preview deployment or browser QA is confirmed. Do not claim production readiness.
+- Next: inspect the diff and syntax, run build/CI on the feature branch, then apply migrations and configure Preview only after user-controlled Cloudflare setup is ready.
