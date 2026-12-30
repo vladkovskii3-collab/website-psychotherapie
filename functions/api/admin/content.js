@@ -96,7 +96,7 @@ export async function onRequestPut({ request, env }) {
       ).bind(serialized, nextRevision, email, currentRevision),
       env.DB.prepare(
         "INSERT INTO content_revisions (revision, content_json, updated_by) " +
-        "SELECT revision, content_json, updated_by FROM site_content WHERE id='main' AND revision=?",
+        "SELECT revision, content_json, updated_by FROM site_content WHERE id='main' AND revision=? AND changes() > 0",
       ).bind(nextRevision),
     ]);
     if (!results[0]?.meta?.changes) {
