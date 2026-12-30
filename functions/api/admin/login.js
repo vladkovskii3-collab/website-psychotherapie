@@ -12,7 +12,7 @@ async function matchesSecret(input,secret){
 async function ipHash(value){
   const bytes=new Uint8Array(await crypto.subtle.digest("SHA-256",encoder.encode(value)));
   let binary="";for(const b of bytes)binary+=String.fromCharCode(b);
-  return btoa(binary).replace(/\\+/g,"-").replace(/\\//g,"_").replace(/=+$/g,"");
+  return btoa(binary).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/g,"");
 }
 export async function onRequestPost({request,env}) {
   if(!isSameOrigin(request))return json({error:"forbidden_origin"},403);
