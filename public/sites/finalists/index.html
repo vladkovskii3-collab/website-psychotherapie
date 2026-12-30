@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f2ec">
+<meta name="description" content="Vier ausgewählte Designrichtungen für Räume für innere Bewegung.">
+<title>Vier Favoriten · Räume für innere Bewegung</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f2ec;--ink:#292722;--muted:#716d65;--line:#d9d3c9;--accent:#8a8d79;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--mono:"DM Mono",monospace}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink)}
+body{margin:0;background:var(--paper);font:400 15px/1.55 var(--sans)}
+a{color:inherit}
+.shell{width:min(1240px,calc(100% - 40px));margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
+.brand{font:500 22px/.95 var(--serif);text-decoration:none;display:flex;flex-direction:column}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+nav a{display:inline-flex;align-items:center;min-height:38px;padding:8px 12px;border:1px solid var(--line);text-decoration:none;font:500 10px var(--mono);letter-spacing:.04em;text-transform:uppercase}
+nav a[aria-current=page]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.intro{padding:clamp(54px,9vw,112px) 0 38px;border-bottom:1px solid var(--line)}
+.eyebrow{font:10px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+h1{font:500 clamp(52px,9vw,108px)/.92 var(--serif);letter-spacing:-.055em;margin:20px 0 18px;max-width:900px}
+h1 em{color:var(--accent)}
+.intro p{max-width:620px;color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-left:1px solid var(--line);border-top:1px solid var(--line);margin:34px 0 68px}
+.card{display:flex;flex-direction:column;min-height:280px;padding:clamp(20px,4vw,42px);border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;transition:background .2s}
+.card:hover{background:#ebe7de}
+.meta{font:10px var(--mono);letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+h2{font:500 clamp(30px,4.5vw,52px)/1 var(--serif);letter-spacing:-.035em;margin:38px 0 12px}
+.card p{color:var(--muted);font-size:13px;margin:0 0 30px;max-width:42ch}
+.open{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-top:auto;padding-top:15px;border-top:1px solid var(--line);font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:620px){.shell{width:calc(100% - 28px)}header{align-items:flex-start;flex-direction:column}.brand{font-size:19px}nav{width:100%}nav a{min-height:34px;padding:7px 9px;font-size:9px}.grid{grid-template-columns:1fr;margin-top:22px}.card{min-height:220px;padding:22px}h2{margin-top:28px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header>
+<a class="brand" href="../../"><span>Räume für</span><em>innere Bewegung</em></a>
+<nav aria-label="Portfolio navigation">
+<a href="../../">12 Konzepte</a>
+<a href="../a-series/">9 Konzepte</a>
+<a href="./" aria-current="page">4 Favoriten</a>
+</nav>
+</header>
+<main>
+<section class="intro">
+<div class="eyebrow">Auswahl · Räume für innere Bewegung · Mainz</div>
+<h1>Vier <em>Favoriten.</em></h1>
+<p>Vier ausgewählte Richtungen aus der A-Serie. Öffnen Sie eine Variante, um die jeweilige Website in ihrer eigenen Gestaltung zu erleben.</p>
+</section>
+<section class="grid" aria-label="Vier Favoriten">
+<a class="card" href="../f1/">
+<span class="meta">F1 · A1 / Photo Selector</span>
+<h2>Photo Selector</h2>
+<p>Fotografischer Einstieg mit Bildwechsel und einer klaren, bildorientierten ersten Begegnung.</p>
+<span class="open"><span>Favorit 01 · A1 öffnen</span><span>↗</span></span>
+</a>
+<a class="card" href="../f2/">
+<span class="meta">F2 · A2 / Atmospheric</span>
+<h2>Atmospheric</h2>
+<p>Atmosphärische Bildflächen und eine dunklere, ruhigere visuelle Wirkung.</p>
+<span class="open"><span>Favorit 02 · A2 öffnen</span><span>↗</span></span>
+</a>
+<a class="card" href="../f3/">
+<span class="meta">F3 · A9 / Dark Passage</span>
+<h2>Dark Passage</h2>
+<p>Lost-Places-Architektur mit dramatischem Licht und räumlicher Tiefe.</p>
+<span class="open"><span>Favorit 03 · A9 öffnen</span><span>↗</span></span>
+</a>
+<a class="card" href="../f4/">
+<span class="meta">F4 · A11 / Green Reclaim</span>
+<h2>Green Reclaim</h2>
+<p>Verlassенная архитектура, которую постепенно возвращает себе природа.</p>
+<span class="open"><span>Favorit 04 · A11 öffnen</span><span>↗</span></span>
+</a>
+</section>
+</main>
+<footer><span>© Räume für innere Bewegung</span><span>4 Favoriten · Portfolio</span></footer>
+</div>
+</body>
+</html>
