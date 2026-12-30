@@ -1360,3 +1360,14 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Per-site readback confirms every CMS key exists in its own seed and every DE/RU value matches its HTML data attributes: missing keys 0, mismatches 0.
 - Browser document titles remain outside the editor (metadata, not visible page copy); language switch and dynamic photo counter are interface controls, not editable page content.
 - No browser/Pages deployment or live D1 validation is implied.
+
+## PSY-2026-12-30-ADMIN-COPY-CONSISTENCY-008 — align shared practice facts across F1–F4
+
+- User clarified that the four finalist websites must carry the same actual copy/content; the different field counts are not permission for different site content.
+- Audit identified two factual content differences: F1/F2 displayed the shorter “Mainz · DE / RU” descriptor while F3/F4 displayed “Mainz · Erwachsene · Deutsch / Russisch”; the payment note “Alle Kassen und Selbstzahler” was present in F1/F2 but absent in F3/F4.
+- Aligned F1/F2 location descriptor to the same German/Russian wording already used by F3/F4.
+- Added the same bilingual payment note to F3/F4 footers, preserving their footer design and existing copyright.
+- Re-read all four HTML files and CMS seed JSON files. All visible CMS keys have matching seed entries; DE/RU data attributes match their respective seed values: 0 missing keys, 0 mismatches per finalist.
+- Field counts remain structurally different because F3/F4 split hero heading and professional descriptor into multiple editable spans, while F1/F2 keep some phrases in single fields. This is layout structure, not differing copy. The external B2 navigation label is specific to F1/F2.
+- Hero headings are HTML overlays, not image-baked text. No image assets were edited.
+- No production deployment or browser QA was performed.
