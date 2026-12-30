@@ -1352,3 +1352,11 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Corrected Russian practice name from the incorrect “Пространство для внутренних измерений” to “Пространство для внутренних изменений” in F1/F2 HTML and all four defaults.
 - Fixed Base64URL character replacement in the IP-hash helper used for login rate limiting.
 - Remaining: browser-visible dynamic photo counter and language toggle are UI controls, not CMS content; document `<title>` is not exposed in the editor. Browser QA, CI, D1 migration application, Cloudflare Preview secret and deployment remain unverified.
+
+## PSY-2026-12-30-ADMIN-TEXT-INVENTORY-007 — final hero and navigation fields
+
+- Added the B2 external navigation label to F1/F2 and split the F3/F4 hero title into three editable text spans while preserving the visual emphasis and line break.
+- Final verified inventory: F1 61 unique fields / 66 HTML nodes; F2 61 / 66; F3 62 / 62; F4 62 / 62.
+- Per-site readback confirms every CMS key exists in its own seed and every DE/RU value matches its HTML data attributes: missing keys 0, mismatches 0.
+- Browser document titles remain outside the editor (metadata, not visible page copy); language switch and dynamic photo counter are interface controls, not editable page content.
+- No browser/Pages deployment or live D1 validation is implied.
