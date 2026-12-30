@@ -104,6 +104,26 @@
     "text-26": {
       "de": "Telefonisch erreichbar montags · 12:00–13:40 Uhr",
       "ru": "Телефонные обращения по понедельникам · 12:00–13:40"
+    },
+    "static-phone": {
+      "de": "0157 362 362 59",
+      "ru": "0157 362 362 59"
+    },
+    "static-email": {
+      "de": "praxis-drunk@proton.me",
+      "ru": "praxis-drunk@proton.me"
+    },
+    "static-wordmark": {
+      "de": "Psychotherapie in Mainz",
+      "ru": "Психотерапия в Майнце"
+    },
+    "static-practice-name": {
+      "de": "Dipl.-Psych. Ekaterina Drunk",
+      "ru": "Дипломированный психолог Екатерина Друнк"
+    },
+    "static-footer": {
+      "de": "© RÄUME FÜR INNERE BEWEGUNG",
+      "ru": "© ПРОСТРАНСТВО ДЛЯ ВНУТРЕННИХ ИЗМЕНЕНИЙ"
     }
   }
 }
