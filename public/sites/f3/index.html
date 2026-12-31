@@ -146,10 +146,6 @@ main.a9-page{display:block;width:100%;max-width:none;margin:0;overflow:hidden;ba
 }
 .a9-hero-card img{width:100%;height:100%;object-fit:cover}
 .a9-hero-card img{filter:brightness(.82)}
-.a9-hero-card .a9-card-tag{
- position:absolute;right:0;top:0;padding:10px 11px;background:#c5cdb9;color:#292a25;
- writing-mode:vertical-rl;font:500 9px var(--mono);letter-spacing:.13em;
-}
 .a9-section{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));width:100%;border-bottom:1px solid var(--a9-rule)}
 .a9-index{grid-column:span 2;align-self:stretch;padding:4.3vw 1.5vw 0 3.7vw;color:var(--a9-ink);border-right:1px solid var(--a9-rule)}
 .a9-concept{min-height:48.8vw}
@@ -204,8 +200,7 @@ main.a9-page{display:block;width:100%;max-width:none;margin:0;overflow:hidden;ba
  .a9-profile span{font-size:1.35vw}
  .a9-cta{margin-top:2.8vw;padding:1.45vw 2.5vw;font-size:.9vw}
  .a9-hero-card{right:16%;top:13.3%;width:78%;height:auto;aspect-ratio:.65}
- .a9-hero-card .a9-card-tag{font-size:.9vw;padding:1vw}
-      .a9-section{grid-template-columns:repeat(12,minmax(0,1fr))}
+ .a9-section{grid-template-columns:repeat(12,minmax(0,1fr))}
  .a9-index{grid-column:span 2;padding:4.3vw 1.5vw 0 2.2vw;font-size:1.05vw}
  .a9-concept{min-height:48.8vw}
   .a9-concept-content{grid-column:3/span 10;padding:4.8vw 4.4vw 3.5vw 5.6vw}
@@ -245,8 +240,7 @@ main.a9-page{background:var(--a9-paper);color:var(--a9-ink)}
 .a9-hero-copy .eyebrow,.a9-hero-copy h1,.a9-profile strong,.a9-profile span,.a9-index,.a9-fact strong,.a9-fact span,.a9-frame-note,.a9-contact-content h2,.a9-contact-content p,.a9-contact-links a,.a9-contact-content small{color:var(--a9-ink)}
 .a9-hero-copy h1 em{color:#c6a39f}
 .a9-profile{border-color:var(--a9-rule)}
-.a9-cta,.a9-hero-card .a9-card-tag{background:#b68d91;color:#241a20}
-.a9-hero-card{border-color:#e8d8d5}
+.a9-cta,.a9-hero-card{border-color:#e8d8d5}
 .a9-section{border-color:var(--a9-rule)}
 .a9-index{border-color:var(--a9-rule)}
 .a9-copy{color:var(--a9-ink);border-color:var(--a9-rule)}
@@ -277,8 +271,7 @@ html[data-theme="forest"]{--a9-paper:var(--paper);--a9-ink:var(--ink);--a9-muted
 .a9-hero-bg{background:linear-gradient(90deg,color-mix(in srgb,var(--a9-paper) 88%,transparent) 0%,color-mix(in srgb,var(--a9-paper) 66%,transparent) 42%,color-mix(in srgb,var(--a9-paper) 18%,transparent) 100%),url("../../assets/finalists/f3-hero-1600.webp") center 48%/cover no-repeat}
 .a9-group{background:linear-gradient(90deg,color-mix(in srgb,var(--a9-paper) 68%,transparent) 0%,color-mix(in srgb,var(--a9-paper) 58%,transparent) 63%,color-mix(in srgb,var(--a9-paper) 34%,transparent) 100%),url("../../assets/finalists/f3-group-1600.webp") center/cover no-repeat}
 .a9-hero-copy h1 em{color:var(--a9-accent)}
-.a9-cta,.a9-hero-card .a9-card-tag{background:var(--a9-accent);color:var(--a9-button-ink)}
-.a9-hero-card{border-color:var(--a9-card-border)}
+.a9-cta,.a9-hero-card{border-color:var(--a9-card-border)}
 .a9-facts{background:var(--a9-surface);border-color:var(--a9-rule)}
 .a9-fact,.a9-language-groups,.a9-language-group{border-color:var(--a9-rule)}
 
@@ -334,7 +327,6 @@ html[data-theme="forest"]{--a9-paper:var(--paper);--a9-ink:var(--ink);--a9-muted
   </div>
   <figure class="a9-hero-card">
    <img id="a9-hero-card-image" src="../../assets/finalists/f3-card-640.webp" srcset="../../assets/finalists/f3-card-420.webp 420w, ../../assets/finalists/f3-card-640.webp 640w, ../../assets/finalists/f3-card-960.webp 960w" sizes="(max-width: 700px) 72vw, 32vw" alt="Verlassene Treppe in einem dunklen Gebäude" fetchpriority="high" decoding="async">
-   <span class="a9-card-tag" aria-hidden="true"></span>
   </figure>
  </section>
  <section class="a9-section a9-concept" id="gruppenpsychotherapie">
