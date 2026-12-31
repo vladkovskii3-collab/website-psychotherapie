@@ -752,3 +752,4 @@ jobs:
 # Redeploy requested 2026-12-28: A9 contact thumbnail beside 'Wartezimmer und Türöffnung' now uses original Issue #9 photo #5 (pexels-faceless-36449565); no other site content changed.
 
 # Redeploy requested 2026-12-28: A-series overview copy corrected to nine concepts in German, Russian, metadata and fallback text; only public/sites/a-series/index.html changed on design/12-sites-gallery.
+# Redeploy requested 2026-12-31: publish the latest F1 gallery cleanup and F3/F4 hero white-square removal from design/12-sites-gallery.
