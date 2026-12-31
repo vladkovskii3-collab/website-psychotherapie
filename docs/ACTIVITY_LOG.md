@@ -1393,3 +1393,13 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Ключ `stat-3plus` возвращён в allowlist всех четырёх редакторов F1–F4 и добавлен в defaults каждого сайта со значением 3+ для DE/RU.
 - Остальные исключённые поля навигации и декоративные маркеры не возвращались.
 - Изменены 8 файлов: 4 defaults JSON + 4 admin.js. Preview deployment и браузерная проверка после исправления ещё не подтверждены.
+
+## PSY-2026-12-31-F1-GALLERY-CLEANUP-003
+- Removed the unverified fifth F1 gallery image loaded from `https://festivation.com/images/authentic-palermo-neighborhoods.webp`.
+- Updated F1 gallery selector from 5 to 4 images, including visible counter and button count.
+- Removed the decorative empty card-tag element and its CSS from F3 and F4 hero cards; this was the small white square visible at the top-right of each hero image.
+- Scope: `public/sites/f1/index.html`, `public/sites/f3/index.html`, `public/sites/f4/index.html`.
+- Branch: `feature/admin-cms-cloudflare`.
+- Verified by reading back all three files: Festivation URL absent, exactly four F1 photo buttons, counter 01 / 04, and no F3/F4 card-tag markup or CSS.
+- No CMS, database, authentication, secrets, other photos, F2, production deployment, or other branches changed.
+- Preview deployment/browser visual QA still pending.
