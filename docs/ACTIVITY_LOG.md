@@ -1298,3 +1298,12 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Google Business Profile и Google Maps не настраивались по решению владельца; отдельная возможность обсудить их с Катей остаётся на будущее.
 - Не менялись тексты видимых секций, дизайн, навигация, CMS, D1, авторизация, secrets и Production.
 - Ограничения проверки: изменения закоммичены в отдельную ветку; live deployment, Google Search Console, sitemap submission и browser/mobile QA не выполнялись. Перед запуском нужно выбрать основной сайт, убрать noindex с него, настроить canonical, абсолютные OG URL/image, sitemap и проверить структурированные данные.
+
+
+### SEO schema correction and readback — 31.12.2026
+
+- During standards verification found that `Psychologist` is not a defined Schema.org type. The initial draft used an invalid type and was corrected before merge.
+- F1–F4 now use `MedicalBusiness` for the practice and `Person` for Ekaterina Drunk, linked through `employee` / `worksFor`. No unsupported medical-doctor/Physician claim is made.
+- Readback of all four pages completed. JSON-LD parses as JSON in all four files; expected `MedicalBusiness` and `Person` nodes found; titles, descriptions and temporary noindex confirmed.
+- This is a local syntax/readback check, not an external Schema.org Validator or Google Rich Results Test. No deployment or live crawl test performed.
+- Reference used: Schema.org type guidance and therapist-specific schema analysis; see official vocabulary at https://schema.org/MedicalBusiness and https://schema.org/Person. Background finding that no Psychologist type exists: https://www.seofortherapists.org/schema-markup-for-therapists/ .
