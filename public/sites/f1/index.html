@@ -14,20 +14,33 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Psychologist",
-  "name": "Dipl.-Psych. Ekaterina Drunk",
-  "description": "Dipl.-Psych. Ekaterina Drunk ist psychologische Psychotherapeutin in Mainz. Tiefenpsychologisch fundierte und psychoanalytische Psychotherapie für Erwachsene auf Deutsch und Russisch.",
-  "telephone": "+49 157 36236259",
-  "email": "praxis-drunk@proton.me",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Ernst-Ludwig-Strasse 12",
-    "postalCode": "55116",
-    "addressLocality": "Mainz",
-    "addressCountry": "DE"
-  },
-  "availableLanguage": ["German", "Russian"],
-  "audience": {"@type": "PeopleAudience", "suggestedMinAge": 18}
+  "@graph": [
+    {
+      "@type": "MedicalBusiness",
+      "@id": "#practice",
+      "name": "Praxis Räume für innere Bewegung",
+      "description": "Dipl.-Psych. Ekaterina Drunk ist psychologische Psychotherapeutin in Mainz. Tiefenpsychologisch fundierte und psychoanalytische Psychotherapie für Erwachsene auf Deutsch und Russisch.",
+      "telephone": "+49 157 36236259",
+      "email": "praxis-drunk@proton.me",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Ernst-Ludwig-Strasse 12",
+        "postalCode": "55116",
+        "addressLocality": "Mainz",
+        "addressCountry": "DE"
+      },
+      "availableLanguage": ["German", "Russian"],
+      "employee": {"@id": "#ekaterina-drunk"}
+    },
+    {
+      "@type": "Person",
+      "@id": "#ekaterina-drunk",
+      "name": "Ekaterina Drunk",
+      "honorificPrefix": "Dipl.-Psych.",
+      "jobTitle": "Psychologische Psychotherapeutin",
+      "worksFor": {"@id": "#practice"}
+    }
+  ]
 }
 </script>
 <title>Psychotherapie in Mainz | Ekaterina Drunk · Concrete Structure</title>
