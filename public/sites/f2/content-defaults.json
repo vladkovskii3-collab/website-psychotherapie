@@ -112,6 +112,10 @@
     "static-location": {
       "de": "Mainz · Erwachsene · Deutsch / Russisch",
       "ru": "Майнц · Взрослые · Немецкий / Русский"
+    },
+    "stat-3plus": {
+      "de": "3+",
+      "ru": "3+"
     }
   }
 }
