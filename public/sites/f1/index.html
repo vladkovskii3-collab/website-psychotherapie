@@ -277,7 +277,7 @@ body{background-color:var(--paper)!important;color:var(--ink)}
    <div><p class="name" data-de="Dipl.-Psych. Ekaterina Drunk" data-ru="Дипломированный психолог Екатерина Друнк" data-cms-key="static-practice-name">Dipl.-Psych. Ekaterina Drunk</p><p class="role" data-de="Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie" data-ru="Психолог-психотерапевт, специалист по глубинно-психологически ориентированной психотерапии" data-cms-key="text-05">Psychologische Psychotherapeutin für tiefenpsychologisch fundierte Psychotherapie</p></div>
   </aside>
   <div class="hero-bottom"><span data-de="Gruppenpsychotherapie" data-ru="Групповая психотерапия" data-cms-key="text-06">Gruppenpsychotherapie</span><span data-de="Mainz · Erwachsene · Deutsch / Russisch" data-ru="Майнц · Взрослые · Немецкий / Русский" data-cms-key="static-location">Mainz · Erwachsene · Deutsch / Russisch</span></div>
-  <div class="photo-switch" role="group" aria-label="Fotografie auswählen"><p class="photo-count" id="photo-count">01 / 05</p><button type="button" data-photo="0" aria-label="Foto 1" aria-pressed="true"></button><button type="button" data-photo="1" aria-label="Foto 2" aria-pressed="false"></button><button type="button" data-photo="2" aria-label="Foto 3" aria-pressed="false"></button><button type="button" data-photo="3" aria-label="Foto 4" aria-pressed="false"></button><button type="button" data-photo="4" aria-label="Foto 5" aria-pressed="false"></button></div>
+  <div class="photo-switch" role="group" aria-label="Fotografie auswählen"><p class="photo-count" id="photo-count">01 / 04</p><button type="button" data-photo="0" aria-label="Foto 1" aria-pressed="true"></button><button type="button" data-photo="1" aria-label="Foto 2" aria-pressed="false"></button><button type="button" data-photo="2" aria-label="Foto 3" aria-pressed="false"></button><button type="button" data-photo="3" aria-label="Foto 4" aria-pressed="false"></button></div>
  </section>
  <section class="section" id="gruppenpsychotherapie">
   <p class="section-index" data-de="Konzept" data-ru="Концепция" data-cms-key="text-07">Konzept</p>
@@ -324,9 +324,9 @@ body{background-color:var(--paper)!important;color:var(--ink)}
 <footer class="shell"><span data-de="Alle Kassen und Selbstzahler" data-ru="Все государственные страховые кассы и частная оплата" data-cms-key="text-27">Alle Kassen und Selbstzahler</span></footer>
 <script>
 const root=document.documentElement;
-const photoChoices=["../../assets/finalists/shared-corridor-1600.webp","../../assets/finalists/f1-overgrowth-1600.webp","../../assets/finalists/f1-stairwell-1600.webp","../../assets/finalists/f1-daylight-1600.webp","https://festivation.com/images/authentic-palermo-neighborhoods.webp"];
+const photoChoices=["../../assets/finalists/shared-corridor-1600.webp","../../assets/finalists/f1-overgrowth-1600.webp","../../assets/finalists/f1-stairwell-1600.webp","../../assets/finalists/f1-daylight-1600.webp"];
 const photoButtons=[...document.querySelectorAll("[data-photo]")];
-photoButtons.forEach((button,index)=>button.addEventListener("click",()=>{root.style.setProperty("--hero-photo",`url("${photoChoices[index]}")`);photoButtons.forEach((item,i)=>item.setAttribute("aria-pressed",String(i===index)));document.getElementById("photo-count").textContent=`0${index+1} / 05`;}));
+photoButtons.forEach((button,index)=>button.addEventListener("click",()=>{root.style.setProperty("--hero-photo",`url("${photoChoices[index]}")`);photoButtons.forEach((item,i)=>item.setAttribute("aria-pressed",String(i===index)));document.getElementById("photo-count").textContent=`0${index+1} / 04`;}));
 const swatches=[...document.querySelectorAll("[data-theme-choice]")];
 function setTheme(theme,save=true){
  const active=swatches.find(button=>button.dataset.themeChoice===theme);
