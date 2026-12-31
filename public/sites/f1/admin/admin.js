@@ -6,6 +6,8 @@ const loginForm=document.getElementById("loginForm"),password=document.getElemen
 const loginStatus=document.getElementById("loginStatus"),saveStatus=document.getElementById("saveStatus");
 const fields=document.getElementById("fields"),search=document.getElementById("search"),revisionLabel=document.getElementById("revision");
 const saveButton=document.getElementById("saveButton");let content={},revision=0,language="de",dirty=false;
+const editableKeys=new Set(["text-01","text-04","text-05","text-06","text-08","text-09","text-10","text-11","text-12","text-13","text-14","text-16","text-17","text-18","text-19","text-20","text-21","text-22","text-23","text-24","text-25","text-26","text-27","text-28","text-29","text-30","static-practice-name","static-phone","static-email","static-brand","static-location","static-wordmark","hero-title-prefix","hero-title-line-1","hero-title-line-2"]);
+function pickEditableContent(source){return Object.fromEntries(Object.entries(source||{}).filter(([key,value])=>editableKeys.has(key)&&value&&typeof value==="object"));}
 document.getElementById("siteLabel").textContent=site.toUpperCase()+" · unabhängige Textversion";
 const api=(path,options={})=>fetch(path,{credentials:"same-origin",cache:"no-store",...options,headers:{"content-type":"application/json",...(options.headers||{})}});
 function status(node,message,type=""){node.textContent=message;node.className="status "+type;}
@@ -13,9 +15,9 @@ function showEditor(){loginPanel.classList.add("hidden");editorPanel.classList.r
 function showLogin(){editorPanel.classList.add("hidden");loginPanel.classList.remove("hidden");password.focus();}
 async function loadContent(){
  const fallback=await fetch("../content-defaults.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Не удалось загрузить исходные тексты.");return r.json();});
- content=fallback.content||{};revision=0;
+ content=pickEditableContent(fallback.content||{});revision=0;
  const live=await api("/api/content?site="+site).then(async r=>{if(!r.ok)throw Error("Ошибка загрузки содержимого.");return r.json();});
- if(live.revision>0){content=live.content;revision=live.revision;}
+ if(live.revision>0){content=pickEditableContent(live.content);revision=live.revision;}
  render();revisionLabel.textContent="Версия сохранения: "+revision;dirty=false;status(saveStatus,"Изменений нет.");
 }
 function render(){
@@ -28,8 +30,7 @@ function render(){
   const card=document.createElement("article");card.className="field";
   const head=document.createElement("div");head.className="field-head";
   const title=document.createElement("div");title.className="field-title";title.textContent=(value.de||"Textfeld").slice(0,115);
-  const meta=document.createElement("div");meta.className="field-meta";meta.textContent=key;
-  head.append(title,meta);
+  head.append(title);
   const label=document.createElement("label");label.textContent=language==="de"?"Deutscher Text":"Русский текст";
   const area=document.createElement("textarea");area.value=current;area.rows=Math.min(7,Math.max(2,Math.ceil(current.length/85)));
   area.setAttribute("aria-label",label.textContent+" — "+(value.de||key));
