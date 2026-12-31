@@ -1307,3 +1307,15 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Readback of all four pages completed. JSON-LD parses as JSON in all four files; expected `MedicalBusiness` and `Person` nodes found; titles, descriptions and temporary noindex confirmed.
 - This is a local syntax/readback check, not an external Schema.org Validator or Google Rich Results Test. No deployment or live crawl test performed.
 - Reference used: Schema.org type guidance and therapist-specific schema analysis; see official vocabulary at https://schema.org/MedicalBusiness and https://schema.org/Person. Background finding that no Psychologist type exists: https://www.seofortherapists.org/schema-markup-for-therapists/ .
+
+
+### SEO content and multilingual audit — 31.12.2026
+
+- Read back the visible body text and language-switch scripts in F1–F4. All four pages describe psychodynamic group therapy, adults 18+, two language groups (German and Russian), and an individual preliminary consultation. The prior SEO description incorrectly described individual psychotherapy and methods not represented in this page's visible content.
+- Corrected the meta description, Open Graph description and JSON-LD practice description in all four pages to match the actual visible service: psychodynamic group therapy in Mainz for adults aged 18+, German/Russian groups, preliminary individual consultation.
+- Re-read the current language implementation: German is the initial HTML language; the Russian text is swapped into the same DOM by client-side JavaScript, the URL does not change, and `document.title` changes only after the visitor clicks the language switch. This is not a separately addressable Russian page.
+- Google Search Central recommends separate URLs for language versions and warns that dynamically swapping content can prevent crawlers from discovering all variants. Therefore Russian SEO cannot be considered complete until a URL-based language architecture is chosen and implemented.
+- F1–F4 remain `noindex,follow`; no sitemap, canonical, hreflang, or language routes were invented while the primary design/domain is undecided. Main publishing branch and Production remain untouched.
+- PR #10 description corrected to document the actual Schema.org types and the new content/language limitations.
+- External references: Google Search Central multilingual sites https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites and localized versions https://developers.google.com/search/docs/specialty/international/localized-versions .
+- Validation still pending: official Schema.org Markup Validator and Google Rich Results Test require a publicly reachable URL or direct markup submission; no successful external test is claimed. Preview/browser QA is also pending.
