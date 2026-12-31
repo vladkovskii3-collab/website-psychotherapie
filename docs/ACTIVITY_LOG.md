@@ -1319,3 +1319,14 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - PR #10 description corrected to document the actual Schema.org types and the new content/language limitations.
 - External references: Google Search Central multilingual sites https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites and localized versions https://developers.google.com/search/docs/specialty/international/localized-versions .
 - Validation still pending: official Schema.org Markup Validator and Google Rich Results Test require a publicly reachable URL or direct markup submission; no successful external test is claimed. Preview/browser QA is also pending.
+
+
+## PSY-2026-12-31-SEO-PAUSED-UNTIL-DESIGN-APPROVAL-003 — SEO отложено до выбора дизайна
+
+- Решение владельца: продолжение SEO и техническая публикационная подготовка выполняются только после того, как Екатерина выберет окончательный дизайн. До этого не создавать языковые URL, canonical, hreflang, sitemap, не снимать noindex и не запускать публикацию.
+- Важное уточнение по услуге: практика предлагает только психодинамическую групповую терапию. Индивидуальная психотерапия не предлагается и не должна рекламироваться/упоминаться в SEO как услуга. Ранее появившееся в SEO-описании упоминание индивидуальной психотерапии было ошибкой; описания в F1–F4 уже исправлены на групповую терапию. Не писать на сайте, что «нет мест для индивидуальной терапии»; просто не позиционировать индивидуальную терапию как услугу. Отдельное предварительное собеседование перед участием в группе — организационный этап, не индивидуальная терапия.
+- Текущий PR #10 остаётся Draft и не слит: https://github.com/vladkovskii3-collab/website-psychotherapie/pull/10 . Ветка seo/technical-foundation опережает design/12-sites-gallery на 21 коммит, отставание 0; diff ограничен docs/ACTIVITY_LOG.md, public/index.html, public/robots.txt и F1–F4.
+- Уже сделано: SEO titles; немецкие meta descriptions; Open Graph и Twitter metadata; JSON-LD MedicalBusiness + Person; временный noindex,follow для F1–F4 и галереи; robots.txt; исправлено описание услуги под фактическую групповую терапию; локальный readback всех четырёх страниц и JSON-LD. Notion project log обновлён.
+- Ещё предстоит после выбора дизайна/основного домена: согласовать архитектуру немецкой и русской версий (отдельные URL, взаимные hreflang); canonical; абсолютные OG URL/image; sitemap; снять noindex только с выбранного основного сайта; подключить Google Search Console; выполнить внешнюю Schema.org/Rich Results проверку и Preview/browser QA.
+- Google Business Profile не создавался и не настраивался. Отдельно обсудить с Екатериной, хочет ли она вообще публичный профиль на Google Maps; не создавать без её согласия.
+- Production и основная publishing-ветка не менялись. CMS, D1, auth и secrets не затронуты.
