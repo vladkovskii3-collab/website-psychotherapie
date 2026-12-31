@@ -1285,3 +1285,25 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Files changed: `public/sites/f1/index.html`, `public/sites/f3/index.html`, `public/sites/f4/index.html`, and this log.
 - No changes to F2, CMS, D1, authentication, secrets, or any other assets.
 - Changes were committed directly to the existing GitHub Pages branch. Deployment status and public visual rendering still need verification.
+
+
+## PSY-2026-12-31-SEO-FOUNDATION-001 — базовая SEO-подготовка финалистов — 31.12.2026
+
+- Рабочая ветка: `seo/technical-foundation`, создана от `design/12-sites-gallery`. Production и основная publishing-ветка не изменялись.
+- F1–F4: заменено общее короткое description на немецкое описание практики с Mainz, Tiefenpsychologie, psychoanalytische Psychotherapie, взрослыми клиентами и немецким/русским языками.
+- F1–F4: добавлены Open Graph title/description/locale, Twitter card и JSON-LD Schema.org типа `Psychologist` с подтверждёнными контактами и адресом практики.
+- F1–F4: добавлен `noindex,follow` как временная защита от индексации четырёх почти одинаковых дизайн-превью до выбора единственного основного сайта и домена. Это намеренно не позволяет поисковикам считать все четыре копии самостоятельными страницами практики.
+- Каталог `public/index.html`: добавлены description и `noindex,follow`, поскольку это галерея дизайн-концепций, а не публичная страница практики.
+- Добавлен `public/robots.txt` с разрешением обхода сайта. Sitemap и canonical намеренно отложены: основной домен/URL ещё не выбран, поэтому сейчас нельзя корректно сформировать абсолютные адреса.
+- Google Business Profile и Google Maps не настраивались по решению владельца; отдельная возможность обсудить их с Катей остаётся на будущее.
+- Не менялись тексты видимых секций, дизайн, навигация, CMS, D1, авторизация, secrets и Production.
+- Ограничения проверки: изменения закоммичены в отдельную ветку; live deployment, Google Search Console, sitemap submission и browser/mobile QA не выполнялись. Перед запуском нужно выбрать основной сайт, убрать noindex с него, настроить canonical, абсолютные OG URL/image, sitemap и проверить структурированные данные.
+
+
+### SEO schema correction and readback — 31.12.2026
+
+- During standards verification found that `Psychologist` is not a defined Schema.org type. The initial draft used an invalid type and was corrected before merge.
+- F1–F4 now use `MedicalBusiness` for the practice and `Person` for Ekaterina Drunk, linked through `employee` / `worksFor`. No unsupported medical-doctor/Physician claim is made.
+- Readback of all four pages completed. JSON-LD parses as JSON in all four files; expected `MedicalBusiness` and `Person` nodes found; titles, descriptions and temporary noindex confirmed.
+- This is a local syntax/readback check, not an external Schema.org Validator or Google Rich Results Test. No deployment or live crawl test performed.
+- Reference used: Schema.org type guidance and therapist-specific schema analysis; see official vocabulary at https://schema.org/MedicalBusiness and https://schema.org/Person. Background finding that no Psychologist type exists: https://www.seofortherapists.org/schema-markup-for-therapists/ .
