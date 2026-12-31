@@ -145,10 +145,7 @@ main.a11-page{display:block;width:100%;max-width:none;margin:0;overflow:hidden;b
  width:78%;height:auto;aspect-ratio:.65;margin:0;border:1px solid #fff;overflow:hidden;
 }
 .a11-hero-card img{width:100%;height:100%;object-fit:cover}
-.a11-hero-card .a11-card-tag{
- position:absolute;right:0;top:0;padding:10px 11px;background:#c5cdb9;color:#292a25;
- writing-mode:vertical-rl;font:500 9px var(--mono);letter-spacing:.13em;
-}
+
 .a11-section{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));width:100%;border-bottom:1px solid var(--a11-rule)}
 .a11-index{grid-column:span 2;align-self:stretch;padding:4.3vw 1.5vw 0 3.7vw;color:var(--a11-ink);border-right:1px solid var(--a11-rule)}
 .a11-concept{min-height:48.8vw}
@@ -203,7 +200,7 @@ main.a11-page{display:block;width:100%;max-width:none;margin:0;overflow:hidden;b
  .a11-profile span{font-size:1.35vw}
  .a11-cta{margin-top:2.8vw;padding:1.45vw 2.5vw;font-size:.9vw}
  .a11-hero-card{right:16%;top:13.3%;width:78%;height:auto;aspect-ratio:.65}
- .a11-hero-card .a11-card-tag{font-size:.9vw;padding:1vw}
+ 
       .a11-section{grid-template-columns:repeat(12,minmax(0,1fr))}
  .a11-index{grid-column:span 2;padding:4.3vw 1.5vw 0 2.2vw;font-size:1.05vw}
  .a11-concept{min-height:48.8vw}
@@ -244,7 +241,7 @@ main.a11-page{background:var(--a11-paper);color:var(--a11-ink)}
 .a11-hero-copy .eyebrow,.a11-hero-copy h1,.a11-profile strong,.a11-profile span,.a11-index,.a11-fact strong,.a11-fact span,.a11-frame-note,.a11-contact-content h2,.a11-contact-content p,.a11-contact-links a,.a11-contact-content small{color:var(--a11-ink)}
 .a11-hero-copy h1 em{color:#647e63}
 .a11-profile{border-color:var(--a11-rule)}
-.a11-cta,.a11-hero-card .a11-card-tag{background:#b6c6a9;color:#243329}
+.a11-cta,
 .a11-hero-card{border-color:#f4f5ed}
 .a11-section{border-color:var(--a11-rule)}
 .a11-index{border-color:var(--a11-rule)}
@@ -275,7 +272,7 @@ html[data-theme="forest"]{--a11-paper:var(--paper);--a11-ink:var(--ink);--a11-mu
 .a11-hero-bg{background:linear-gradient(90deg,color-mix(in srgb,var(--a11-paper) 94%,transparent) 0%,color-mix(in srgb,var(--a11-paper) 75%,transparent) 34%,color-mix(in srgb,var(--a11-paper) 15%,transparent) 70%,color-mix(in srgb,var(--a11-paper) 22%,transparent) 100%),url("../../assets/finalists/f4-hero-1600.webp") center 48%/cover no-repeat}
 .a11-group{background:linear-gradient(90deg,color-mix(in srgb,var(--a11-paper) 96%,transparent) 0%,color-mix(in srgb,var(--a11-paper) 90%,transparent) 63%,color-mix(in srgb,var(--a11-paper) 47%,transparent) 100%),url("../../assets/finalists/f4-group-1600.webp") center/cover no-repeat}
 .a11-hero-copy h1 em{color:var(--a11-accent)}
-.a11-cta,.a11-hero-card .a11-card-tag{background:var(--a11-accent);color:var(--a11-button-ink)}
+.a11-cta,
 .a11-hero-card{border-color:var(--a11-card-border)}
 .a11-facts{background:var(--a11-surface);border-color:var(--a11-rule)}
 .a11-fact,.a11-language-groups,.a11-language-group{border-color:var(--a11-rule)}
@@ -332,7 +329,6 @@ html[data-theme="forest"]{--a11-paper:var(--paper);--a11-ink:var(--ink);--a11-mu
   </div>
   <figure class="a11-hero-card">
    <img id="a11-hero-card-image" src="../../assets/finalists/f4-card-640.webp" srcset="../../assets/finalists/f4-card-420.webp 420w, ../../assets/finalists/f4-card-640.webp 640w, ../../assets/finalists/f4-card-960.webp 960w" sizes="(max-width: 700px) 72vw, 32vw" alt="Verlassene Treppenhaus-Perspektive mit mehreren Etagen und hohem Fenster" fetchpriority="high" decoding="async">
-   <span class="a11-card-tag" aria-hidden="true"></span>
   </figure>
  </section>
  <section class="a11-section a11-concept" id="gruppenpsychotherapie">
