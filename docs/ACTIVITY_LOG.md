@@ -1277,3 +1277,11 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Readback: все четыре F-файла содержат `<strong>3+</strong>` и не содержат старое значение `3–9`.
 - Оригиналы A1/A2/A9/A11 не изменены; их SHA остались прежними: `a22ab531b4d4fdd72d9bf641225551087482204d`, `b77fded2d44b29fe5456d47fb7abdf223ee4dbdc`, `15d78f27b73a5e6df3fa1dccde91cad7e3e23c32`, `bccfe4bd3715e9bc70e1d9b21b041795796f05c0`.
 - Другие значения, тексты, стили и навигация не менялись. Deployment и browser visual QA не выполнялись.
+
+## PSY-2026-12-31-PUBLIC-FINALISTS-FIX-004
+- Applied the previously verified F1/F3/F4 fixes to the GitHub Pages publishing branch `design/12-sites-gallery`, so the links already sent to the client can receive the changes.
+- F1: removed the fifth external Festivation image URL, fifth selector button, and updated the photo counter/JS counter to 4 images.
+- F3 and F4: removed the empty decorative hero-card tag element and its CSS, eliminating the white square.
+- Files changed: `public/sites/f1/index.html`, `public/sites/f3/index.html`, `public/sites/f4/index.html`, and this log.
+- No changes to F2, CMS, D1, authentication, secrets, or any other assets.
+- Changes were committed directly to the existing GitHub Pages branch. Deployment status and public visual rendering still need verification.
