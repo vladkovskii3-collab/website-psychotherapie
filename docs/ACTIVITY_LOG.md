@@ -1371,3 +1371,16 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Field counts remain structurally different because F3/F4 split hero heading and professional descriptor into multiple editable spans, while F1/F2 keep some phrases in single fields. This is layout structure, not differing copy. The external B2 navigation label is specific to F1/F2.
 - Hero headings are HTML overlays, not image-baked text. No image assets were edited.
 - No production deployment or browser QA was performed.
+
+
+## PSY-2026-12-31-CMS-EDITOR-SCOPE-009 — сузить редактор до реального контента практики
+
+- Date: 2026-12-31 (Europe/Berlin).
+- Причина: владелец обнаружил, что CMS показывала 59–62 поля, включая навигацию между дизайн-концепциями, служебные подписи секций «01 / Konzept», «02 / Rahmen», декоративные числовые показатели и другие неизменяемые элементы.
+- Исправление в ветке `feature/admin-cms-cloudflare`: редактор F1–F4 теперь применяет явный allowlist только к контенту практики. Разрешены: заголовок/название практики и профессиональная шапка; описание групповой психотерапии и её условия; блок саморефлексии; контактная информация (адрес, телефон, email, часы связи, оплата и текст о входе).
+- Удалены из интерфейса редактора все ключи навигации M/B/L/A/F, ссылки/названия каталогов, технические маркеры секций, декоративные footer-тексты и числовые показатели. Технические идентификаторы полей также скрыты.
+- Область применения: четыре независимые панели F1–F4. Каждый редактор продолжает загружать данные только своего сайта; переключателя между сайтами нет.
+- Для уже сохранённого D1-контента применяется тот же allowlist при загрузке, поэтому старые записи не возвращают лишние поля. Следующее сохранение отправляет только разрешённые поля.
+- Изменены 8 файлов: четыре `content-defaults.json` и четыре `admin/admin.js`. Публичные HTML/дизайн, навигация, backend API, схема D1, авторизация и Production не изменялись.
+- Ограничения проверки: изменения GitHub записаны, но Preview deployment и браузерная проверка четырёх панелей ещё не выполнены. Не считать исправление визуально принятым до проверки Preview.
+- Следующий шаг: проверить на Preview каждую панель F1–F4, DE/RU, что видны только разрешённые поля; проверить загрузку старого D1 content и сохранение allowlist без изменения публичного оформления.
