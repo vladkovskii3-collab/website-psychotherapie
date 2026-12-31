@@ -5,14 +5,6 @@
       "de": "Psychotherapie in Mainz",
       "ru": "Психотерапия в Майнце"
     },
-    "text-02": {
-      "de": "Alle Konzepte",
-      "ru": "Все концепты"
-    },
-    "text-03": {
-      "de": "Alle A-Konzepte",
-      "ru": "Все концепты A"
-    },
     "text-04": {
       "de": "Räume für innere Bewegung",
       "ru": "Пространство для внутренних изменений"
@@ -24,10 +16,6 @@
     "text-06": {
       "de": "Gruppenpsychotherapie",
       "ru": "Групповая психотерапия"
-    },
-    "text-07": {
-      "de": "Konzept",
-      "ru": "Концепция"
     },
     "text-08": {
       "de": "Psychodynamische Gruppentherapie",
@@ -56,10 +44,6 @@
     "text-14": {
       "de": "Die Fähigkeit zur Introspektion, also eigene Gedanken, Gefühle und Beziehungsmuster wahrzunehmen und zu reflektieren, ist eine wichtige Voraussetzung für psychodynamische Psychotherapie.",
       "ru": "Способность к интроспекции, то есть осознавать и осмысливать собственные мысли, чувства и модели отношений, является важной предпосылкой для психодинамической психотерапии."
-    },
-    "text-15": {
-      "de": "Rahmen",
-      "ru": "Формат"
     },
     "text-16": {
       "de": "Der Rahmen der Gruppen",
@@ -128,122 +112,6 @@
     "static-location": {
       "de": "Mainz · Erwachsene · Deutsch / Russisch",
       "ru": "Майнц · Взрослые · Немецкий / Русский"
-    },
-    "nav-m1": {
-      "de": "M1",
-      "ru": "M1"
-    },
-    "nav-m2": {
-      "de": "M2",
-      "ru": "M2"
-    },
-    "nav-m3": {
-      "de": "M3",
-      "ru": "M3"
-    },
-    "nav-m4": {
-      "de": "M4",
-      "ru": "M4"
-    },
-    "nav-b1": {
-      "de": "B1",
-      "ru": "B1"
-    },
-    "nav-b2": {
-      "de": "B2",
-      "ru": "B2"
-    },
-    "nav-b3": {
-      "de": "B3",
-      "ru": "B3"
-    },
-    "nav-b4": {
-      "de": "B4",
-      "ru": "B4"
-    },
-    "nav-l1": {
-      "de": "L1",
-      "ru": "L1"
-    },
-    "nav-l2": {
-      "de": "L2",
-      "ru": "L2"
-    },
-    "nav-l3": {
-      "de": "L3",
-      "ru": "L3"
-    },
-    "nav-l4": {
-      "de": "L4",
-      "ru": "L4"
-    },
-    "nav-a1": {
-      "de": "A1",
-      "ru": "A1"
-    },
-    "nav-a2": {
-      "de": "A2",
-      "ru": "A2"
-    },
-    "nav-a3": {
-      "de": "A3",
-      "ru": "A3"
-    },
-    "nav-a4": {
-      "de": "A4",
-      "ru": "A4"
-    },
-    "nav-a5": {
-      "de": "A5",
-      "ru": "A5"
-    },
-    "nav-a8": {
-      "de": "A8",
-      "ru": "A8"
-    },
-    "nav-a9": {
-      "de": "A9",
-      "ru": "A9"
-    },
-    "nav-a10": {
-      "de": "A10",
-      "ru": "A10"
-    },
-    "nav-a11": {
-      "de": "A11",
-      "ru": "A11"
-    },
-    "nav-f1": {
-      "de": "F1",
-      "ru": "F1"
-    },
-    "nav-f2": {
-      "de": "F2",
-      "ru": "F2"
-    },
-    "nav-f3": {
-      "de": "F3",
-      "ru": "F3"
-    },
-    "nav-f4": {
-      "de": "F4",
-      "ru": "F4"
-    },
-    "stat-18plus": {
-      "de": "18+",
-      "ru": "18+"
-    },
-    "stat-3plus": {
-      "de": "3+",
-      "ru": "3+"
-    },
-    "stat-languages": {
-      "de": "2",
-      "ru": "2"
-    },
-    "nav-b2-external": {
-      "de": "B2 ↗",
-      "ru": "B2 ↗"
     }
   }
 }
