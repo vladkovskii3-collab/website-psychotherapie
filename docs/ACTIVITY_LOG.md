@@ -1315,3 +1315,10 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Files: `public/sites/f1/index.html`, `public/sites/f2/index.html`, `public/sites/f3/index.html`, `public/sites/f4/index.html`.
 - Commits: F1 `f1ac091e17d7a6e7855cc01fa2261807f94a874d`; F2 `b897650958714a87ec09eeb47fdf88def4624ddc`; F3 `dfe9c9075d0d66561614866dbf2f332b1346edbc`; F4 `2eeb7b64a04d660afca5096b96b7d80292eee866`.
 - Read-back verification: pending final checks.
+
+
+## 2027-01-01 — F3/F4 group framework note alignment
+- Updated only the horizontal position of the preliminary group-participation conversation note in `public/sites/f3/index.html` and `public/sites/f4/index.html`.
+- Removed the extra 4% left margin so the note aligns with the content edge, matching the F1/F2 treatment. Applied to desktop and the existing responsive override; wording and translations unchanged.
+- No other content, layout, CMS, secrets, or production settings changed.
+- Commits: F3 `ec974dae69d15777ad75d93b5a0e9116e2cf0cad`; F4 `cae7bc63f940c3131a60e078456cfe950aaf63ff`.
