@@ -248,6 +248,7 @@ body{background:var(--paper)!important;color:var(--ink)!important}
 .finalist-directory a[aria-current="page"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .finalist-directory a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:600px){.finalist-directory{width:calc(100% - 28px);margin-bottom:14px}.finalist-directory a{min-width:42px;padding:8px 11px;font-size:9px}}
+.payment-note{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:baseline;margin:1rem 0 0;padding-top:.8rem;border-top:1px solid var(--line);font-size:clamp(11px,1vw,14px)}.payment-note strong{font-weight:600}.payment-note span{opacity:.82}
 </style>
   <meta name="google" content="notranslate">
 </head>
@@ -320,7 +321,7 @@ body{background:var(--paper)!important;color:var(--ink)!important}
   <div class="section-body">
    <h2 data-de="Der Rahmen der Gruppen" data-ru="Формат групп">Der Rahmen der Gruppen</h2>
    <div class="facts">
-    <div class="fact"><strong>18+</strong></div>
+    <div class="fact"><strong>18+</strong><span data-de="Alter" data-ru="Возраст">Alter</span></div>
     <div class="fact"><strong>3+</strong><span data-de="Teilnehmende pro Gruppe" data-ru="Участников в каждой группе">Teilnehmende pro Gruppe</span></div>
     <div class="fact"><strong>2</strong><span data-de="Sprachgruppen" data-ru="Языковые группы">Sprachgruppen</span></div>
    </div>
@@ -328,7 +329,8 @@ body{background:var(--paper)!important;color:var(--ink)!important}
     <div class="language-group"><h3 data-de="Russischsprachige Gruppe" data-ru="Русскоязычная группа">Russischsprachige Gruppe</h3></div>
     <div class="language-group"><h3 data-de="Deutschsprachige Gruppe" data-ru="Немецкоязычная группа">Deutschsprachige Gruppe</h3></div>
    </div>
-   <p class="note" data-de="Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest." data-ru="Перед участием проводится индивидуальная предварительная встреча. Группы начинают работу после набора необходимого числа участников. Конкретные даты начала пока не определены.">Vor der Teilnahme findet ein individuelles Vorgespräch statt. Die Gruppen beginnen, sobald genügend Teilnehmende zusammengekommen sind. Konkrete Starttermine stehen derzeit noch nicht fest.</p>
+   <p class="payment-note"><strong data-de="Bezahlung" data-ru="Оплата">Bezahlung</strong><span data-de="Alle Kassen und Selbstzahler" data-ru="Все государственные страховые кассы и самостоятельная оплата">Alle Kassen und Selbstzahler</span></p>
+<p class="note" data-de="Vor der Teilnahme finden individuelle Sprechstunden statt, in denen die persönlichen Voraussetzungen und Rahmenbedingungen einer Gruppenteilnahme besprochen werden." data-ru="Перед участием проводятся индивидуальные консультации, на которых обсуждаются личные предпосылки и условия участия в группе.">Vor der Teilnahme finden individuelle Sprechstunden statt, in denen die persönlichen Voraussetzungen und Rahmenbedingungen einer Gruppenteilnahme besprochen werden.</p>
   </div>
  </section>
  <section class="contact-panel" id="kontakt">
@@ -341,7 +343,6 @@ body{background:var(--paper)!important;color:var(--ink)!important}
   </div>
  </section>
 </main>
-<footer class="shell"><span data-de="Alle Kassen und Selbstzahler" data-ru="Все государственные страховые кассы и частная оплата">Alle Kassen und Selbstzahler</span></footer>
 <script>
 const root=document.documentElement;
 const swatches=[...document.querySelectorAll("[data-theme-choice]")];
