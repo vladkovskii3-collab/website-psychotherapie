@@ -1293,3 +1293,13 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Files: `public/sites/f3/index.html`, `public/sites/f4/index.html`.
 - Commits: `e9829c4776fbde860e7e5a2497ed8c3a1fb48788`, `f7644141cb29978a4bf91181024486061f92d66e`.
 - Static source read-back confirmed both targeted declarations now use `min-height: 0`. Visual browser QA remains pending.
+
+
+## 2027-01-01 — GitHub Pages deployment: F3/F4 compact language cards
+- Owner requested publication to inspect the latest mobile layout change.
+- Triggered the existing GitHub Pages workflow by adding a deployment-only comment to `.github/workflows/pages.yml` on `main`; no site content or production Cloudflare configuration changed.
+- Source branch: `design/12-sites-gallery`, source head `85463eb0f47a089b47c803d88ec967f1c65b7457`.
+- Workflow run #277 / ID `53148422337`: completed SUCCESS. Image optimization, L2/L3/L4 validation, Pages configuration, artifact upload and deployment all succeeded.
+- Public Pages URL: https://vladkovskii3-collab.github.io/website-psychotherapie/ . Finalists: /sites/f1/, /sites/f2/, /sites/f3/, /sites/f4/.
+- Browser-side live rendering could not be independently inspected from this execution environment; owner should review the F3/F4 cards on Android. Workflow success confirms deployment, not visual acceptance.
+- No merge of SEO PR #10, no Cloudflare Access changes, no DNS/custom domain changes, and no Production Cloudflare deployment.
