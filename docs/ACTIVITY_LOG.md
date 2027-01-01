@@ -1322,3 +1322,9 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Removed the extra 4% left margin so the note aligns with the content edge, matching the F1/F2 treatment. Applied to desktop and the existing responsive override; wording and translations unchanged.
 - No other content, layout, CMS, secrets, or production settings changed.
 - Commits: F3 `ec974dae69d15777ad75d93b5a0e9116e2cf0cad`; F4 `cae7bc63f940c3131a60e078456cfe950aaf63ff`.
+
+
+## 2027-01-01 — Remove F3/F4 group-section horizontal divider
+- Removed the bottom border from the F3 and F4 group-framework sections only, eliminating the unwanted full-width horizontal rule visible beneath the group information on mobile.
+- No other section dividers, copy, or layout values changed.
+- Commits: F3 `db4600cfcb1c119527878442073fddc9ccb0ed11`; F4 `d7ccfc60ce541aa4bf94bf8dbd0c70865afdca70`.
