@@ -1328,3 +1328,9 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Removed the bottom border from the F3 and F4 group-framework sections only, eliminating the unwanted full-width horizontal rule visible beneath the group information on mobile.
 - No other section dividers, copy, or layout values changed.
 - Commits: F3 `db4600cfcb1c119527878442073fddc9ccb0ed11`; F4 `d7ccfc60ce541aa4bf94bf8dbd0c70865afdca70`.
+
+
+## 2027-01-01 — Correct F3/F4 group-section dividers
+- Restored the original bottom divider on the F3 (A9) and F4 (A11) group section. The previous edit had removed this section boundary by mistake.
+- Removed only the extra top border on the payment row (`.a9-payment` / `.a11-payment`) that appeared after moving payment information into the group framework.
+- Kept the payment text, age label, language cards, and all other section borders unchanged.
