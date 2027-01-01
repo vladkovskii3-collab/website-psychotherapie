@@ -1303,3 +1303,15 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Public Pages URL: https://vladkovskii3-collab.github.io/website-psychotherapie/ . Finalists: /sites/f1/, /sites/f2/, /sites/f3/, /sites/f4/.
 - Browser-side live rendering could not be independently inspected from this execution environment; owner should review the F3/F4 cards on Android. Workflow success confirms deployment, not visual acceptance.
 - No merge of SEO PR #10, no Cloudflare Access changes, no DNS/custom domain changes, and no Production Cloudflare deployment.
+
+
+## 2027-01-01 — Client feedback: group framework copy and payment
+
+- Applied Katja's written feedback to all four finalist pages F1–F4 on `design/12-sites-gallery`.
+- Added the missing age label `Alter` / `Возраст` beneath `18+`.
+- Moved `Alle Kassen und Selbstzahler` from the F1/F2 footer into section 02 `Der Rahmen der Gruppen` as a clearly labelled `Bezahlung` subpoint; added the same payment subpoint to F3/F4 for consistency.
+- Replaced the previous preliminary-conversation/start-date paragraph with Katja's new wording: `Vor der Teilnahme finden individuelle Sprechstunden statt, in denen die persönlichen Voraussetzungen und Rahmenbedingungen einer Gruppenteilnahme besprochen werden.` Added Russian equivalent for the RU language switch.
+- No other copy, design, CMS, authentication, secrets, hosting, or production settings changed.
+- Files: `public/sites/f1/index.html`, `public/sites/f2/index.html`, `public/sites/f3/index.html`, `public/sites/f4/index.html`.
+- Commits: F1 `f1ac091e17d7a6e7855cc01fa2261807f94a874d`; F2 `b897650958714a87ec09eeb47fdf88def4624ddc`; F3 `dfe9c9075d0d66561614866dbf2f332b1346edbc`; F4 `2eeb7b64a04d660afca5096b96b7d80292eee866`.
+- Read-back verification: pending final checks.
