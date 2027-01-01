@@ -1285,3 +1285,11 @@ Schedule intent from user: finish concepts today/tomorrow and present the result
 - Files changed: `public/sites/f1/index.html`, `public/sites/f3/index.html`, `public/sites/f4/index.html`, and this log.
 - No changes to F2, CMS, D1, authentication, secrets, or any other assets.
 - Changes were committed directly to the existing GitHub Pages branch. Deployment status and public visual rendering still need verification.
+
+
+## 2027-01-01 — F3/F4 language group cards compacted
+- User requested that the two language-group cards (Russischsprachige Gruppe / Deutschsprachige Gruppe) on F3 (A9 Dark Passage) and F4 (A11 Green Reclaim) match the compact proportions of F1/F2.
+- Removed the unnecessary `min-height: 11.7vw` from the fourth and fifth fact cards in both finalists; retained grid layout, widths, padding, borders, typography, colors, and all other sections.
+- Files: `public/sites/f3/index.html`, `public/sites/f4/index.html`.
+- Commits: `e9829c4776fbde860e7e5a2497ed8c3a1fb48788`, `f7644141cb29978a4bf91181024486061f92d66e`.
+- Static source read-back confirmed both targeted declarations now use `min-height: 0`. Visual browser QA remains pending.
